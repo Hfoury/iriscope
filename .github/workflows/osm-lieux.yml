@@ -1,0 +1,38 @@
+name: Restaurants et cinémas (OpenStreetMap)
+
+# Chaque lundi (et à la demande) : extraits Geofabrik de la France lus avec PyOsmium, restaurants et cinémas découpés
+# en tuiles d'un quart de degré, publiés sur la branche « osm » (lue par l'appli avant les serveurs Overpass, souvent saturés).
+# Gratuit, sans clé. Une collecte incomplète ne remplace jamais les tuiles déjà en ligne.
+on:
+  schedule:
+    - cron: '10 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: osm-lieux
+  cancel-in-progress: false
+
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "requests>=2.32,<3" "osmium>=4.0,<5"
+      - name: Collecte
+        run: python outils/osm-lieux.py sortie
+      - name: Publication sur la branche osm
+        run: |
+          cd sortie
+          git init -q -b osm
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Restaurants et cinémas du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" osm
