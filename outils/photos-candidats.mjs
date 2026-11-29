@@ -9,16 +9,16 @@ const res = {}; const seen = new Set();
 for (const [th, queries] of Object.entries(Q)) {
   res[th] = [];
   for (const q of queries) {
-    if (res[th].length >= 5) break;
-    const u = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=500&format=json`;
+    if (res[th].length >= 10) break;
+    const u = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=960&format=json`;
     let j = null;
     for (let k = 0; k < 3 && !j; k++) { try { j = await (await fetch(u, UA)).json(); } catch (e) { await sleep(5000); } }
     const pages = Object.values((j && j.query && j.query.pages) || {}).sort((a, b) => a.index - b.index);
     let taken = 0;
     for (const p of pages) {
-      if (taken >= 3 || res[th].length >= 5 || seen.has(p.title)) continue;
+      if (taken >= 4 || res[th].length >= 10 || seen.has(p.title)) continue;
       const ii = p.imageinfo && p.imageinfo[0];
-      if (!ii || ii.width < ii.height * 1.1 || ii.width < 700) continue;
+      if (!ii || ii.width < ii.height * 1.25 || ii.width < 900) continue;
       const m = ii.extmetadata || {}; const lic = (m.LicenseShortName || {}).value || '';
       if (!/^(CC BY(-SA)? [0-9.]+|CC0|Public domain)/i.test(lic)) continue;
       const artist = String((m.Artist || {}).value || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().slice(0, 70);
