@@ -3,7 +3,7 @@
 // Source : extraits OpenStreetMap de Geofabrik (France métropolitaine et outre-mer), licence ODbL :
 // citer « © les contributeurs d'OpenStreetMap » ; la base dérivée publiée ici reste sous ODbL.
 // Entrée : un fichier GeoJSON-seq produit par « osmium export » (voir .github/workflows/nature.yml).
-// Résultat : <dossier>/nature/<lat*2>_<lon*2>.json = { spots: [éléments bruts au format Overpass], cells: { "<lat*20>_<lon*20>": [mer, lac, riviere, foret] } }
+// Résultat : <dossier>/nature/<lat*2>_<lon*2>.json = { spots: [éléments bruts au format Overpass], cells: { "<lat*20>_<lon*20>": [mer, lac, riviere, foret, trait de côte] } }
 // + <dossier>/nature/index.json. L'appli lit la tuile de sa zone ; Overpass ne sert plus qu'en secours.
 // Usage : node outils/nature.mjs sortie fichier1.geojsonseq [fichier2.geojsonseq …]
 import fs from 'node:fs';
@@ -78,10 +78,23 @@ for (const file of inputs) {
       const tags = {}; for (const x of KEEP) if (t[x] != null && t[x] !== '') tags[x] = x === 'description' ? String(t[x]).slice(0, 200) : t[x];
       T(k).spots.push({ type: t['@type'] || 'node', id: Number(t['@id']) || 0, lat: r5(lat), lon: r5(lon), tags }); nSpots++;
     }
+    // 30 nov 2026 (Hervé : « 20 km de Rennes, ça détecte une zone mer ») : ports de canal, écluses balisées et plages de lac
+    // faisaient croire à la mer. On note maintenant le trait de côte lui-même (5e compteur), case par case, sur toute sa longueur.
+    if (t.natural === 'coastline') {
+      const pts = [];
+      const walk = a => { if (!Array.isArray(a)) return; if (typeof a[0] === 'number') pts.push(a); else a.forEach(walk); };
+      walk(f.geometry.coordinates);
+      const done = new Set();
+      for (const [x, y] of pts) {
+        const ck = cell(y, x); if (done.has(ck)) continue; done.add(ck);
+        const cells = T(tile(y, x)).cells; const v = cells[ck] ||= [0, 0, 0, 0, 0]; while (v.length < 5) v.push(0); v[4] += 1;
+      }
+      continue;
+    }
     const p = partsOf(t, f.geometry.type);
     if (p.some(Boolean)) {
       const cells = T(k).cells, ck = cell(lat, lon);
-      const v = cells[ck] ||= [0, 0, 0, 0]; for (let i = 0; i < 4; i++) v[i] += p[i]; nParts++;
+      const v = cells[ck] ||= [0, 0, 0, 0, 0]; while (v.length < 5) v.push(0); for (let i = 0; i < 4; i++) v[i] += p[i]; nParts++;
     }
   }
   console.log(`${file} : ${nLines} objets lus jusqu'ici`);

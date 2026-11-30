@@ -56,7 +56,7 @@ jobs:
             set -e
             osmium tags-filter -O -o "$n-f.osm.pbf" "$n.osm.pbf" \
               nwr/tourism=viewpoint,attraction,picnic_site nwr/historic nwr/man_made=lighthouse \
-              nwr/natural=peak,waterfall,cape,arch,beach,wood nwr/natural=water nwr/waterway=river \
+              nwr/natural=peak,waterfall,cape,arch,beach,wood,coastline nwr/natural=water nwr/waterway=river \
               nwr/leisure=bathing_place,playground,horse_riding,fitness_station,fishing,marina nwr/sport nwr/rental \
               nwr/harbour nwr/seamark:type nwr/landuse=forest
             osmium export -O -f geojsonseq -a type,id -o "$n.geojsonseq" "$n-f.osm.pbf"
