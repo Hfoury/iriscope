@@ -7,8 +7,11 @@
 # Données : © les contributeurs d'OpenStreetMap (ODbL), extraits Geofabrik. Gratuit, sans clé.
 # Usage : python outils/osm-lieux.py sortie            (tout télécharger)
 #         python outils/osm-lieux.py sortie f1.osm ...  (essai sur des fichiers locaux, sans téléchargement ni contrôle du volume)
+import csv
+import io
 import json
 import math
+import re
 import sys
 import tempfile
 import time
@@ -35,8 +38,13 @@ RESTO_SHOP = {"deli", "cheese", "farm"}
 # 30 nov 2026 (Hervé : bornes et déchèteries lentes) : bornes de recharge, déchèteries et pharmacies, avec leurs balises utiles
 # gardées telles quelles (champ « t »), pour que l'appli les lise comme une réponse Overpass.
 KEEP = {"name", "operator", "network", "description", "amenity", "recycling_type", "opening_hours", "phone", "contact:phone",
-        "website", "contact:website", "addr:housenumber", "addr:street", "addr:city", "capacity", "fee", "access",
-        "charging_station:output"}
+        "website", "contact:website", "addr:housenumber", "addr:street", "addr:city", "capacity", "fee", "access", "lit", "capacity:disabled",
+        "charging_station:output", "shop", "repair_cafe"}
+# Recycleries, ressourceries, Emmaüs, repair cafés (même règle que l'appli, src/waste.js). Les déchèteries dont le nom dit
+# « ressourcerie » sont déjà dans les tuiles des déchèteries : l'appli lit les deux.
+REUSE = re.compile(r"recycl|ressourc|emma[uü]s|r[ée]emploi|repair|trocante|troc", re.I)
+# Aires de covoiturage : Base nationale des lieux de covoiturage (transport.data.gouv.fr, Licence Ouverte), un simple fichier CSV
+BNLC = "https://raw.githubusercontent.com/etalab/transport-base-nationale-covoiturage/main/bnlc-.csv"
 
 
 def extra_kind(t):
@@ -47,7 +55,46 @@ def extra_kind(t):
         return "pharmacies"
     if a == "waste_transfer_station" or (a == "recycling" and t.get("recycling_type") == "centre"):
         return "decheteries"
+    if a == "car_pooling":
+        return None if t.get("access") in ("private", "no") else "covoiturage"
+    if t.get("repair_cafe") == "yes" or (t.get("shop") == "second_hand" and REUSE.search(f"{t.get('name', '')} {t.get('operator', '')}")):
+        return "recycleries"
     return None
+
+
+def covoiturage():
+    """Lieux de covoiturage ouverts de la base nationale, sous la même forme que les autres lieux. Une panne ne bloque rien."""
+    out = {}
+    try:
+        res = requests.get(BNLC, timeout=(30, 120), headers={"User-Agent": "Iriscope/1.0 (https://iriscope-app.fr)"})
+        res.raise_for_status()
+        res.encoding = "utf-8"
+        for r in csv.DictReader(io.StringIO(res.text)):
+            if str(r.get("ouvert", "")).strip().lower() in ("false", "non", "0"):
+                continue
+            try:
+                lat, lon = float(r["Ylat"]), float(r["Xlong"])
+            except (KeyError, ValueError):
+                continue
+            if not (-90 <= lat <= 90 and -180 <= lon <= 180) or (lat == 0 and lon == 0):
+                continue
+            t = {"amenity": "car_pooling", "name": clean(r.get("nom_lieu"), 120)}
+            for k, col, n in (("addr:street", "ad_lieu", 120), ("addr:city", "com_lieu", 80), ("kind", "type", 60), ("opening_hours", "horaires", 120)):
+                if clean(r.get(col), n):
+                    t[k] = clean(r.get(col), n)
+            if str(r.get("nbre_pl") or "").strip().isdigit() and int(r["nbre_pl"]) > 0:
+                t["capacity"] = str(int(r["nbre_pl"]))
+            if str(r.get("nbre_pmr") or "").strip().isdigit() and int(r["nbre_pmr"]) > 0:
+                t["capacity:disabled"] = str(int(r["nbre_pmr"]))
+            if str(r.get("lumiere", "")).strip().lower() in ("true", "oui", "1"):
+                t["lit"] = "yes"
+            i = "bnlc" + clean(r.get("id_lieu"), 40)
+            out[i] = {"i": i, "lat": round(lat, 5), "lon": round(lon, 5), "t": t}
+    except Exception as e:
+        print(f"Base nationale des lieux de covoiturage indisponible : {e}", flush=True)
+        return {}
+    print(f"covoiturage : {len(out)} lieux lus", flush=True)
+    return out
 
 
 def tile(lat, lon):
@@ -72,7 +119,7 @@ class Handler(osmium.SimpleHandler):
         super().__init__()
         self.restos = {}
         self.cines = {}
-        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}}
+        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}}
 
     def keep(self, obj, kind, t, ek):
         if kind == "n":
@@ -215,8 +262,17 @@ def main():
             sys.exit(3)
     now = datetime.now(timezone.utc).isoformat()
     index = {"updated": now, "step": 0.25, "restos": write("restos", h.restos, now), "cinemas": write("cinemas", h.cines, now)}
+    # aires de covoiturage : la base nationale d'abord, complétée par celles d'OpenStreetMap qui n'y sont pas (à plus de 150 m environ)
+    cov = covoiturage()
+    cells = {(round(v["lat"] / 0.0015), round(v["lon"] / 0.002)) for v in cov.values()}
+    for i, v in h.extra["covoiturage"].items():
+        a, b = round(v["lat"] / 0.0015), round(v["lon"] / 0.002)
+        if not any((a + x, b + y) in cells for x in (-1, 0, 1) for y in (-1, 0, 1)):
+            cov[i] = v
+    h.extra["covoiturage"] = cov if (len(cov) > 1000 or LOCAL) else {}
     for k, v in h.extra.items():
-        index[k] = write(k, v, now)
+        if v or k != "covoiturage":
+            index[k] = write(k, v, now)
     if missing:
         index["missing"] = missing
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
