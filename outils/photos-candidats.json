@@ -1,90 +1,82 @@
 {
- "oldrutabagas": [
-  "rutabaga plat",
-  "rutabaga stew bacon"
+ "oldhochepot": [
+  "hochepot",
+  "hutsepot"
  ],
- "oldcardons": [
-  "gratin de cardons",
-  "cardoon gratin"
+ "oldpoteelorraine": [
+  "potée lorraine",
+  "potée chou saucisse"
  ],
- "oldlaitues": [
-  "laitue braisée",
-  "braised lettuce"
+ "oldharicotmouton": [
+  "haricot de mouton",
+  "navarin agneau"
  ],
- "oldjardiniere": [
-  "jardinière de légumes",
-  "petits pois carottes plat"
+ "oldpaupiettes": [
+  "paupiettes de veau",
+  "paupiette"
  ],
- "oldcarottesvichy": [
-  "carottes Vichy",
-  "glazed carrots"
+ "oldtendrons": [
+  "tendrons de veau",
+  "veal stew vegetables"
  ],
- "oldchoufarci": [
-  "chou farci",
-  "stuffed cabbage whole"
+ "oldveaumarengo": [
+  "veau Marengo",
+  "sauté de veau"
  ],
- "oldcroutechampignons": [
-  "croûte aux champignons",
-  "mushrooms on toast cream"
+ "oldlangue": [
+  "langue de bœuf sauce piquante",
+  "beef tongue sauce"
  ],
- "oldtomatesprovencales": [
-  "tomates à la provençale",
-  "tomates provençales"
+ "oldboeufficelle": [
+  "bœuf à la ficelle",
+  "pot-au-feu plat"
  ],
- "oldrizgras": [
-  "riz au gras",
-  "rice broth meat dish"
+ "oldpaindeviande": [
+  "pain de viande",
+  "meatloaf slices"
  ],
- "oldcrique": [
-  "crique ardéchoise",
-  "râpée pommes de terre galette"
+ "oldboulettespotaufeu": [
+  "boulettes de viande poêle",
+  "croquettes de viande"
  ],
- "oldmatefaim": [
-  "matefaim",
-  "thick pancake pan"
+ "oldcotescharcutiere": [
+  "côte de porc charcutière",
+  "pork chop mustard gherkin sauce"
  ],
- "oldpounti": [
-  "pounti",
-  "pounti auvergne"
+ "oldsaucisseschou": [
+  "saucisses au chou",
+  "sausage cabbage dish"
  ],
- "oldfarcipoitevin": [
-  "farci poitevin",
-  "farci poitevin chou"
+ "oldjambonepinards": [
+  "jambon épinards",
+  "ham spinach plate"
  ],
- "oldpatepommesdeterre": [
-  "pâté de pommes de terre",
-  "pâté aux pommes de terre"
+ "oldsaucissonchaud": [
+  "saucisson chaud pommes de terre",
+  "saucisson lyonnais"
  ],
- "oldtourtelimousine": [
-  "tourte pommes de terre",
-  "potato pie pastry"
+ "oldboudinblanc": [
+  "boudin blanc pommes",
+  "boudin blanc"
  ],
- "oldpouleauriz": [
-  "poule au riz",
-  "poule au pot riz"
+ "oldmoruepaysanne": [
+  "morue pommes de terre",
+  "brandade morue plat"
  ],
- "oldfricassee": [
-  "fricassée de poulet",
-  "chicken fricassee"
+ "oldraie": [
+  "raie beurre noisette câpres",
+  "skate wing capers"
  ],
- "oldpouletchasseur": [
-  "poulet chasseur",
-  "chicken chasseur"
+ "oldmaquereauxvinblanc": [
+  "maquereaux au vin blanc",
+  "mackerel white wine"
  ],
- "oldcoqauvin": [
-  "coq au vin",
-  "coq au vin plat"
+ "oldmerlans": [
+  "merlan au four",
+  "whiting baked"
  ],
- "oldgibelotte": [
-  "lapin gibelotte",
-  "rabbit stew white wine"
- ],
- "oldlapinpruneaux": [
-  "lapin aux pruneaux",
-  "rabbit prunes"
- ],
- "oldcanardnavets": [
-  "canard aux navets",
-  "duck turnips"
+ "oldtruitemeuniere": [
+  "truite meunière",
+  "trout meuniere"
  ]
 }
