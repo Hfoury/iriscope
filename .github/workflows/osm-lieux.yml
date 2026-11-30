@@ -1,4 +1,4 @@
-name: Restaurants et cinémas (OpenStreetMap)
+name: Restaurants, cinémas, bornes, déchèteries, pharmacies (OpenStreetMap)
 
 # Chaque lundi (et à la demande) : extraits Geofabrik de la France lus avec PyOsmium, restaurants et cinémas découpés
 # en tuiles d'un quart de degré, publiés sur la branche « osm » (lue par l'appli avant les serveurs Overpass, souvent saturés).

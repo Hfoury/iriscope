@@ -3,7 +3,7 @@
 # comme le dépôt BOULANGERIES-FRANCE. On en tire les restaurants (et épiceries fines, fromageries, produits de la ferme,
 # brasseries artisanales) et les cinémas, découpés en tuiles d'un quart de degré (environ 28 km × 19 km).
 # L'appli lit d'abord ces tuiles ; les serveurs Overpass ne servent plus qu'en secours.
-# Sortie : <dossier>/osm/restos/<lat>_<lon>.json, <dossier>/osm/cinemas/<lat>_<lon>.json, <dossier>/osm/index.json
+# Sortie : <dossier>/osm/<restos|cinemas|bornes|decheteries|pharmacies>/<lat>_<lon>.json, <dossier>/osm/index.json
 # Données : © les contributeurs d'OpenStreetMap (ODbL), extraits Geofabrik. Gratuit, sans clé.
 # Usage : python outils/osm-lieux.py sortie            (tout télécharger)
 #         python outils/osm-lieux.py sortie f1.osm ...  (essai sur des fichiers locaux, sans téléchargement ni contrôle du volume)
@@ -32,6 +32,22 @@ REGIONS = [
 OUTRE_MER = ["guadeloupe", "guyane", "martinique", "mayotte", "reunion"]
 RESTO_AMENITY = {"restaurant", "fast_food"}
 RESTO_SHOP = {"deli", "cheese", "farm"}
+# 30 nov 2026 (Hervé : bornes et déchèteries lentes) : bornes de recharge, déchèteries et pharmacies, avec leurs balises utiles
+# gardées telles quelles (champ « t »), pour que l'appli les lise comme une réponse Overpass.
+KEEP = {"name", "operator", "network", "description", "amenity", "recycling_type", "opening_hours", "phone", "contact:phone",
+        "website", "contact:website", "addr:housenumber", "addr:street", "addr:city", "capacity", "fee", "access",
+        "charging_station:output"}
+
+
+def extra_kind(t):
+    a = t.get("amenity")
+    if a == "charging_station":
+        return None if t.get("access") in ("private", "no") else "bornes"
+    if a == "pharmacy":
+        return "pharmacies"
+    if a == "waste_transfer_station" or (a == "recycling" and t.get("recycling_type") == "centre"):
+        return "decheteries"
+    return None
 
 
 def tile(lat, lon):
@@ -56,9 +72,27 @@ class Handler(osmium.SimpleHandler):
         super().__init__()
         self.restos = {}
         self.cines = {}
+        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}}
+
+    def keep(self, obj, kind, t, ek):
+        if kind == "n":
+            if not obj.location.valid():
+                return
+            lat, lon = obj.location.lat, obj.location.lon
+        else:
+            pts = [(n.lat, n.lon) for n in obj.nodes if n.location.valid()]
+            if not pts:
+                return
+            lat, lon = sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
+        tags = {k: clean(v, 160) for k, v in t.items() if k in KEEP or (ek == "bornes" and k.startswith("socket:") and v != "no")}
+        i = f"{'node' if kind == 'n' else 'way'}{obj.id}"
+        self.extra[ek][i] = {"i": i, "lat": round(lat, 5), "lon": round(lon, 5), "t": tags}
 
     def inspect(self, obj, kind):
         t = {tag.k: tag.v for tag in obj.tags}
+        ek = extra_kind(t)
+        if ek:
+            self.keep(obj, kind, t, ek)
         if not t.get("name"):
             return
         a, s, c = t.get("amenity"), t.get("shop"), t.get("craft")
@@ -174,13 +208,15 @@ def main():
                     raise
                 h.apply_file(str(p), locations=True)
                 p.unlink()
-                print(f"cumul : {len(h.restos)} restos, {len(h.cines)} cinémas", flush=True)
+                print(f"cumul : {len(h.restos)} restos, {len(h.cines)} cinémas, " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items()), flush=True)
         # contrôle minimal du volume : une collecte incomplète ne remplace jamais les tuiles en ligne
-        if len(h.restos) < 60000 or len(h.cines) < 1000:
+        if len(h.restos) < 60000 or len(h.cines) < 1000 or len(h.extra["pharmacies"]) < 12000 or len(h.extra["bornes"]) < 8000 or len(h.extra["decheteries"]) < 1500:
             print(f"Collecte anormale ({len(h.restos)} restos, {len(h.cines)} cinémas) : rien n'est publié.", flush=True)
             sys.exit(3)
     now = datetime.now(timezone.utc).isoformat()
     index = {"updated": now, "step": 0.25, "restos": write("restos", h.restos, now), "cinemas": write("cinemas", h.cines, now)}
+    for k, v in h.extra.items():
+        index[k] = write(k, v, now)
     if missing:
         index["missing"] = missing
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
