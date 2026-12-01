@@ -32,7 +32,7 @@ for (const line of lines) {
   const old = b.list.find(x => x.id === rid);
   const t = Number(r.t) || m.time * 1000;
   if (old && old.t >= t) continue;
-  b.list = [{ id: rid, s: Math.round(r.s), c: String(r.c || '').replace(/\s+/g, ' ').trim().slice(0, 280), n: String(r.n || '').trim().slice(0, 30), t, d: dev, ...(r.p >= 1 && r.p <= 3 ? { p: Math.round(r.p) } : {}) }, ...b.list.filter(x => x.id !== rid)].slice(0, 200);
+  b.list = [{ id: rid, s: Math.round(r.s), c: String(r.c || '').replace(/\s+/g, ' ').trim().slice(0, 280), n: String(r.n || '').trim().slice(0, 30), t, d: dev, ...(r.l ? { l: String(r.l).replace(/\s+/g, ' ').trim().slice(0, 50) } : {}), ...(r.p >= 1 && r.p <= 3 ? { p: Math.round(r.p) } : {}) }, ...b.list.filter(x => x.id !== rid)].slice(0, 200);
   if (r.ti) idx.titles[key] = String(r.ti).slice(0, 80);
   added++;
 }
