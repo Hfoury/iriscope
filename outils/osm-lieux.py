@@ -39,12 +39,26 @@ RESTO_SHOP = {"deli", "cheese", "farm"}
 # gardées telles quelles (champ « t »), pour que l'appli les lise comme une réponse Overpass.
 KEEP = {"name", "operator", "network", "description", "amenity", "recycling_type", "opening_hours", "phone", "contact:phone",
         "website", "contact:website", "addr:housenumber", "addr:street", "addr:city", "capacity", "fee", "access", "lit", "capacity:disabled",
-        "charging_station:output", "shop", "repair_cafe", "covered", "indoor", "tourism", "guest_house", "stars", "pets", "dog", "pets_allowed", "animals", "url"}
+        "charging_station:output", "shop", "repair_cafe", "covered", "indoor", "tourism", "guest_house", "stars", "pets", "dog", "pets_allowed", "animals", "url", "brand"}
 # Recycleries, ressourceries, Emmaüs, repair cafés (même règle que l'appli, src/waste.js). Les déchèteries dont le nom dit
 # « ressourcerie » sont déjà dans les tuiles des déchèteries : l'appli lit les deux.
 REUSE = re.compile(r"recycl|ressourc|emma[uü]s|r[ée]emploi|repair|trocante|troc", re.I)
 # Aires de covoiturage : Base nationale des lieux de covoiturage (transport.data.gouv.fr, Licence Ouverte), un simple fichier CSV
 BNLC = "https://raw.githubusercontent.com/etalab/transport-base-nationale-covoiturage/main/bnlc-.csv"
+
+
+# 1 déc 2026 (Hervé : « Fort-de-France, plusieurs résultats à zéro ») : les deux référentiels de boulangeries et de stations Total
+# (dépôts BOULANGERIES-FRANCE et STATIONS-TOTAL-FRANCE) ne contiennent que l'Hexagone. Pour l'outre-mer on lit OpenStreetMap :
+# boulangeries (shop=bakery) et stations Total (amenity=fuel dont le nom, la marque ou l'exploitant dit « total »), tuiles « boulangeries-om » et « stations-om ».
+TOTAL = re.compile(r"total", re.I)
+
+
+def om_kind(t):
+    if t.get("shop") == "bakery":
+        return "boulangeries-om"
+    if t.get("amenity") == "fuel" and TOTAL.search(f"{t.get('name', '')} {t.get('brand', '')} {t.get('operator', '')}"):
+        return "stations-om"
+    return None
 
 
 LODGING = {"camp_site", "caravan_site", "chalet", "guest_house", "hostel", "apartment", "wilderness_hut", "alpine_hut"}
@@ -126,7 +140,8 @@ class Handler(osmium.SimpleHandler):
         super().__init__()
         self.restos = {}
         self.cines = {}
-        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}, "marches": {}, "hebergements": {}}
+        self.om = False  # vrai pendant la lecture d'un extrait d'outre-mer
+        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}, "marches": {}, "hebergements": {}, "boulangeries-om": {}, "stations-om": {}}
 
     def keep(self, obj, kind, t, ek):
         if kind == "n":
@@ -144,7 +159,7 @@ class Handler(osmium.SimpleHandler):
 
     def inspect(self, obj, kind):
         t = {tag.k: tag.v for tag in obj.tags}
-        ek = extra_kind(t)
+        ek = extra_kind(t) or (om_kind(t) if self.om else None)
         if ek:
             self.keep(obj, kind, t, ek)
         if not t.get("name"):
@@ -246,6 +261,7 @@ def main():
     missing = []
     if LOCAL:
         for f in LOCAL:
+            h.om = any(n in Path(f).name for n in OUTRE_MER)
             h.apply_file(f, locations=True)
     else:
         with tempfile.TemporaryDirectory() as tmp:
@@ -260,6 +276,7 @@ def main():
                         missing.append(name)
                         continue
                     raise
+                h.om = name in OUTRE_MER
                 h.apply_file(str(p), locations=True)
                 p.unlink()
                 print(f"cumul : {len(h.restos)} restos, {len(h.cines)} cinémas, " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items()), flush=True)
