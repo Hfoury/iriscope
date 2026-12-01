@@ -39,12 +39,15 @@ RESTO_SHOP = {"deli", "cheese", "farm"}
 # gardées telles quelles (champ « t »), pour que l'appli les lise comme une réponse Overpass.
 KEEP = {"name", "operator", "network", "description", "amenity", "recycling_type", "opening_hours", "phone", "contact:phone",
         "website", "contact:website", "addr:housenumber", "addr:street", "addr:city", "capacity", "fee", "access", "lit", "capacity:disabled",
-        "charging_station:output", "shop", "repair_cafe"}
+        "charging_station:output", "shop", "repair_cafe", "covered", "indoor", "tourism", "guest_house", "stars", "pets", "dog", "pets_allowed", "animals", "url"}
 # Recycleries, ressourceries, Emmaüs, repair cafés (même règle que l'appli, src/waste.js). Les déchèteries dont le nom dit
 # « ressourcerie » sont déjà dans les tuiles des déchèteries : l'appli lit les deux.
 REUSE = re.compile(r"recycl|ressourc|emma[uü]s|r[ée]emploi|repair|trocante|troc", re.I)
 # Aires de covoiturage : Base nationale des lieux de covoiturage (transport.data.gouv.fr, Licence Ouverte), un simple fichier CSV
 BNLC = "https://raw.githubusercontent.com/etalab/transport-base-nationale-covoiturage/main/bnlc-.csv"
+
+
+LODGING = {"camp_site", "caravan_site", "chalet", "guest_house", "hostel", "apartment", "wilderness_hut", "alpine_hut"}
 
 
 def extra_kind(t):
@@ -53,6 +56,10 @@ def extra_kind(t):
         return None if t.get("access") in ("private", "no") else "bornes"
     if a == "pharmacy":
         return "pharmacies"
+    if t.get("tourism") in LODGING:  # 1 déc 2026 : hébergements (campings, gîtes, chambres d'hôtes…) lus dans nos tuiles
+        return "hebergements"
+    if a == "marketplace":  # 1 déc 2026 (Hervé : les marchés « moulinent ») : lus dans nos tuiles plutôt que sur Overpass
+        return "marches"
     if a == "waste_transfer_station" or (a == "recycling" and t.get("recycling_type") == "centre"):
         return "decheteries"
     if a == "car_pooling":
@@ -119,7 +126,7 @@ class Handler(osmium.SimpleHandler):
         super().__init__()
         self.restos = {}
         self.cines = {}
-        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}}
+        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}, "marches": {}, "hebergements": {}}
 
     def keep(self, obj, kind, t, ek):
         if kind == "n":
