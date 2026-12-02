@@ -33,13 +33,25 @@ REGIONS = [
 ]
 # territoires d'outre-mer publiés par Geofabrik sous la France : un échec ici n'empêche pas la publication
 OUTRE_MER = ["guadeloupe", "guyane", "martinique", "mayotte", "reunion"]
+# 3 déc 2026 (Hervé : « Mes lieux » partout, outre-mer, îles anglo-normandes et Andorre compris) : autres territoires, chemins Geofabrik sous
+# https://download.geofabrik.de/. Une adresse qui n'existe pas n'empêche pas la publication : elle est notée dans « missing » de index.json.
+TERRITOIRES = {
+    "andorre": "europe/andorra",
+    "anglo-normandes": "europe/guernsey-jersey",
+    "nouvelle-caledonie": "australia-oceania/new-caledonia",
+    "polynesie": "australia-oceania/french-polynesia",
+    "wallis-futuna": "australia-oceania/wallis-et-futuna",
+    "spm": "north-america/saint-pierre-et-miquelon",
+    "saint-barthelemy": "central-america/saint-barthelemy",
+    "saint-martin": "central-america/saint-martin",
+}
 RESTO_AMENITY = {"restaurant", "fast_food"}
 RESTO_SHOP = {"deli", "cheese", "farm"}
 # 30 nov 2026 (Hervé : bornes et déchèteries lentes) : bornes de recharge, déchèteries et pharmacies, avec leurs balises utiles
 # gardées telles quelles (champ « t »), pour que l'appli les lise comme une réponse Overpass.
 KEEP = {"name", "operator", "network", "description", "amenity", "recycling_type", "opening_hours", "phone", "contact:phone",
         "website", "contact:website", "addr:housenumber", "addr:street", "addr:city", "capacity", "fee", "access", "lit", "capacity:disabled",
-        "charging_station:output", "shop", "repair_cafe", "covered", "indoor", "tourism", "guest_house", "stars", "pets", "dog", "pets_allowed", "animals", "url", "brand"}
+        "charging_station:output", "leisure", "emergency", "motorhome", "wheelchair", "toilets:wheelchair", "defibrillator:location", "drinking_water", "shop", "repair_cafe", "covered", "indoor", "tourism", "guest_house", "stars", "pets", "dog", "pets_allowed", "animals", "url", "brand"}
 # Recycleries, ressourceries, Emmaüs, repair cafés (même règle que l'appli, src/waste.js). Les déchèteries dont le nom dit
 # « ressourcerie » sont déjà dans les tuiles des déchèteries : l'appli lit les deux.
 REUSE = re.compile(r"recycl|ressourc|emma[uü]s|r[ée]emploi|repair|trocante|troc", re.I)
@@ -81,6 +93,29 @@ def extra_kind(t):
     if t.get("repair_cafe") == "yes" or (t.get("shop") == "second_hand" and REUSE.search(f"{t.get('name', '')} {t.get('operator', '')}")):
         return "recycleries"
     return None
+
+
+def more_kinds(t):
+    """Catégories de « Mes lieux » (3 déc 2026) : un même objet peut compter dans plusieurs (une aire de camping-cars est aussi un hébergement)."""
+    a, out = t.get("amenity"), []
+    acc = t.get("access")
+    if a == "toilets" and acc not in ("private", "customers", "no"):
+        out.append("toilettes")
+    if a == "drinking_water" and acc not in ("private", "no") and t.get("drinking_water") != "no":
+        out.append("eau")
+    if a == "shower" and acc not in ("private", "no"):
+        out.append("douches")
+    if t.get("shop") == "laundry" or a == "laundry":
+        out.append("laveries")
+    if a == "sanitary_dump_station" and acc not in ("private", "no"):
+        out.append("vidange")
+    if t.get("tourism") == "caravan_site" or (a == "parking" and t.get("motorhome") == "yes"):
+        out.append("campingcars")
+    if t.get("leisure") == "playground" and acc not in ("private", "no"):
+        out.append("jeux")
+    if t.get("emergency") == "defibrillator" and acc not in ("private", "no"):
+        out.append("defibrillateurs")
+    return out
 
 
 def covoiturage():
@@ -141,7 +176,8 @@ class Handler(osmium.SimpleHandler):
         self.restos = {}
         self.cines = {}
         self.om = False  # vrai pendant la lecture d'un extrait d'outre-mer
-        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}, "marches": {}, "hebergements": {}, "boulangeries-om": {}, "stations-om": {}}
+        self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}, "marches": {}, "hebergements": {}, "boulangeries-om": {}, "stations-om": {},
+                      "toilettes": {}, "eau": {}, "douches": {}, "laveries": {}, "vidange": {}, "campingcars": {}, "jeux": {}, "defibrillateurs": {}}
 
     def keep(self, obj, kind, t, ek):
         if kind == "n":
@@ -162,6 +198,8 @@ class Handler(osmium.SimpleHandler):
         ek = extra_kind(t) or (om_kind(t) if self.om else None)
         if ek:
             self.keep(obj, kind, t, ek)
+        for mk in more_kinds(t):
+            self.keep(obj, kind, t, mk)
         if not t.get("name"):
             return
         a, s, c = t.get("amenity"), t.get("shop"), t.get("craft")
@@ -261,7 +299,7 @@ def main():
     missing = []
     if LOCAL:
         for f in LOCAL:
-            h.om = any(n in Path(f).name for n in OUTRE_MER)
+            h.om = any(n in Path(f).name for n in OUTRE_MER + list(TERRITOIRES))
             h.apply_file(f, locations=True)
     else:
         with tempfile.TemporaryDirectory() as tmp:
@@ -280,6 +318,20 @@ def main():
                 h.apply_file(str(p), locations=True)
                 p.unlink()
                 print(f"cumul : {len(h.restos)} restos, {len(h.cines)} cinémas, " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items()), flush=True)
+            # autres territoires (Andorre, îles anglo-normandes, Nouvelle-Calédonie, Polynésie, Wallis-et-Futuna, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin)
+            for name, path in TERRITOIRES.items():
+                print(f"=== {name} ===", flush=True)
+                p = Path(tmp) / f"{name}.osm.pbf"
+                try:
+                    download(f"https://download.geofabrik.de/{path}-latest.osm.pbf", p)
+                except Exception as e:
+                    print(f"{name} ignoré : {e}", flush=True)
+                    missing.append(name)
+                    continue
+                h.om = True
+                h.apply_file(str(p), locations=True)
+                p.unlink()
+                print(f"cumul : " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items()), flush=True)
         # contrôle minimal du volume : une collecte incomplète ne remplace jamais les tuiles en ligne
         if len(h.restos) < 60000 or len(h.cines) < 1000 or len(h.extra["pharmacies"]) < 12000 or len(h.extra["bornes"]) < 8000 or len(h.extra["decheteries"]) < 1500:
             print(f"Collecte anormale ({len(h.restos)} restos, {len(h.cines)} cinémas) : rien n'est publié.", flush=True)
