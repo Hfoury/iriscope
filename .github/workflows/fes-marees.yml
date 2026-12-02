@@ -1,0 +1,40 @@
+name: Constantes de marée FES2022
+
+# À la main seulement : télécharge FES2022 (AVISO, identifiants en secrets AVISO_USER / AVISO_PASS),
+# garde les mailles proches des côtes françaises, ajoute les niveaux moyens des ports du Shom,
+# publie le tout sur la branche « marees » (lue par l'appli pour calculer elle-même heures et hauteurs).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: pip install "numpy<3" "netCDF4>=1.7,<2" "requests>=2.32,<3" "py7zr>=0.22,<1" "pyshp>=2.3,<3"
+      - name: Extraction
+        env:
+          AVISO_USER: ${{ secrets.AVISO_USER }}
+          AVISO_PASS: ${{ secrets.AVISO_PASS }}
+        run: python outils/fes-marees.py sortie
+      - name: Essai Brest, Douarnenez, Deauville (2 et 3 déc. 2026)
+        run: node outils/fes-essai.mjs sortie/marees
+      - name: Publication sur la branche marees
+        run: |
+          cd sortie
+          git init -q -b marees
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Constantes FES2022 du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" marees

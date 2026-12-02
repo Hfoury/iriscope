@@ -1,0 +1,193 @@
+# Constantes de marée FES2022 pour IriScope (2 déc 2026, demande d'Hervé : heures et hauteurs justes, comme l'annuaire).
+# Lancé à la main (workflow fes-marees.yml), une fois : les constantes harmoniques ne changent pas d'une année sur l'autre.
+# 1. Télécharge depuis le FTP AVISO (identifiants AVISO_USER / AVISO_PASS, secrets du dépôt) les ondes de FES2022b
+#    « ocean_tide_extrapolated » (grille 1/30°), une à une pour économiser le disque.
+# 2. Garde les mailles d'eau proches des côtes françaises (métropole, Corse, outre-mer) et les découpe en tuiles d'un quart de degré :
+#    <sortie>/marees/<lat>_<lon>.json = {"w": [ondes], "p": [[lat, lon, A1 mm, G1 dixièmes de degré, A2, G2, ...], ...]}
+# 3. Ajoute les niveaux moyens des ports du Shom (« Références Altimétriques Maritimes », Licence Ouverte 2.0) :
+#    <sortie>/marees/ports.json = [[nom, lat, lon, niveau moyen au-dessus du zéro hydrographique en m], ...]
+# Licence FES2022 : usage commercial permis pour les hauteurs ; citer « FES2022 … made freely available by AVISO »,
+# DOI 10.24400/527896/A01-2024.004 ; les valeurs dérivées (constantes extraites) peuvent être diffusées.
+import ftplib
+import io
+import json
+import lzma
+import math
+import os
+import shutil
+import sys
+import tempfile
+from collections import defaultdict
+from pathlib import Path
+
+import numpy as np
+import requests
+from netCDF4 import Dataset
+
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "sortie") / "marees"
+HOST = "ftp-access.aviso.altimetry.fr"
+# zones (lat min, lat max, lon min, lon max) en degrés, lon −180..180
+ZONES = {
+    "metropole": (41.2, 51.3, -5.4, 9.7),
+    "antilles": (14.2, 16.7, -62.0, -60.6),
+    "guyane": (3.9, 6.1, -54.7, -51.4),
+    "reunion": (-21.5, -20.7, 55.1, 55.95),
+    "mayotte": (-13.2, -12.4, 44.9, 45.4),
+    "spm": (46.65, 47.2, -56.5, -56.05),
+}
+NEAR = 4  # une maille d'eau est gardée si une maille de terre est à moins de 4 mailles (~15 km)
+WAVES_OK = {"2n2": "2N2", "eps2": "Eps2", "j1": "J1", "k1": "K1", "k2": "K2", "l2": "L2", "lambda2": "Lambda2", "m2": "M2",
+            "m3": "M3", "m4": "M4", "m6": "M6", "m8": "M8", "mf": "Mf", "mks2": "MKS2", "mm": "Mm", "mn4": "MN4", "ms4": "MS4",
+            "msf": "MSf", "msqm": "MSqm", "mtm": "Mtm", "mu2": "Mu2", "n2": "N2", "n4": "N4", "nu2": "Nu2", "o1": "O1", "p1": "P1",
+            "q1": "Q1", "r2": "R2", "s1": "S1", "s2": "S2", "s4": "S4", "sa": "Sa", "ssa": "Ssa", "t2": "T2"}
+
+
+def find_dir(ftp):
+    """Cherche le dossier fes2022b/ocean_tide_extrapolated sur le FTP (chemin non documenté précisément)."""
+    for guess in ["/auxiliary/tide_model/fes2022b/ocean_tide_extrapolated", "/auxiliary/tide_model/fes2022b/ocean_tide_extrapolated/"]:
+        try:
+            ftp.cwd(guess)
+            return guess
+        except ftplib.error_perm:
+            pass
+    seen, todo = set(), ["/"]
+    while todo:
+        d = todo.pop(0)
+        if d in seen or d.count("/") > 5:
+            continue
+        seen.add(d)
+        try:
+            names = ftp.nlst(d)
+        except ftplib.error_perm:
+            continue
+        for n in names:
+            full = n if n.startswith("/") else d.rstrip("/") + "/" + n
+            low = full.lower()
+            if low.endswith("ocean_tide_extrapolated") and "fes2022" in low:
+                return full
+            if any(k in low for k in ("auxiliary", "tide", "fes")) and "." not in full.rsplit("/", 1)[-1]:
+                todo.append(full)
+    raise SystemExit("Dossier FES2022 introuvable sur le FTP AVISO (accès pas encore validé ?)")
+
+
+def wave_of(name):
+    base = name.lower().split("/")[-1].split(".")[0]
+    for part in (base.split("_")[0], base):
+        if part in WAVES_OK:
+            return WAVES_OK[part]
+    return None
+
+
+def read_grid(path):
+    ds = Dataset(path)
+    v = ds.variables
+    lat = np.array(v[[k for k in v if k.lower().startswith("lat")][0]][:])
+    lon = np.array(v[[k for k in v if k.lower().startswith("lon")][0]][:])
+    ak = [k for k in v if "amp" in k.lower()][0]
+    pk = [k for k in v if "pha" in k.lower()][0]
+    scale = 0.01 if getattr(v[ak], "units", "cm").strip().lower() in ("cm", "centimeters", "centimetres") else 1.0
+    return ds, lat, lon, v[ak], v[pk], scale
+
+
+def main():
+    user, pwd = os.environ.get("AVISO_USER"), os.environ.get("AVISO_PASS")
+    if not user or not pwd:
+        raise SystemExit("Secrets AVISO_USER et AVISO_PASS absents")
+    OUT.mkdir(parents=True, exist_ok=True)
+    ftp = ftplib.FTP(HOST, timeout=120)
+    ftp.login(user, pwd)
+    ftp.set_pasv(True)
+    d = find_dir(ftp)
+    files = sorted(n for n in ftp.nlst(d) if wave_of(n))
+    print("Dossier", d, ":", len(files), "ondes")
+    pts = {}  # (zone, i, j) -> {"lat", "lon", onde: (A, G)}
+    masks = {}
+    tmp = Path(tempfile.mkdtemp())
+    for n in files:
+        w = wave_of(n)
+        full = n if n.startswith("/") else d.rstrip("/") + "/" + n
+        raw = tmp / "onde.nc.xz"
+        with open(raw, "wb") as f:
+            ftp.retrbinary("RETR " + full, f.write, blocksize=1 << 20)
+        nc = tmp / "onde.nc"
+        if full.endswith(".xz"):
+            with lzma.open(raw) as src, open(nc, "wb") as dst:
+                shutil.copyfileobj(src, dst, 1 << 22)
+            raw.unlink()
+        else:
+            raw.rename(nc)
+        ds, lat, lon, A, G, scale = read_grid(nc)
+        lon180 = np.where(lon > 180, lon - 360, lon)
+        for z, (la0, la1, lo0, lo1) in ZONES.items():
+            ii = np.where((lat >= la0) & (lat <= la1))[0]
+            jj = np.where((lon180 >= lo0) & (lon180 <= lo1))[0]
+            if not len(ii) or not len(jj):
+                continue
+            a = np.ma.filled(A[ii.min():ii.max() + 1, jj.min():jj.max() + 1].astype(float), np.nan) * scale
+            g = np.ma.filled(G[ii.min():ii.max() + 1, jj.min():jj.max() + 1].astype(float), np.nan)
+            if z not in masks:
+                land = np.isnan(a)
+                near = np.zeros_like(land)
+                for di in range(-NEAR, NEAR + 1):
+                    for dj in range(-NEAR, NEAR + 1):
+                        near |= np.roll(np.roll(land, di, 0), dj, 1)
+                masks[z] = (~land) & near
+            keep = np.argwhere(masks[z])
+            for (i, j) in keep:
+                if np.isnan(a[i, j]) or np.isnan(g[i, j]):
+                    continue
+                key = (z, int(i), int(j))
+                p = pts.setdefault(key, {"lat": float(lat[ii.min() + i]), "lon": float(lon180[jj.min() + j])})
+                p[w] = (float(a[i, j]), float(g[i, j]) % 360)
+        ds.close()
+        nc.unlink()
+        print(w, "lu,", len(pts), "points")
+    ftp.quit()
+    waves = sorted({w for p in pts.values() for w in p if w not in ("lat", "lon")})
+    tiles = defaultdict(list)
+    for p in pts.values():
+        row = [round(p["lat"], 4), round(p["lon"], 4)]
+        for w in waves:
+            A_, G_ = p.get(w, (0.0, 0.0))
+            row += [round(A_ * 1000), round(G_ * 10)]
+        tiles[f"{math.floor(p['lat'] * 4) / 4:g}_{math.floor(p['lon'] * 4) / 4:g}"].append(row)
+    for k, rows in tiles.items():
+        (OUT / f"{k}.json").write_text(json.dumps({"w": waves, "p": rows}, separators=(",", ":")))
+    ports = read_ram()
+    (OUT / "ports.json").write_text(json.dumps(ports, ensure_ascii=False, separators=(",", ":")))
+    (OUT / "index.json").write_text(json.dumps({"tuiles": sorted(tiles), "ondes": waves, "points": len(pts), "ports": len(ports),
+                                                "source": "FES2022 (CNES, LEGOS, NOVELTIS, CLS ; AVISO) DOI 10.24400/527896/A01-2024.004 ; niveaux moyens Shom RAM (Licence Ouverte 2.0)"},
+                                               ensure_ascii=False))
+    print(len(tiles), "tuiles,", len(pts), "points,", len(ports), "ports")
+
+
+def read_ram():
+    """Niveaux moyens (NM) des ports du Shom, au-dessus du zéro hydrographique."""
+    import py7zr
+    import shapefile
+    url = "https://services.data.shom.fr/public/download/prepackageGroup/RAM_PACK_DL/prepackage/RAM_PACK/file/RAM_PACK.7z"
+    r = requests.get(url, timeout=300)
+    r.raise_for_status()
+    tmp = Path(tempfile.mkdtemp())
+    with py7zr.SevenZipFile(io.BytesIO(r.content)) as z:
+        z.extractall(tmp)
+    out = []
+    for dbf in tmp.rglob("*.dbf"):
+        sf = shapefile.Reader(str(dbf.with_suffix("")))
+        names = [f[0] for f in sf.fields[1:]]
+        print("RAM", dbf.name, names)
+        for rec in sf.iterRecords():
+            row = dict(zip(names, rec))
+            try:
+                nm = float(str(row.get("NM", "")).replace(",", "."))
+                la = float(str(row.get("LATITUDE", "")).replace(",", "."))
+                lo = float(str(row.get("LONGITUDE", "")).replace(",", "."))
+            except ValueError:
+                continue
+            out.append([str(row.get("SITE", "")).strip(), round(la, 5), round(lo, 5), round(nm, 3)])
+    print(len(out), "ports RAM, exemples :", [p for p in out if p[0].lower() in ("brest", "douarnenez", "le havre", "trouville")][:6])
+    return out
+
+
+if __name__ == "__main__":
+    main()
