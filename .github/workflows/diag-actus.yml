@@ -1,0 +1,20 @@
+name: Diagnostic actualités (Google vs GDELT)
+# Manuel uniquement : compare les actus locales des 7 derniers jours sur quelques zones. Ne publie rien.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node outils/compare-actus.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compare-actus
+          path: compare-actus.json
