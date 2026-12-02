@@ -39,12 +39,10 @@ TERRITOIRES = {
     "andorre": "europe/andorra",
     "anglo-normandes": "europe/guernsey-jersey",
     "nouvelle-caledonie": "australia-oceania/new-caledonia",
-    "polynesie": "australia-oceania/french-polynesia",
+    "polynesie": "australia-oceania/polynesie-francaise",
     "wallis-futuna": "australia-oceania/wallis-et-futuna",
-    "spm": "north-america/saint-pierre-et-miquelon",
-    "saint-barthelemy": "central-america/saint-barthelemy",
-    "saint-martin": "central-america/saint-martin",
 }
+# Saint-Barthélemy et Saint-Martin sont dans l'extrait « guadeloupe » ; Saint-Pierre-et-Miquelon n'a pas d'extrait Geofabrik (vérifié le 3 déc 2026).
 RESTO_AMENITY = {"restaurant", "fast_food"}
 RESTO_SHOP = {"deli", "cheese", "farm"}
 # 30 nov 2026 (Hervé : bornes et déchèteries lentes) : bornes de recharge, déchèteries et pharmacies, avec leurs balises utiles
@@ -318,7 +316,7 @@ def main():
                 h.apply_file(str(p), locations=True)
                 p.unlink()
                 print(f"cumul : {len(h.restos)} restos, {len(h.cines)} cinémas, " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items()), flush=True)
-            # autres territoires (Andorre, îles anglo-normandes, Nouvelle-Calédonie, Polynésie, Wallis-et-Futuna, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin)
+            # autres territoires (Andorre, îles anglo-normandes, Nouvelle-Calédonie, Polynésie, Wallis-et-Futuna)
             for name, path in TERRITOIRES.items():
                 print(f"=== {name} ===", flush=True)
                 p = Path(tmp) / f"{name}.osm.pbf"
