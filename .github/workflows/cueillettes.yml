@@ -1,0 +1,36 @@
+name: Cueillettes à la ferme (OpenStreetMap)
+
+# Chaque lundi (et à la demande) : les cueillettes à la ferme d OpenStreetMap (self_harvesting, pick_your_own) sont lues une fois,
+# découpées en tuiles d un quart de degré et publiées sur la branche « cueillettes » (lue par l appli, jamais Overpass en direct).
+on:
+  schedule:
+    - cron: '50 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cueillettes
+  cancel-in-progress: false
+
+jobs:
+  cueillettes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collecte
+        run: node outils/cueillettes.mjs sortie
+      - name: Publication sur la branche cueillettes
+        run: |
+          cd sortie
+          git init -q -b cueillettes
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Cueillettes du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" cueillettes
