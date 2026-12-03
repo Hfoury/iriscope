@@ -7,7 +7,7 @@ import path from 'node:path';
 const OUT = process.argv[2] || 'sortie';
 const URL = 'https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&OUTPUTFORMAT=application/json&SRSNAME=EPSG:4326&TYPENAMES='
   + encodeURIComponent('TRANSPORTS.DRONES.RESTRICTIONS:carte_restriction_drones_lf');
-const PAGE = 2000, TOL = 0.00015; // environ 15 m
+const PAGE = 2000, TOL = 0.0003; // environ 30 m
 const t0 = Date.now();
 
 async function get(u, n = 4) {
@@ -42,6 +42,7 @@ function dp(pts, tol) {
   const o = pts.filter((_, i) => keep[i]);
   return o.length >= 4 ? o : pts;
 }
+const enc = ring => { const o = []; let px = 0, py = 0; for (const [x, y] of ring) { const ix = Math.round(x * 1e4), iy = Math.round(y * 1e4); o.push(ix - px, iy - py); px = ix; py = iy; } return o; };
 const r4 = v => Math.round(v * 1e4) / 1e4;
 const level = s => /interdit/i.test(s) ? 0 : (s.match(/(\d+)\s*m/) || [])[1] ? +s.match(/(\d+)\s*m/)[1] : -1;
 
@@ -59,13 +60,14 @@ for (let s = 0; s < total; s += PAGE) {
     if (!remarks.has(rem)) remarks.set(rem, remarks.size);
     const polys = (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates)
       .map(p => p.map(ring => dp(ring, TOL).map(([x, y]) => [r4(x), r4(y)])).filter(r => r.length >= 4));
+    // anneau encodé en entiers (1e-4 degré) : [x0, y0, dx1, dy1, dx2, dy2…] ; l'appli le relit avec decodeRing()
     for (const poly of polys) {
       if (!poly.length) continue;
       let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
       for (const [x, y] of poly[0]) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
       for (let ty = Math.floor(y0 * 4); ty <= Math.floor(y1 * 4); ty++) for (let tx = Math.floor(x0 * 4); tx <= Math.floor(x1 * 4); tx++) {
         const k = `${ty}_${tx}`; if (!tiles.has(k)) tiles.set(k, []);
-        tiles.get(k).push({ l, r: remarks.get(rem), g: poly.map(r => r.flat()), b: [x0, y0, x1, y1] });
+        tiles.get(k).push({ l, r: remarks.get(rem), g: poly.map(enc), b: [x0, y0, x1, y1] });
       }
     }
   }
