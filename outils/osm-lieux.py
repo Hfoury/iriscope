@@ -49,7 +49,7 @@ RESTO_SHOP = {"deli", "cheese", "farm"}
 # gardées telles quelles (champ « t »), pour que l'appli les lise comme une réponse Overpass.
 KEEP = {"name", "operator", "network", "description", "amenity", "recycling_type", "opening_hours", "phone", "contact:phone",
         "website", "contact:website", "addr:housenumber", "addr:street", "addr:city", "capacity", "fee", "access", "lit", "capacity:disabled",
-        "charging_station:output", "leisure", "emergency", "motorhome", "wheelchair", "toilets:wheelchair", "defibrillator:location", "drinking_water", "shop", "repair_cafe", "covered", "indoor", "tourism", "guest_house", "stars", "pets", "dog", "pets_allowed", "animals", "url", "brand"}
+        "charging_station:output", "leisure", "emergency", "motorhome", "wheelchair", "toilets:wheelchair", "defibrillator:location", "drinking_water", "shop", "repair_cafe", "covered", "indoor", "tourism", "guest_house", "stars", "pets", "dog", "pets_allowed", "animals", "url", "brand", "maxheight", "maxheight:physical", "maxlength", "barrier", "parking", "supervised", "fee:conditional", "capacity:motorhome", "hgv", "maxstay", "self_harvesting", "pick_your_own", "self_harvest", "produce", "crop", "addr:postcode", "contact:email", "email"}
 # Recycleries, ressourceries, Emmaüs, repair cafés (même règle que l'appli, src/waste.js). Les déchèteries dont le nom dit
 # « ressourcerie » sont déjà dans les tuiles des déchèteries : l'appli lit les deux.
 REUSE = re.compile(r"recycl|ressourc|emma[uü]s|r[ée]emploi|repair|trocante|troc", re.I)
@@ -109,6 +109,21 @@ def more_kinds(t):
         out.append("vidange")
     if t.get("tourism") == "caravan_site" or (a == "parking" and t.get("motorhome") == "yes"):
         out.append("campingcars")
+    # 3 déc 2026 (Hervé) : parkings avec barrière de gabarit et parkings pour camping-cars, vans et fourgons (hauteur maxi, tag motorhome)
+    if (a == "parking" and acc not in ("private", "no") and (t.get("maxheight") or t.get("maxheight:physical") or t.get("motorhome") in ("yes", "designated", "no") or t.get("capacity:motorhome"))) \
+            or (t.get("barrier") == "height_restrictor" and (t.get("maxheight") or t.get("maxheight:physical"))):
+        out.append("parkings-gabarit")
+    # 3 déc 2026 (carte « Se garer », idée de Régis) : parkings publics qui comptent (nommés, souterrains ou à étages, ou 30 places et plus)
+    if a == "parking" and acc not in ("private", "no", "customers", "permissive_customers", "delivery") and t.get("parking") not in ("lane", "street_side", "layby", "on_kerb", "half_on_kerb", "carports", "garage_boxes", "rooftop_private"):
+        try:
+            cap = int(str(t.get("capacity", "0")).strip())
+        except ValueError:
+            cap = 0
+        if t.get("name") or t.get("parking") in ("multi-storey", "underground") or cap >= 30:
+            out.append("parkings")
+    # 3 déc 2026 (Hervé) : cueillettes à la ferme (on cueille soi-même), lues dans les extraits plutôt que sur Overpass (saturé)
+    if "yes" in (t.get("self_harvesting"), t.get("pick_your_own"), t.get("self_harvest")):
+        out.append("cueillettes")
     if t.get("leisure") == "playground" and acc not in ("private", "no"):
         out.append("jeux")
     if t.get("emergency") == "defibrillator" and acc not in ("private", "no"):
@@ -175,7 +190,7 @@ class Handler(osmium.SimpleHandler):
         self.cines = {}
         self.om = False  # vrai pendant la lecture d'un extrait d'outre-mer
         self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}, "marches": {}, "hebergements": {}, "boulangeries-om": {}, "stations-om": {},
-                      "toilettes": {}, "eau": {}, "douches": {}, "laveries": {}, "vidange": {}, "campingcars": {}, "jeux": {}, "defibrillateurs": {}}
+                      "parkings-gabarit": {}, "parkings": {}, "cueillettes": {}, "toilettes": {}, "eau": {}, "douches": {}, "laveries": {}, "vidange": {}, "campingcars": {}, "jeux": {}, "defibrillateurs": {}}
 
     def keep(self, obj, kind, t, ek):
         if kind == "n":
