@@ -1,19 +1,14 @@
-// Diagnostic : carte officielle des restrictions drones (IGN/DGAC). Ne publie rien.
-const U = 'https://data.geopf.fr/wfs/ows';
-async function get(u, n = 1500) {
-  const t0 = Date.now();
-  try {
-    const r = await fetch(u, { headers: { 'User-Agent': 'IriScope-diag' } });
-    const t = await r.text();
-    console.log(`\n== ${u}\n${r.status} ${r.headers.get('content-type')} ${t.length} octets en ${Date.now() - t0} ms`);
-    console.log(t.slice(0, n));
-    return t;
-  } catch (e) { console.log('ERREUR', u, e.message); }
-}
-const cap = await get(`${U}?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabilities`, 200);
-const names = [...(cap || '').matchAll(/<Name>([^<]*(?:DRONE|UAS)[^<]*)<\/Name>/gi)].map(m => m[1]);
-console.log('\nCouches drones :', names);
-for (const n of names.slice(0, 4)) {
-  await get(`${U}?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=${encodeURIComponent(n)}&COUNT=2&OUTPUTFORMAT=application/json`, 2500);
-  await get(`${U}?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=${encodeURIComponent(n)}&RESULTTYPE=hits`, 400);
-}
+// Diagnostic : propriétés et volume de la carte des restrictions drones (IGN). Ne publie rien.
+const U = 'https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=' + encodeURIComponent('TRANSPORTS.DRONES.RESTRICTIONS:carte_restriction_drones_lf');
+const hits = await (await fetch(U + '&RESULTTYPE=hits')).text();
+console.log('hits:', hits.match(/numberMatched="(\d+)"/)?.[1], hits.match(/numberReturned="(\d+)"/)?.[1]);
+const j = await (await fetch(U + '&COUNT=300&OUTPUTFORMAT=application/json')).json();
+console.log('reçus', j.features.length);
+console.log('propriétés 1re :', JSON.stringify(j.features[0].properties));
+const cnt = {};
+for (const f of j.features) { const k = JSON.stringify([f.properties.limite_alti_m ?? f.properties.limite, f.properties.restriction, f.properties.type]); cnt[k] = (cnt[k] || 0) + 1; }
+console.log(Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 15));
+// Crozon (BBOX lat,lon pour WFS 2.0 en EPSG:4326)
+const c = await (await fetch(U + '&OUTPUTFORMAT=application/json&SRSNAME=EPSG:4326&BBOX=48.20,-4.60,48.30,-4.40,EPSG:4326')).json();
+console.log('Crozon :', c.features.length);
+for (const f of c.features.slice(0, 12)) console.log(JSON.stringify(f.properties));
