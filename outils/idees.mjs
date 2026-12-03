@@ -62,7 +62,13 @@ for (const line of lines) {
     st.anchor = r.a; st.ai -= j;
     const o = st.items[clean(r.id, 40)]; if (!o) continue;
     if (r.op === 'status' && STATUS.includes(r.val)) o.st = r.val;
-    else if (r.op === 'reply') o.rep = clean(r.val, 300);
+    else if (r.op === 'reply') { // remplace le texte de la DERNIÈRE réponse (garde sa date) ; texte vide = la retire
+      const x = clean(r.val, 300); o.reps = o.reps || [];
+      if (!x) o.reps.pop(); else if (o.reps.length) o.reps[o.reps.length - 1].x = x; else o.reps.push({ t, x });
+    } else if (r.op === 'radd') { // 3 déc 2026 : AJOUTE une réponse horodatée sans effacer les précédentes (10 au plus)
+      const x = clean(r.val, 300); o.reps = o.reps || [];
+      if (x) o.reps = [...o.reps, { t, x }].slice(-10);
+    }
     else if (r.op === 'theme' && THEMES.includes(r.val)) o.th = r.val;
     else if (r.op === 'hide') o.hidden = true;
     else if (r.op === 'merge') { const to = st.items[clean(r.val, 40)]; if (to && to !== o && !to.hidden) { to.sup = [...new Set([...to.sup, ...o.sup])]; to.merged = [...(to.merged || []), o.id]; o.hidden = true; o.into = to.id; } }
@@ -72,6 +78,9 @@ for (const line of lines) {
 // ressemblances (mots de 4 lettres et plus, sans accents) : propose au responsable de regrouper
 const STOP = new Set(['dans', 'pour', 'avec', 'sans', 'plus', 'tout', 'tous', 'faire', 'avoir', 'etre', 'cette', 'comme', 'mais', 'aussi', 'votre', 'notre', 'appli', 'application', 'pouvoir', 'serait', 'bien', 'quand']);
 const words = o => new Set(`${o.ti} ${o.x}`.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !STOP.has(w)).map(w => w.replace(/(s|x)$/, '')));
+// anciennes idées : la réponse unique devient la 1re de la liste (sans date connue : t = 0)
+for (const o of Object.values(st.items)) if (!o.reps) o.reps = o.rep ? [{ t: 0, x: o.rep }] : [];
+for (const o of Object.values(st.items)) o.rep = o.reps.length ? o.reps[o.reps.length - 1].x : ''; // anciennes applis : la dernière réponse seule
 const live = Object.values(st.items).filter(o => !o.hidden);
 const W = new Map(live.map(o => [o.id, words(o)]));
 for (const o of live) {
@@ -84,7 +93,7 @@ for (const [id, o] of Object.entries(st.items)) if (o.hidden && now - o.t > 30 *
 st.seen = [...seen].slice(-4000);
 st.updated = new Date().toISOString();
 fs.mkdirSync(OUT, { recursive: true });
-const pub = { updated: st.updated, ai: st.ai || 0, themes: THEMES, items: live.map(o => ({ id: o.id, ti: o.ti, x: o.x, th: o.th, n: o.n, t: o.t, st: o.st, rep: o.rep, u: o.sup.length, s: o.sup.slice(0, 400), ...(o.con && o.con.length ? { d: o.con.length, c: o.con.slice(0, 400) } : {}), ...(o.sim ? { sim: o.sim } : {}), ...(o.merged ? { m: o.merged.length } : {}) })).sort((a, b) => (b.st === 'vote') - (a.st === 'vote') || b.u - a.u || b.t - a.t) };
+const pub = { updated: st.updated, ai: st.ai || 0, themes: THEMES, items: live.map(o => ({ id: o.id, ti: o.ti, x: o.x, th: o.th, n: o.n, t: o.t, st: o.st, rep: o.rep, ...(o.reps.length ? { rp: o.reps.map(r => ({ t: r.t, x: r.x })) } : {}), u: o.sup.length, s: o.sup.slice(0, 400), ...(o.con && o.con.length ? { d: o.con.length, c: o.con.slice(0, 400) } : {}), ...(o.sim ? { sim: o.sim } : {}), ...(o.merged ? { m: o.merged.length } : {}) })).sort((a, b) => (b.st === 'vote') - (a.st === 'vote') || b.u - a.u || b.t - a.t) };
 fs.writeFileSync(path.join(OUT, 'idees.json'), JSON.stringify(pub));
 // l'état complet (ancre, vus) reste sur la branche pour le passage suivant
 fs.writeFileSync(path.join(OUT, 'etat.json'), JSON.stringify(st));
