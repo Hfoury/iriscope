@@ -50,12 +50,12 @@ const hits = await (await fetch(URL + '&RESULTTYPE=hits')).text();
 const total = +(hits.match(/numberMatched="(\d+)"/) || [])[1] || 0;
 console.log('zones annoncées :', total);
 const tiles = new Map(), remarks = new Map(); let got = 0, bad = 0;
-const seen = new Set();
+const seen = new Set(), ignored = new Map();
 for (let s = 0; s < total; s += PAGE) {
   const j = await get(URL + `&COUNT=${PAGE}&STARTINDEX=${s}`);
   for (const f of j.features || []) {
     if (seen.has(f.id)) continue; seen.add(f.id); got++;
-    const l = level(f.properties.limite || ''); if (l < 0 || !f.geometry) { bad++; continue; }
+    const l = level(f.properties.limite || ''); if (l < 0 || !f.geometry) { bad++; const k = 'ignorée : ' + (f.properties.limite || '(vide)') + (f.geometry ? '' : ' [sans géométrie]'); ignored.set(k, (ignored.get(k) || 0) + 1); continue; }
     const rem = (f.properties.remarque || '').replace(/\s+/g, ' ').trim();
     if (!remarks.has(rem)) remarks.set(rem, remarks.size);
     const polys = (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates)
@@ -84,4 +84,5 @@ for (const [k, arr] of tiles) {
   fs.writeFileSync(path.join(OUT, `${k}.json`), body); bytes += body.length; biggest = Math.max(biggest, body.length);
 }
 fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify({ maj: new Date().toISOString().slice(0, 10), zones: got, tuiles: tiles.size, source: 'IGN / DGAC, carte des restrictions UAS, Licence Ouverte' }));
+for (const [k, n] of [...ignored].sort((a, b) => b[1] - a[1]).slice(0, 15)) console.log(n, k);
 console.log(`${got} zones (${bad} ignorées), ${tiles.size} tuiles, total ${Math.round(bytes / 1024)} Ko, la plus lourde ${Math.round(biggest / 1024)} Ko, ${Math.round((Date.now() - t0) / 1000)} s`);
