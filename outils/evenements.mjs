@@ -63,6 +63,17 @@ function affiche(o) {
   }
   return {};
 }
+// 3 déc (Hervé, stage d'impro à Vernon) : streetAddress arrive souvent en plusieurs lignes (« THEATRE du LION »,
+// « CAMPUS DES ASSOCIATIONS », « 2 Place Marcel Beaufour ») ; seule la 1re était gardée, et c'était le nom de l'organisateur.
+// a = la ligne qui ressemble à une adresse (numéro ou type de voie), n = les autres lignes (nom du lieu)
+const VOIE = /\b(rue|place|pl\.|av\.?|avenue|bd|boulevard|chemin|route|rte|all[ée]e|impasse|quai|cours|square|esplanade|parvis|rond-point|lieu-dit|hameau|voie|passage|faubourg|promenade|sentier|cit[ée]|r[ée]sidence|lotissement|parc|zone|za|zi|zac)\b/i;
+function rue(v) {
+  const lines = arr(v).map(fr).map(x => String(x || '').replace(/\s+/g, ' ').trim()).filter(Boolean);
+  const street = lines.find(x => /\d/.test(x) && VOIE.test(x)) || lines.find(x => VOIE.test(x)) || '';
+  if (!street) return { a: (lines[0] || '').slice(0, 80) };
+  const names = lines.filter(x => x !== street).join(' · ');
+  return { a: street.slice(0, 80), ...(names ? { n: names.slice(0, 80) } : {}) };
+}
 function toEvent(o) {
   const loc = arr(o.isLocatedAt)[0] || {};
   const geo = loc.geo || {};
@@ -84,7 +95,7 @@ function toEvent(o) {
   const desc = arr(o.hasDescription).map(d => fr(d.shortDescription ?? d.description ?? d)).find(Boolean) || '';
   return { dept, ev: {
     id: o.uuid, t: fr(o.label).trim().slice(0, 140), lat: +lat.toFixed(5), lon: +lon.toFixed(5),
-    c: fr(city.label) || fr(ad.addressLocality), a: fr(ad.streetAddress).slice(0, 80), cp,
+    c: fr(city.label) || fr(ad.addressLocality), ...rue(ad.streetAddress), cp,
     p: periods.slice(0, 6), d: couper(desc),
     k: [...arr(o.type).map(fr), ...arr(o.hasTheme).map(t => fr(t.label ?? t))].filter(x => x && !/^(schema:|PointOfInterest|EntertainmentAndEvent)/.test(x)).slice(0, 8),
     u: arr(arr(o.hasContact)[0]?.homepage)[0] || '',
@@ -136,6 +147,41 @@ for (const ev of extra.events) {
   if (dep) byDept[dep] = (byDept[dep] || 0) + 1;
 }
 console.log(`Agendas d'appoint : ${extra.events.length} lus, ${ajoutes} ajoutés après dédoublonnage.`);
+
+// 3 déc (Hervé) : concordance point GPS / adresse. L'adresse passe par la Base Adresse Nationale (envoi groupé en CSV) ;
+// si elle est trouvée sûrement et que le point GPS de la fiche en est loin, la fiche est marquée gd:1 et le point recalé sur l'adresse.
+await concordance();
+async function concordance() {
+  const all = Object.values(byTile).flat().filter(e => e.a && /\d/.test(e.a) && VOIE.test(e.a) && /^\d{5}$/.test(e.cp || ''));
+  let ok = 0, recale = 0, vus = 0;
+  for (let i = 0; i < all.length; i += 4000) {
+    const part = all.slice(i, i + 4000);
+    const csv = 'q,postcode\n' + part.map(e => `"${(e.a + ' ' + (e.c || '')).replace(/"/g, ' ')}",${e.cp}`).join('\n');
+    const fd = new FormData(); fd.append('data', new Blob([csv], { type: 'text/csv' }), 'a.csv'); fd.append('columns', 'q'); fd.append('postcode', 'postcode');
+    let txt = '';
+    try { const r = await fetch('https://api-adresse.data.gouv.fr/search/csv/', { method: 'POST', body: fd }); if (!r.ok) throw new Error('HTTP ' + r.status); txt = await r.text(); }
+    catch (e) { console.log('Concordance des adresses impossible :', e.message); return; }
+    const rows = txt.trim().split(/\r?\n/); const head = splitCsv(rows.shift());
+    const ix = k => head.indexOf(k);
+    rows.forEach((line, j) => {
+      const c = splitCsv(line), e = part[j]; if (!e) return; vus++;
+      const sc = +c[ix('result_score')], ty = c[ix('result_type')], la = +c[ix('latitude')], lo = +c[ix('longitude')];
+      if (!(sc >= 0.6) || !Number.isFinite(la) || !Number.isFinite(lo) || !/^(housenumber|street)$/.test(ty)) return;
+      ok++;
+      const d = km(e.lat, e.lon, la, lo);
+      if (d > (ty === 'housenumber' ? 0.3 : 0.8)) { e.gd = 1; e.lat = +la.toFixed(5); e.lon = +lo.toFixed(5); recale++; } else e.gv = 1;
+    });
+  }
+  // les fiches recalées peuvent changer de tuile
+  const flat = Object.values(byTile).flat(); for (const k of Object.keys(byTile)) delete byTile[k];
+  for (const e of flat) (byTile[tileOf(e.lat, e.lon)] ||= []).push(e);
+  console.log(`Concordance : ${all.length} adresses envoyées, ${vus} réponses, ${ok} trouvées sûrement, ${recale} points GPS recalés sur l'adresse.`);
+}
+function splitCsv(line) { const out = []; let cur = '', q = false;
+  for (let i = 0; i < line.length; i++) { const ch = line[i];
+    if (q) { if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (ch === '"') q = false; else cur += ch; }
+    else if (ch === '"') q = true; else if (ch === ',') { out.push(cur); cur = ''; } else cur += ch; }
+  out.push(cur); return out; }
 
 fs.mkdirSync(path.join(OUT, 't'), { recursive: true });
 const index = { source: 'DATAtourisme (Licence Ouverte 2.0) et agendas ouverts d\'appoint', updated: now.toISOString(), from, to, total: kept + ajoutes, datatourisme: kept, agendas: extra.bilan, tiles: Object.keys(byTile).length, depts: byDept };
