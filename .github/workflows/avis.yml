@@ -27,6 +27,8 @@ jobs:
         run: |
           if git fetch -q --depth=1 origin avis 2>/dev/null; then git show FETCH_HEAD:avis/index.json > ancien.json || echo '{}' > ancien.json; git show FETCH_HEAD:avis/propositions.json > anciennes-propositions.json || echo '{}' > anciennes-propositions.json; git show FETCH_HEAD:avis/photos.json > anciennes-photos.json || echo '{}' > anciennes-photos.json; mkdir -p anciennes-photos; git archive FETCH_HEAD avis/photos 2>/dev/null | tar -x -C anciennes-photos --strip-components=2 || true; else echo '{}' > ancien.json; echo '{}' > anciennes-propositions.json; echo '{}' > anciennes-photos.json; fi
       - name: Regroupement
+        env:
+          AVIS_ADMIN: ${{ secrets.AVIS_ADMIN }}
         run: node outils/avis.mjs sortie --ancien ancien.json
       # 0.57.0 : événements proposés par les utilisateurs, publiés au même endroit (avis/propositions.json)
       - name: Événements proposés

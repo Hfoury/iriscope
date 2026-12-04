@@ -14,12 +14,14 @@ try { if (opt('--ancien')) idx = { ...idx, ...JSON.parse(fs.readFileSync(opt('--
 const res = await fetch(`https://ntfy.sh/${TOPIC}/json?poll=1&since=all`, { headers: { 'User-Agent': 'iriscope-avis/1.0' } });
 if (!res.ok) throw new Error(`ntfy : HTTP ${res.status}`);
 const lines = (await res.text()).split('\n').filter(Boolean);
-let added = 0, reports = 0;
+let added = 0, reports = 0, removed = 0;
 const hidden = new Set(idx.hidden);
 for (const line of lines) {
   let m, r; try { m = JSON.parse(line); r = JSON.parse(m.message); } catch (e) { continue; }
   if (m.event !== 'message' || !r || r.v !== 1) continue;
   const dev = String(r.d || '').slice(0, 40);
+  // 4 déc 2026 : retrait par le responsable, seulement si le code envoyé est celui du secret AVIS_ADMIN du dépôt
+  if (r.remove) { if (process.env.AVIS_ADMIN && r.key === process.env.AVIS_ADMIN) { hidden.add(String(r.remove)); removed++; } continue; }
   if (r.report) {
     const list = new Set(idx.reports[r.report] || []); list.add(dev || m.id);
     idx.reports[r.report] = [...list]; reports++;
@@ -47,4 +49,4 @@ idx.hidden = [...hidden];
 idx.updated = new Date().toISOString();
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(idx));
-console.log(`${lines.length} messages lus, ${added} avis ajoutés ou mis à jour, ${reports} signalements ; ${Object.keys(idx.items).length} sorties ou parcours notés, ${idx.hidden.length} avis masqués`);
+console.log(`${lines.length} messages lus, ${added} avis ajoutés ou mis à jour, ${reports} signalements, ${removed} retraits par le responsable ; ${Object.keys(idx.items).length} sorties ou parcours notés, ${idx.hidden.length} avis masqués`);
