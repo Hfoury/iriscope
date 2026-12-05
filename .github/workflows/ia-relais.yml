@@ -69,4 +69,9 @@ jobs:
             .then(() => fetch(`https://api.supabase.com/v1/projects/${process.env.REF}/database/query`, { method: "POST",
               headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
               body: JSON.stringify({ query: "select case when u.id is null then \x27COMPTE INTROUVABLE\x27 else left(u.email, 1) || \x27…@\x27 || split_part(u.email, \x27@\x27, 2) end as compte, u.last_sign_in_at as derniere_connexion, (select count(*) from auth.users u2 where lower(trim(u2.email)) = lower(trim(u.email))) as comptes_meme_adresse, (select count(*) from auth.users u3 where u3.last_sign_in_at > now() - interval \x2712 hours\x27) as comptes_connectes_12h from public.iri_ia_testeurs t left join auth.users u on u.id = t.user_id;" }) }))
-            .then(async r => { const t = await r.text(); console.log("Essayeurs :", r.ok ? t : `Erreur ${r.status} ${t}`); });'
+            .then(async r => { const t = await r.text(); console.log("Essayeurs :", r.ok ? t : `Erreur ${r.status} ${t}`); })
+            // 6 déc 2026 : les 8 derniers appels, sans aucun compte : sortie (tokens), réponse allée au bout, raison de fin
+            .then(() => fetch(`https://api.supabase.com/v1/projects/${process.env.REF}/database/query`, { method: "POST",
+              headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
+              body: JSON.stringify({ query: "select to_char(at, \x27DD HH24:MI\x27) as quand, kind, input_tokens as entree, output_tokens as sortie, searches as recherches, round(cost_usd::numeric, 4) as usd, complete as finie, stop from public.iri_ia_usage order by at desc limit 8;" }) }))
+            .then(async r => { const t = await r.text(); console.log("Derniers appels :", r.ok ? t : `Erreur ${r.status} ${t}`); });'

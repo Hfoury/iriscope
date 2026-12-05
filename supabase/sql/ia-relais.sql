@@ -90,3 +90,18 @@ grant update on public.iri_ia_usage to service_role;
 
 -- 5 déc 2026 : « Partager vers IriScope » (publication vue ailleurs → fiche de sortie) : lectures par compte et par 24 h
 alter table public.iri_ia_reglages add column if not exists share_per_day int not null default 5;
+
+-- 6 déc 2026 : réponses vues coupées chez Hervé. Raison de fin gardée pour le diagnostic, et un peu plus de marge de sortie
+-- (la consigne demande toujours 6 lignes ; la limite ne sert que de filet). Ne touche pas une valeur réglée à la main.
+alter table public.iri_ia_usage add column if not exists stop text;
+-- CAUSE TROUVÉE : Opus 5.5 réfléchit toujours avant d'écrire et cette réflexion compte dans max_tokens : 450 coupait la réponse.
+-- Limite large (filet seulement) + « effort » bas pour la vitesse et le coût ('low' | 'medium' | 'high').
+update public.iri_ia_reglages set max_tokens_out = 3000 where id = 1 and max_tokens_out in (450, 600, 700);
+alter table public.iri_ia_reglages alter column max_tokens_out set default 3000;
+alter table public.iri_ia_reglages add column if not exists effort text not null default 'low';
+
+-- 6 déc 2026 (décision d'Hervé) : « Chercher aussi sur le web », sur un bouton à part, compté comme une question.
+alter table public.iri_ia_reglages add column if not exists web_enabled boolean not null default true;
+alter table public.iri_ia_reglages add column if not exists web_max_uses int not null default 2;
+alter table public.iri_ia_reglages add column if not exists usd_per_search numeric not null default 0.01;  -- 10 $ les 1 000 recherches (à vérifier sur la console)
+alter table public.iri_ia_usage add column if not exists searches int not null default 0;
