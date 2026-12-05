@@ -20,9 +20,12 @@ if (/^\s*[\[{]/.test(txt)) { const j = JSON.parse(txt); const arr = Array.isArra
 else { const lines = txt.split(/\r?\n/).filter(Boolean); const sep = lines[0].includes(';') ? ';' : ','; const h = lines[0].split(sep).map(s => s.replace(/"/g, '').trim()); rows = lines.slice(1).map(l => { const c = l.split(sep); const o = {}; h.forEach((k, i) => o[k] = (c[i] || '').replace(/"/g, '').trim()); return o; }); }
 const keys = rows[0] ? Object.keys(rows[0]) : [];
 console.log('\nColonnes :', keys.join(' | '), '| lignes :', rows.length);
-const kl = keys.find(k => /^lat/i.test(k)), ko = keys.find(k => /^lon/i.test(k)), kn = keys.find(k => /nom|name|usuel/i.test(k)), kc = keys.find(k => /fin|close|ferm|date_fin/i.test(k));
+const kl = keys.find(k => /^lat(itude)?$/i.test(k)), ko = keys.find(k => /^lon(gitude)?$/i.test(k)), kn = keys.find(k => /nom|name|usuel/i.test(k)), kc = keys.find(k => /fin|close|ferm|date_fin/i.test(k));
 if (!kl || !ko) { console.log('pas de latitude/longitude reconnues'); process.exit(0); }
-const st = rows.map(r => ({ n: r[kn] || '', la: parseFloat(String(r[kl]).replace(',', '.')), lo: parseFloat(String(r[ko]).replace(',', '.')), fin: kc ? r[kc] : '' })).filter(s => isFinite(s.la) && isFinite(s.lo));
+const OPEN = r => String(r.is_open || 'true') === 'true' && String(r.is_public || 'true') === 'true';
+const st = rows.filter(OPEN).map(r => ({ n: r[kn] || '', la: parseFloat(String(r[kl]).replace(',', '.')), lo: parseFloat(String(r[ko]).replace(',', '.')), fin: kc ? r[kc] : '', h: String(r.is_hourly) === 'true', m: String(r.is_minutely) === 'true' })).filter(s => isFinite(s.la) && isFinite(s.lo));
 console.log('Stations avec coordonnées :', st.length);
-console.log('\nStation la plus proche :');
-for (const [n, [la, lo]] of Object.entries(PTS)) { let b = null, d = 1e9; for (const s of st) { const x = km(la, lo, s.la, s.lo); if (x < d) { d = x; b = s; } } console.log(` ${n} : ${d.toFixed(1)} km (${b ? b.n : '?'})`); }
+console.log('Ouvertes et publiques :', st.length, '| horaires :', st.filter(s => s.h).length, '| à la minute :', st.filter(s => s.m).length);
+const H = st.filter(s => s.h);
+console.log('\nStation horaire la plus proche :');
+for (const [n, [la, lo]] of Object.entries(PTS)) { let b = null, d = 1e9; for (const s of H) { const x = km(la, lo, s.la, s.lo); if (x < d) { d = x; b = s; } } console.log(` ${n} : ${d.toFixed(1)} km (${b ? b.n : '?'})`); }
