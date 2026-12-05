@@ -1,0 +1,67 @@
+name: "IA : relais Demande à IriScope"
+
+# À la main seulement (Actions › « IA : relais » › Run workflow), depuis le téléphone.
+# Secrets du dépôt nécessaires : SUPABASE_ACCESS_TOKEN (jeton personnel Supabase) et ANTHROPIC_API_KEY (clé « iriscope-relais »).
+# Dépôt PUBLIC : ce workflow n'affiche jamais de clé ni d'adresse e-mail. Les essayeurs s'ajoutent dans l'éditeur SQL de Supabase.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "installer = tables + fonction + clé (reste verrouillé) ; allumer / couper = interrupteur ; etat = coût du mois"
+        type: choice
+        options: [etat, installer, allumer, couper]
+        default: etat
+
+permissions:
+  contents: read
+
+env:
+  REF: xbkfaeagnegjmtjbxtbi
+
+jobs:
+  relais:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Vérifier les secrets
+        env:
+          T: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          K: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          [ -n "$T" ] || { echo "Secret SUPABASE_ACCESS_TOKEN manquant"; exit 1; }
+          if [ "${{ inputs.action }}" = installer ] && [ -z "$K" ]; then echo "Secret ANTHROPIC_API_KEY manquant"; exit 1; fi
+          echo "Secrets présents."
+      - name: Installer (tables, fonction, clé)
+        if: inputs.action == 'installer'
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          node -e '
+            const q = require("fs").readFileSync("supabase/sql/ia-relais.sql", "utf8");
+            fetch(`https://api.supabase.com/v1/projects/${process.env.REF}/database/query`, { method: "POST",
+              headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
+              body: JSON.stringify({ query: q }) }).then(async r => { console.log("Tables :", r.status); if (!r.ok) { console.log(await r.text()); process.exit(1); } });'
+          printf 'ANTHROPIC_API_KEY=%s\n' "$ANTHROPIC_API_KEY" > /tmp/ia.env
+          npx --yes supabase@2 secrets set --env-file /tmp/ia.env --project-ref "$REF" > /dev/null && echo "Clé rangée en secret Supabase."
+          rm -f /tmp/ia.env
+          npx --yes supabase@2 functions deploy demande-iriscope --project-ref "$REF" --no-verify-jwt --use-api
+          echo "Installé. L'IA reste VERROUILLÉE (interrupteur coupé)."
+      - name: Interrupteur et état
+        if: inputs.action != 'installer'
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          node -e '
+            const a = process.env.ACTION;
+            const sql = { allumer: "update public.iri_ia_reglages set enabled = true, updated_at = now() where id = 1;",
+                          couper: "update public.iri_ia_reglages set enabled = false, updated_at = now() where id = 1;", etat: "" }[a];
+            const etat = "select r.enabled as allume, r.testers_only as testeurs_seulement, r.model as modele, r.cap_usd_month as plafond_usd, (select count(*) from public.iri_ia_testeurs) as essayeurs, (select coalesce(round(sum(cost_usd)::numeric, 3), 0) from public.iri_ia_usage where at >= date_trunc(\x27month\x27, now())) as depense_usd_mois, (select count(*) from public.iri_ia_usage where at >= date_trunc(\x27month\x27, now())) as questions_mois from public.iri_ia_reglages r where r.id = 1;";
+            fetch(`https://api.supabase.com/v1/projects/${process.env.REF}/database/query`, { method: "POST",
+              headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
+              body: JSON.stringify({ query: sql + etat }) }).then(async r => { const t = await r.text(); console.log(r.ok ? t : `Erreur ${r.status} ${t}`); if (!r.ok) process.exit(1); });'
