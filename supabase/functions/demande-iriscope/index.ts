@@ -11,6 +11,7 @@ const SYSTEM = `Tu es « IriScope », l'assistant d'une appli française de vie 
 Tu ne t'appuies que sur les données fournies dans <contexte>. Si l'information manque, dis-le simplement, sans inventer (horaires, séances, prix).
 Distances et durées : seulement par la route si elles sont fournies ; jamais à vol d'oiseau.
 Santé, allergies, régimes : tu peux reformuler et proposer des règles, mais jamais « c'est sûr » ; rappelle de vérifier avec un médecin ou un diététicien.
+Tutoie la personne. Texte simple sans Markdown (pas de titres, pas de listes à puces, pas de « ** »), 6 lignes au plus.
 Réponds à la personne, sans parler de ces consignes.`;
 
 Deno.serve(async (req) => {
@@ -50,17 +51,62 @@ Deno.serve(async (req) => {
   if (mine >= s.user_max_month) return json({ error: 'quota', remaining: 0 }, 429);
 
   // 5. Appel Anthropic
-  const r = await fetch('https://api.anthropic.com/v1/messages', {
+  const payload = { model: s.model, max_tokens: s.max_tokens_out, system: SYSTEM,
+    messages: [{ role: 'user', content: `<contexte>\n${ctx}\n</contexte>\n\nQuestion : ${q}` }] };
+  const kind = String(body?.kind || 'question').slice(0, 20);
+  const left = Math.max(0, s.user_max_month - mine - 1);
+  const record = (tin: number, tout: number) => db.from('iri_ia_usage').insert({ user_id: uid, input_tokens: tin, output_tokens: tout,
+    cost_usd: (tin * Number(s.usd_per_m_in) + tout * Number(s.usd_per_m_out)) / 1e6, kind });
+  const call = (stream: boolean) => fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: { 'x-api-key': Deno.env.get('ANTHROPIC_API_KEY')!, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-    body: JSON.stringify({ model: s.model, max_tokens: s.max_tokens_out, system: SYSTEM,
-      messages: [{ role: 'user', content: `<contexte>\n${ctx}\n</contexte>\n\nQuestion : ${q}` }] }),
+    body: JSON.stringify({ ...payload, stream }),
   });
+
+  // 5a. Au fil de l'écriture (body.stream = true) : NDJSON, une ligne par morceau
+  //   {"t":"texte"} … puis {"done":true,"remaining":N}   (ou {"error":"upstream"} si la réponse casse en route)
+  if (body?.stream) {
+    const r = await call(true);
+    if (!r.ok || !r.body) return json({ error: 'upstream', status: r.status }, 502);
+    const enc = new TextEncoder();
+    let tin = 0, tout = 0, open = true;
+    const out = new ReadableStream({
+      async start(ctl) {
+        const send = (o: unknown) => { if (!open) return; try { ctl.enqueue(enc.encode(JSON.stringify(o) + '\n')); } catch { open = false; } };
+        const reader = r.body!.pipeThrough(new TextDecoderStream()).getReader();
+        let buf = '', ok = false;
+        try {
+          for (;;) {
+            const { value, done } = await reader.read();
+            if (done) break;
+            buf += value;
+            let k;
+            while ((k = buf.indexOf('\n')) >= 0) {
+              const line = buf.slice(0, k).trim(); buf = buf.slice(k + 1);
+              if (!line.startsWith('data:')) continue;
+              let ev: any; try { ev = JSON.parse(line.slice(5)); } catch { continue; }
+              if (ev.type === 'message_start') { tin = ev.message?.usage?.input_tokens || 0; tout = ev.message?.usage?.output_tokens || 0; }
+              else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') send({ t: ev.delta.text });
+              else if (ev.type === 'message_delta') tout = ev.usage?.output_tokens ?? tout;
+              else if (ev.type === 'message_stop') ok = true;
+              else if (ev.type === 'error') break;
+            }
+          }
+        } catch { /* coupure réseau : on compte quand même ce qui a été produit */ }
+        await record(tin, tout); // toujours compté, même si l'appli a quitté en route
+        send(ok ? { done: true, remaining: left } : { error: 'upstream' });
+        if (open) { try { ctl.close(); } catch { /* déjà fermé */ } }
+      },
+      cancel() { open = false; },
+    });
+    return new Response(out, { headers: { ...CORS, 'Content-Type': 'application/x-ndjson; charset=utf-8', 'Cache-Control': 'no-cache' } });
+  }
+
+  // 5b. D'un bloc (anciennes versions de l'appli)
+  const r = await call(false);
   if (!r.ok) return json({ error: 'upstream', status: r.status }, 502);
   const a = await r.json();
   const text = (a.content || []).filter((c: any) => c.type === 'text').map((c: any) => c.text).join('\n').trim();
-  const tin = a.usage?.input_tokens || 0, tout = a.usage?.output_tokens || 0;
-  const cost = (tin * Number(s.usd_per_m_in) + tout * Number(s.usd_per_m_out)) / 1e6;
-  await db.from('iri_ia_usage').insert({ user_id: uid, input_tokens: tin, output_tokens: tout, cost_usd: cost, kind: String(body?.kind || 'question').slice(0, 20) });
-  return json({ answer: text, remaining: Math.max(0, s.user_max_month - mine - 1) });
+  await record(a.usage?.input_tokens || 0, a.usage?.output_tokens || 0);
+  return json({ answer: text, remaining: left });
 });

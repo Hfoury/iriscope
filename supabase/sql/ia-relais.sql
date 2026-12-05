@@ -35,6 +35,10 @@ alter table public.iri_ia_testeurs enable row level security;
 alter table public.iri_ia_usage enable row level security;
 revoke all on public.iri_ia_reglages, public.iri_ia_testeurs, public.iri_ia_usage from anon, authenticated;
 -- Aucune politique : seule la clé de service (fonction Edge) lit et écrit.
+-- Depuis fin mai 2026, Supabase ne donne plus d'office les droits sur les nouvelles tables (même à la clé de service) :
+grant select on public.iri_ia_reglages, public.iri_ia_testeurs to service_role;
+grant select, insert on public.iri_ia_usage to service_role;
+grant usage, select on sequence public.iri_ia_usage_id_seq to service_role;
 
 -- Coût du mois en cours (pour le tableau de bord d'Hervé) :
 -- select coalesce(sum(cost_usd),0) from iri_ia_usage where at >= date_trunc('month', now());
@@ -45,3 +49,6 @@ revoke all on public.iri_ia_reglages, public.iri_ia_testeurs, public.iri_ia_usag
 -- Voir la liste : select u.email, t.note from public.iri_ia_testeurs t join auth.users u on u.id = t.user_id;
 -- DÉVERROUILLER (feu vert d'Hervé du 5 déc, lui seul d'abord) : update public.iri_ia_reglages set enabled = true where id = 1;
 -- RECOUPER : update public.iri_ia_reglages set enabled = false where id = 1;
+
+-- 5 déc 2026 : réponses de 6 lignes au plus → 450 tokens suffisent (plus rapide, plafond par appel plus bas). Ne touche pas une valeur réglée à la main.
+update public.iri_ia_reglages set max_tokens_out = 450 where id = 1 and max_tokens_out = 700;
