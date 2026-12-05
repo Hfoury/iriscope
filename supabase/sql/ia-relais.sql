@@ -52,3 +52,38 @@ grant usage, select on sequence public.iri_ia_usage_id_seq to service_role;
 
 -- 5 déc 2026 : réponses de 6 lignes au plus → 450 tokens suffisent (plus rapide, plafond par appel plus bas). Ne touche pas une valeur réglée à la main.
 update public.iri_ia_reglages set max_tokens_out = 450 where id = 1 and max_tokens_out = 700;
+
+-- 5 déc 2026 (décisions d'Hervé) : FORMULES. La recherche normale et le micro restent gratuits ; l'IA se compte ici, côté serveur.
+--   gratuit : 3 questions / mois, payées par une ENVELOPPE À PART (free_cap_usd_month) : épuisée, le Premium n'est jamais touché ;
+--   premium : 30 / mois ; famille : 100 / mois partagées par le foyer. Même modèle pour tous.
+--   Tant que testers_only = true, RIEN de tout cela n'est ouvert : seuls les essayeurs passent (user_max_month).
+alter table public.iri_ia_reglages add column if not exists free_per_month int not null default 3;
+alter table public.iri_ia_reglages add column if not exists premium_per_month int not null default 30;
+alter table public.iri_ia_reglages add column if not exists family_per_month int not null default 100;
+alter table public.iri_ia_reglages add column if not exists free_cap_usd_month numeric not null default 2;
+
+create table if not exists public.iri_ia_formules (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  plan text not null check (plan in ('premium', 'famille')),
+  foyer uuid,                      -- famille : même valeur pour tous les comptes du foyer (quota partagé)
+  until timestamptz,               -- fin de validité ; vide = sans fin
+  note text, created_at timestamptz not null default now()
+);
+create index if not exists iri_ia_formules_foyer on public.iri_ia_formules (foyer);
+alter table public.iri_ia_formules enable row level security;
+revoke all on public.iri_ia_formules from anon, authenticated;
+grant select on public.iri_ia_formules to service_role;
+
+-- Usage : formule au moment de la question, « compte dans le quota », « réponse allée au bout », « déjà corrigée »
+alter table public.iri_ia_usage add column if not exists plan text;
+alter table public.iri_ia_usage add column if not exists counted boolean not null default true;
+alter table public.iri_ia_usage add column if not exists complete boolean not null default true;
+alter table public.iri_ia_usage add column if not exists corrected boolean not null default false;
+grant update on public.iri_ia_usage to service_role;
+
+-- DONNER UNE FORMULE à la main (en attendant la vérification des achats Google Play) :
+--   insert into public.iri_ia_formules (user_id, plan) select id, 'premium' from auth.users where email = 'adresse@exemple.fr'
+--     on conflict (user_id) do update set plan = excluded.plan;
+-- Dépense du mois, gratuits à part :
+--   select coalesce(plan, 'essai') as formule, count(*) filter (where counted) as questions, round(sum(cost_usd)::numeric, 3) as usd
+--   from public.iri_ia_usage where at >= date_trunc('month', now()) group by 1;

@@ -28,51 +28,95 @@ Deno.serve(async (req) => {
   // 2. Réglages : interrupteur et liste de testeurs
   const { data: s } = await db.from('iri_ia_reglages').select('*').eq('id', 1).maybeSingle();
   if (!s || !s.enabled) return json({ error: 'locked' }, 403);
+  let tester = false;
   if (s.testers_only) {
     const { data: t } = await db.from('iri_ia_testeurs').select('user_id').eq('user_id', uid).maybeSingle();
     if (!t) return json({ error: 'locked' }, 403);
+    tester = true;
   }
 
-  // 3. Entrées bornées
+  // 3. Formule du compte (tenue par le serveur, jamais par l'appli) et compteurs du mois
+  //    gratuit : free_per_month, payé par une enveloppe À PART (free_cap_usd_month) ; premium / famille : quota propre ;
+  //    famille : quota partagé par le foyer ; essayeur (phase de test) : user_max_month.
+  const { data: f } = await db.from('iri_ia_formules').select('plan,foyer,until').eq('user_id', uid).maybeSingle();
+  const paid = f && (!f.until || new Date(f.until) > new Date()) && (f.plan === 'premium' || f.plan === 'famille');
+  const plan: string = tester ? 'essai' : paid ? f!.plan : 'gratuit';
+  const limit = Number(plan === 'essai' ? s.user_max_month : plan === 'famille' ? s.family_per_month : plan === 'premium' ? s.premium_per_month : s.free_per_month) || 0;
+  let group: string[] = [uid];
+  if (plan === 'famille' && f!.foyer) {
+    const { data: g } = await db.from('iri_ia_formules').select('user_id').eq('foyer', f!.foyer).limit(20);
+    group = Array.from(new Set([uid, ...(g || []).map((x: any) => x.user_id)]));
+  }
+  const since = new Date(); since.setUTCDate(1); since.setUTCHours(0, 0, 0, 0);
+  const { data: rows } = await db.from('iri_ia_usage').select('user_id,cost_usd,plan,counted').gte('at', since.toISOString()).limit(100000);
+  const all = rows || [];
+  const spent = all.reduce((a: number, r: any) => a + Number(r.cost_usd || 0), 0);
+  const spentFree = all.filter((r: any) => r.plan === 'gratuit').reduce((a: number, r: any) => a + Number(r.cost_usd || 0), 0);
+  const used = all.filter((r: any) => r.counted !== false && group.includes(r.user_id)).length;
+  const remaining = Math.max(0, limit - used);
+
+  // 4. Entrées bornées
   let body: any; try { body = await req.json(); } catch { return json({ error: 'bad' }, 400); }
-  if (body?.kind === 'ping') return json({ pong: true }); // sert à savoir si le bouton doit apparaître : aucun appel payant
+  // ping : sert à savoir si le bouton doit apparaître et à afficher le compteur ; aucun appel payant
+  if (body?.kind === 'ping') return json({ pong: true, plan, remaining, limit });
   const q = String(body?.q || '').trim().slice(0, MAX_Q);
   const ctx = String(body?.context || '').slice(0, MAX_CTX);
   if (!q) return json({ error: 'empty' }, 400);
 
-  // 4. Plafonds : mensuel global (dur) et par compte
-  const since = new Date(); since.setUTCDate(1); since.setUTCHours(0, 0, 0, 0);
-  const { data: rows } = await db.from('iri_ia_usage').select('user_id,cost_usd').gte('at', since.toISOString()).limit(100000);
-  const spent = (rows || []).reduce((a: number, r: any) => a + Number(r.cost_usd || 0), 0);
-  const mine = (rows || []).filter((r: any) => r.user_id === uid).length;
-  // marge d'un appel maximal : on refuse AVANT de dépasser, pas après
+  // 5. Correction ✏️ : gratuite UNE fois par question, et seulement si elle a arrêté la réponse en cours
+  //    (on compte les réponses complètes : jamais deux réponses entières pour une question comptée).
+  let free = false;
+  const corrects = Number(body?.corrects) || 0;
+  if (corrects) {
+    const { data: o } = await db.from('iri_ia_usage').select('id,user_id,at,counted,complete,corrected').eq('id', corrects).maybeSingle();
+    if (o && o.user_id === uid && o.counted !== false && !o.complete && !o.corrected && Date.now() - new Date(o.at).getTime() < 10 * 60 * 1000) {
+      const { data: m } = await db.from('iri_ia_usage').update({ corrected: true }).eq('id', o.id).eq('corrected', false).select('id');
+      free = !!(m && m.length); // deux corrections lancées en même temps : une seule passe
+    }
+  }
+
+  // 6. Plafonds : global (dur), enveloppe des gratuits, quota de la formule. On refuse AVANT de dépasser.
   const worst = ((MAX_Q + MAX_CTX) / 3 * Number(s.usd_per_m_in) + Number(s.max_tokens_out) * Number(s.usd_per_m_out)) / 1e6;
   if (spent + worst > Number(s.cap_usd_month)) return json({ error: 'cap' }, 429);
-  if (mine >= s.user_max_month) return json({ error: 'quota', remaining: 0 }, 429);
+  if (plan === 'gratuit' && spentFree + worst > Number(s.free_cap_usd_month)) return json({ error: 'quota', why: 'enveloppe', plan, remaining: 0 }, 429);
+  if (!free && remaining <= 0) return json({ error: 'quota', why: 'formule', plan, remaining: 0 }, 429);
+  const left = free ? remaining : remaining - 1;
 
-  // 5. Appel Anthropic
+  // 7. Ligne d'usage posée AVANT l'appel (compte tout de suite, même si l'appli quitte), complétée à la fin
+  const kind = String(body?.kind || 'question').slice(0, 20);
+  const { data: row } = await db.from('iri_ia_usage').insert({ user_id: uid, kind, plan, counted: !free, complete: false }).select('id').maybeSingle();
+  const rid = row?.id;
+  if (!rid) return json({ error: 'db' }, 500);
+  const cost = (tin: number, tout: number) => (tin * Number(s.usd_per_m_in) + tout * Number(s.usd_per_m_out)) / 1e6;
+  const record = (tin: number, tout: number, complete: boolean) =>
+    db.from('iri_ia_usage').update({ input_tokens: tin, output_tokens: tout, cost_usd: cost(tin, tout), complete }).eq('id', rid);
+  // Panne de notre côté avant le moindre mot : la question n'est pas décomptée à la personne
+  const fail = () => db.from('iri_ia_usage').update({ counted: false, complete: true }).eq('id', rid);
+
+  // 8. Appel Anthropic
   const payload = { model: s.model, max_tokens: s.max_tokens_out, system: SYSTEM,
     messages: [{ role: 'user', content: `<contexte>\n${ctx}\n</contexte>\n\nQuestion : ${q}` }] };
-  const kind = String(body?.kind || 'question').slice(0, 20);
-  const left = Math.max(0, s.user_max_month - mine - 1);
-  const record = (tin: number, tout: number) => db.from('iri_ia_usage').insert({ user_id: uid, input_tokens: tin, output_tokens: tout,
-    cost_usd: (tin * Number(s.usd_per_m_in) + tout * Number(s.usd_per_m_out)) / 1e6, kind });
+  const ac = new AbortController();
   const call = (stream: boolean) => fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
+    method: 'POST', signal: ac.signal,
     headers: { 'x-api-key': Deno.env.get('ANTHROPIC_API_KEY')!, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
     body: JSON.stringify({ ...payload, stream }),
   });
+  const estIn = Math.ceil((SYSTEM.length + ctx.length + q.length) / 3); // si la réponse est coupée avant tout décompte
 
-  // 5a. Au fil de l'écriture (body.stream = true) : NDJSON, une ligne par morceau
-  //   {"t":"texte"} … puis {"done":true,"remaining":N}   (ou {"error":"upstream"} si la réponse casse en route)
+  // 8a. Au fil de l'écriture (body.stream = true) : NDJSON, une ligne par morceau
+  //   {"id":N} d'abord (à renvoyer dans « corrects » pour une correction), puis {"t":"texte"} …
+  //   puis {"done":true,"remaining":N,"plan":"…"}   (ou {"error":"upstream"} si la réponse casse en route)
   if (body?.stream) {
-    const r = await call(true);
-    if (!r.ok || !r.body) return json({ error: 'upstream', status: r.status }, 502);
+    let r: Response;
+    try { r = await call(true); } catch { await fail(); return json({ error: 'upstream' }, 502); }
+    if (!r.ok || !r.body) { await fail(); return json({ error: 'upstream', status: r.status }, 502); }
     const enc = new TextEncoder();
-    let tin = 0, tout = 0, open = true;
+    let tin = 0, tout = 0, chars = 0, open = true, counted = false;
     const out = new ReadableStream({
       async start(ctl) {
         const send = (o: unknown) => { if (!open) return; try { ctl.enqueue(enc.encode(JSON.stringify(o) + '\n')); } catch { open = false; } };
+        send({ id: rid });
         const reader = r.body!.pipeThrough(new TextDecoderStream()).getReader();
         let buf = '', ok = false;
         try {
@@ -86,27 +130,29 @@ Deno.serve(async (req) => {
               if (!line.startsWith('data:')) continue;
               let ev: any; try { ev = JSON.parse(line.slice(5)); } catch { continue; }
               if (ev.type === 'message_start') { tin = ev.message?.usage?.input_tokens || 0; tout = ev.message?.usage?.output_tokens || 0; }
-              else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') send({ t: ev.delta.text });
-              else if (ev.type === 'message_delta') tout = ev.usage?.output_tokens ?? tout;
+              else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') { chars += ev.delta.text.length; send({ t: ev.delta.text }); }
+              else if (ev.type === 'message_delta') { tout = ev.usage?.output_tokens ?? tout; counted = true; }
               else if (ev.type === 'message_stop') ok = true;
-              else if (ev.type === 'error') break;
             }
           }
-        } catch { /* coupure réseau : on compte quand même ce qui a été produit */ }
-        await record(tin, tout); // toujours compté, même si l'appli a quitté en route
-        send(ok ? { done: true, remaining: left } : { error: 'upstream' });
+        } catch { /* coupure : l'appli a arrêté (correction) ou le réseau a lâché */ }
+        // Toujours compté. Réponse arrêtée en route : sortie estimée d'après le texte déjà produit.
+        await record(tin || estIn, counted ? tout : Math.max(tout, Math.ceil(chars / 2.5)), ok);
+        if (!ok && open && !chars) await fail(); // panne en route sans un mot reçu (pas un arrêt voulu par l'appli)
+        send(ok ? { done: true, remaining: left, plan } : { error: 'upstream' });
         if (open) { try { ctl.close(); } catch { /* déjà fermé */ } }
       },
-      cancel() { open = false; },
+      cancel() { open = false; ac.abort(); }, // l'appli a quitté ou corrige : on arrête aussi l'appel payant
     });
     return new Response(out, { headers: { ...CORS, 'Content-Type': 'application/x-ndjson; charset=utf-8', 'Cache-Control': 'no-cache' } });
   }
 
-  // 5b. D'un bloc (anciennes versions de l'appli)
-  const r = await call(false);
-  if (!r.ok) return json({ error: 'upstream', status: r.status }, 502);
+  // 8b. D'un bloc (anciennes versions de l'appli)
+  let r: Response;
+  try { r = await call(false); } catch { await fail(); return json({ error: 'upstream' }, 502); }
+  if (!r.ok) { await fail(); return json({ error: 'upstream', status: r.status }, 502); }
   const a = await r.json();
   const text = (a.content || []).filter((c: any) => c.type === 'text').map((c: any) => c.text).join('\n').trim();
-  await record(a.usage?.input_tokens || 0, a.usage?.output_tokens || 0);
-  return json({ answer: text, remaining: left });
+  await record(a.usage?.input_tokens || 0, a.usage?.output_tokens || 0, true);
+  return json({ answer: text, remaining: left, plan, id: rid });
 });
