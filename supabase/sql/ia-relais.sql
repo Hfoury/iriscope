@@ -87,3 +87,6 @@ grant update on public.iri_ia_usage to service_role;
 -- Dépense du mois, gratuits à part :
 --   select coalesce(plan, 'essai') as formule, count(*) filter (where counted) as questions, round(sum(cost_usd)::numeric, 3) as usd
 --   from public.iri_ia_usage where at >= date_trunc('month', now()) group by 1;
+
+-- 5 déc 2026 : « Partager vers IriScope » (publication vue ailleurs → fiche de sortie) : lectures par compte et par 24 h
+alter table public.iri_ia_reglages add column if not exists share_per_day int not null default 5;
