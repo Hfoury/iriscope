@@ -3,13 +3,16 @@
 # Usage : python outils/diag-parkings-osm.py <chemin geofabrik sans -latest.osm.pbf> <sortie.json>
 import json, re, sys, requests, osmium, tempfile, os
 path, out = sys.argv[1], sys.argv[2]
-url = f"https://download.geofabrik.de/{path}-latest.osm.pbf"
-tmp = os.path.join(tempfile.mkdtemp(), "x.osm.pbf")
-with requests.get(url, stream=True, timeout=120) as r:
-    r.raise_for_status()
-    with open(tmp, "wb") as f:
-        for c in r.iter_content(1 << 20):
-            f.write(c)
+if path.endswith(".pbf"):
+    tmp = path  # extrait déjà téléchargé et filtré
+else:
+    url = f"https://download.geofabrik.de/{path}-latest.osm.pbf"
+    tmp = os.path.join(tempfile.mkdtemp(), "x.osm.pbf")
+    with requests.get(url, stream=True, timeout=120) as r:
+        r.raise_for_status()
+        with open(tmp, "wb") as f:
+            for c in r.iter_content(1 << 20):
+                f.write(c)
 FLOOD = re.compile(r"mar[ée]e|submers|immerg|inond|tidal|flood|[Cc]oefficient|grande?s? mar|recouvr|high tide|spring tide", re.I)
 KEYS_FLOOD = ("flood_prone", "hazard", "tidal", "description", "description:fr", "note", "note:fr", "inscription", "warning", "access:conditional", "name", "description:en", "note:en", "condition")
 S = dict(parkings=0, publics=0, nommes=0, capacity=0, fee=0, fee_yes=0, charge=0, payment=0, hours=0, maxheight=0, maxlength=0, motorhome=0, caravans=0, hgv=0,

@@ -1,36 +1,19 @@
-// Comparaison ponctuelle (2 déc 2026, demande d'Hervé) : actus locales des 7 derniers jours, Google Actualités RSS vs GDELT DOC 2.0,
-// sur ses zones. Affiche le nombre d'articles, les journaux, et ce que l'un a sans l'autre. Ne publie rien (résultat dans le journal du run + artefact).
-import fs from 'fs';
-const ZONES = ['Châteauneuf-du-Faou', 'Châteaulin', 'Quimper', 'Baden', 'Troyes', 'Rennes', 'Carhaix-Plouguer', 'Albiès', 'Marseille', 'Cestas', 'Arcachon'];
-const UA = { 'User-Agent': 'IriScope-comparaison/1.0' };
-const sleep = ms => new Promise(r => setTimeout(r, ms));
-const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-async function google(z) {
-  const r = await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(`"${z}" when:7d`)}&hl=fr&gl=FR&ceid=FR:fr`, { headers: UA });
-  const x = await r.text();
-  return [...x.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => { const t = (m[1].match(/<title>([\s\S]*?)<\/title>/) || [])[1] || ''; const s = (m[1].match(/<source[^>]*>([\s\S]*?)<\/source>/) || [])[1] || '';
-    return { title: t.replace(/ - [^-]+$/, '').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"'), src: s }; });
-}
-async function gdelt(z) {
-  for (let k = 0; k < 3; k++) {
-    const r = await fetch(`https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(`"${z}" sourcelang:french`)}&mode=artlist&format=json&maxrecords=250&timespan=7d`, { headers: UA });
-    const t = await r.text();
-    try { const j = JSON.parse(t); return (j.articles || []).map(a => ({ title: a.title, src: a.domain, url: a.url })); } catch (e) { await sleep(6000); }
-  }
-  return null;
-}
-const out = [];
-for (const z of ZONES) {
-  const g = await google(z).catch(() => null); await sleep(1500);
-  const d = await gdelt(z).catch(() => null); await sleep(6000);
-  const gk = new Set((g || []).map(x => norm(x.title).slice(0, 50))), dk = new Set((d || []).map(x => norm(x.title).slice(0, 50)));
-  const both = [...gk].filter(k => dk.has(k)).length;
-  const srcs = l => [...new Set((l || []).map(x => x.src))].slice(0, 12);
-  const row = { zone: z, google: g ? g.length : 'erreur', gdelt: d ? d.length : 'erreur', communs: both, journauxGoogle: srcs(g), journauxGdelt: srcs(d), exGdelt: (d || []).slice(0, 4).map(x => `${x.title} (${x.src})`) };
-  out.push(row);
-  console.log(`\n=== ${z} : Google ${row.google} · GDELT ${row.gdelt} · communs ${both}`);
-  console.log('  journaux Google :', row.journauxGoogle.join(', '));
-  console.log('  journaux GDELT  :', row.journauxGdelt.join(', '));
-  row.exGdelt.forEach(e => console.log('   - ' + e));
-}
-fs.writeFileSync('compare-actus.json', JSON.stringify(out, null, 1));
+// BRANCHE diag-parkings SEULEMENT (6 déc 2026) : lance par le workflow diag-actus.yml (déjà sur main, manuel, sans écriture)
+// le diagnostic parkings OSM sur tous les extraits Geofabrik. L'original est outils/compare-actus.mjs.orig.
+import { execSync, spawn } from 'node:child_process';
+import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
+const P = ['europe/france/bretagne', 'europe/france/aquitaine', 'europe/france/midi-pyrenees', 'europe/france/provence-alpes-cote-d-azur', 'europe/france/champagne-ardenne', 'europe/france/basse-normandie', 'europe/france/haute-normandie', 'europe/france/pays-de-la-loire', 'europe/france/poitou-charentes', 'europe/france/nord-pas-de-calais', 'europe/france/picardie', 'europe/france/languedoc-roussillon', 'europe/france/corse', 'europe/france/ile-de-france', 'europe/france/rhone-alpes', 'europe/france/alsace', 'europe/france/auvergne', 'europe/france/bourgogne', 'europe/france/centre', 'europe/france/franche-comte', 'europe/france/limousin', 'europe/france/lorraine',
+  'europe/france/reunion', 'europe/france/guadeloupe', 'europe/france/martinique', 'europe/france/guyane', 'europe/france/mayotte', 'europe/andorra', 'europe/guernsey-jersey', 'australia-oceania/new-caledonia', 'australia-oceania/polynesie-francaise', 'australia-oceania/wallis-et-futuna'];
+const sh = c => execSync(c, { stdio: 'inherit', shell: '/bin/bash' });
+sh('sudo apt-get install -y -qq osmium-tool >/dev/null 2>&1 || true; pip install -q "requests>=2.32,<3" "osmium>=4.0,<5"; mkdir -p /tmp/pk; which osmium');
+const runOne = p => new Promise(res => {
+  const n = p.replace(/\//g, '_'); const t0 = Date.now();
+  const c = spawn('bash', ['-c', `set -o pipefail; cd /tmp/pk && curl -sfL --retry 3 -m 600 -o ${n}.pbf https://download.geofabrik.de/${p}-latest.osm.pbf && osmium tags-filter ${n}.pbf nwr/amenity=parking nwr/amenity=charging_station nwr/barrier=height_restrictor -o ${n}.f.pbf --overwrite && rm ${n}.pbf && python3 ${process.cwd()}/outils/diag-parkings-osm.py /tmp/pk/${n}.f.pbf /tmp/pk/${n}.json`]);
+  let out = ''; c.stdout.on('data', d => out += d); c.stderr.on('data', d => out += d);
+  c.on('close', code => { console.log(`\n##### ${p} (code ${code}, ${Math.round((Date.now() - t0) / 1000)} s)\n${out.slice(0, 9000)}`); res(code); });
+});
+const q = [...P]; await Promise.all([0, 1, 2, 3].map(async () => { while (q.length) await runOne(q.shift()); }));
+const agg = {}; const tot = {};
+for (const p of P) { const f = `/tmp/pk/${p.replace(/\//g, '_')}.json`; if (!existsSync(f)) { agg[p] = null; continue; } const j = JSON.parse(readFileSync(f)); agg[p] = j; for (const k in j.stats) tot[k] = (tot[k] || 0) + j.stats[k]; tot.flood = (tot.flood || 0) + j.flood.length; tot.gabarit_lieux = (tot.gabarit_lieux || 0) + j.gabarit.length; }
+console.log('\n##### TOTAL', JSON.stringify(tot));
+writeFileSync('compare-actus.json', JSON.stringify(agg));
