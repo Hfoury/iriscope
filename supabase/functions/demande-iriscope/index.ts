@@ -165,7 +165,8 @@ Deno.serve(async (req) => {
   // 8. Appel Anthropic
   const zone = String(body?.zone || '').slice(0, 60);
   // 6 déc 2026 (Hervé) : chercher aussi avec les communes voisines de la zone (liste envoyée par l'appli, 12 au plus)
-  const voisines = Array.isArray(body?.voisines) ? body.voisines.map((v: unknown) => String(v || '').replace(/[\n<>]/g, ' ').trim().slice(0, 50)).filter(Boolean).slice(0, 12) : [];
+  const vlist = Array.isArray(body?.communes) ? body.communes : Array.isArray(body?.voisines) ? body.voisines : []; // « communes » (appli 42) ou « voisines »
+  const voisines = vlist.map((v: unknown) => String(v || '').replace(/[\n<>]/g, ' ').trim().slice(0, 50)).filter(Boolean).filter((v: string) => v !== zone).slice(0, 12);
   const where = web ? `\nZone : ${zone || 'inconnue'}${voisines.length ? ` ; communes voisines : ${voisines.join(', ')}` : ''}` : '';
   const payload: any = { model: s.model, max_tokens: s.max_tokens_out, ...effort, system: web ? SYSTEM + SYSTEM_WEB : SYSTEM,
     messages: [{ role: 'user', content: `<contexte>\n${ctx}\n</contexte>${where}\n\nQuestion : ${q}` }] };
