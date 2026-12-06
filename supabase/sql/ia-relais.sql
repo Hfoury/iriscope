@@ -107,3 +107,6 @@ alter table public.iri_ia_reglages add column if not exists web_max_uses int not
 update public.iri_ia_reglages set web_max_uses = 3 where id = 1 and web_max_uses = 2;
 alter table public.iri_ia_reglages add column if not exists usd_per_search numeric not null default 0.01;  -- 10 $ les 1 000 recherches (à vérifier sur la console)
 alter table public.iri_ia_usage add column if not exists searches int not null default 0;
+
+-- 6 déc 2026 (carte d'Hervé) : l'IA cherche d'elle-même sur le web quand IriScope n'a rien (false = seulement sur le bouton)
+alter table public.iri_ia_reglages add column if not exists web_auto boolean not null default true;
