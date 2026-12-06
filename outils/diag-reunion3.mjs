@@ -1,0 +1,12 @@
+// Diagnostic manuel (6 déc 2026) : contenu réel des agendas Tribe/iCal réunionnais repérés. N'écrit rien.
+const get = async u => { try { const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (diagnostic sources ouvertes)' }, signal: AbortSignal.timeout(30000) }); return { s: r.status, t: await r.text() }; } catch (e) { return { s: 0, t: `ECHEC ${e.message}` }; } };
+for (const [nom, base] of [['Le Port', 'https://www.ville-port.re'], ['Musées', 'https://museesreunion.fr'], ['Saint-Paul', 'https://www.mairie-saintpaul.re']]) {
+  const r = await get(`${base}/wp-json/tribe/events/v1/events?per_page=50&start_date=${new Date().toISOString().slice(0, 10)}`);
+  try { const j = JSON.parse(r.t); console.log(`\n## ${nom} tribe : total ${j.total}`); for (const e of (j.events || []).slice(0, 12)) console.log(`  ${e.start_date.slice(0, 16)} | ${e.title.replace(/&[^;]+;/g, ' ').slice(0, 60)} | ${(e.venue && e.venue.venue) || ''} ${(e.venue && e.venue.city) || ''} | lat ${(e.venue && e.venue.geo_lat) || '-'} | cat ${(e.categories || []).map(c => c.name).join('/')}`); } catch (e) { console.log(`\n## ${nom} ${r.s}`, r.t.slice(0, 200)); }
+  const ic = await get(`${base}/?post_type=tribe_events&ical=1&eventDisplay=list`); console.log(`  ical ${ic.s} : ${(ic.t.match(/BEGIN:VEVENT/g) || []).length} VEVENT`);
+}
+const f = await get('https://www.mairie-saintpaul.re/evenements/?ical=1'); console.log('Saint-Paul /evenements/?ical=1', f.s, (f.t.match(/BEGIN:VEVENT/g) || []).length, 'VEVENT', f.t.slice(0, 120).replace(/\s+/g, ' '));
+const c = await get('https://www.cinor.re/agenda/lagenda-de-la-cinor/'); console.log('\nCINOR agenda', c.s, c.t.length, [...new Set(c.t.match(/agenda\/lagenda-de-la-cinor\/[a-z0-9-]+/g) || [])].length, 'fiches');
+const n = await get('https://www.tourismenordreunion.re/les-rendez-vous/agenda'); console.log('Nord agenda', n.s, n.t.length, [...new Set(n.t.match(/agenda\/[a-z0-9\/-]{8,}/g) || [])].length, 'liens fiches'); console.log('  OA :', [...new Set(n.t.match(/openagenda\.com\/[^"'\s<)]{0,120}/g) || [])].slice(0, 4).join(' '));
+const d = await get('https://www.departement974.fr/agenda'); console.log('Département agenda', d.s, d.t.length, [...new Set(d.t.match(/\/agenda\/[a-z0-9-]{6,}/g) || [])].length, 'fiches');
+const o = await get('https://www.ouest-lareunion.com/agenda'); console.log('Ouest agenda', o.s, o.t.length, [...new Set(o.t.match(/\/agenda\/[a-z0-9\/-]{8,}/g) || [])].length, 'fiches');
