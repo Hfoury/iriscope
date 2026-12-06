@@ -102,6 +102,8 @@ alter table public.iri_ia_reglages add column if not exists effort text not null
 
 -- 6 déc 2026 (décision d'Hervé) : « Chercher aussi sur le web », sur un bouton à part, compté comme une question.
 alter table public.iri_ia_reglages add column if not exists web_enabled boolean not null default true;
-alter table public.iri_ia_reglages add column if not exists web_max_uses int not null default 2;
+alter table public.iri_ia_reglages add column if not exists web_max_uses int not null default 3;
+-- 6 déc 2026 (Hervé « oui ») : 3 recherches par question au lieu de 2. Ne touche pas une valeur réglée à la main.
+update public.iri_ia_reglages set web_max_uses = 3 where id = 1 and web_max_uses = 2;
 alter table public.iri_ia_reglages add column if not exists usd_per_search numeric not null default 0.01;  -- 10 $ les 1 000 recherches (à vérifier sur la console)
 alter table public.iri_ia_usage add column if not exists searches int not null default 0;
