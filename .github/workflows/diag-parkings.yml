@@ -1,0 +1,58 @@
+name: Diagnostic parkings OSM
+# Manuel uniquement (6 déc 2026) : lit les extraits Geofabrik, mesure gabarit / interdictions / bornes / parkings submersibles, ne publie rien.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        path:
+          - europe/france/bretagne
+          - europe/france/aquitaine
+          - europe/france/midi-pyrenees
+          - europe/france/provence-alpes-cote-d-azur
+          - europe/france/champagne-ardenne
+          - europe/france/basse-normandie
+          - europe/france/haute-normandie
+          - europe/france/pays-de-la-loire
+          - europe/france/poitou-charentes
+          - europe/france/nord-pas-de-calais
+          - europe/france/picardie
+          - europe/france/languedoc-roussillon
+          - europe/france/corse
+          - europe/france/ile-de-france
+          - europe/france/rhone-alpes
+          - europe/france/alsace
+          - europe/france/auvergne
+          - europe/france/bourgogne
+          - europe/france/centre
+          - europe/france/franche-comte
+          - europe/france/limousin
+          - europe/france/lorraine
+          - europe/france/reunion
+          - europe/france/guadeloupe
+          - europe/france/martinique
+          - europe/france/guyane
+          - europe/france/mayotte
+          - europe/andorra
+          - europe/guernsey-jersey
+          - australia-oceania/new-caledonia
+          - australia-oceania/polynesie-francaise
+          - australia-oceania/wallis-et-futuna
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "requests>=2.32,<3" "osmium>=4.0,<5"
+      - run: python outils/diag-parkings-osm.py "${{ matrix.path }}" res.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parkings-${{ strategy.job-index }}
+          path: res.json
