@@ -1,0 +1,8 @@
+{
+  "note": "Liens ajoutés à la main dans sources/liens.json (carte « Agendas officiels » de l'appli). LIEN SEULEMENT : aucun contenu repris sans accord. Une entrée par ville où la structure joue ; i vide (pas de commune liée).",
+  "liens": [
+    { "n": "Les Scènes du Jura (scène nationale)", "u": "https://www.scenesdujura.com/les-spectacles.htm", "villes": [
+      ["Lons-le-Saunier", 46.6753, 5.5544], ["Dole", 47.0917, 5.4964], ["Champagnole", 46.746, 5.913], ["Poligny", 46.837, 5.708],
+      ["Morez", 46.522, 6.022], ["Salins-les-Bains", 46.939, 5.878], ["Saint-Amour", 46.436, 5.345] ] }
+  ]
+}

@@ -295,6 +295,14 @@ for (const [h, v] of Object.entries(vus)) {
   }
   console.log(`Chefs-lieux sans agenda lisible : ${n} liens vers le site officiel de la mairie`);
 }
+// 8 déc 2026 (Hervé, « Oui, le lien tout de suite ») : liens posés à la main (outils/liens-manuels.json), par exemple une scène nationale
+// qui ne publie sa saison que sur son site (Les Scènes du Jura). Lien seulement, rien de repris. L'appli les montre « dans ta zone ».
+try {
+  const man = JSON.parse(fs.readFileSync(new URL('./liens-manuels.json', import.meta.url), 'utf8'));
+  let n = 0;
+  for (const l of man.liens || []) for (const [, la, lo] of l.villes || []) { const t = tileOf(la, lo); (liens[t] = liens[t] || []).push({ n: l.n, ty: 'scene', i: '', la, lo, u: l.u, k: 'page', s: 'lien', man: 1 }); n++; }
+  console.log(`Liens manuels : ${n}`);
+} catch (e) { console.log('Liens manuels illisibles :', e.message); }
 compte.sites = bySite.size;
 fs.mkdirSync(path.join(OUT, 'sources'), { recursive: true });
 fs.writeFileSync(path.join(OUT, 'sources', 'decouverte.json'), JSON.stringify({ version: 1, updated: now.toISOString(), compte, actifs, europe, vus }));
