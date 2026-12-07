@@ -1,0 +1,43 @@
+name: Bornes de recharge IRVE (tuiles)
+
+# Chaque jour (et à la demande) : lit la Base nationale des IRVE (data.gouv.fr, Licence Ouverte 2.0) et publie des tuiles d'un quart de degré
+# sur la branche « irve » : opérateur, enseigne, nombre de points de charge, puissance, prises, gabarit. Aucune valeur n'est devinée.
+# Une collecte vide ou trop petite ne remplace jamais les tuiles déjà en ligne.
+on:
+  schedule:
+    - cron: '40 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: irve
+  cancel-in-progress: false
+
+jobs:
+  irve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: diag-parkings-irve  # le robot outils/irve.mjs reste sur cette branche tant que son contenu n'est pas fusionné dans main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node outils/irve.mjs sortie
+      - name: Contrôle de volume
+        run: |
+          n=$(ls sortie/irve/*.json | wc -l)
+          echo "$n fichiers"
+          test "$n" -gt 800
+      - name: Publication sur la branche irve
+        run: |
+          cd sortie
+          git init -q -b irve
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Bornes IRVE du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" irve
