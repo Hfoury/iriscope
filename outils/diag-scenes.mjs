@@ -1,0 +1,32 @@
+// Diagnostic (8 déc 2026, Hervé : « Les Scènes du Jura » absentes) : pour chaque scène nationale (liste Wikipédia / ministère de la Culture),
+// compte ses spectacles à venir dans OpenAgenda (jeu public ODS, celui que lit l'appli) et dans les tuiles DATAtourisme (branche donnees).
+// Ne publie rien. Lancer par le workflow « Diagnostic terrain » avec script = diag-scenes.mjs.
+const SCENES = [["Scène nationale de Bourg-en-Bresse", ["Bourg-en-Bresse"]], ["LUX", ["Valence"]], ["MC2: Maison de la Culture de Grenoble", ["Grenoble"]], ["Hexagone", ["Meylan"]], ["La Comédie de Clermont-Ferrand", ["Clermont-Ferrand"]], ["Malraux", ["Chambéry"]], ["Bonlieu", ["Annecy"]], ["Les 2 Scènes", ["Besançon"]], ["MA", ["Montbéliard"]], ["Les Scènes du Jura", ["Dole", "Lons-le-Saunier"]], ["Espace des arts", ["Chalon-sur-Saône"]], ["L'Arc", ["Le Creusot"]], ["Le Théâtre", ["Mâcon"]], ["GRRRANIT", ["Belfort"]], ["La Passerelle", ["Saint-Brieuc"]], ["Le Quartz", ["Brest"]], ["Théâtre de Cornouaille", ["Quimper"]], ["La maison de la culture de Bourges", ["Bourges"]], ["Equinoxe", ["Châteauroux"]], ["La Halle aux Grains", ["Blois"]], ["Théâtre d’Orléans", ["Orléans"]], ["La Comète", ["Châlons-en-Champagne"]], ["Le Manège", ["Reims"]], ["CCAM", ["Vandœuvre-lès-Nancy"]], ["acb", ["Bar-le-Duc"]], ["Le Carreau", ["Forbach"]], ["La Filature", ["Mulhouse"]], ["L'Artchipel", ["Basse-Terre"]], ["La Rose des vents", ["Villeneuve-d'Ascq"]], ["Le Manège Maubeuge", ["Maubeuge"]], ["Le Phénix", ["Valenciennes"]], ["Le Bateau feu", ["Dunkerque"]], ["Tandem", ["Douai", "Arras"]], ["Théâtre du Beauvaisis", ["Beauvais"]], ["Le Channel", ["Calais"]], ["Culture commune", ["Loos-en-Gohelle"]], ["Maison de la culture d'Amiens", ["Amiens"]], ["Théâtre-Sénart", ["Lieusaint"]], ["La Ferme du Buisson", ["Noisiel"]], ["Théâtre de Saint-Quentin-en-Yvelines", ["Montigny-le-Bretonneux"]], ["Scène nationale de l'Essonne", ["Évry-Courcouronnes", "Ris-Orangis"]], ["Malakoff scène nationale", ["Malakoff"]], ["Les Gémeaux", ["Sceaux"]], ["MC93 - Maison de la culture de Seine-Saint-Denis", ["Bobigny"]], ["Maison des arts de Créteil", ["Créteil"]], ["Points communs", ["Cergy", "Pontoise"]], ["Tropiques Atrium", ["Fort-de-France"]], ["Tangram", ["Évreux"]], ["Le Trident", ["Cherbourg-en-Cotentin"]], ["Scène nationale 61", ["Alençon", "Flers", "Mortagne-au-Perche"]], ["Dieppe scène nationale", ["Dieppe"]], ["Le Volcan", ["Le Havre"]], ["Théâtre d'Angoulême", ["Angoulême"]], ["La Coursive", ["La Rochelle"]], ["L'Empreinte", ["Brive-la-Gaillarde", "Tulle"]], ["Théâtre Jean Lurçat", ["Aubusson"]], ["Carré-Colonnes", ["Saint-Médard-en-Jalles"]], ["Scène nationale du Sud-Aquitain", ["Bayonne", "Anglet", "Boucau", "Saint-Jean-de-Luz"]], ["Le Moulin du Roc", ["Niort"]], ["Théâtre auditorium de Poitiers", ["Poitiers"]], ["L'Estive", ["Foix"]], ["Théâtre + Cinéma", ["Narbonne"]], ["Le Cratère", ["Alès"]], ["Théâtre Molière - Sète", ["Sète"]], ["Le Parvis", ["Ibos"]], ["L'Archipel", ["Perpignan"]], ["Scène nationale d'Albi-Tarn", ["Albi"]], ["Le Lieu Unique", ["Nantes"]], ["Le Théâtre", ["Saint-Nazaire"]], ["Le Carré", ["Château-Gontier-sur-Mayenne"]], ["Les Quinconces & L'Espal", ["Le Mans"]], ["Le Grand R", ["La Roche-sur-Yon"]], ["Théâtre Durance", ["Château-Arnoux-Saint-Auban"]], ["Théâtre La Passerelle", ["Gap"]], ["Le ZEF", ["Marseille"]], ["Les Salins", ["Martigues"]], ["Châteauvallon-Liberté", ["Toulon", "Ollioules"]], ["La Garance", ["Cavaillon"]]];
+const UA = { 'user-agent': 'iriscope-diagnostic (contact.iriscope@gmail.com)' };
+const get = async u => { for (let k = 0; k < 3; k++) { try { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(30000) }); if (r.status === 429) { await new Promise(z => setTimeout(z, 4000)); continue; } return r.ok ? await r.json() : null; } catch (e) { await new Promise(z => setTimeout(z, 1500)); } } return null; };
+const base = 'https://public.opendatasoft.com/api/explore/v2.1/catalog/datasets/evenements-publics-openagenda/records';
+const today = new Date().toISOString().slice(0, 10);
+const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const q = s => s.replace(/"/g, ' ');
+const tiles = {};
+const tile = async (la, lo) => { const k = `${Math.floor(la * 2)}_${Math.floor(lo * 2)}`; if (!(k in tiles)) { const j = await get(`https://raw.githubusercontent.com/Hfoury/iriscope/donnees/evenements/t/${k}.json`); tiles[k] = (j && j.events) || []; } return tiles[k]; };
+const rows = [];
+for (const [name, cities] of SCENES) {
+  let oaCity = 0, oaScene = 0, dtCity = 0, dtScene = 0; const ex = [];
+  const key = norm(name).replace(/^(le|la|les|l')\s*/, '');
+  const distinct = key.length >= 7 && !/^(theatre|scene nationale)$/.test(key);
+  for (const city of cities) {
+    const c = await get(`${base}?limit=0&where=${encodeURIComponent(`location_city="${q(city)}" and lastdate_end>="${today}"`)}`); oaCity += (c && c.total_count) || 0;
+    const w = `location_city="${q(city)}" and lastdate_end>="${today}" and (search("scène nationale")${distinct ? ` or search("${q(name)}")` : ''})`;
+    const m = await get(`${base}?limit=3&select=title_fr,location_name&where=${encodeURIComponent(w)}`); oaScene += (m && m.total_count) || 0; ((m && m.results) || []).forEach(x => ex.push(`${x.title_fr} @ ${x.location_name}`));
+    const g = await get(`https://api-adresse.data.gouv.fr/search/?q=${encodeURIComponent(city)}&type=municipality&limit=1`);
+    const f = g && g.features && g.features[0];
+    if (f) { const [lo, la] = f.geometry.coordinates; const ev = (await tile(la, lo)).filter(e => norm(e.c) === norm(city) && (e.p || []).some(p => (p.e || p.s) >= today)); dtCity += ev.length;
+      const hit = ev.filter(e => { const t = norm(`${e.t} ${e.n || ''} ${e.d || ''} ${e.s || ''}`); return t.includes('scene nationale') || (distinct && t.includes(key)); }); dtScene += hit.length; hit.slice(0, 2).forEach(e => ex.push(`DT: ${e.t} @ ${e.n || ''}`)); }
+  }
+  rows.push({ name, cities: cities.join(' / '), oaCity, oaScene, dtCity, dtScene, ex: ex.slice(0, 3) });
+  console.log(`${oaScene + dtScene ? 'OK    ' : 'ABSENT'} | ${name} | ${cities.join(' / ')} | OA scène ${oaScene} (ville ${oaCity}) | DT scène ${dtScene} (ville ${dtCity}) | ${ex.slice(0, 2).join(' ; ')}`);
+}
+const abs = rows.filter(r => !(r.oaScene + r.dtScene));
+console.log(`\nBILAN : ${rows.length} scènes nationales, ${abs.length} sans aucun spectacle repéré, ${rows.length - abs.length} avec.`);
+console.log('ABSENTES : ' + abs.map(r => `${r.name} (${r.cities})`).join(' ; '));
