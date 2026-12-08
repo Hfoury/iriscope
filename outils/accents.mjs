@@ -16,7 +16,7 @@ export function lexiconFrom(strings) {
 }
 // un mot cassé : chaque suite de U+FFFD (1 à 3 signes) = une lettre accentuée
 function fixWord(w, lex) {
-  const parts = w.split(/�+/);
+  const parts = w.split(/\uFFFD{2}|\uFFFD/);
   const n = parts.length - 1; if (!n) return w;
   const upper = w === w.toUpperCase() && w.replace(/\uFFFD+/g, '').length >= 2;
   const first = w.startsWith('\uFFFD');
@@ -42,7 +42,9 @@ function byRule(w, parts, n, upper) {
   if (/^s$/.test(B) && /l$/.test(A)) return pick('è', 'È');
   return null;
 }
-export function repair(s, lex) { return BAD.test(s || '') ? String(s).replace(WORD, w => (BAD.test(w) ? fixWord(w, lex) : w)).replace(/�+/g, '') : s; }
+// trois signes cassés = un caractère de 3 octets : l'apostrophe courbe entre deux lettres, le tiret long entre deux espaces
+const pre = s => String(s).replace(/(?<=\p{L})\uFFFD{3}(?=\p{L})/gu, '’').replace(/(?<=\s)\uFFFD{3}(?=\s)/g, '–');
+export function repair(s, lex) { return BAD.test(s || '') ? pre(s).replace(WORD, w => (BAD.test(w) ? fixWord(w, lex) : w)).replace(/�+/g, '') : s; }
 export function repairEvents(lists) {
   const all = lists.flat(), L = lexiconFrom(all.flatMap(e => [e.c, e.t, e.a, e.n, ...(e.k || []), e.d]));
   let n = 0;
