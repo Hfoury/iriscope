@@ -203,8 +203,19 @@ Deno.serve(async (req) => {
   // 5 bis. Web : une seule fois par question (de = id de la question d'origine)
   const de = web && !auto ? Number(body?.de) || 0 : 0;
   if (de) {
-    const { data: w } = await db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('parent', de).limit(1);
+    const { data: w } = await db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('parent', de).eq('kind', 'web').limit(1);
     if ((w || []).length) return json({ error: 'web_deja', plan, remaining }, 429);
+  }
+
+  // 5 ter. Correction d'endroit (8 déc 2026, Hervé) : l'appli s'est trompée d'endroit → UNE relance gratuite par question,
+  //   la suivante est décomptée. lieu:true + de:id de la question d'origine (ou endroit:id) (ligne {"id":N} reçue avec elle).
+  const endroit = !web && !free ? Number(body?.endroit) || (body?.lieu === true ? Number(body?.de) || 0 : 0) : 0; // contrat lot 3 : lieu:true + de:id
+  if (endroit) {
+    const { data: o } = await db.from('iri_ia_usage').select('id,user_id,at,counted,kind').eq('id', endroit).maybeSingle();
+    if (o && o.user_id === uid && o.counted !== false && o.kind !== 'endroit' && Date.now() - new Date(o.at).getTime() < 24 * 3600 * 1000) {
+      const { data: e } = await db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('parent', endroit).eq('kind', 'endroit').eq('counted', false).limit(1);
+      free = !(e && e.length);
+    }
   }
 
   // 6. Plafonds : global (dur), enveloppe des gratuits, quota de la formule. On refuse AVANT de dépasser.
@@ -218,7 +229,7 @@ Deno.serve(async (req) => {
 
   // 7. Ligne d'usage posée AVANT l'appel (compte tout de suite, même si l'appli quitte), complétée à la fin
   const kind = String(body?.kind || 'question').slice(0, 20);
-  const { data: row } = await db.from('iri_ia_usage').insert({ user_id: uid, kind: web && !auto ? 'web' : kind, plan, counted: !free, complete: false, ...(de ? { parent: de } : {}) }).select('id').maybeSingle();
+  const { data: row } = await db.from('iri_ia_usage').insert({ user_id: uid, kind: web && !auto ? 'web' : endroit ? 'endroit' : kind, plan, counted: !free, complete: false, ...(de ? { parent: de } : endroit ? { parent: endroit } : {}) }).select('id').maybeSingle();
   const rid = row?.id;
   if (!rid) return json({ error: 'db' }, 500);
   const cost = (tin: number, tout: number, searches = 0) => (tin * Number(s.usd_per_m_in) + tout * Number(s.usd_per_m_out)) / 1e6 + searches * Number(s.usd_per_search || 0);
