@@ -724,6 +724,28 @@
      1.9114
     ]
    ]
+  },
+  {
+   "n": "Théâtre de Bourg-en-Bresse (scène nationale)",
+   "u": "https://www.theatre-bourg.fr",
+   "villes": [
+    [
+     "Bourg-en-Bresse",
+     46.2049,
+     5.2411
+    ]
+   ]
+  },
+  {
+   "n": "Le Moulin du Roc · Niort (scène nationale)",
+   "u": "https://www.lemoulinduroc.fr",
+   "villes": [
+    [
+     "Niort",
+     46.3237,
+     -0.4588
+    ]
+   ]
   }
  ]
 }
