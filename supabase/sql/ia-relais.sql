@@ -114,4 +114,5 @@ alter table public.iri_ia_reglages add column if not exists web_auto boolean not
 -- 7 déc 2026 (2D, Hervé) : IA en deux temps. « comprendre » non décompté, plafonné par jour ; web une fois par question (parent) 
 alter table public.iri_ia_reglages add column if not exists comprendre_per_day int not null default 60;
 alter table public.iri_ia_usage add column if not exists parent bigint;
--- À la sortie de la version du lot 2 (pas avant) : update public.iri_ia_reglages set web_auto = false where id = 1;
+-- 8 déc 2026 (carte d'Hervé) : web automatique des versions 42 coupé
+update public.iri_ia_reglages set web_auto = false where id = 1;
