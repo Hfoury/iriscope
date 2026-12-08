@@ -1,8 +1,729 @@
 {
-  "note": "Liens ajoutés à la main dans sources/liens.json (carte « Agendas officiels » de l'appli). LIEN SEULEMENT : aucun contenu repris sans accord. Une entrée par ville où la structure joue ; i vide (pas de commune liée).",
-  "liens": [
-    { "n": "Les Scènes du Jura (scène nationale)", "u": "https://www.scenesdujura.com/les-spectacles.htm", "villes": [
-      ["Lons-le-Saunier", 46.6753, 5.5544], ["Dole", 47.0917, 5.4964], ["Champagnole", 46.746, 5.913], ["Poligny", 46.837, 5.708],
-      ["Morez", 46.522, 6.022], ["Salins-les-Bains", 46.939, 5.878], ["Saint-Amour", 46.436, 5.345] ] }
-  ]
+ "note": "Liens ajoutés à la main dans sources/liens.json (carte « Agendas officiels » de l'appli). LIEN SEULEMENT : aucun contenu repris sans accord. Une entrée par ville où la structure joue ; i vide (pas de commune liée).",
+ "liens": [
+  {
+   "n": "Les Scènes du Jura (scène nationale)",
+   "u": "https://www.scenesdujura.com/les-spectacles.htm",
+   "villes": [
+    [
+     "Lons-le-Saunier",
+     46.6753,
+     5.5544
+    ],
+    [
+     "Dole",
+     47.0917,
+     5.4964
+    ],
+    [
+     "Champagnole",
+     46.746,
+     5.913
+    ],
+    [
+     "Poligny",
+     46.837,
+     5.708
+    ],
+    [
+     "Morez",
+     46.522,
+     6.022
+    ],
+    [
+     "Salins-les-Bains",
+     46.939,
+     5.878
+    ],
+    [
+     "Saint-Amour",
+     46.436,
+     5.345
+    ]
+   ]
+  },
+  {
+   "n": "Hexagone · Meylan (scène nationale)",
+   "u": "https://www.theatre-hexagone.eu",
+   "villes": [
+    [
+     "Meylan",
+     45.215,
+     5.7805
+    ]
+   ]
+  },
+  {
+   "n": "Malraux · Chambéry (scène nationale)",
+   "u": "https://www.malrauxchambery.fr",
+   "villes": [
+    [
+     "Chambéry",
+     45.5832,
+     5.9093
+    ]
+   ]
+  },
+  {
+   "n": "GRRRANIT · Belfort (scène nationale)",
+   "u": "https://www.grrranit.eu",
+   "villes": [
+    [
+     "Belfort",
+     47.6409,
+     6.8575
+    ]
+   ]
+  },
+  {
+   "n": "La maison de la culture de Bourges (scène nationale)",
+   "u": "https://www.mcbourges.com",
+   "villes": [
+    [
+     "Bourges",
+     47.0829,
+     2.4023
+    ]
+   ]
+  },
+  {
+   "n": "acb · Bar-le-Duc (scène nationale)",
+   "u": "https://www.acb-scenenationale.org/la-saison/",
+   "villes": [
+    [
+     "Bar-le-Duc",
+     48.7739,
+     5.165
+    ]
+   ]
+  },
+  {
+   "n": "L'Artchipel · Basse-Terre (scène nationale)",
+   "u": "https://www.lartchipel.com",
+   "villes": [
+    [
+     "Basse-Terre",
+     15.9986,
+     -61.7295
+    ]
+   ]
+  },
+  {
+   "n": "Le Manège Maubeuge (scène nationale)",
+   "u": "https://www.lemanege.com",
+   "villes": [
+    [
+     "Maubeuge",
+     50.2846,
+     3.9653
+    ]
+   ]
+  },
+  {
+   "n": "Tandem · Douai (scène nationale)",
+   "u": "https://www.tandem-arrasdouai.eu",
+   "villes": [
+    [
+     "Douai",
+     50.3799,
+     3.0949
+    ],
+    [
+     "Arras",
+     50.2879,
+     2.7683
+    ]
+   ]
+  },
+  {
+   "n": "Le Channel · Calais (scène nationale)",
+   "u": "https://www.lechannel.fr",
+   "villes": [
+    [
+     "Calais",
+     50.9516,
+     1.8661
+    ]
+   ]
+  },
+  {
+   "n": "Malakoff scène nationale",
+   "u": "https://www.malakoffscenenationale.fr",
+   "villes": [
+    [
+     "Malakoff",
+     48.8174,
+     2.2941
+    ]
+   ]
+  },
+  {
+   "n": "Tropiques Atrium · Fort-de-France (scène nationale)",
+   "u": "https://www.tropiques-atrium.fr",
+   "villes": [
+    [
+     "Fort-de-France",
+     14.6478,
+     -61.0621
+    ]
+   ]
+  },
+  {
+   "n": "Tangram · Évreux (scène nationale)",
+   "u": "https://www.letangram.com",
+   "villes": [
+    [
+     "Évreux",
+     49.0206,
+     1.1469
+    ]
+   ]
+  },
+  {
+   "n": "Le Trident · Cherbourg-en-Cotentin (scène nationale)",
+   "u": "https://www.trident-scenenationale.com/fr/programmation",
+   "villes": [
+    [
+     "Cherbourg-en-Cotentin",
+     49.6287,
+     -1.6332
+    ]
+   ]
+  },
+  {
+   "n": "Le Volcan · Le Havre (scène nationale)",
+   "u": "https://www.levolcan.com",
+   "villes": [
+    [
+     "Le Havre",
+     49.5073,
+     0.13
+    ]
+   ]
+  },
+  {
+   "n": "La Coursive · La Rochelle (scène nationale)",
+   "u": "https://www.la-coursive.com",
+   "villes": [
+    [
+     "La Rochelle",
+     46.1575,
+     -1.1706
+    ]
+   ]
+  },
+  {
+   "n": "Théâtre + Cinéma · Narbonne (scène nationale)",
+   "u": "https://www.theatrecinema-narbonne.com",
+   "villes": [
+    [
+     "Narbonne",
+     43.1667,
+     3.0501
+    ]
+   ]
+  },
+  {
+   "n": "Théâtre Molière - Sète (scène nationale)",
+   "u": "https://www.tmsete.com",
+   "villes": [
+    [
+     "Sète",
+     43.4068,
+     3.6883
+    ]
+   ]
+  },
+  {
+   "n": "Scène nationale d'Albi-Tarn",
+   "u": "https://www.sn-albi.fr",
+   "villes": [
+    [
+     "Albi",
+     43.9304,
+     2.1363
+    ]
+   ]
+  },
+  {
+   "n": "Le Théâtre · Saint-Nazaire (scène nationale)",
+   "u": "https://www.letheatre-saintnazaire.fr",
+   "villes": [
+    [
+     "Saint-Nazaire",
+     47.2752,
+     -2.2425
+    ]
+   ]
+  },
+  {
+   "n": "Le Carré · Château-Gontier-sur-Mayenne (scène nationale)",
+   "u": "https://www.le-carre.org",
+   "villes": [
+    [
+     "Château-Gontier-sur-Mayenne",
+     47.82,
+     -0.6943
+    ]
+   ]
+  },
+  {
+   "n": "Le Grand R · La Roche-sur-Yon (scène nationale)",
+   "u": "https://www.legrandr.com",
+   "villes": [
+    [
+     "La Roche-sur-Yon",
+     46.6708,
+     -1.4125
+    ]
+   ]
+  },
+  {
+   "n": "Théâtre Durance · Château-Arnoux-Saint-Auban (scène nationale)",
+   "u": "https://www.theatredurance.fr",
+   "villes": [
+    [
+     "Château-Arnoux-Saint-Auban",
+     44.088,
+     6.0
+    ]
+   ]
+  },
+  {
+   "n": "Châteauvallon-Liberté · Toulon (scène nationale)",
+   "u": "https://www.chateauvallon-liberte.fr",
+   "villes": [
+    [
+     "Toulon",
+     43.1367,
+     5.9338
+    ],
+    [
+     "Ollioules",
+     43.135,
+     5.8539
+    ]
+   ]
+  },
+  {
+   "n": "Les 2 Scènes · Besançon (scène nationale)",
+   "u": "https://les2scenes.fr",
+   "villes": [
+    [
+     "Besançon",
+     47.2519,
+     6.0017
+    ]
+   ]
+  },
+  {
+   "n": "MA · Montbéliard (scène nationale)",
+   "u": "https://www.mascenenationale.com",
+   "villes": [
+    [
+     "Montbéliard",
+     47.5082,
+     6.7947
+    ]
+   ]
+  },
+  {
+   "n": "L'Arc · Le Creusot (scène nationale)",
+   "u": "https://www.larcscenenationale.fr/fr/lasaison/",
+   "villes": [
+    [
+     "Le Creusot",
+     46.8064,
+     4.4267
+    ]
+   ]
+  },
+  {
+   "n": "Le Théâtre · Mâcon (scène nationale)",
+   "u": "https://www.theatre-macon.com",
+   "villes": [
+    [
+     "Mâcon",
+     46.3259,
+     4.811
+    ]
+   ]
+  },
+  {
+   "n": "Le Quartz · Brest (scène nationale)",
+   "u": "https://www.lequartz.com",
+   "villes": [
+    [
+     "Brest",
+     48.4061,
+     -4.4977
+    ]
+   ]
+  },
+  {
+   "n": "Théâtre de Cornouaille · Quimper (scène nationale)",
+   "u": "https://www.theatre-cornouaille.fr",
+   "villes": [
+    [
+     "Quimper",
+     47.9987,
+     -4.0932
+    ]
+   ]
+  },
+  {
+   "n": "La Halle aux Grains · Blois (scène nationale)",
+   "u": "https://www.halleauxgrains.com",
+   "villes": [
+    [
+     "Blois",
+     47.5814,
+     1.3165
+    ]
+   ]
+  },
+  {
+   "n": "La Comète · Châlons-en-Champagne (scène nationale)",
+   "u": "https://www.la-comete.fr",
+   "villes": [
+    [
+     "Châlons-en-Champagne",
+     48.9553,
+     4.3683
+    ]
+   ]
+  },
+  {
+   "n": "CCAM · Vandœuvre-lès-Nancy (scène nationale)",
+   "u": "https://www.centremalraux.com",
+   "villes": [
+    [
+     "Vandœuvre-lès-Nancy",
+     48.6616,
+     6.1626
+    ]
+   ]
+  },
+  {
+   "n": "Le Bateau feu · Dunkerque (scène nationale)",
+   "u": "https://www.lebateaufeu.com",
+   "villes": [
+    [
+     "Dunkerque",
+     51.0283,
+     2.3465
+    ]
+   ]
+  },
+  {
+   "n": "Théâtre du Beauvaisis (scène nationale)",
+   "u": "https://www.theatredubeauvaisis.com",
+   "villes": [
+    [
+     "Beauvais",
+     49.4393,
+     2.0879
+    ]
+   ]
+  },
+  {
+   "n": "Culture commune · Loos-en-Gohelle (scène nationale)",
+   "u": "https://www.culturecommune.fr/la-saison/programme",
+   "villes": [
+    [
+     "Loos-en-Gohelle",
+     50.4522,
+     2.7866
+    ]
+   ]
+  },
+  {
+   "n": "MC93 - Maison de la culture de Seine-Saint-Denis · Bobigny (scène nationale)",
+   "u": "https://www.mc93.com",
+   "villes": [
+    [
+     "Bobigny",
+     48.9074,
+     2.4433
+    ]
+   ]
+  },
+  {
+   "n": "Le Parvis · Ibos (scène nationale)",
+   "u": "https://www.parvis.net",
+   "villes": [
+    [
+     "Ibos",
+     43.2314,
+     0.0059
+    ]
+   ]
+  },
+  {
+   "n": "Théâtre La Passerelle · Gap (scène nationale)",
+   "u": "https://www.theatre-la-passerelle.eu",
+   "villes": [
+    [
+     "Gap",
+     44.5623,
+     6.0766
+    ]
+   ]
+  },
+  {
+   "n": "La Garance · Cavaillon (scène nationale)",
+   "u": "https://www.lagarance.com/programme",
+   "villes": [
+    [
+     "Cavaillon",
+     43.8488,
+     5.0362
+    ]
+   ]
+  },
+  {
+   "n": "MC2: Maison de la Culture de Grenoble (scène nationale)",
+   "u": "https://www.mc2grenoble.fr",
+   "villes": [
+    [
+     "Grenoble",
+     45.1828,
+     5.7243
+    ]
+   ]
+  },
+  {
+   "n": "La Comédie de Clermont-Ferrand (scène nationale)",
+   "u": "https://www.lacomediedeclermont.com",
+   "villes": [
+    [
+     "Clermont-Ferrand",
+     45.7867,
+     3.1071
+    ]
+   ]
+  },
+  {
+   "n": "Espace des arts · Chalon-sur-Saône (scène nationale)",
+   "u": "https://www.espace-des-arts.com",
+   "villes": [
+    [
+     "Chalon-sur-Saône",
+     46.7917,
+     4.8455
+    ]
+   ]
+  },
+  {
+   "n": "Le Manège · Reims (scène nationale)",
+   "u": "https://www.manege-reims.eu/le-programme",
+   "villes": [
+    [
+     "Reims",
+     49.2509,
+     4.0556
+    ]
+   ]
+  },
+  {
+   "n": "La Filature · Mulhouse (scène nationale)",
+   "u": "https://www.lafilature.org",
+   "villes": [
+    [
+     "Mulhouse",
+     47.7517,
+     7.3265
+    ]
+   ]
+  },
+  {
+   "n": "Le Phénix · Valenciennes (scène nationale)",
+   "u": "https://www.lephenix.fr",
+   "villes": [
+    [
+     "Valenciennes",
+     50.3586,
+     3.5104
+    ]
+   ]
+  },
+  {
+   "n": "La Ferme du Buisson · Noisiel (scène nationale)",
+   "u": "https://www.lafermedubuisson.com/fr/programme",
+   "villes": [
+    [
+     "Noisiel",
+     48.8473,
+     2.6234
+    ]
+   ]
+  },
+  {
+   "n": "Scène nationale de l'Essonne · Évry-Courcouronnes",
+   "u": "https://www.scenenationale-essonne.com",
+   "villes": [
+    [
+     "Évry-Courcouronnes",
+     48.6273,
+     2.4325
+    ],
+    [
+     "Ris-Orangis",
+     48.6456,
+     2.416
+    ]
+   ]
+  },
+  {
+   "n": "Les Gémeaux · Sceaux (scène nationale)",
+   "u": "https://www.lesgemeaux.com",
+   "villes": [
+    [
+     "Sceaux",
+     48.7772,
+     2.2961
+    ]
+   ]
+  },
+  {
+   "n": "Dieppe scène nationale",
+   "u": "https://www.dsn.asso.fr",
+   "villes": [
+    [
+     "Dieppe",
+     49.9199,
+     1.0863
+    ]
+   ]
+  },
+  {
+   "n": "Scène nationale du Sud-Aquitain · Bayonne",
+   "u": "https://www.scenenationale.fr",
+   "villes": [
+    [
+     "Bayonne",
+     43.4885,
+     -1.4666
+    ],
+    [
+     "Anglet",
+     43.488,
+     -1.519
+    ],
+    [
+     "Boucau",
+     43.5259,
+     -1.4798
+    ],
+    [
+     "Saint-Jean-de-Luz",
+     43.3919,
+     -1.6331
+    ]
+   ]
+  },
+  {
+   "n": "Les Quinconces & L'Espal · Le Mans (scène nationale)",
+   "u": "https://www.quinconces-espal.com",
+   "villes": [
+    [
+     "Le Mans",
+     47.9933,
+     0.1912
+    ]
+   ]
+  },
+  {
+   "n": "Bonlieu · Annecy (scène nationale)",
+   "u": "https://www.bonlieu-annecy.com",
+   "villes": [
+    [
+     "Annecy",
+     45.9016,
+     6.1253
+    ]
+   ]
+  },
+  {
+   "n": "Le Carreau · Forbach (scène nationale)",
+   "u": "https://www.carreau-forbach.com",
+   "villes": [
+    [
+     "Forbach",
+     49.1908,
+     6.8938
+    ]
+   ]
+  },
+  {
+   "n": "Théâtre-Sénart · Lieusaint (scène nationale)",
+   "u": "https://theatre-senart.com/",
+   "villes": [
+    [
+     "Lieusaint",
+     48.6286,
+     2.5479
+    ]
+   ]
+  },
+  {
+   "n": "Points communs · Cergy (scène nationale)",
+   "u": "https://www.points-communs.com",
+   "villes": [
+    [
+     "Cergy",
+     49.0423,
+     2.0455
+    ],
+    [
+     "Pontoise",
+     49.0476,
+     2.1
+    ]
+   ]
+  },
+  {
+   "n": "Scène nationale 61 · Alençon",
+   "u": "https://www.scenenationale61.fr",
+   "villes": [
+    [
+     "Alençon",
+     48.4296,
+     0.092
+    ],
+    [
+     "Flers",
+     48.7374,
+     -0.5635
+    ],
+    [
+     "Mortagne-au-Perche",
+     48.5221,
+     0.5572
+    ]
+   ]
+  },
+  {
+   "n": "Equinoxe · Châteauroux (scène nationale)",
+   "u": "https://www.equinoxe-chateauroux.fr",
+   "villes": [
+    [
+     "Châteauroux",
+     46.8044,
+     1.693
+    ]
+   ]
+  },
+  {
+   "n": "Théâtre d’Orléans (scène nationale)",
+   "u": "https://www.theatredorleans.fr",
+   "villes": [
+    [
+     "Orléans",
+     47.8736,
+     1.9114
+    ]
+   ]
+  }
+ ]
 }
