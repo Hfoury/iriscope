@@ -11,16 +11,18 @@ const mails = h => { const s = new Set(); const t = h.replace(/&#64;|&commat;|\s
   return [...s]; };
 const want = /contact|mention|legal|pratique|equipe|nous-ecrire|infos|a-propos|presse/i;
 const out = [];
-for (const l of liens) {
+const un = async l => {
   const base = new URL(l.u).origin;
   const home = await get(base + '/') || await get(l.u);
   const found = new Map(); const add = (list, src) => { for (const a of list) if (!found.has(a)) found.set(a, src); };
   add(mails(home), 'accueil');
   const links = new Set();
-  for (const m of home.matchAll(/href=["']([^"'#]+)["']/gi)) { let u; try { u = new URL(m[1], base + '/'); } catch (e) { continue; } if (u.origin === base && want.test(u.pathname) && !/\.(pdf|jpg|png)$/i.test(u.pathname)) links.add(u.href); }
   for (const p of ['/contact', '/contacts', '/mentions-legales', '/infos-pratiques', '/nous-contacter']) links.add(base + p);
-  let n = 0; for (const u of links) { if (n++ >= 9) break; add(mails(await get(u)), new URL(u).pathname); }
-  out.push({ n: l.n, site: base, ok: !!home, mails: [...found].map(([a, s]) => `${a} (${s})`) });
+  for (const m of home.matchAll(/href=["']([^"'#]+)["']/gi)) { let u; try { u = new URL(m[1], base + '/'); } catch (e) { continue; } if (u.origin === base && want.test(u.pathname) && !/\.(pdf|jpg|png)$/i.test(u.pathname)) links.add(u.href); }
+  const pages = await Promise.all([...links].slice(0, 9).map(async u => [new URL(u).pathname, mails(await get(u))]));
+  for (const [pth, l2] of pages) add(l2, pth);
+  out.push({ n: l.n, site: base, ok: !!home, mails: [...found] });
   console.log(`${l.n} | ${base} | ${home ? 'lu' : 'ILLISIBLE'} | ${[...found].map(([a, s]) => `${a} [${s}]`).join(' ; ') || 'AUCUNE'}`);
-}
+};
+for (let i = 0; i < liens.length; i += 8) await Promise.all(liens.slice(i, i + 8).map(un));
 console.log('\nSalles lues :', out.filter(x => x.ok).length, '/', out.length, '· avec adresse :', out.filter(x => x.mails.length).length);
