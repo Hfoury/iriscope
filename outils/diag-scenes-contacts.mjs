@@ -2,7 +2,8 @@
 // Pour chaque site de outils/liens-manuels.json : page d'accueil + pages contact / mentions légales / infos pratiques,
 // et on relève les adresses écrites en clair ou en « mailto: ». Rien n'est deviné.
 import fs from 'fs';
-const liens = JSON.parse(fs.readFileSync(new URL('./liens-manuels.json', import.meta.url), 'utf8'));
+const brut = JSON.parse(fs.readFileSync(new URL('./liens-manuels.json', import.meta.url), 'utf8'));
+const liens = Array.isArray(brut) ? brut : (brut.liens || Object.values(brut).find(Array.isArray) || []);
 const UA = { 'User-Agent': 'Mozilla/5.0 (compatible; IriScope/1.0; +https://iriscope-app.fr)', 'Accept-Language': 'fr' };
 const get = async u => { try { const c = new AbortController(); const t = setTimeout(() => c.abort(), 12000); const r = await fetch(u, { headers: UA, redirect: 'follow', signal: c.signal }); clearTimeout(t); if (!r.ok) return ''; return (await r.text()).slice(0, 900000); } catch (e) { return ''; } };
 const mails = h => { const s = new Set(); const t = h.replace(/&#64;|&commat;|\s?\[at\]\s?|\s?\(at\)\s?/gi, '@').replace(/&#46;|\s?\[dot\]\s?/gi, '.');
