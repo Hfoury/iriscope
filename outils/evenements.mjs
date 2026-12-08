@@ -183,6 +183,9 @@ function splitCsv(line) { const out = []; let cur = '', q = false;
     else if (ch === '"') q = true; else if (ch === ',') { out.push(cur); cur = ''; } else cur += ch; }
   out.push(cur); return out; }
 
+// 8 déc 2026 (Hervé) : « Suc�� », « Cin��ma »… : certaines fiches arrivent déjà avec des lettres accentuées cassées. On les répare avant de publier.
+import { repairEvents } from './accents.mjs';
+console.log(`Lettres accentuées réparées : ${repairEvents(Object.values(byTile))} champs.`);
 fs.mkdirSync(path.join(OUT, 't'), { recursive: true });
 const index = { source: 'DATAtourisme (Licence Ouverte 2.0) et agendas ouverts d\'appoint', updated: now.toISOString(), from, to, total: kept + ajoutes, datatourisme: kept, agendas: extra.bilan, tiles: Object.keys(byTile).length, depts: byDept };
 for (const [t, list] of Object.entries(byTile)) {
