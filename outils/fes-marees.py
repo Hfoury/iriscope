@@ -17,6 +17,7 @@ import os
 import shutil
 import sys
 import tempfile
+import time
 from collections import defaultdict
 from pathlib import Path
 
@@ -35,6 +36,9 @@ ZONES = {
     "mayotte": (-13.2, -12.4, 44.9, 45.4),
     "spm": (46.65, 47.2, -56.5, -56.05),
 }
+# ondes principales d'abord : si le temps manque, ce qui est publié sert déjà (9 déc 2026, run annulé à 240 min sans rien publier)
+FIRST = ["M2", "S2", "N2", "K2", "K1", "O1", "P1", "Q1", "M4", "MS4", "MN4"]
+BUDGET_MIN = float(os.environ.get("FES_BUDGET_MIN", "280"))  # au-delà, on arrête de télécharger et on publie ce qu'on a
 NEAR = 4  # une maille d'eau est gardée si une maille de terre est à moins de 4 mailles (~15 km)
 WAVES_OK = {"2n2": "2N2", "eps2": "Eps2", "j1": "J1", "k1": "K1", "k2": "K2", "l2": "L2", "lambda2": "Lambda2", "m2": "M2",
             "m3": "M3", "m4": "M4", "m6": "M6", "m8": "M8", "mf": "Mf", "mks2": "MKS2", "mm": "Mm", "mn4": "MN4", "ms4": "MS4",
@@ -98,17 +102,26 @@ def main():
     ftp.login(user, pwd)
     ftp.set_pasv(True)
     d = find_dir(ftp)
-    files = sorted(n for n in ftp.nlst(d) if wave_of(n))
-    print("Dossier", d, ":", len(files), "ondes")
+    files = sorted((n for n in ftp.nlst(d) if wave_of(n)),
+                   key=lambda n: (FIRST.index(wave_of(n)) if wave_of(n) in FIRST else len(FIRST), n))
+    print("Dossier", d, ":", len(files), "ondes", flush=True)
+    t0 = time.time()
+    ports = read_ram()
     pts = {}  # (zone, i, j) -> {"lat", "lon", onde: (A, G)}
     masks = {}
     tmp = Path(tempfile.mkdtemp())
     for n in files:
         w = wave_of(n)
+        if (time.time() - t0) / 60 > BUDGET_MIN:
+            print("Temps écoulé : arrêt avant", w, "; ondes restantes non lues", flush=True)
+            break
+        t1 = time.time()
         full = n if n.startswith("/") else d.rstrip("/") + "/" + n
         raw = tmp / "onde.nc.xz"
         with open(raw, "wb") as f:
             ftp.retrbinary("RETR " + full, f.write, blocksize=1 << 20)
+        mo = raw.stat().st_size / 1e6
+        print(f"{w} téléchargé : {mo:.0f} Mo en {time.time() - t1:.0f} s", flush=True)
         nc = tmp / "onde.nc"
         if full.endswith(".xz"):
             with lzma.open(raw) as src, open(nc, "wb") as dst:
@@ -141,8 +154,18 @@ def main():
                 p[w] = (float(a[i, j]), float(g[i, j]) % 360)
         ds.close()
         nc.unlink()
-        print(w, "lu,", len(pts), "points")
-    ftp.quit()
+        print(w, "lu,", len(pts), "points,", f"{(time.time() - t0) / 60:.0f} min depuis le début", flush=True)
+        write_out(pts, ports)
+    try:
+        ftp.quit()
+    except Exception:
+        pass
+    waves, tiles = write_out(pts, ports)
+    print(len(tiles), "tuiles,", len(pts), "points,", len(ports), "ports,", len(waves), "ondes", flush=True)
+
+
+def write_out(pts, ports):
+    """Écrit tuiles, ports et index avec les ondes déjà lues (appelé après chaque onde)."""
     waves = sorted({w for p in pts.values() for w in p if w not in ("lat", "lon")})
     tiles = defaultdict(list)
     for p in pts.values():
@@ -153,12 +176,11 @@ def main():
         tiles[f"{math.floor(p['lat'] * 4) / 4:g}_{math.floor(p['lon'] * 4) / 4:g}"].append(row)
     for k, rows in tiles.items():
         (OUT / f"{k}.json").write_text(json.dumps({"w": waves, "p": rows}, separators=(",", ":")))
-    ports = read_ram()
     (OUT / "ports.json").write_text(json.dumps(ports, ensure_ascii=False, separators=(",", ":")))
     (OUT / "index.json").write_text(json.dumps({"tuiles": sorted(tiles), "ondes": waves, "points": len(pts), "ports": len(ports),
                                                 "source": "FES2022 (CNES, LEGOS, NOVELTIS, CLS ; AVISO) DOI 10.24400/527896/A01-2024.004 ; niveaux moyens Shom RAM (Licence Ouverte 2.0)"},
                                                ensure_ascii=False))
-    print(len(tiles), "tuiles,", len(pts), "points,", len(ports), "ports")
+    return waves, tiles
 
 
 def read_ram():

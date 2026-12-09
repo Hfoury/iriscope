@@ -12,7 +12,7 @@ permissions:
 jobs:
   fes:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,7 +26,7 @@ jobs:
         env:
           AVISO_USER: ${{ secrets.AVISO_USER }}
           AVISO_PASS: ${{ secrets.AVISO_PASS }}
-        run: python outils/fes-marees.py sortie
+        run: python -u outils/fes-marees.py sortie
       - name: Essai Brest, Douarnenez, Deauville (2 et 3 déc. 2026)
         run: node outils/fes-essai.mjs sortie/marees
       - name: Publication sur la branche marees
