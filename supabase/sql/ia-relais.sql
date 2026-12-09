@@ -116,3 +116,9 @@ alter table public.iri_ia_reglages add column if not exists comprendre_per_day i
 alter table public.iri_ia_usage add column if not exists parent bigint;
 -- 8 déc 2026 (carte d'Hervé) : web automatique des versions 42 coupé
 update public.iri_ia_reglages set web_auto = false where id = 1;
+
+-- 9 déc 2026 (Hervé) : durée de chaque appel, et modèle plus rapide pour le seul partage (vide = modèle général ; retour : update … set model_partage = '')
+alter table public.iri_ia_usage add column if not exists duree_ms int;
+alter table public.iri_ia_reglages add column if not exists model_partage text not null default 'claude-sonnet-5-5';
+alter table public.iri_ia_reglages add column if not exists usd_per_m_in_partage numeric not null default 2;
+alter table public.iri_ia_reglages add column if not exists usd_per_m_out_partage numeric not null default 10;

@@ -73,5 +73,5 @@ jobs:
             // 6 déc 2026 : les 8 derniers appels, sans aucun compte : sortie (tokens), réponse allée au bout, raison de fin
             .then(() => fetch(`https://api.supabase.com/v1/projects/${process.env.REF}/database/query`, { method: "POST",
               headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
-              body: JSON.stringify({ query: "select to_char(at, \x27DD HH24:MI\x27) as quand, kind, input_tokens as entree, output_tokens as sortie, searches as recherches, round(cost_usd::numeric, 4) as usd, complete as finie, stop from public.iri_ia_usage order by at desc limit 8;" }) }))
+              body: JSON.stringify({ query: "select to_char(at, \x27DD HH24:MI\x27) as quand, kind, input_tokens as entree, output_tokens as sortie, searches as recherches, round(cost_usd::numeric, 4) as usd, complete as finie, stop, duree_ms from public.iri_ia_usage order by at desc limit 8;" }) }))
             .then(async r => { const t = await r.text(); console.log("Derniers appels :", r.ok ? t : `Erreur ${r.status} ${t}`); });'
