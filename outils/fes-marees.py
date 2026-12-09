@@ -38,7 +38,7 @@ ZONES = {
 }
 # ondes principales d'abord : si le temps manque, ce qui est publié sert déjà (9 déc 2026, run annulé à 240 min sans rien publier)
 FIRST = ["M2", "S2", "N2", "K2", "K1", "O1", "P1", "Q1", "M4", "MS4", "MN4"]
-BUDGET_MIN = float(os.environ.get("FES_BUDGET_MIN", "280"))  # au-delà, on arrête de télécharger et on publie ce qu'on a
+BUDGET_MIN = float(os.environ.get("FES_BUDGET_MIN", "320"))  # au-delà, on arrête de télécharger et on publie ce qu'on a
 NEAR = 4  # une maille d'eau est gardée si une maille de terre est à moins de 4 mailles (~15 km)
 WAVES_OK = {"2n2": "2N2", "eps2": "Eps2", "j1": "J1", "k1": "K1", "k2": "K2", "l2": "L2", "lambda2": "Lambda2", "m2": "M2",
             "m3": "M3", "m4": "M4", "m6": "M6", "m8": "M8", "mf": "Mf", "mks2": "MKS2", "mm": "Mm", "mn4": "MN4", "ms4": "MS4",
@@ -98,9 +98,13 @@ def main():
     if not user or not pwd:
         raise SystemExit("Secrets AVISO_USER et AVISO_PASS absents")
     OUT.mkdir(parents=True, exist_ok=True)
-    ftp = ftplib.FTP(HOST, timeout=120)
-    ftp.login(user, pwd)
-    ftp.set_pasv(True)
+    def connect():
+        f = ftplib.FTP(HOST, timeout=120)
+        f.login(user, pwd)
+        f.set_pasv(True)
+        return f
+
+    ftp = connect()
     d = find_dir(ftp)
     files = sorted((n for n in ftp.nlst(d) if wave_of(n)),
                    key=lambda n: (FIRST.index(wave_of(n)) if wave_of(n) in FIRST else len(FIRST), n))
@@ -118,8 +122,28 @@ def main():
         t1 = time.time()
         full = n if n.startswith("/") else d.rstrip("/") + "/" + n
         raw = tmp / "onde.nc.xz"
-        with open(raw, "wb") as f:
-            ftp.retrbinary("RETR " + full, f.write, blocksize=1 << 20)
+        # le serveur AVISO coupe parfois la connexion (9 déc 2026 : « Connection reset by peer » à la 6e onde) : on se reconnecte et on réessaie
+        ok = False
+        for essai in range(1, 6):
+            try:
+                with open(raw, "wb") as f:
+                    ftp.retrbinary("RETR " + full, f.write, blocksize=1 << 20)
+                ok = True
+                break
+            except (OSError, EOFError, ftplib.Error) as e:
+                print(f"{w} : essai {essai} raté ({type(e).__name__}: {e}), reconnexion", flush=True)
+                try:
+                    ftp.close()
+                except Exception:
+                    pass
+                time.sleep(30 * essai)
+                try:
+                    ftp = connect()
+                except (OSError, EOFError, ftplib.Error) as e2:
+                    print(f"reconnexion ratée ({type(e2).__name__}: {e2})", flush=True)
+        if not ok:
+            print("Abandon à", w, ": on publie les ondes déjà lues", flush=True)
+            break
         mo = raw.stat().st_size / 1e6
         print(f"{w} téléchargé : {mo:.0f} Mo en {time.time() - t1:.0f} s", flush=True)
         nc = tmp / "onde.nc"
