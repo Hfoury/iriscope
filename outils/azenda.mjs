@@ -1,0 +1,154 @@
+// Azenda.re (La Réunion) : lecteur du flux RSS, accord écrit d'Azenda du 10 déc 2026.
+// Conditions : FAITS SEULS (titre, date, heure, lieu), « Source : Azenda.re » + lien vers l'article d'origine, sorties de La Réunion
+// toujours gratuites pour tous (jamais derrière le Premium). Aucun texte, aucune image reprise (d vide, pas de photo).
+// Le flux ne donne ni date ni lieu d'événement : on les lit dans le texte de l'article (règles ci-dessous), les articles sans
+// date lisible sont écartés. PAS branché dans AGENDAS (evenements.mjs) : l'ordre d'Hervé est requis avant tout déploiement.
+const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const MOIS = { janvier: 1, fevrier: 2, mars: 3, avril: 4, mai: 5, juin: 6, juillet: 7, aout: 8, septembre: 9, octobre: 10, novembre: 11, decembre: 12 };
+const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const ent = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
+  .replace(/&#8211;|&ndash;/g, '–').replace(/&#8217;|&rsquo;/g, '’').replace(/&#038;|&#38;|&amp;/g, '&').replace(/&quot;|&#8220;|&#8221;/g, '"')
+  .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+
+// 24 communes, centre approximatif du bourg (le flux ne donne pas de coordonnées).
+export const COMMUNES = [
+  ['Saint-Denis', 97400, -20.8789, 55.4481, 'saint[- ]?denis|st[- ]?denis'], ['Sainte-Marie', 97438, -20.8978, 55.5486, 'sainte[- ]?marie|ste[- ]?marie'],
+  ['Sainte-Suzanne', 97441, -20.9060, 55.6080, 'sainte[- ]?suzanne|ste[- ]?suzanne'], ['Saint-André', 97440, -20.9626, 55.6504, 'saint[- ]?andr[ée]|st[- ]?andr[ée]'],
+  ['Bras-Panon', 97412, -20.9987, 55.6823, 'bras[- ]?panon'], ['Salazie', 97433, -21.0280, 55.5390, 'salazie|hell[- ]?bourg'],
+  ['Saint-Benoît', 97470, -21.0339, 55.7127, 'saint[- ]?beno[iî]t|st[- ]?beno[iî]t'], ['La Plaine-des-Palmistes', 97431, -21.1342, 55.6310, 'plaine[- ]?des[- ]?palmistes'],
+  ['Sainte-Rose', 97439, -21.1285, 55.7937, 'sainte[- ]?rose|ste[- ]?rose'], ['Saint-Philippe', 97442, -21.3585, 55.7677, 'saint[- ]?philippe|st[- ]?philippe'],
+  ['Le Tampon', 97430, -21.2778, 55.5170, 'tampon|plaine[- ]?des[- ]?cafres|bois[- ]?court'], ['Saint-Joseph', 97480, -21.3830, 55.6180, 'saint[- ]?joseph|st[- ]?jo\\b|st[- ]?joseph'],
+  ['Petite-Île', 97429, -21.3550, 55.5690, 'petite[- ]?[iî]le'], ['Saint-Pierre', 97410, -21.3393, 55.4781, 'saint[- ]?pierre|st[- ]?pierre'],
+  ['Les Avirons', 97425, -21.2400, 55.3350, 'avirons'], ["L'Étang-Salé", 97427, -21.2650, 55.3380, 'etang[- ]?sal[ée]|[ée]tang[- ]?sal[ée]'],
+  ['Saint-Louis', 97450, -21.2860, 55.4110, 'saint[- ]?louis|st[- ]?louis'], ['Cilaos', 97413, -21.1340, 55.4710, 'cilaos'],
+  ["L'Entre-Deux", 97414, -21.2400, 55.4690, 'entre[- ]?deux'], ['Saint-Leu', 97436, -21.1700, 55.2890, 'saint[- ]?leu|st[- ]?leu'],
+  ['Les Trois-Bassins', 97426, -21.1030, 55.3000, 'trois[- ]?bassins'], ['Saint-Paul', 97460, -21.0090, 55.2700, 'saint[- ]?paul|st[- ]?paul|saint[- ]?gilles|boucan|hermitage|st[- ]?gilles'],
+  ['La Possession', 97419, -20.9270, 55.3350, 'la possession|possession'], ['Le Port', 97420, -20.9390, 55.2920, 'le port\\b'],
+].map(([nom, cp, lat, lon, re]) => ({ nom, cp: String(cp), lat, lon, re: new RegExp(`(?<![a-zà-ÿ])(?:${re})(?![a-zà-ÿ])`, 'i') }));
+
+const iso = (y, m, d) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+const valid = (y, m, d) => { const t = new Date(Date.UTC(y, m - 1, d)); return t.getUTCMonth() === m - 1 && t.getUTCDate() === d; };
+const MOISRE = 'janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre';
+const mois = s => MOIS[norm(s)];
+const JOUR = '(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)?\\s*';
+
+// Dates annoncées dans le texte. Année absente : première occurrence à partir de la date de parution (moins 3 jours).
+// Retourne { periodes: [{s,e}], note } ; « jusqu'au » seul (exposition en cours) : de la parution à cette date.
+export function lireDates(txt, pub) {
+  const pubD = pub.slice(0, 10), [py] = pubD.split('-').map(Number);
+  const dMin = new Date(Date.parse(pubD) - 3 * 86400000).toISOString().slice(0, 10);
+  const resolve = (d, m, y, ancre = dMin) => {
+    if (y) return { v: iso(y, m, d), explicite: true };
+    for (const yy of [py, py + 1]) if (valid(yy, m, d) && iso(yy, m, d) >= ancre) return { v: iso(yy, m, d) };
+    return null;
+  };
+  const periodes = []; let note = '';
+  const T = norm(txt).replace(/\b1er\b/g, '1');
+  const used = [];
+  const mark = (a, b) => used.push([a, b]);
+  const free = i => !used.some(([a, b]) => i >= a && i < b);
+  // « du 5 au 8 janvier 2027 », « du 28 novembre au 3 janvier »
+  for (const m of T.matchAll(new RegExp(`du\\s+${JOUR}(\\d{1,2})\\s*(${MOISRE})?\\s*(\\d{4})?\\s+au\\s+${JOUR}(\\d{1,2})\\s+(${MOISRE})\\s*(\\d{4})?`, 'g'))) {
+    const m2 = mois(m[5]), m1 = m[2] ? mois(m[2]) : m2, y2 = m[6] ? +m[6] : 0, y1 = m[3] ? +m[3] : y2;
+    const b = resolve(+m[4], m2, y2); if (!b) continue;
+    const yb = +b.v.slice(0, 4), a = resolve(+m[1], m1, y1 || (m1 > m2 ? yb - 1 : yb), '0000');
+    if (!a || !valid(...a.v.split('-').map(Number))) continue;
+    periodes.push({ s: a.v, e: b.v }); mark(m.index, m.index + m[0].length);
+  }
+  // « jusqu'au 17 janvier 2026 » : en cours jusqu'à cette date
+  for (const m of T.matchAll(new RegExp(`jusqu.{1,3}(?:au|a)\\s+${JOUR}(\\d{1,2})\\s+(${MOISRE})\\s*(\\d{4})?`, 'g'))) {
+    if (!free(m.index)) continue;
+    let r = resolve(+m[1], mois(m[2]), m[3] ? +m[3] : 0, '0000'); if (!r) continue;
+    if (r.v < dMin && r.explicite && +r.v.slice(0, 4) === py && (Date.parse(iso(py + 1, +r.v.slice(5, 7), +r.v.slice(8))) - Date.parse(pubD)) < 200 * 86400000) { r = { v: iso(py + 1, +r.v.slice(5, 7), +r.v.slice(8)) }; note = 'année corrigée (jusqu\'au)'; }
+    if (r.v >= dMin) periodes.push({ s: pubD, e: r.v, enCours: true }); mark(m.index, m.index + m[0].length);
+  }
+  // « les 12 et 13 décembre », « 12, 13 et 14 décembre » puis dates seules
+  for (const m of T.matchAll(new RegExp(`((?:\\d{1,2}(?:\\s*(?:,|et|&)\\s*)?)+)\\s+(${MOISRE})\\s*(\\d{4})?`, 'g'))) {
+    if (!free(m.index)) continue;
+    const mo = mois(m[2]); const jours = [...m[1].matchAll(/\d{1,2}/g)].map(x => +x[0]);
+    for (const j of jours) { const r = resolve(j, mo, m[3] ? +m[3] : 0); if (r && valid(...r.v.split('-').map(Number)) && r.v >= dMin) periodes.push({ s: r.v, e: r.v }); }
+    mark(m.index, m.index + m[0].length);
+  }
+  for (const m of T.matchAll(/\b(\d{1,2})\/(\d{1,2})\/(20\d{2})\b/g)) {
+    if (!free(m.index) || !valid(+m[3], +m[2], +m[1])) continue;
+    const v = iso(+m[3], +m[2], +m[1]); if (v >= dMin) periodes.push({ s: v, e: v });
+  }
+  const seen = new Set();
+  return { periodes: periodes.filter(p => { const k = p.s + p.e; if (seen.has(k)) return false; seen.add(k); return p.e <= new Date(Date.parse(pubD) + 270 * 86400000).toISOString().slice(0, 10); }).sort((a, b) => a.s.localeCompare(b.s)), note };
+}
+
+// Heures : « de 10h à 15h », « 20h », « 18h30 ». Première heure trouvée.
+export function lireHeures(txt) {
+  const T = norm(txt);
+  const h = s => { const m = String(s).match(/(\d{1,2})\s*h\s*(\d{2})?/); return m && +m[1] < 24 ? `${String(+m[1]).padStart(2, '0')}:${m[2] || '00'}` : ''; };
+  const r = T.match(/(?:de\s+)?(\d{1,2}\s*h\s*\d{0,2})\s*(?:a|-|–)\s*(\d{1,2}\s*h\s*\d{0,2})/);
+  if (r && h(r[1]) && h(r[2])) return { st: h(r[1]), et: h(r[2]) };
+  const u = T.match(/\b(\d{1,2}\s*h\s*\d{0,2})(?![a-z])/);
+  return { st: u ? h(u[1]) : '', et: '' };
+}
+
+export function lireLieu(txt) {
+  const ou = txt.match(/(?:O[ùu]\s*\?|Lieu\s*:|Adresse\s*:)\s*([^–|]{3,120}?)(?=\s+(?:–|-\s|Quand|Entr[ée]e|Tarif|Infos|Au programme|R[ée]serv)|$)/i);
+  const zone = ou ? ou[1] : txt;
+  const c = COMMUNES.map(k => ({ k, i: zone.search(k.re) })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i)[0]
+    || (ou ? COMMUNES.map(k => ({ k, i: txt.search(k.re) })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i)[0] : null);
+  return { commune: c?.k || null, adresse: ou ? ou[1].replace(/\s+/g, ' ').trim().slice(0, 80) : '' };
+}
+
+export async function lireFlux(pubMin, maxPages = 20) {
+  const items = [];
+  for (let p = 1; p <= maxPages; p++) {
+    let t = '';
+    for (let k = 0; k < 3 && !t; k++) {
+      try { const r = await fetch(`https://azenda.re/feed/${p > 1 ? `?paged=${p}` : ''}`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return items; if (r.ok) t = await r.text(); else await sleep(3000); } catch (e) { await sleep(3000); }
+    }
+    const raw = t.split('<item>').slice(1); if (!raw.length) break;
+    let ancien = 0;
+    for (const it of raw) {
+      const g = n => (it.match(new RegExp(`<${n}[^>]*>([\\s\\S]*?)</${n}>`)) || [, ''])[1];
+      const pub = new Date(g('pubDate')); if (isNaN(pub)) continue;
+      const iso8 = pub.toISOString();
+      if (iso8.slice(0, 10) < pubMin) { ancien++; continue; }
+      items.push({ titre: ent(g('title')), lien: ent(g('link')), pub: iso8, cats: [...it.matchAll(/<category>([\s\S]*?)<\/category>/g)].map(m => ent(m[1])), texte: ent(g('content:encoded') || g('description')) });
+    }
+    if (ancien === raw.length) break;
+    await sleep(1500);
+  }
+  return items;
+}
+
+// Convertit un article en sortie au format des tuiles, ou null (+ motif) s'il manque une date ou un lieu lisible.
+export function enSortie(a, from, to) {
+  const d = lireDates(`${a.titre}. ${a.texte}`, a.pub);
+  if (!d.periodes.length) return { motif: 'sans date' };
+  const lieu = lireLieu(a.texte);
+  if (!lieu.commune) return { motif: 'sans lieu', d };
+  const h = lireHeures(a.texte);
+  const p = d.periodes.filter(x => x.e >= from && x.s <= to).slice(0, 6).map(x => ({ s: x.s, e: x.e, st: x.enCours ? '' : h.st, et: x.enCours ? '' : h.et }));
+  if (!p.length) return { motif: 'hors période', d };
+  const k = a.cats.map(norm).filter(c => !/^(sorties|toute l.ile|nord|sud|est|ouest|marmay)$/.test(c) && c.length < 25).slice(0, 3);
+  if (/gratuit/i.test(a.texte)) k.push('gratuit');
+  return { ev: { id: `azenda-${a.lien.replace(/^https?:\/\/azenda\.re\//, '').replace(/\W+/g, '-').replace(/-$/, '')}`, t: a.titre.slice(0, 140), lat: lieu.commune.lat, lon: lieu.commune.lon,
+    c: lieu.commune.nom, a: lieu.adresse, cp: lieu.commune.cp, p, d: '', k, u: a.lien }, d, lieu, h };
+}
+
+export const AZENDA = {
+  id: 'azenda', s: 'Azenda.re',
+  async lire(from, to) { const items = await lireFlux(from); return items.map(a => enSortie(a, from, to).ev).filter(Boolean); },
+};
+
+// Diagnostic : node outils/azenda.mjs [--diag]  (ne publie rien)
+if (process.argv[1]?.endsWith('azenda.mjs') && process.argv.includes('--diag')) {
+  const today = new Date().toISOString().slice(0, 10), to = new Date(Date.now() + 120 * 86400000).toISOString().slice(0, 10);
+  const items = await lireFlux(new Date(Date.now() - 45 * 86400000).toISOString().slice(0, 10), 30);
+  console.log(`Articles lus : ${items.length} (du ${items.at(-1)?.pub.slice(0, 10)} au ${items[0]?.pub.slice(0, 10)})`);
+  const cnt = {}; const ok = [];
+  for (const a of items) {
+    const r = enSortie(a, today, to); cnt[r.ev ? 'ok' : r.motif] = (cnt[r.ev ? 'ok' : r.motif] || 0) + 1;
+    if (r.ev) { ok.push(r.ev); console.log(`OK  ${r.ev.t} | ${r.ev.p.map(x => `${x.s}${x.e !== x.s ? '→' + x.e : ''} ${x.st}${x.et ? '-' + x.et : ''}`).join('; ')} | ${r.ev.c} | ${r.ev.a} | ${r.d.note}`); }
+    else console.log(`--  [${r.motif}] ${a.titre} (${a.pub.slice(0, 10)}) ${a.lien} :: ${a.texte.slice(0, 260)}`);
+  }
+  console.log('BILAN', JSON.stringify(cnt), 'sorties exploitables à partir de', today, ':', ok.length);
+  const par = {}; for (const e of ok) par[e.c] = (par[e.c] || 0) + 1; console.log('Par commune', JSON.stringify(par));
+}
