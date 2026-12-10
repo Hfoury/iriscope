@@ -3,6 +3,7 @@
 // Chaque agenda donne des événements au format des tuiles (id, t, lat, lon, c, a, cp, p, d, k, u) + s (crédit) + src.
 // Écartés : copies d'OpenAgenda (Pays de la Loire Culture, Meudon, Île-de-France Nature, Haute-Garonne), Maisons de la
 // Région (réunions d'entreprise), agendas ministériels, bilans de subventions, bibliothèques de Nantes (sans coordonnées).
+import { AZENDA } from './azenda.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const ent = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
@@ -161,6 +162,9 @@ AGENDAS.push(
     },
   },
 );
+
+// Azenda.re (La Réunion), accord écrit du 10 déc 2026 : faits seuls + source et lien. Branche azenda-reunion, non fusionné.
+AGENDAS.push(AZENDA);
 
 export async function lireAgendas(from, to) {
   const events = [], bilan = {};
