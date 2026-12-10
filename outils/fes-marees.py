@@ -37,9 +37,8 @@ ZONES = {
     "spm": (46.65, 47.2, -56.5, -56.05),
 }
 # ondes principales d'abord : si le temps manque, ce qui est publié sert déjà (9 déc 2026, run annulé à 240 min sans rien publier)
-FIRST = ["M2", "S2", "N2", "K2", "K1", "O1", "P1", "Q1", "M4", "MS4", "MN4"]
+FIRST = ["M2", "S2", "N2", "K2", "K1", "O1", "P1", "Q1", "M4", "MS4", "MN4", "Nu2", "Mu2", "L2", "2N2", "T2", "M6", "Sa", "Ssa", "Lambda2", "R2", "S1"]
 BUDGET_MIN = float(os.environ.get("FES_BUDGET_MIN", "320"))  # au-delà, on arrête de télécharger et on publie ce qu'on a
-NEAR = 4  # une maille d'eau est gardée si une maille de terre est à moins de 4 mailles (~15 km)
 WAVES_OK = {"2n2": "2N2", "eps2": "Eps2", "j1": "J1", "k1": "K1", "k2": "K2", "l2": "L2", "lambda2": "Lambda2", "m2": "M2",
             "m3": "M3", "m4": "M4", "m6": "M6", "m8": "M8", "mf": "Mf", "mks2": "MKS2", "mm": "Mm", "mn4": "MN4", "ms4": "MS4",
             "msf": "MSf", "msqm": "MSqm", "mtm": "Mtm", "mu2": "Mu2", "n2": "N2", "n4": "N4", "nu2": "Nu2", "o1": "O1", "p1": "P1",
@@ -93,6 +92,25 @@ def read_grid(path):
     return ds, lat, lon, v[ak], v[pk], scale
 
 
+def lon_indices(lon, lo0, lo1):
+    """Indices des colonnes dont la longitude (ramenée à −180..180) est dans [lo0, lo1], d'ouest en est, sans doublon (360 = 0).
+    10 déc 2026 : l'ancien découpage min..max faisait le tour du globe pour la métropole (longitudes de part et d'autre de 0 sur une grille 0..360)."""
+    l180 = np.where(lon > 180, lon - 360, lon)
+    jj = [j for j in np.where((l180 >= lo0) & (l180 <= lo1))[0] if lon[j] < 360]
+    return np.array(sorted(jj, key=lambda j: l180[j]), dtype=int)
+
+
+def box(V, ii, jj):
+    """Lit la boîte lignes ii (contiguës) × colonnes jj (une ou deux plages contiguës) d'une variable, NaN là où elle est masquée."""
+    runs, start = [], 0
+    for k in range(1, len(jj) + 1):
+        if k == len(jj) or jj[k] != jj[k - 1] + 1:
+            runs.append((int(jj[start]), int(jj[k - 1])))
+            start = k
+    parts = [np.ma.filled(np.ma.asarray(V[int(ii.min()):int(ii.max()) + 1, j0:j1 + 1]).astype(float), np.nan) for (j0, j1) in runs]
+    return np.concatenate(parts, axis=1)
+
+
 def main():
     user, pwd = os.environ.get("AVISO_USER"), os.environ.get("AVISO_PASS")
     if not user or not pwd:
@@ -112,7 +130,6 @@ def main():
     t0 = time.time()
     ports = read_ram()
     pts = {}  # (zone, i, j) -> {"lat", "lon", onde: (A, G)}
-    masks = {}
     tmp = Path(tempfile.mkdtemp())
     for n in files:
         w = wave_of(n)
@@ -157,24 +174,15 @@ def main():
         lon180 = np.where(lon > 180, lon - 360, lon)
         for z, (la0, la1, lo0, lo1) in ZONES.items():
             ii = np.where((lat >= la0) & (lat <= la1))[0]
-            jj = np.where((lon180 >= lo0) & (lon180 <= lo1))[0]
+            jj = lon_indices(lon, lo0, lo1)
             if not len(ii) or not len(jj):
                 continue
-            a = np.ma.filled(A[ii.min():ii.max() + 1, jj.min():jj.max() + 1].astype(float), np.nan) * scale
-            g = np.ma.filled(G[ii.min():ii.max() + 1, jj.min():jj.max() + 1].astype(float), np.nan)
-            if z not in masks:
-                land = np.isnan(a)
-                near = np.zeros_like(land)
-                for di in range(-NEAR, NEAR + 1):
-                    for dj in range(-NEAR, NEAR + 1):
-                        near |= np.roll(np.roll(land, di, 0), dj, 1)
-                masks[z] = (~land) & near
-            keep = np.argwhere(masks[z])
-            for (i, j) in keep:
-                if np.isnan(a[i, j]) or np.isnan(g[i, j]):
-                    continue
+            a = box(A, ii, jj) * scale
+            g = box(G, ii, jj)
+            # le fichier « extrapolated » est prolongé sur les terres : pas de masque de rivage possible, on garde toutes les mailles valides de la boîte
+            for (i, j) in np.argwhere(~np.isnan(a) & ~np.isnan(g)):
                 key = (z, int(i), int(j))
-                p = pts.setdefault(key, {"lat": float(lat[ii.min() + i]), "lon": float(lon180[jj.min() + j])})
+                p = pts.setdefault(key, {"lat": float(lat[ii.min() + i]), "lon": float(lon180[jj[j]])})
                 p[w] = (float(a[i, j]), float(g[i, j]) % 360)
         ds.close()
         nc.unlink()
@@ -186,6 +194,11 @@ def main():
         pass
     waves, tiles = write_out(pts, ports)
     print(len(tiles), "tuiles,", len(pts), "points,", len(ports), "ports,", len(waves), "ondes", flush=True)
+    # garde-fou (10 déc 2026 : une extraction « réussie » n'avait aucun point sur la côte bretonne)
+    d = min((math.hypot((p["lat"] - 48.3829) * 111, (p["lon"] + 4.4948) * 74) for p in pts.values()), default=1e9)
+    print(f"Point le plus proche de Brest : {d:.1f} km", flush=True)
+    if d > 10:
+        raise SystemExit("Aucun point FES près de Brest : extraction fausse, rien n'est publié")
 
 
 def write_out(pts, ports):
