@@ -99,7 +99,7 @@
   },
   {
    "n": "L'Artchipel · Basse-Terre (scène nationale)",
-   "u": "https://lartchipel.com",
+   "u": "https://lartchipel.com/programmation/",
    "villes": [
     [
      "Basse-Terre",
@@ -121,7 +121,7 @@
   },
   {
    "n": "Tandem · Douai (scène nationale)",
-   "u": "https://www.tandem-arrasdouai.eu/agenda",
+   "u": "https://www.tandem-arrasdouai.eu/saison",
    "villes": [
     [
      "Douai",
@@ -203,7 +203,7 @@
   },
   {
    "n": "La Coursive · La Rochelle (scène nationale)",
-   "u": "https://www.la-coursive.com/",
+   "u": "https://www.la-coursive.com/programme/?fa&post=projects",
    "villes": [
     [
      "La Rochelle",
@@ -269,7 +269,7 @@
   },
   {
    "n": "Le Grand R · La Roche-sur-Yon (scène nationale)",
-   "u": "https://www.legrandr.com/saisons/25-26/",
+   "u": "https://www.legrandr.com/saisons/26-27/",
    "villes": [
     [
      "La Roche-sur-Yon",
@@ -291,7 +291,7 @@
   },
   {
    "n": "Châteauvallon-Liberté · Toulon (scène nationale)",
-   "u": "https://www.chateauvallon-liberte.fr/saison/saison-25-26/",
+   "u": "https://www.chateauvallon-liberte.fr/agenda/",
    "villes": [
     [
      "Toulon",
@@ -760,7 +760,7 @@
   },
   {
    "n": "Les Trans Musicales · Rennes (festival)",
-   "u": "https://www.lestrans.com/le-festival/",
+   "u": "https://www.lestrans.com/programmation/",
    "villes": [
     [
      "Rennes",
