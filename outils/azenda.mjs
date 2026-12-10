@@ -133,9 +133,16 @@ export function enSortie(a, from, to) {
     c: lieu.commune.nom, a: lieu.adresse, cp: lieu.commune.cp, p, d: '', k, u: a.lien }, d, lieu, h };
 }
 
+// Un même événement est souvent publié plusieurs fois (une fiche par date) : même titre + même commune = une seule sortie, dates réunies.
+export function dedoublonner(evs) {
+  const m = new Map();
+  for (const e of evs) { const k = `${norm(e.t)}|${e.c}`; const x = m.get(k); if (!x) m.set(k, e); else { x.p = [...x.p, ...e.p.filter(q => !x.p.some(r => r.s === q.s && r.e === q.e))].sort((a, b) => a.s.localeCompare(b.s)).slice(0, 6); } }
+  return [...m.values()];
+}
+
 export const AZENDA = {
   id: 'azenda', s: 'Azenda.re',
-  async lire(from, to) { const items = await lireFlux(from); return items.map(a => enSortie(a, from, to).ev).filter(Boolean); },
+  async lire(from, to) { const items = await lireFlux(from); return dedoublonner(items.map(a => enSortie(a, from, to).ev).filter(Boolean)); },
 };
 
 // Diagnostic : node outils/azenda.mjs [--diag]  (ne publie rien)
@@ -143,12 +150,13 @@ if (process.argv[1]?.endsWith('azenda.mjs')) {
   const today = new Date().toISOString().slice(0, 10), to = new Date(Date.now() + 120 * 86400000).toISOString().slice(0, 10);
   const items = await lireFlux(new Date(Date.now() - 45 * 86400000).toISOString().slice(0, 10), 30);
   console.log(`Articles lus : ${items.length} (du ${items.at(-1)?.pub.slice(0, 10)} au ${items[0]?.pub.slice(0, 10)})`);
-  const cnt = {}; const ok = [];
+  const cnt = {}; let ok = [];
   for (const a of items) {
     const r = enSortie(a, today, to); cnt[r.ev ? 'ok' : r.motif] = (cnt[r.ev ? 'ok' : r.motif] || 0) + 1;
     if (r.ev) { ok.push(r.ev); console.log(`OK  ${r.ev.t} | ${r.ev.p.map(x => `${x.s}${x.e !== x.s ? '→' + x.e : ''} ${x.st}${x.et ? '-' + x.et : ''}`).join('; ')} | ${r.ev.c} | ${r.ev.a} | ${r.d.note}`); }
     else console.log(`--  [${r.motif}] ${a.titre} (${a.pub.slice(0, 10)}) ${a.lien} :: ${a.texte.slice(0, 260)}`);
   }
+  ok = dedoublonner(ok);
   console.log('BILAN', JSON.stringify(cnt), 'sorties exploitables à partir de', today, ':', ok.length);
   const par = {}; for (const e of ok) par[e.c] = (par[e.c] || 0) + 1; console.log('Par commune', JSON.stringify(par));
 }
