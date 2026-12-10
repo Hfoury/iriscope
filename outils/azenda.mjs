@@ -142,7 +142,7 @@ export function dedoublonner(evs) {
 
 export const AZENDA = {
   id: 'azenda', s: 'Azenda.re',
-  async lire(from, to) { const items = await lireFlux(from); return dedoublonner(items.map(a => enSortie(a, from, to).ev).filter(Boolean)); },
+  async lire(from, to) { const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10)); return dedoublonner(items.map(a => enSortie(a, from, to).ev).filter(Boolean)); },
 };
 
 // Diagnostic : node outils/azenda.mjs [--diag]  (ne publie rien)
