@@ -44,7 +44,7 @@
   },
   {
    "n": "Hexagone · Meylan (scène nationale)",
-   "u": "https://www.theatre-hexagone.eu",
+   "u": "https://www.theatre-hexagone.eu/",
    "villes": [
     [
      "Meylan",
@@ -55,7 +55,7 @@
   },
   {
    "n": "Malraux · Chambéry (scène nationale)",
-   "u": "https://www.malrauxchambery.fr",
+   "u": "https://www.malrauxchambery.fr/agenda/",
    "villes": [
     [
      "Chambéry",
@@ -66,7 +66,7 @@
   },
   {
    "n": "GRRRANIT · Belfort (scène nationale)",
-   "u": "https://www.grrranit.eu",
+   "u": "https://www.grrranit.eu/agenda",
    "villes": [
     [
      "Belfort",
@@ -77,7 +77,7 @@
   },
   {
    "n": "La maison de la culture de Bourges (scène nationale)",
-   "u": "https://www.mcbourges.com",
+   "u": "https://www.mcbourges.com/programme/",
    "villes": [
     [
      "Bourges",
@@ -99,7 +99,7 @@
   },
   {
    "n": "L'Artchipel · Basse-Terre (scène nationale)",
-   "u": "https://www.lartchipel.com",
+   "u": "https://lartchipel.com",
    "villes": [
     [
      "Basse-Terre",
@@ -110,7 +110,7 @@
   },
   {
    "n": "Le Manège Maubeuge (scène nationale)",
-   "u": "https://www.lemanege.com",
+   "u": "https://www.lemanege.com/-Programme-.html",
    "villes": [
     [
      "Maubeuge",
@@ -121,7 +121,7 @@
   },
   {
    "n": "Tandem · Douai (scène nationale)",
-   "u": "https://www.tandem-arrasdouai.eu",
+   "u": "https://www.tandem-arrasdouai.eu/agenda",
    "villes": [
     [
      "Douai",
@@ -137,7 +137,7 @@
   },
   {
    "n": "Le Channel · Calais (scène nationale)",
-   "u": "https://www.lechannel.fr",
+   "u": "https://lechannel.fr/saison/1/26-27",
    "villes": [
     [
      "Calais",
@@ -148,7 +148,7 @@
   },
   {
    "n": "Malakoff scène nationale",
-   "u": "https://www.malakoffscenenationale.fr",
+   "u": "https://malakoffscenenationale.fr/theatre-71/programme",
    "villes": [
     [
      "Malakoff",
@@ -159,7 +159,7 @@
   },
   {
    "n": "Tropiques Atrium · Fort-de-France (scène nationale)",
-   "u": "https://www.tropiques-atrium.fr",
+   "u": "https://tropiques-atrium.fr/scene-nationale/",
    "villes": [
     [
      "Fort-de-France",
@@ -170,7 +170,7 @@
   },
   {
    "n": "Tangram · Évreux (scène nationale)",
-   "u": "https://www.letangram.com",
+   "u": "https://www.letangram.com/fr/programmation",
    "villes": [
     [
      "Évreux",
@@ -181,7 +181,7 @@
   },
   {
    "n": "Le Trident · Cherbourg-en-Cotentin (scène nationale)",
-   "u": "https://www.trident-scenenationale.com/fr/programmation",
+   "u": "https://www.trident-scenenationale.com/programmation",
    "villes": [
     [
      "Cherbourg-en-Cotentin",
@@ -192,7 +192,7 @@
   },
   {
    "n": "Le Volcan · Le Havre (scène nationale)",
-   "u": "https://www.levolcan.com",
+   "u": "https://www.levolcan.com/saison-26-27",
    "villes": [
     [
      "Le Havre",
@@ -203,7 +203,7 @@
   },
   {
    "n": "La Coursive · La Rochelle (scène nationale)",
-   "u": "https://www.la-coursive.com",
+   "u": "https://www.la-coursive.com/",
    "villes": [
     [
      "La Rochelle",
@@ -214,7 +214,7 @@
   },
   {
    "n": "Théâtre + Cinéma · Narbonne (scène nationale)",
-   "u": "https://www.theatrecinema-narbonne.com",
+   "u": "https://www.theatrecinema-narbonne.com/saison-25-26/",
    "villes": [
     [
      "Narbonne",
@@ -225,7 +225,7 @@
   },
   {
    "n": "Théâtre Molière - Sète (scène nationale)",
-   "u": "https://www.tmsete.com",
+   "u": "https://tmsete.com/saisons/saison-2026-2027",
    "villes": [
     [
      "Sète",
@@ -236,7 +236,7 @@
   },
   {
    "n": "Scène nationale d'Albi-Tarn",
-   "u": "https://www.sn-albi.fr",
+   "u": "https://www.sn-albi.fr/spectacles/saison-26-27",
    "villes": [
     [
      "Albi",
@@ -247,7 +247,7 @@
   },
   {
    "n": "Le Théâtre · Saint-Nazaire (scène nationale)",
-   "u": "https://www.letheatre-saintnazaire.fr",
+   "u": "https://www.letheatre-saintnazaire.fr/programmation/saison-26-27/",
    "villes": [
     [
      "Saint-Nazaire",
@@ -258,7 +258,7 @@
   },
   {
    "n": "Le Carré · Château-Gontier-sur-Mayenne (scène nationale)",
-   "u": "https://www.le-carre.org",
+   "u": "https://www.le-carre.org/programmation/",
    "villes": [
     [
      "Château-Gontier-sur-Mayenne",
@@ -269,7 +269,7 @@
   },
   {
    "n": "Le Grand R · La Roche-sur-Yon (scène nationale)",
-   "u": "https://www.legrandr.com",
+   "u": "https://www.legrandr.com/saisons/25-26/",
    "villes": [
     [
      "La Roche-sur-Yon",
@@ -280,7 +280,7 @@
   },
   {
    "n": "Théâtre Durance · Château-Arnoux-Saint-Auban (scène nationale)",
-   "u": "https://www.theatredurance.fr",
+   "u": "https://www.theatredurance.fr/events",
    "villes": [
     [
      "Château-Arnoux-Saint-Auban",
@@ -291,7 +291,7 @@
   },
   {
    "n": "Châteauvallon-Liberté · Toulon (scène nationale)",
-   "u": "https://www.chateauvallon-liberte.fr",
+   "u": "https://www.chateauvallon-liberte.fr/saison/saison-25-26/",
    "villes": [
     [
      "Toulon",
@@ -727,7 +727,7 @@
   },
   {
    "n": "Théâtre de Bourg-en-Bresse (scène nationale)",
-   "u": "https://www.theatre-bourg.fr",
+   "u": "https://theatre-bourg.fr/agenda/",
    "villes": [
     [
      "Bourg-en-Bresse",
@@ -744,6 +744,17 @@
      "Niort",
      46.3237,
      -0.4588
+    ]
+   ]
+  },
+  {
+   "n": "L'Ubu · Rennes (salle de concerts, Trans Musicales)",
+   "u": "https://www.lestrans.com/saison-ubu/agenda_ubu/",
+   "villes": [
+    [
+     "Rennes",
+     48.1173,
+     -1.6778
     ]
    ]
   }
