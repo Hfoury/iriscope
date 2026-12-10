@@ -139,7 +139,7 @@ export const AZENDA = {
 };
 
 // Diagnostic : node outils/azenda.mjs [--diag]  (ne publie rien)
-if (process.argv[1]?.endsWith('azenda.mjs') && process.argv.includes('--diag')) {
+if (process.argv[1]?.endsWith('azenda.mjs')) {
   const today = new Date().toISOString().slice(0, 10), to = new Date(Date.now() + 120 * 86400000).toISOString().slice(0, 10);
   const items = await lireFlux(new Date(Date.now() - 45 * 86400000).toISOString().slice(0, 10), 30);
   console.log(`Articles lus : ${items.length} (du ${items.at(-1)?.pub.slice(0, 10)} au ${items[0]?.pub.slice(0, 10)})`);
