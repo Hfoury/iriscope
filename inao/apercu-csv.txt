@@ -1,0 +1,47 @@
+== fichiers/53698ec7a3a729239d20356a--ad206892-29f9-49ae-8de1-d5804f4a2817.csv
+"Signe UE";IDA;"Date MAJ";"Aire géographique";CI;Département;Commune;Art;Actual
+"IGP  - Indication géographique protégée";2156;"2015-10-09 11:58:25";"Coteaux de l'Ain";01001;AIN;Abergement-Clémenciat;(L');1
+"IGP  - Indication géographique protégée";2226;"2015-10-09 12:03:29";"Coteaux de l'Ain Pays de Gex";01001;AIN;Abergement-Clémenciat;(L');1
+"IGP  - Indication géographique protégée";2289;"2025-03-10 15:04:07";"Coteaux de l'Ain Revermont";01001;AIN;Abergement-Clémenciat;(L');1
+"IGP  - Indication géographique protégée";2290;"2025-03-10 15:09:36";"Coteaux de l'Ain Val de Saône";01001;AIN;Abergement-Clémenciat;(L');1
+"IGP  - Indication géographique protégée";2291;"2025-03-10 15:11:19";"Coteaux de l'Ain Valromey";01001;AIN;Abergement-Clémenciat;(L');1
+"IGP  - Indication géographique protégée";1585;"2025-03-10 15:13:40";"Volailles de l'Ain";01001;AIN;Abergement-Clémenciat;(L');1
+"IGP  - Indication géographique protégée";2156;"2015-10-09 11:58:25";"Coteaux de l'Ain";01002;AIN;Abergement-de-Varey;(L');1
+"IGP  - Indication géographique protégée";2226;"2015-10-09 12:03:29";"Coteaux de l'Ain Pays de Gex";01002;AIN;Abergement-de-Varey;(L');1
+"IGP  - Indication géographique protégée";2289;"2025-03-10 15:04:07";"Coteaux de l'Ain Revermont";01002;AIN;Abergement-de-Varey;(L');1
+"IGP  - Indication géographique protégée";2290;"2025-03-10 15:09:36";"Coteaux de l'Ain Val de Saône";01002;AIN;Abergement-de-Varey;(L');1
+"IGP  - Indication géographique protégée";2291;"2025-03-10 15:11:19";"Coteaux
+== fichiers/53698ecca3a729239d203579--0ba4fed3-a5f7-4189-a1a3-2eebabc6296f.csv
+CI;Département;Commune;Art;"Aire géographique";IDA
+01001;AIN;Abergement-Clémenciat;(L');"Beurre de Bresse";2225
+01001;AIN;Abergement-Clémenciat;(L');"Crème de Bresse";2339
+01001;AIN;Abergement-Clémenciat;(L');"Dinde de Bresse";1498
+01001;AIN;Abergement-Clémenciat;(L');"Volaille de Bresse ou poulet de Bresse, poularde de Bresse, chapon de ";1959
+01002;AIN;Abergement-de-Varey;(L');Bugey;1597
+01002;AIN;Abergement-de-Varey;(L');"Bugey Cerdon";1598
+01002;AIN;Abergement-de-Varey;(L');Comté;1465
+01002;AIN;Abergement-de-Varey;(L');"Roussette du Bugey";1884
+01004;AIN;Ambérieu-en-Bugey;;Bugey;1597
+01004;AIN;Ambérieu-en-Bugey;;Comté;1465
+01004;AIN;Ambérieu-en-Bugey;;"Roussette du Bugey";1884
+01006;AIN;Ambléon;;Bugey;1597
+01006;AIN;Ambléon;;"Roussette du Bugey";1884
+01007;AIN;Ambronay;;Comté;1465
+01008;AIN;Ambutrix;;Comté;1465
+01009;AIN;Andert-et-Condon;;Bugey;1597
+01009;AIN;Andert-et-Condon;;"Roussette du Bugey";1884
+01010;AIN;Anglefort;;"Bois du Jura";1739
+01010;AIN;Anglefort;;Bugey;1597
+01010;AIN;Anglefort;;Comté;1465
+01010;AIN;Anglefort;;"Roussette du Bugey";1884
+01011;AIN;Apremont;;"Bleu de Gex haut Jura ou Bleu de Septmoncel";2222
+01011;AIN;Apremont;;"Bois du Jura";1739
+01011;AIN;Apremont;;Comté;1465
+01011;AIN;Apremont;;Morbier;2223
+01012;AIN;Aranc;;"Bois du Jura";1739
+01012;AIN;Aranc;;Comté;1465
+01013;AIN;Arandas;;Comté;1465
+01014;AIN;Arbent;;"Bois du Jura";1739
+01014;AIN;Arbent;;Comté;1465
+01016;AIN;Arbigny;;"Dinde de Bresse";1498
+01016;AIN;Arbigny;;"Volaille de Bresse ou poulet 

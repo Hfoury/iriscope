@@ -1,0 +1,189 @@
+[
+  {
+    "id": "53698ec7a3a729239d20356a",
+    "title": "Aire géographique des IGP et des IG",
+    "page": "https://www.data.gouv.fr/datasets/aire-geographique-des-igp-et-des-ig",
+    "license": "fr-lo",
+    "last_modified": "2026-02-05T10:09:42.959000+00:00",
+    "last_update": "2025-10-09T12:26:29.327000+00:00",
+    "frequency": "punctual",
+    "organization": "Institut national de l'origine et de la qualité",
+    "description": "Aire géographique des indications géographiques protégées (IGP) et des indications géographiques (IG). Le fichier liste pour chaque commune, identifiée par son département, son nom et son code INSEE, les aires géographiques des IGP et des IG présentes sur la commune.\n",
+    "resources": [
+      {
+        "id": "ad206892-29f9-49ae-8de1-d5804f4a2817",
+        "title": "2025-10-09-COMAGRI-Communes_Aires_IG.csv",
+        "format": "csv",
+        "filesize": 41961418,
+        "mime": "text/csv",
+        "url": "https://static.data.gouv.fr/resources/aire-geographique-des-igp-et-des-ig/20251009-122625/2025-10-09-comagri-communes-aires-ig.csv",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/ad206892-29f9-49ae-8de1-d5804f4a2817",
+        "last_modified": "2025-10-09T12:26:29.327000+00:00",
+        "description": "Aire géographique des IGP et des IG\n"
+      }
+    ]
+  },
+  {
+    "id": "53698ecca3a729239d203579",
+    "title": "Aires géographiques des AOC/AOP",
+    "page": "https://www.data.gouv.fr/datasets/aires-geographiques-des-aoc-aop",
+    "license": "fr-lo",
+    "last_modified": "2026-01-15T13:32:50.592000+00:00",
+    "last_update": "2025-10-09T12:23:21.003000+00:00",
+    "frequency": "punctual",
+    "organization": "Institut national de l'origine et de la qualité",
+    "description": "Aires géographiques des appellations d'origine contrôlées (AOC)/protégées (AOP).\r\nLe fichier liste pour chaque commune, identifiée par son département, son nom et son code INSEE, les aires géographiques des appellations AOC/AOP qui se situent sur la commune",
+    "resources": [
+      {
+        "id": "0ba4fed3-a5f7-4189-a1a3-2eebabc6296f",
+        "title": "2025-10-09-COMAGRI-Communes_Aires_AO.csv",
+        "format": "csv",
+        "filesize": 3632054,
+        "mime": "text/csv",
+        "url": "https://static.data.gouv.fr/resources/aires-geographiques-des-aoc-aop/20251009-122320/2025-10-09-comagri-communes-aires-ao.csv",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/0ba4fed3-a5f7-4189-a1a3-2eebabc6296f",
+        "last_modified": "2025-10-09T12:23:21.003000+00:00",
+        "description": "Aire Géographique des appellations d'origine controlée (AOC)/protégée (AOP)\n"
+      }
+    ]
+  },
+  {
+    "id": "66b6172c6bbd186387532d6c",
+    "title": "Aires géographiques des AOC/AOP de  Troyes Champagne Métropole",
+    "page": "https://www.data.gouv.fr/datasets/aires-geographiques-des-aoc-aop-de-troyes-champagne-metropole",
+    "license": "fr-lo",
+    "last_modified": "2024-08-09T13:19:11.740000+00:00",
+    "last_update": "2024-08-09T13:18:52.855000+00:00",
+    "frequency": "unknown",
+    "organization": "Troyes Champagne Métropole",
+    "description": "Aires géographiques des appellations d'origine contrôlées (AOC)/protégées (AOP).\n\nLe fichier liste pour chaque commune, identifiée par son département, son nom et son code INSEE, les aires géographiques des appellations AOC/AOP qui se situent sur la commune.\n\nINFORMATION : LE JEU DE DONNÉES EST DISPONIBLE AU FORMAT *.XLSX. LE NOMBRE D'ENREGISTREMENTS EST DE L'ORDRE DE : 60",
+    "resources": [
+      {
+        "id": "358e7249-d137-4a03-bdf6-5edb671191d5",
+        "title": "Aires géographiques des AOC/AOP de  Troyes Champagne Métropole  ",
+        "format": "xlsx",
+        "filesize": 10739,
+        "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "url": "https://static.data.gouv.fr/resources/aires-geographiques-des-aoc-aop-de-troyes-champagne-metropole/20240809-131846/d-21.xlsx",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/358e7249-d137-4a03-bdf6-5edb671191d5",
+        "last_modified": "2024-08-09T13:18:52.855000+00:00",
+        "description": null
+      }
+    ]
+  },
+  {
+    "id": "66b617f66421e1ab911e65cb",
+    "title": "Aire géographique des  indications géographiques protégées (IGP) de  Troyes Champagne Métropole",
+    "page": "https://www.data.gouv.fr/datasets/aire-geographique-des-indications-geographiques-protegees-igp-de-troyes-champagne-metropole",
+    "license": "fr-lo",
+    "last_modified": "2024-08-09T13:22:12.473000+00:00",
+    "last_update": "2024-08-09T13:22:12.453000+00:00",
+    "frequency": "unknown",
+    "organization": "Troyes Champagne Métropole",
+    "description": "Aire géographique des indications géographiques protégées (IGP). Le fichier liste pour chaque commune, identifiée par son département, son nom et son code INSEE, les aires géographiques des IGP présentes sur la commune.",
+    "resources": [
+      {
+        "id": "fd77b340-5e18-404a-b2be-c896f6ccbdc4",
+        "title": "d-22.xlsx",
+        "format": "xlsx",
+        "filesize": 8934,
+        "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "url": "https://static.data.gouv.fr/resources/aire-geographique-des-indications-geographiques-protegees-igp-de-troyes-champagne-metropole/20240809-132209/d-22.xlsx",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/fd77b340-5e18-404a-b2be-c896f6ccbdc4",
+        "last_modified": "2024-08-09T13:22:12.453000+00:00",
+        "description": null
+      }
+    ]
+  },
+  {
+    "id": "6734d4fee46a3dcdbec255b4",
+    "title": "Aire géographique d'une IGP de type autre que le vin sur le département de l'Orne.",
+    "page": "https://www.data.gouv.fr/datasets/aire-geographique-dune-igp-de-type-autre-que-le-vin-sur-le-departement-de-lorne",
+    "license": "notspecified",
+    "last_modified": "2026-04-22T00:00:00+00:00",
+    "last_update": "2026-04-22T00:00:00+00:00",
+    "frequency": "unknown",
+    "organization": "Direction Départementale des Territoires de l'Orne",
+    "description": "L'IGP, Indication Géographique Protégée est définie par l'article 2 du règlement (CE) 510/2006. C'est le nom d'une région, d'un lieu déterminé ou, dans des cas exceptionnels, d'un pays, qui sert à désigner un produit agricole ou une denrée alimentaire :- originaire de cette région, de ce lieu déterminé ou de ce pays - et dont une qualité déterminée, la réputation ou d'autres caractéristiques peuvent être attribuées à cette origine géographique- et dont la production et/ou la transformation et/ou l'élaboration ont lieu dans l'aire géographique délimitée.La relation entre le produit et son origine est moins forte que pour l'AOP mais suffisante pour conférer une caractéristique ou une réputation à un produit et le faire ainsi bénéficier de l'IGP.Une appellation inclut 1 à n dénomination(s), et 1 à n produits (par exemple les couleurs des vins, qui peuvent faire l'objet de délimitations spécifiques).",
+    "resources": []
+  },
+  {
+    "id": "67377fb51018607db6c40c25",
+    "title": "IGP (Indication Géographique Protégée) sur les autres aires géographiques",
+    "page": "https://www.data.gouv.fr/datasets/igp-indication-geographique-protegee-sur-les-autres-aires-geographiques",
+    "license": "lov2",
+    "last_modified": "2020-05-12T00:00:00+00:00",
+    "last_update": "2020-05-12T00:00:00+00:00",
+    "frequency": "unknown",
+    "organization": "DDTM Pas-de-Calais",
+    "description": "IGP (Indication Géographique Protégée) sur les autres aires géographiques\t\n\nDDTM62 / SEA",
+    "resources": [
+      {
+        "id": "266bbaec-1a69-4e5c-b6c1-cbe1052cfcb2",
+        "title": "Téléchargement simple (Atom) du jeu et des documents associés via internet",
+        "format": "esri shapefile (shp)",
+        "filesize": null,
+        "mime": null,
+        "url": "https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=99cd7499-d4bc-49f0-9b76-455a162f4674&dataType=dataset",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/266bbaec-1a69-4e5c-b6c1-cbe1052cfcb2",
+        "last_modified": "2024-11-15T17:07:01.243000+00:00",
+        "description": ""
+      },
+      {
+        "id": "77396995-a394-48b6-a7d0-321e2c9d901e",
+        "title": "Téléchargement simple (Atom) du jeu et des documents associés via intranet",
+        "format": "esri shapefile (shp)",
+        "filesize": null,
+        "mime": null,
+        "url": "https://atom.geo-ide.e2.rie.gouv.fr/atomArchive/GetResource?id=99cd7499-d4bc-49f0-9b76-455a162f4674&dataType=dataset",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/77396995-a394-48b6-a7d0-321e2c9d901e",
+        "last_modified": "2024-11-15T17:07:01.244000+00:00",
+        "description": ""
+      },
+      {
+        "id": "58580e01-8073-4e10-ab49-8406bb464266",
+        "title": "URL du GetCapabilities du service wms sur internet",
+        "format": "wms",
+        "filesize": null,
+        "mime": null,
+        "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38066/99cd7499-d4bc-49f0-9b76-455a162f4674.internet.map&SERVICE=WMS&REQUEST=GetCapabilities",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/58580e01-8073-4e10-ab49-8406bb464266",
+        "last_modified": "2024-11-15T17:07:01.244000+00:00",
+        "description": ""
+      },
+      {
+        "id": "0561a456-d52f-407e-a891-04f2a9f3ced4",
+        "title": "URL du GetCapabilities du service wfs sur internet",
+        "format": "wfs",
+        "filesize": null,
+        "mime": null,
+        "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38066/99cd7499-d4bc-49f0-9b76-455a162f4674.internet.map&SERVICE=WFS&REQUEST=GetCapabilities",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/0561a456-d52f-407e-a891-04f2a9f3ced4",
+        "last_modified": "2024-11-15T17:07:01.244000+00:00",
+        "description": ""
+      },
+      {
+        "id": "30f42d53-5a05-4a0e-83d1-0e590ec6e543",
+        "title": "URL du GetCapabilities du service wms sur intranet",
+        "format": "wms",
+        "filesize": null,
+        "mime": null,
+        "url": "https://ogc.geo-ide.e2.rie.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38066/99cd7499-d4bc-49f0-9b76-455a162f4674.intranet.map&SERVICE=WMS&REQUEST=GetCapabilities",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/30f42d53-5a05-4a0e-83d1-0e590ec6e543",
+        "last_modified": "2024-11-15T17:07:01.245000+00:00",
+        "description": ""
+      },
+      {
+        "id": "88b71b81-2af1-47f1-b1b1-baaebbc8ee81",
+        "title": "URL du GetCapabilities du service wfs sur intranet",
+        "format": "wfs",
+        "filesize": null,
+        "mime": null,
+        "url": "https://ogc.geo-ide.e2.rie.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_38066/99cd7499-d4bc-49f0-9b76-455a162f4674.intranet.map&SERVICE=WFS&REQUEST=GetCapabilities",
+        "latest": "https://www.data.gouv.fr/api/1/datasets/r/88b71b81-2af1-47f1-b1b1-baaebbc8ee81",
+        "last_modified": "2024-11-15T17:07:01.245000+00:00",
+        "description": ""
+      }
+    ]
+  }
+]
