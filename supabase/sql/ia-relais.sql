@@ -116,3 +116,5 @@ alter table public.iri_ia_reglages add column if not exists comprendre_per_day i
 alter table public.iri_ia_usage add column if not exists parent bigint;
 -- 8 déc 2026 (carte d'Hervé) : web automatique des versions 42 coupé
 update public.iri_ia_reglages set web_auto = false where id = 1;
+-- 11 déc 2026 (carte d'Hervé) : plafond des ESSAYEURS (lui seul) porté à 60 questions par mois. Les autres formules ne changent pas.
+update public.iri_ia_reglages set user_max_month = 60 where id = 1;
