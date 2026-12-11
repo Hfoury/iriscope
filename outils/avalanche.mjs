@@ -82,8 +82,16 @@ function texte(xml, tag) {
   return t || null;
 }
 const niveau = v => (/^[1-5]$/.test(v || '') ? +v : null);
-// Les dates du bulletin n'ont pas de fuseau ; elles sont en temps universel (bulletin de 16 h à Paris = 14:00 en été).
-const date = v => (/^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?$/.test(v || '') ? (v.length === 16 ? v + ':00' : v) + 'Z' : null);
+// Les dates du bulletin n'ont pas de fuseau. Elles sont lues comme des heures de Paris (bulletins rédigés « vers 16 h » :
+// la plupart portent 16:00 en hiver) et publiées en temps universel. Non confirmé par Météo-France : écart possible d'une
+// heure ; ce choix fait expirer le bulletin au plus tôt, jamais trop tard.
+function date(v) {
+  if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?$/.test(v || '')) return null;
+  const naif = Date.parse((v.length === 16 ? v + ':00' : v) + 'Z');
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(new Date(naif)).map(x => [x.type, x.value]));
+  const decalage = Date.parse(`${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:${p.second}Z`) - naif;
+  return new Date(naif - decalage).toISOString().replace(/\.\d+Z$/, 'Z');
+}
 function zone(loc) {
   if (!loc) return null;
   const m = /^([<>])\s*(\d{3,4})$/.exec(loc);
