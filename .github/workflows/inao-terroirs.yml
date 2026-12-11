@@ -9,7 +9,7 @@ permissions:
 jobs:
   inao:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Lire data.gouv.fr
@@ -43,37 +43,44 @@ jobs:
           curl -sSL -A "$UA" --retry 2 -m 300 -o "site/produits-inao.csv" -w "csv %{http_code} %{size_download}\n" "https://www.inao.gouv.fr/resultat-recherche-produit/csv?page&_format=csv" || true
           # Famille de chaque produit : lue sur les cartes de la page « Rechercher un produit » (une page à la fois, sans presser le site)
           python3 - <<'PY'
-          import re, html, time, urllib.request, csv
-          out = csv.writer(open('site/produits-familles.csv', 'w', newline='', encoding='utf-8'), delimiter=';')
-          out.writerow(['Titre', 'Famille', 'Signes', 'Page'])
-          vides = 0
-          for p in range(0, 700):
-              try:
-                  rq = urllib.request.Request('https://www.inao.gouv.fr/rechercher-un-produit?page=%d' % p, headers={'User-Agent': 'robot-listes-publiques'})
-                  s = urllib.request.urlopen(rq, timeout=60).read().decode('utf-8', 'replace')
-              except Exception as e:
-                  print('page', p, 'echec', e); time.sleep(5); continue
-              arts = re.findall(r'<article.*?</article>', s, re.S)
-              n = 0
-              for a in arts:
+          import re, html, time, urllib.request, csv, concurrent.futures
+          def lire(p):
+              for essai in range(3):
+                  try:
+                      rq = urllib.request.Request('https://www.inao.gouv.fr/rechercher-un-produit?page=%d' % p, headers={'User-Agent': 'robot-listes-publiques'})
+                      s = urllib.request.urlopen(rq, timeout=90).read().decode('utf-8', 'replace')
+                      break
+                  except Exception as e:
+                      print('page', p, 'echec', e, flush=True); time.sleep(5)
+              else:
+                  return p, None
+              L = []
+              for a in re.findall(r'<article.*?</article>', s, re.S):
                   m = re.search(r'<a href="(/produit/[^"]+)">(.*?)</a>', a, re.S)
                   if not m: continue
                   d = re.search(r'fr-card__desc">(.*?)</p>', a, re.S)
                   fam = html.unescape(re.sub(r'<[^>]+>', ' ', d.group(1))).strip() if d else ''
                   bad = [html.unescape(re.sub(r'\s+', ' ', x)).strip() for x in re.findall(r'fr-badge">(.*?)</p>', a, re.S)]
-                  out.writerow([html.unescape(re.sub(r'\s+', ' ', m.group(2))).strip(), re.sub(r'\s+', ' ', fam), ' | '.join(bad), m.group(1)])
-                  n += 1
-              if n == 0:
-                  vides += 1
-                  if vides >= 2: break
-              else: vides = 0
-              time.sleep(0.4)
-          print('dernière page lue', p)
+                  L.append([html.unescape(re.sub(r'\s+', ' ', m.group(2))).strip(), re.sub(r'\s+', ' ', fam), ' | '.join(bad), m.group(1)])
+              return p, L
+          f = open('site/produits-familles.csv', 'w', newline='', encoding='utf-8')
+          out = csv.writer(f, delimiter=';'); out.writerow(['Titre', 'Famille', 'Signes', 'Page'])
+          rates = []
+          with concurrent.futures.ThreadPoolExecutor(4) as ex:
+              for p, L in ex.map(lire, range(0, 590)):
+                  if L is None: rates.append(p)
+                  else:
+                      out.writerows(L); f.flush()
+                  if p % 50 == 0: print('page', p, flush=True)
+          f.close()
+          open('site/pages-non-lues.txt', 'w').write(' '.join(map(str, rates)))
+          print('pages non lues', rates)
           PY
           wc -l site/produits-familles.csv; cut -d';' -f2 site/produits-familles.csv | sort | uniq -c | sort -rn | head -60
           date -u +%FT%TZ > date.txt
           cat liste-fichiers.txt; jq -r '.[] | .title + " | " + (.license // "?") + " | " + (.last_update // "?")' jeux.json
       - name: Ranger sur la branche de travail
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
