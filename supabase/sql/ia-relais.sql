@@ -118,3 +118,7 @@ alter table public.iri_ia_usage add column if not exists parent bigint;
 update public.iri_ia_reglages set web_auto = false where id = 1;
 -- 11 déc 2026 (carte d'Hervé) : plafond des ESSAYEURS (lui seul) porté à 60 questions par mois. Les autres formules ne changent pas.
 update public.iri_ia_reglages set user_max_month = 60 where id = 1;
+
+-- 11 déc 2026 18 h (carte d'Hervé) : plus de seuil mensuel pour les ESSAYEURS (lui seul) pendant les essais.
+-- 1000 = sans limite en pratique ; le plafond global de dépense du mois reste le garde-fou. Les autres formules ne changent pas.
+update public.iri_ia_reglages set user_max_month = 1000 where id = 1;
