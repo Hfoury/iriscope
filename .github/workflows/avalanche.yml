@@ -1,0 +1,50 @@
+name: Bulletin avalanche (Météo-France)
+
+# Chaque jour après la parution du bulletin (vers 16 h, heure de Paris), plus un passage le matin pour les bulletins
+# corrigés : le bulletin officiel d'estimation du risque d'avalanche de chaque massif est lu une fois sur l'API de
+# Météo-France (identifiants en secrets, jamais dans le code) et recopié tel quel, un petit fichier par massif, sur la
+# branche « avalanche » (lue par l'appli, jamais Météo-France en direct). Licence Ouverte 2.0. Aucun calcul maison.
+# Un massif dont la lecture échoue garde son fichier précédent ; si rien n'est lu, rien n'est publié.
+# POUR L'INSTANT : à la main seulement (premier essai sur accord d'Hervé). Horaires à remettre ensuite :
+#   schedule:
+#     - cron: '23 15,16,18 * * *'
+#     - cron: '11 6 * * *'
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avalanche
+  cancel-in-progress: false
+
+jobs:
+  avalanche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Publication précédente (si elle existe)
+        run: |
+          git clone -q --depth 1 -b avalanche "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" precedent || mkdir -p precedent
+          rm -rf precedent/.git
+      - name: Lecture des bulletins
+        env:
+          MF_API_KEY: ${{ secrets.MF_API_KEY }}
+          MF_APPLICATION_ID: ${{ secrets.MF_APPLICATION_ID }}
+          MF_CLIENT_ID: ${{ secrets.MF_CLIENT_ID }}
+          MF_CLIENT_SECRET: ${{ secrets.MF_CLIENT_SECRET }}
+        run: node outils/avalanche.mjs sortie precedent
+      - name: Publication sur la branche avalanche
+        run: |
+          cd sortie
+          git init -q -b avalanche
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Bulletins avalanche du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" avalanche
