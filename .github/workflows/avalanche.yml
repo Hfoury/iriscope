@@ -5,11 +5,11 @@ name: Bulletin avalanche (Météo-France)
 # Météo-France (identifiants en secrets, jamais dans le code) et recopié tel quel, un petit fichier par massif, sur la
 # branche « avalanche » (lue par l'appli, jamais Météo-France en direct). Licence Ouverte 2.0. Aucun calcul maison.
 # Un massif dont la lecture échoue garde son fichier précédent ; si rien n'est lu, rien n'est publié.
-# POUR L'INSTANT : à la main seulement (premier essai sur accord d'Hervé). Horaires à remettre ensuite :
-#   schedule:
-#     - cron: '23 15,16,18 * * *'
-#     - cron: '11 6 * * *'
+# Horaires en temps universel : 16 h 23, 17 h 23, 19 h 23 et 7 h 11 à Paris en hiver (une heure plus tard en été).
 on:
+  schedule:
+    - cron: '23 15,16,18 * * *'
+    - cron: '11 6 * * *'
   workflow_dispatch:
 
 permissions:
