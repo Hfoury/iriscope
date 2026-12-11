@@ -100,9 +100,10 @@ export async function lireFlux(pubMin, maxPages = 20) {
   const items = [];
   for (let p = 1; p <= maxPages; p++) {
     let t = '';
-    for (let k = 0; k < 3 && !t; k++) {
-      try { const r = await fetch(`https://azenda.re/feed/${p > 1 ? `?paged=${p}` : ''}`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return items; if (r.ok) t = await r.text(); else await sleep(3000); } catch (e) { await sleep(3000); }
+    for (let k = 0; k < 5 && !t; k++) {
+      try { const r = await fetch(`https://azenda.re/feed/${p > 1 ? `?paged=${p}` : ''}`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return items; if (r.ok) t = await r.text(); else await sleep(4000 * (k + 1)); } catch (e) { await sleep(4000 * (k + 1)); }
     }
+    if (!t && p === 1) throw new Error('flux Azenda illisible après 5 essais'); // erreur franche plutôt qu'un agenda vide silencieux
     const raw = t.split('<item>').slice(1); if (!raw.length) break;
     let ancien = 0;
     for (const it of raw) {
