@@ -40,11 +40,8 @@ jobs:
           for f in fichiers/*.csv; do [ -f "$f" ] && { echo "== $f"; head -c 1500 "$f"; echo; }; done > apercu-csv.txt || true
           # Site de l'INAO : plan du site et pages de produits (pour connaître la famille de chaque appellation)
           mkdir -p site
-          for U in sitemap.xml "sitemap.xml?page=1" "sitemap.xml?page=2" "sitemap.xml?page=3" robots.txt; do
-            curl -sSL -A "$UA" --retry 2 -m 60 -o "site/$(echo "$U" | tr '?=' '--')" -w "$U %{http_code} %{size_download}\n" "https://www.inao.gouv.fr/$U" || true
-          done
-          for U in igp-nougat-de-montelimar aop-beaufort; do
-            curl -sSL -A "$UA" --retry 2 -m 60 -o "site/$U.html" -w "$U %{http_code} %{size_download}\n" "https://www.inao.gouv.fr/$U" || true
+          for U in "rechercher-un-produit" "rechercher-un-produit?page=1" "rechercher-un-produit?page=2" "produit/nougat-de-montelimar-4392" "produit/4392" "node/4392"; do
+            curl -sSL -A "$UA" --retry 2 -m 60 -o "site/$(echo "$U" | tr '?=/' '---').html" -w "$U %{http_code} %{size_download} %{url_effective}\n" "https://www.inao.gouv.fr/$U" || true
           done
           date -u +%FT%TZ > date.txt
           cat liste-fichiers.txt; jq -r '.[] | .title + " | " + (.license // "?") + " | " + (.last_update // "?")' jeux.json
