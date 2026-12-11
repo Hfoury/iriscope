@@ -95,6 +95,7 @@ export function lire(xml, id, nom, chaine, releve) {
   const b = attrs(xml, 'BULLETINS_NEIGE_AVALANCHE');
   if (!b || (b.TYPEBULLETIN && b.TYPEBULLETIN !== 'BRA')) throw new Error('ce n\'est pas un bulletin BRA');
   if (b.ID && +b.ID !== +id) throw new Error(`bulletin du massif ${b.ID} reçu pour le massif ${id}`);
+  if (+id === 8 || +id === 40) console.log(`brut ${id} : DATEBULLETIN ${b.DATEBULLETIN} DATEDIFFUSION ${b.DATEDIFFUSION} DATEVALIDITE ${b.DATEVALIDITE} DATEECHEANCE ${b.DATEECHEANCE}`);
   const publie = date(b.DATEBULLETIN), valide = date(b.DATEVALIDITE) || date(b.DATEECHEANCE);
   if (!publie || !valide) throw new Error('dates du bulletin illisibles');
   const cart = (/<CARTOUCHERISQUE\b[\s\S]*?<\/CARTOUCHERISQUE>/.exec(xml) || [''])[0];
