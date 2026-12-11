@@ -1,0 +1,43 @@
+name: Listes INAO (terroirs)
+# Manuel uniquement : recopie les listes officielles de l'INAO publiées sur data.gouv.fr (Licence Ouverte)
+# sur la branche de travail « inao ». Rien n'est publié dans l'appli ni sur le site : c'est de la matière
+# pour préparer « La France des terroirs ». Les contours (gros fichiers de cartes) ne sont pas pris.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  inao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lire data.gouv.fr
+        run: |
+          set -u
+          mkdir -p /tmp/inao/fichiers && cd /tmp/inao
+          UA="robot-listes-publiques"
+          : > jeux.jsonl
+          for Q in "INAO aires geographiques AOC AOP" "INAO aire geographique IGP IG" "INAO produits sous signes de qualite" "INAO siqo" "institut national de l'origine et de la qualite"; do
+            curl -sS -A "$UA" --retry 3 -G "https://www.data.gouv.fr/api/1/datasets/" --data-urlencode "q=$Q" --data-urlencode "page_size=20" \
+              | jq -c '.data[] | select(((.organization.name // "") + " " + (.organization.acronym // "")) | test("INAO|origine et de la qualit"; "i"))' >> jeux.jsonl || true
+          done
+          jq -s 'unique_by(.id) | map({id, title, page, license, last_modified, last_update, frequency, organization: .organization.name, description, resources: [.resources[] | {id, title, format, filesize, mime, url, latest, last_modified, description}]})' jeux.jsonl > jeux.json
+          jq -r '.[] | .id as $d | .resources[] | select((.format // "" | ascii_downcase) as $f | ["csv","xlsx","xls","ods","json","txt","pdf"] | index($f)) | select((.filesize // 0) < 60000000) | [$d, .id, (.format|ascii_downcase), .latest] | @tsv' jeux.json > a-prendre.tsv
+          while IFS=$'\t' read -r D R F U; do
+            curl -sSL -A "$UA" --retry 3 --max-filesize 80000000 -o "fichiers/$D--$R.$F" "$U" || echo "ECHEC $D $R $U" >> echecs.txt
+          done < a-prendre.tsv
+          ls -la fichiers > liste-fichiers.txt
+          for f in fichiers/*.csv; do [ -f "$f" ] && { echo "== $f"; head -c 1500 "$f"; echo; }; done > apercu-csv.txt || true
+          date -u +%FT%TZ > date.txt
+          cat liste-fichiers.txt; jq -r '.[] | .title + " | " + (.license // "?") + " | " + (.last_update // "?")' jeux.json
+      - name: Ranger sur la branche de travail
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan inao
+          git rm -rfq .
+          mv /tmp/inao inao
+          git add inao
+          git commit -qm "Listes INAO (data.gouv.fr)"
+          git push -f origin inao
