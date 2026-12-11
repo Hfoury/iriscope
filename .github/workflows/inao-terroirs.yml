@@ -18,10 +18,19 @@ jobs:
           mkdir -p /tmp/inao/fichiers && cd /tmp/inao
           UA="robot-listes-publiques"
           : > jeux.jsonl
-          for Q in "INAO aires geographiques AOC AOP" "INAO aire geographique IGP IG" "INAO produits sous signes de qualite" "INAO siqo" "institut national de l'origine et de la qualite"; do
-            curl -sS -A "$UA" --retry 3 -G "https://www.data.gouv.fr/api/1/datasets/" --data-urlencode "q=$Q" --data-urlencode "page_size=20" \
-              | jq -c '.data[] | select(((.organization.name // "") + " " + (.organization.acronym // "")) | test("INAO|origine et de la qualit"; "i"))' >> jeux.jsonl || true
+          curl -sS -A "$UA" --retry 3 -G "https://www.data.gouv.fr/api/1/organizations/" --data-urlencode "q=INAO" --data-urlencode "page_size=20" -o orgs-brut.json -w "organisations: %{http_code}\n" || true
+          jq -c '[.data[]? | {id, name, acronym, slug}]' orgs-brut.json | tee organisations.json || true
+          for O in $(jq -r '.data[]? | select(((.name // "") + " " + (.acronym // "")) | test("INAO|origine et de la qualit"; "i")) | .id' orgs-brut.json); do
+            for P in 1 2 3; do
+              curl -sS -A "$UA" --retry 3 -G "https://www.data.gouv.fr/api/1/datasets/" --data-urlencode "organization=$O" --data-urlencode "page_size=100" --data-urlencode "page=$P" -w "\n" \
+                | jq -c '.data[]?' >> jeux.jsonl || true
+            done
           done
+          for Q in "aires geographiques AOC AOP" "aire geographique IGP"; do
+            curl -sS -A "$UA" --retry 3 -G "https://www.data.gouv.fr/api/1/datasets/" --data-urlencode "q=$Q" --data-urlencode "page_size=20" \
+              | jq -c '.data[]? | select(((.organization.name // "") + " " + (.organization.acronym // "") + " " + (.title // "")) | test("INAO|origine et de la qualit|AOC|IGP"; "i"))' >> jeux.jsonl || true
+          done
+          rm -f orgs-brut.json
           jq -s 'unique_by(.id) | map({id, title, page, license, last_modified, last_update, frequency, organization: .organization.name, description, resources: [.resources[] | {id, title, format, filesize, mime, url, latest, last_modified, description}]})' jeux.jsonl > jeux.json
           jq -r '.[] | .id as $d | .resources[] | select((.format // "" | ascii_downcase) as $f | ["csv","xlsx","xls","ods","json","txt","pdf"] | index($f)) | select((.filesize // 0) < 60000000) | [$d, .id, (.format|ascii_downcase), .latest] | @tsv' jeux.json > a-prendre.tsv
           while IFS=$'\t' read -r D R F U; do
