@@ -169,7 +169,12 @@ def main():
 
     # 12 déc 2026 (demande d'Hervé) : le fichier M2 NON prolongé (dossier voisin « ocean_tide ») dit quelles mailles sont de vraies
     # valeurs d'océan calculées et lesquelles sont du remplissage (autour de Brest, tout l'est de 4,57° O valait 2,19 m / 100°).
-    d_true = d.rstrip("/").rsplit("/", 1)[0] + "/ocean_tide"
+    parent = d.rstrip("/").rsplit("/", 1)[0]
+    # le dossier s'appelle « ocean_tide_20241025 » (vu le 12 déc 2026), le nom daté peut changer : on prend le plus récent de ce genre
+    cands = sorted(n.rstrip("/").rsplit("/", 1)[-1] for n in ftp.nlst(parent))
+    cands = [c for c in cands if c.startswith("ocean_tide") and "extrapolated" not in c and "non_structured" not in c]
+    d_true = parent + "/" + (cands[-1] if cands else "ocean_tide")
+    print("Dossier non prolongé :", d_true, flush=True)
     try:
         m2 = [n for n in ftp.nlst(d_true) if wave_of(n) == "M2"]
     except ftplib.Error as e:
