@@ -4,8 +4,8 @@
 // Ne publie rien : écrit une ligne « @@ {json} » par commune dans le journal. Usage : node outils/applis-stationnement.mjs <rang de départ> <nombre>
 const FROM = +(process.argv[2] || 0), COUNT = +(process.argv[3] || 100), T0 = Date.now(), BUDGET = 4.6 * 60 * 1000, MAXP = 12;
 const UA = 'IriScope-releve-stationnement/1.0 (+https://iriscope-app.fr)';
-const APPS = [['EasyPark', /easy\s?park/i], ['PayByPhone', /pay\s?by\s?phone/i], ['Flowbird', /flowbird/i], ['Whoosh', /whoosh/i], ['Indigo Neo', /indigo\s?neo|opngo/i],
-  ['PrestoPark', /presto\s?park/i], ['ParkNow', /parknow/i], ['Seety', /\bseety\b/i], ['TIMO', /\bTIMO\b/], ['Yespark', /yespark/i], ['Mobile City', /mobile\s?city/i], ['Stationner à', /appli(cation)?\s+(mobile\s+)?«?\s?stationn/i]];
+const APPS = [['EasyPark', /easy\s?park/i], ['PayByPhone', /pay\s?by\s?phone/i], ['Flowbird', /flowbird/i], ['Whoosh', /whoosh/i], ['Indigo Neo', /indigo\s?n[eé]o|n[eé]o\s?indigo|opngo/i],
+  ['PrestoPark', /presto\s?park/i], ['ParkNow', /parknow/i], ['Seety', /\bseety\b/i], ['TIMO', /\bTIMO\b|appli\w*\s+Timo\b/], ['Q-Park Connect', /q-?park\s?connect/i], ['Zenpark', /zenpark/i], ['Mobile City', /mobile\s?city/i], ['Stationner à', /appli(cation)?\s+(mobile\s+)?«?\s?stationn/i]];
 const CTX = /stationn|horodat|parking|parcm|se garer|paiement|payer|ticket/i;
 const KEY = /stationn|parking|se[- ]garer|horodat|parcm|voirie|deplace|mobilit|circul|voiture/i, KEY1 = /stationn|horodat|se[- ]garer|parcm/i;
 const get = (u, ms = 12000) => fetch(u, { headers: { 'user-agent': UA, accept: 'text/html,*/*', 'accept-language': 'fr' }, redirect: 'follow', signal: AbortSignal.timeout(ms) });
@@ -21,7 +21,7 @@ async function site(insee) {
 function links(html, base, dom) { const m = new Map(); for (const a of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi)) { const lab = text(a[2]).trim().slice(0, 80); if (!KEY.test(a[1] + ' ' + lab)) continue; try { const u = new URL(a[1], base); if (!/^https?:/.test(u.protocol) || reg(u.hostname) !== dom || /\.(pdf|jpe?g|png|zip|docx?|xlsx?)$/i.test(u.pathname)) continue; u.hash = ''; if (!m.has(u.href)) m.set(u.href, lab); } catch (e) { } } return m; }
 const score = (u, lab) => (KEY1.test(lab) ? 4 : 0) + (KEY1.test(u) ? 3 : 0) + (/pay|tarif|horodat|abonn/i.test(u + lab) ? 2 : 0) - (/actualit|agenda|travaux|arrete|conseil-municipal|compte-rendu/i.test(u) ? 3 : 0);
 async function one(c) {
-  const o = { c: c.nom, insee: c.code, dep: c.codeDepartement, pop: c.population, site: null, etat: '', applis: [], payant: null, pages: 0 };
+  const o = { c: c.nom, insee: c.code, dep: c.codeDepartement, pop: c.population, homo: c.homo, site: null, etat: '', applis: [], payant: null, pages: 0 };
   try {
     o.site = await site(c.code); if (!o.site) { o.etat = 'pas de site'; return o; }
     if (!/^https?:/.test(o.site)) o.site = 'https://' + o.site;
@@ -30,6 +30,7 @@ async function one(c) {
     const home = await r.text(), base = r.url, dom = reg(new URL(base).hostname), seen = new Set([base]), todo = [];
     const add = (html, from, depth) => { for (const [u, lab] of links(html, from, dom)) if (!seen.has(u)) { seen.add(u); todo.push({ u, lab, s: score(u, lab) - depth, depth }); } };
     add(home, base, 0); const first = todo.length; const pages = [];
+    if (!first) { try { const sm = await get(new URL('/sitemap.xml', base).href, 8000); if (sm.ok) { const x = await sm.text(); let n = 0; for (const m of x.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) { if (KEY1.test(m[1]) && !/\.xml$/.test(m[1]) && n < 6) { n++; if (!seen.has(m[1])) { seen.add(m[1]); todo.push({ u: m[1], lab: 'plan', s: 5, depth: 1 }); } } } } } catch (e) { } }
     for (const g of ['/?s=stationnement+payant', '/recherche?q=stationnement']) todo.push({ u: new URL(g, base).href, lab: 'recherche', s: 1, depth: 1, search: true });
     while (todo.length && pages.length < MAXP && Date.now() - T0 < BUDGET) { todo.sort((a, b) => b.s - a.s); const t = todo.shift(); if (t.s < 0 && pages.length > 2) break;
       try { const p = await get(t.u, 10000); if (!p.ok || !/html/.test(p.headers.get('content-type') || '')) continue; const h = await p.text(); if (!t.search) pages.push([p.url, h]); if (t.depth < 2) add(h, p.url, t.depth + 1); } catch (e) { } }
@@ -43,7 +44,9 @@ async function one(c) {
   return o;
 }
 let all = await (await get('https://geo.api.gouv.fr/communes?fields=nom,code,population,codeDepartement', 60000)).json();
-all = all.filter(c => c.population).sort((a, b) => b.population - a.population); const lot = all.slice(FROM, FROM + COUNT);
+all = all.filter(c => c.population).sort((a, b) => b.population - a.population); const nz = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ''); const cnt = {}; for (const c of all) cnt[nz(c.nom)] = (cnt[nz(c.nom)] || 0) + 1; for (const c of all) c.homo = cnt[nz(c.nom)];
+if (process.argv[4] === 'homo') { console.log('HOMO ' + JSON.stringify(all.slice(0, +process.argv[3]).filter(c => c.homo > 1).map(c => [c.code, c.nom, c.homo]))); process.exit(0); }
+const lot = all.slice(FROM, FROM + COUNT);
 console.log(`Lot : rangs ${FROM + 1} à ${FROM + lot.length} (${lot[0].nom} ${lot[0].population} hab. → ${lot.at(-1).nom} ${lot.at(-1).population} hab.)`);
 const res = [], q = [...lot];
 await Promise.all(Array.from({ length: 10 }, async () => { while (q.length && Date.now() - T0 < BUDGET) { const o = await one(q.shift()); res.push(o); console.log('@@ ' + JSON.stringify(o)); } }));
