@@ -138,3 +138,6 @@ alter table public.iri_ia_reglages add column if not exists comprendre_per_day_a
 -- iri_ia_formules pour l'instant : tout le monde est « gratuit » côté serveur). Plafond dur du mois : cap_usd_month. Fermer : testers_only = true.
 alter table public.iri_ia_reglages add column if not exists ouvert_le date;
 update public.iri_ia_reglages set testers_only = false, ouvert_le = current_date where id = 1 and ouvert_le is null;
+
+-- 12 déc 2026 : quota mensuel PROPRE à un essayeur (vide = user_max_month). Ex. : update public.iri_ia_testeurs set max_month = 100 where user_id = '…';
+alter table public.iri_ia_testeurs add column if not exists max_month int;

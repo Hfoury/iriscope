@@ -110,12 +110,13 @@ const handle = async (req: Request): Promise<Response> => {
   if (es) return down('db'); // base illisible : ce n'est pas « verrouillé »
   if (!s || !s.enabled) return json({ error: 'locked' }, 403);
   // Essayeur = dans iri_ia_testeurs (plan 'essai', quota user_max_month). Quand l'IA est ouverte à tous (testers_only = false), les autres passent en gratuit / premium / famille.
-  let tester = false;
+  let tester = false, maxEssai = 0;
   {
-    const { data: t, error: et } = await lire(() => db.from('iri_ia_testeurs').select('user_id').eq('user_id', uid).maybeSingle());
+    const { data: t, error: et } = await lire(() => db.from('iri_ia_testeurs').select('user_id,max_month').eq('user_id', uid).maybeSingle());
     if (et) return down('db');
     if (!t && s.testers_only) return json({ error: 'locked' }, 403);
     tester = !!t;
+    maxEssai = Number(t?.max_month) > 0 ? Number(t.max_month) : 0; // quota propre à cet essayeur (12 déc 2026), sinon user_max_month
   }
 
   // 3. Formule du compte (tenue par le serveur, jamais par l'appli) et compteurs du mois
@@ -125,7 +126,7 @@ const handle = async (req: Request): Promise<Response> => {
   if (ef) return down('db'); // sinon un abonné serait traité en gratuit
   const paid = f && (!f.until || new Date(f.until) > new Date()) && (f.plan === 'premium' || f.plan === 'famille');
   const plan: string = tester ? 'essai' : paid ? f!.plan : 'gratuit';
-  const limit = Number(plan === 'essai' ? s.user_max_month : plan === 'famille' ? s.family_per_month : plan === 'premium' ? s.premium_per_month : s.free_per_month) || 0;
+  const limit = Number(plan === 'essai' ? (maxEssai || s.user_max_month) : plan === 'famille' ? s.family_per_month : plan === 'premium' ? s.premium_per_month : s.free_per_month) || 0;
   let group: string[] = [uid];
   if (plan === 'famille' && f!.foyer) {
     const { data: g, error: eg } = await lire(() => db.from('iri_ia_formules').select('user_id').eq('foyer', f!.foyer).limit(20));
