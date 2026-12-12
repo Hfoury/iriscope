@@ -125,3 +125,7 @@ update public.iri_ia_reglages set user_max_month = 1000 where id = 1;
 
 -- 12 déc 2026 (Hervé) : la réponse disait « rien » (l'IA n'avait pas ce qui était demandé) → la recherche web de la même question n'est pas décomptée.
 alter table public.iri_ia_usage add column if not exists rien boolean not null default false;
+
+-- 12 déc 2026 (carte d'Hervé, 1 h 36) : RETOUR du web automatique. Quand IriScope n'a rien, l'IA cherche seule sur le web, une seule question comptée.
+-- Sans effet sur les versions qui n'envoient pas web_auto (43 à 49). Retour au bouton seul : web_auto = false.
+update public.iri_ia_reglages set web_auto = true where id = 1;
