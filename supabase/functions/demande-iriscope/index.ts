@@ -162,7 +162,8 @@ const handle = async (req: Request): Promise<Response> => {
     const qc = String(body?.q || '').trim().slice(0, MAX_Q);
     if (!qc) return json({ error: 'empty' }, 400);
     const day = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
-    const { data: cp } = await db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('kind', 'comprendre').gte('at', day).limit(500);
+    const { data: cp, error: ecp } = await lire(() => db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('kind', 'comprendre').gte('at', day).limit(500));
+    if (ecp) return down('db'); // lecture ratée : on ne saute pas le plafond du jour
     if ((cp || []).length >= Number(s.comprendre_per_day ?? 60)) return json({ error: 'quota', why: 'comprendre', plan, remaining }, 429);
     const worstC = (2000 * Number(s.usd_per_m_in) + 1500 * Number(s.usd_per_m_out)) / 1e6;
     if (spent + worstC > Number(s.cap_usd_month)) return json({ error: 'cap' }, 429);
@@ -212,7 +213,8 @@ const handle = async (req: Request): Promise<Response> => {
     if (!txt.trim() && !img) return json({ error: 'empty' }, 400);
     if (img.length > MAX_IMG) return json({ error: 'big' }, 413);
     const day = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
-    const { data: sh } = await db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('kind', 'partage').gte('at', day).limit(100);
+    const { data: sh, error: esh } = await lire(() => db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('kind', 'partage').gte('at', day).limit(100));
+    if (esh) return down('db');
     if ((sh || []).length >= Number(s.share_per_day)) return json({ error: 'quota', why: 'partages' }, 429);
     const worstS = ((3000 + 2500) * Number(s.usd_per_m_in) + 2500 * Number(s.usd_per_m_out)) / 1e6;
     if (spent + worstS > Number(s.cap_usd_month)) return json({ error: 'cap' }, 429);
@@ -266,7 +268,8 @@ const handle = async (req: Request): Promise<Response> => {
   // 5 bis. Web : une seule fois par question (de = id de la question d'origine)
   const de = web && !auto ? Number(body?.de) || 0 : 0;
   if (de) {
-    const { data: w } = await db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('parent', de).eq('kind', 'web').limit(1);
+    const { data: w, error: ew } = await lire(() => db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('parent', de).eq('kind', 'web').limit(1));
+    if (ew) return down('db'); // sinon une 2e recherche web passerait pour la même question
     if ((w || []).length) return json({ error: 'web_deja', plan, remaining }, 429);
     // 12 déc 2026 (Hervé) : la réponse d'origine (ou sa correction d'endroit) disait « rien » → ce web n'est pas décompté : une seule question au total.
     const { data: o } = await db.from('iri_ia_usage').select('id,at,counted,rien').eq('user_id', uid).or(`id.eq.${de},parent.eq.${de}`).limit(20);
@@ -280,8 +283,8 @@ const handle = async (req: Request): Promise<Response> => {
   if (endroit) {
     const { data: o } = await db.from('iri_ia_usage').select('id,user_id,at,counted,kind').eq('id', endroit).maybeSingle();
     if (o && o.user_id === uid && o.counted !== false && o.kind !== 'endroit' && Date.now() - new Date(o.at).getTime() < 24 * 3600 * 1000) {
-      const { data: e } = await db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('parent', endroit).eq('kind', 'endroit').eq('counted', false).limit(1);
-      free = !(e && e.length);
+      const { data: e, error: ee } = await lire(() => db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('parent', endroit).eq('kind', 'endroit').eq('counted', false).limit(1));
+      free = !ee && !(e && e.length); // lecture ratée : la correction est comptée, jamais offerte deux fois
     }
   }
 
