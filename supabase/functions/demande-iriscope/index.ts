@@ -196,7 +196,10 @@ const handle = async (req: Request): Promise<Response> => {
     if (!texte) return json({ ok: false, compris: qc, morceaux: [{ t: qc }], remaining, limit, plan });
     // 12 déc 2026 (Hervé) : la question elle-même corrigée (dictée mal entendue), pour que l'appli corrige le champ. Absent s'il n'y a rien à corriger.
     const cg = String(m?.corrige ?? '').replace(/\s+/g, ' ').trim().slice(0, MAX_Q);
-    const corrige = cg && cg !== qc.replace(/\s+/g, ' ') && cg.length >= qc.length * 0.6 && cg.length <= qc.length * 1.4 + 10 ? cg : '';
+    // Seulement si un MOT change vraiment : une différence de majuscules, d'accents, de tirets ou de ponctuation n'est pas une correction
+    // (sinon chaque question dictée, sans ponctuation, reviendrait « corrigée » et l'appli referait un tour pour rien).
+    const nu = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+    const corrige = cg && nu(cg) !== nu(qc) && cg.length >= qc.length * 0.6 && cg.length <= qc.length * 1.4 + 10 ? cg : '';
     return json({ ok: true, compris: texte, morceaux, ...(corrige ? { corrige } : {}), remaining, limit, plan });
   }
 
