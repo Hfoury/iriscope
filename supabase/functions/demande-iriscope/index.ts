@@ -109,12 +109,13 @@ const handle = async (req: Request): Promise<Response> => {
   const { data: s, error: es } = await lire(() => db.from('iri_ia_reglages').select('*').eq('id', 1).maybeSingle());
   if (es) return down('db'); // base illisible : ce n'est pas « verrouillé »
   if (!s || !s.enabled) return json({ error: 'locked' }, 403);
+  // Essayeur = dans iri_ia_testeurs (plan 'essai', quota user_max_month). Quand l'IA est ouverte à tous (testers_only = false), les autres passent en gratuit / premium / famille.
   let tester = false;
-  if (s.testers_only) {
+  {
     const { data: t, error: et } = await lire(() => db.from('iri_ia_testeurs').select('user_id').eq('user_id', uid).maybeSingle());
     if (et) return down('db');
-    if (!t) return json({ error: 'locked' }, 403);
-    tester = true;
+    if (!t && s.testers_only) return json({ error: 'locked' }, 403);
+    tester = !!t;
   }
 
   // 3. Formule du compte (tenue par le serveur, jamais par l'appli) et compteurs du mois

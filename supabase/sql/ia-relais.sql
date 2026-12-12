@@ -132,3 +132,9 @@ update public.iri_ia_reglages set web_auto = true where id = 1;
 
 -- 12 déc 2026 : « J'ai compris » pour les non-essayeurs (ouverture à tous) : 10 par jour au plus.
 alter table public.iri_ia_reglages add column if not exists comprendre_per_day_autres int not null default 10;
+
+-- 12 déc 2026 (accord écrit d'Hervé : « Ok ouvre à tous avec 3 questions par mois ») : OUVERTURE à tous les membres, UNE seule fois (la colonne ouvert_le
+-- empêche qu'une réinstallation rouvre ce qu'il aurait refermé). Formules : gratuit 3 / mois (enveloppe free_cap_usd_month à part), Premium 30, Famille 100 (rien dans
+-- iri_ia_formules pour l'instant : tout le monde est « gratuit » côté serveur). Plafond dur du mois : cap_usd_month. Fermer : testers_only = true.
+alter table public.iri_ia_reglages add column if not exists ouvert_le date;
+update public.iri_ia_reglages set testers_only = false, ouvert_le = current_date where id = 1 and ouvert_le is null;
