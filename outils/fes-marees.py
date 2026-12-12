@@ -131,15 +131,12 @@ def main():
     ports = read_ram()
     pts = {}  # (zone, i, j) -> {"lat", "lon", onde: (A, G)}
     tmp = Path(tempfile.mkdtemp())
-    for n in files:
-        w = wave_of(n)
-        if (time.time() - t0) / 60 > BUDGET_MIN:
-            print("Temps écoulé : arrêt avant", w, "; ondes restantes non lues", flush=True)
-            break
+
+    def fetch(full, w):
+        """Télécharge un fichier d'onde (5 essais, reconnexion : le serveur AVISO coupe parfois, 9 déc 2026) et le décompresse. None si échec."""
+        nonlocal ftp
         t1 = time.time()
-        full = n if n.startswith("/") else d.rstrip("/") + "/" + n
         raw = tmp / "onde.nc.xz"
-        # le serveur AVISO coupe parfois la connexion (9 déc 2026 : « Connection reset by peer » à la 6e onde) : on se reconnecte et on réessaie
         ok = False
         for essai in range(1, 6):
             try:
@@ -159,10 +156,8 @@ def main():
                 except (OSError, EOFError, ftplib.Error) as e2:
                     print(f"reconnexion ratée ({type(e2).__name__}: {e2})", flush=True)
         if not ok:
-            print("Abandon à", w, ": on publie les ondes déjà lues", flush=True)
-            break
-        mo = raw.stat().st_size / 1e6
-        print(f"{w} téléchargé : {mo:.0f} Mo en {time.time() - t1:.0f} s", flush=True)
+            return None
+        print(f"{w} téléchargé : {raw.stat().st_size / 1e6:.0f} Mo en {time.time() - t1:.0f} s", flush=True)
         nc = tmp / "onde.nc"
         if full.endswith(".xz"):
             with lzma.open(raw) as src, open(nc, "wb") as dst:
@@ -170,7 +165,47 @@ def main():
             raw.unlink()
         else:
             raw.rename(nc)
+        return nc
+
+    # 12 déc 2026 (demande d'Hervé) : le fichier M2 NON prolongé (dossier voisin « ocean_tide ») dit quelles mailles sont de vraies
+    # valeurs d'océan calculées et lesquelles sont du remplissage (autour de Brest, tout l'est de 4,57° O valait 2,19 m / 100°).
+    d_true = d.rstrip("/").rsplit("/", 1)[0] + "/ocean_tide"
+    try:
+        m2 = [n for n in ftp.nlst(d_true) if wave_of(n) == "M2"]
+    except ftplib.Error as e:
+        m2 = []
+        print("Lecture de", d_true, "impossible :", e, flush=True)
+    if not m2:
+        parent = d_true.rsplit("/", 1)[0]
+        print("Contenu de", parent, ":", ftp.nlst(parent), flush=True)
+        raise SystemExit("Fichier M2 non prolongé introuvable : rien n'est lancé")
+    nc = fetch(m2[0] if m2[0].startswith("/") else d_true + "/" + m2[0], "M2 non prolongé")
+    if nc is None:
+        raise SystemExit("Téléchargement du M2 non prolongé raté")
+    ds, lat_t, lon_t, A, G, _ = read_grid(nc)
+    true = {}
+    for z, (la0, la1, lo0, lo1) in ZONES.items():
+        ii = np.where((lat_t >= la0) & (lat_t <= la1))[0]
+        jj = lon_indices(lon_t, lo0, lo1)
+        true[z] = ~np.isnan(box(A, ii, jj)) & ~np.isnan(box(G, ii, jj))
+        print(z, ": mailles vraies", int(true[z].sum()), "sur", true[z].size, flush=True)
+    ds.close()
+    nc.unlink()
+
+    for n in files:
+        w = wave_of(n)
+        if (time.time() - t0) / 60 > BUDGET_MIN:
+            print("Temps écoulé : arrêt avant", w, "; ondes restantes non lues", flush=True)
+            break
+        t1 = time.time()
+        full = n if n.startswith("/") else d.rstrip("/") + "/" + n
+        nc = fetch(full, w)
+        if nc is None:
+            print("Abandon à", w, ": on publie les ondes déjà lues", flush=True)
+            break
         ds, lat, lon, A, G, scale = read_grid(nc)
+        if lat.shape != lat_t.shape or lon.shape != lon_t.shape or not (np.allclose(lat, lat_t, atol=1e-4) and np.allclose(lon, lon_t, atol=1e-4)):
+            raise SystemExit("La grille prolongée et la grille non prolongée diffèrent : drapeau impossible")
         lon180 = np.where(lon > 180, lon - 360, lon)
         for z, (la0, la1, lo0, lo1) in ZONES.items():
             ii = np.where((lat >= la0) & (lat <= la1))[0]
@@ -182,7 +217,7 @@ def main():
             # le fichier « extrapolated » est prolongé sur les terres : pas de masque de rivage possible, on garde toutes les mailles valides de la boîte
             for (i, j) in np.argwhere(~np.isnan(a) & ~np.isnan(g)):
                 key = (z, int(i), int(j))
-                p = pts.setdefault(key, {"lat": float(lat[ii.min() + i]), "lon": float(lon180[jj[j]])})
+                p = pts.setdefault(key, {"lat": float(lat[ii.min() + i]), "lon": float(lon180[jj[j]]), "v": int(true[z][i, j])})
                 p[w] = (float(a[i, j]), float(g[i, j]) % 360)
         ds.close()
         nc.unlink()
@@ -195,26 +230,28 @@ def main():
     waves, tiles = write_out(pts, ports)
     print(len(tiles), "tuiles,", len(pts), "points,", len(ports), "ports,", len(waves), "ondes", flush=True)
     # garde-fou (10 déc 2026 : une extraction « réussie » n'avait aucun point sur la côte bretonne)
-    d = min((math.hypot((p["lat"] - 48.3829) * 111, (p["lon"] + 4.4948) * 74) for p in pts.values()), default=1e9)
-    print(f"Point le plus proche de Brest : {d:.1f} km", flush=True)
+    d, v = min(((math.hypot((p["lat"] - 48.3829) * 111, (p["lon"] + 4.4948) * 74), p["v"]) for p in pts.values()), default=(1e9, 0))
+    print(f"Point le plus proche de Brest : {d:.1f} km, drapeau {v} ; mailles vraies : {sum(p['v'] for p in pts.values())} sur {len(pts)}", flush=True)
     if d > 10:
         raise SystemExit("Aucun point FES près de Brest : extraction fausse, rien n'est publié")
 
 
 def write_out(pts, ports):
     """Écrit tuiles, ports et index avec les ondes déjà lues (appelé après chaque onde)."""
-    waves = sorted({w for p in pts.values() for w in p if w not in ("lat", "lon")})
+    waves = sorted({w for p in pts.values() for w in p if w not in ("lat", "lon", "v")})
     tiles = defaultdict(list)
     for p in pts.values():
         row = [round(p["lat"], 4), round(p["lon"], 4)]
         for w in waves:
             A_, G_ = p.get(w, (0.0, 0.0))
             row += [round(A_ * 1000), round(G_ * 10)]
+        row.append(p["v"])  # dernier champ : 1 = vraie maille d'océan FES, 0 = valeur prolongée (remplissage)
         tiles[f"{math.floor(p['lat'] * 4) / 4:g}_{math.floor(p['lon'] * 4) / 4:g}"].append(row)
     for k, rows in tiles.items():
-        (OUT / f"{k}.json").write_text(json.dumps({"w": waves, "p": rows}, separators=(",", ":")))
+        (OUT / f"{k}.json").write_text(json.dumps({"w": waves, "v": 1, "p": rows}, separators=(",", ":")))
     (OUT / "ports.json").write_text(json.dumps(ports, ensure_ascii=False, separators=(",", ":")))
     (OUT / "index.json").write_text(json.dumps({"tuiles": sorted(tiles), "ondes": waves, "points": len(pts), "ports": len(ports),
+                                                "drapeau": "dernier champ de chaque point : 1 = vraie maille FES, 0 = valeur prolongée ; tuile marquée \"v\":1",
                                                 "source": "FES2022 (CNES, LEGOS, NOVELTIS, CLS ; AVISO) DOI 10.24400/527896/A01-2024.004 ; niveaux moyens Shom RAM (Licence Ouverte 2.0)"},
                                                ensure_ascii=False))
     return waves, tiles
