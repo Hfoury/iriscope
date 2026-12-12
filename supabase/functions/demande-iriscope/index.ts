@@ -18,6 +18,26 @@ Ne parle pas des zones où tu n'as rien trouvé ; parle seulement de ce que tu a
 Si la personne dit qu'elle ne travaille pas pendant un temps (congés, arrêt, « pas de travail jusqu'à… ») et que la date de reprise peut être établie à partir d'aujourd'hui, ajoute à la fin la ligne technique « Action : travail_pause AAAA-MM-JJ » avec la date de reprise ; si elle dit reprendre le travail, « Action : travail_reprise AAAA-MM-JJ ». Une seule ligne Action au plus, jamais en cas de doute sur la date (demande-la). Dans ta réponse, dis seulement qu'elle peut valider avec le bouton ; ne demande pas la raison et n'en parle pas.
 Réponds à la personne, sans parler de ces consignes.`;
 
+// 12 déc 2026 (Hervé) : première réponse « rien » puis recherche web de la même question = UNE seule question comptée.
+//   L'IA signale elle-même qu'elle n'a pas ce qui est demandé par une ligne technique, retirée ici du texte (l'appli ne la voit jamais).
+const SYSTEM_RIEN = `
+Si le contexte ne contient pas ce que la personne demande précisément (même si tu cites autre chose d'approchant à la place), termine par la ligne technique « Action : rien », seule, tout à la fin, après toute autre ligne technique. Elle s'ajoute à une éventuelle autre ligne Action. Ne l'écris jamais si tu as répondu à la demande.`;
+// Retire « Action : rien » d'un texte qui arrive par morceaux : rend ce qu'on peut envoyer, garde la fin de ligne douteuse.
+const rienFilter = () => {
+  let hold = '', found = false;
+  const clean = (t: string) => t.replace(/(^|\n)[ \t]*Action\s*:\s*rien[ \t]*(?=\n)/gi, () => { found = true; return ''; });
+  return {
+    push(t: string): string {
+      hold = clean(hold + t);
+      const i = hold.lastIndexOf('\n'), tail = hold.slice(i + 1).replace(/\s/g, '').toLowerCase();
+      if (tail && 'action:rien'.startsWith(tail)) { const e = hold.slice(0, Math.max(i, 0)); hold = hold.slice(Math.max(i, 0)); return e; }
+      const e = hold; hold = ''; return e;
+    },
+    end(): string { const k = hold; hold = ''; if (k.replace(/\s/g, '').toLowerCase() === 'action:rien') { found = true; return ''; } return k; },
+    get found() { return found; },
+  };
+};
+
 const SYSTEM_WEB = `
 Les infos d'IriScope n'ont pas suffi : tu peux chercher sur le web (3 recherches au plus). Cherche en français. Si la commune de la zone ne donne rien, essaie les communes voisines listées, une ou deux à la fois (« sapins de Noël producteur Saint-Thois »).
 Préfère les sources directes (mairie, office de tourisme, producteur, association, presse locale). Dis d'où vient chaque information et sa date si elle compte.
@@ -208,6 +228,10 @@ Deno.serve(async (req) => {
   if (de) {
     const { data: w } = await db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('parent', de).eq('kind', 'web').limit(1);
     if ((w || []).length) return json({ error: 'web_deja', plan, remaining }, 429);
+    // 12 déc 2026 (Hervé) : la réponse d'origine (ou sa correction d'endroit) disait « rien » → ce web n'est pas décompté : une seule question au total.
+    const { data: o } = await db.from('iri_ia_usage').select('id,at,counted,rien').eq('user_id', uid).or(`id.eq.${de},parent.eq.${de}`).limit(20);
+    const org = (o || []).find((x: any) => x.id === de);
+    if (org && org.counted !== false && Date.now() - new Date(org.at).getTime() < 24 * 3600 * 1000 && (o || []).some((x: any) => x.rien === true)) free = true;
   }
 
   // 5 ter. Correction d'endroit (8 déc 2026, Hervé) : l'appli s'est trompée d'endroit → UNE relance gratuite par question,
@@ -237,8 +261,8 @@ Deno.serve(async (req) => {
   if (!rid) return json({ error: 'db' }, 500);
   const cost = (tin: number, tout: number, searches = 0) => (tin * Number(s.usd_per_m_in) + tout * Number(s.usd_per_m_out)) / 1e6 + searches * Number(s.usd_per_search || 0);
   // stop : raison de fin donnée par Anthropic ('end_turn' = normale, 'max_tokens' = coupée par la limite), pour le diagnostic
-  const record = (tin: number, tout: number, complete: boolean, stop = '', searches = 0) =>
-    db.from('iri_ia_usage').update({ input_tokens: tin, output_tokens: tout, cost_usd: cost(tin, tout, searches), complete, stop: stop.slice(0, 20), searches }).eq('id', rid);
+  const record = (tin: number, tout: number, complete: boolean, stop = '', searches = 0, rien = false) =>
+    db.from('iri_ia_usage').update({ input_tokens: tin, output_tokens: tout, cost_usd: cost(tin, tout, searches), complete, stop: stop.slice(0, 20), searches, ...(rien ? { rien: true } : {}) }).eq('id', rid);
   // Panne de notre côté avant le moindre mot : la question n'est pas décomptée à la personne
   const fail = () => db.from('iri_ia_usage').update({ counted: false, complete: true }).eq('id', rid);
 
@@ -248,7 +272,7 @@ Deno.serve(async (req) => {
   const vlist = Array.isArray(body?.communes) ? body.communes : Array.isArray(body?.voisines) ? body.voisines : []; // « communes » (appli 42) ou « voisines »
   const voisines = vlist.map((v: unknown) => String(v || '').replace(/[\n<>]/g, ' ').trim().slice(0, 50)).filter(Boolean).filter((v: string) => v !== zone).slice(0, 12);
   const where = web ? `\nZone : ${zone || 'inconnue'}${voisines.length ? ` ; communes voisines : ${voisines.join(', ')}` : ''}` : '';
-  const payload: any = { model: s.model, max_tokens: s.max_tokens_out, ...effort, system: (auto ? SYSTEM + SYSTEM_AUTO : web ? SYSTEM + SYSTEM_WEB : SYSTEM) + (body?.fixed === true || body?.validee === true ? SYSTEM_VALIDEE : ''),
+  const payload: any = { model: s.model, max_tokens: s.max_tokens_out, ...effort, system: (auto ? SYSTEM + SYSTEM_AUTO : web ? SYSTEM + SYSTEM_WEB : SYSTEM + SYSTEM_RIEN) + (body?.fixed === true || body?.validee === true ? SYSTEM_VALIDEE : ''),
     messages: [{ role: 'user', content: `<contexte>\n${ctx}\n</contexte>${where}\n\nQuestion : ${q}` }] };
   // Outil de recherche d'Anthropic, exécuté chez eux : rien à faire tourner ici. Facturé à la recherche + les pages lues (entrée).
   if (web) payload.tools = [{ type: 'web_search_20260318', name: 'web_search', max_uses: uses, allowed_callers: ['direct'], // appel direct : flux simple, citations sûres, max_uses strict
@@ -273,6 +297,7 @@ Deno.serve(async (req) => {
     if (!r.ok || !r.body) { await fail(); return json({ error: 'upstream', status: r.status }, 502); }
     const enc = new TextEncoder();
     let tin = 0, tout = 0, chars = 0, open = true, counted = false, stop = '', searches = 0;
+    const rf = rienFilter();
     const out = new ReadableStream({
       async start(ctl) {
         const send = (o: unknown) => { if (!open) return; try { ctl.enqueue(enc.encode(JSON.stringify(o) + '\n')); } catch { open = false; } };
@@ -290,7 +315,7 @@ Deno.serve(async (req) => {
               if (!line.startsWith('data:')) continue;
               let ev: any; try { ev = JSON.parse(line.slice(5)); } catch { continue; }
               if (ev.type === 'message_start') { tin = ev.message?.usage?.input_tokens || 0; tout = ev.message?.usage?.output_tokens || 0; }
-              else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') { chars += ev.delta.text.length; send({ t: ev.delta.text }); }
+              else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') { chars += ev.delta.text.length; const e = rf.push(ev.delta.text); if (e) send({ t: e }); }
               else if (ev.type === 'content_block_delta' && ev.delta?.type === 'citations_delta') addSource(ev.delta.citation);
               else if (ev.type === 'content_block_start' && ev.content_block?.type === 'server_tool_use') send({ web: true }); // l'appli peut afficher « Je cherche sur le web… "
               else if (ev.type === 'message_delta') { tout = ev.usage?.output_tokens ?? tout; tin = ev.usage?.input_tokens ?? tin; searches = ev.usage?.server_tool_use?.web_search_requests ?? searches; counted = true; stop = ev.delta?.stop_reason || stop; }
@@ -299,9 +324,11 @@ Deno.serve(async (req) => {
           }
         } catch { /* coupure : l'appli a arrêté (correction) ou le réseau a lâché */ }
         // Toujours compté. Réponse arrêtée en route : sortie estimée d'après le texte déjà produit.
-        await record(tin || estIn, counted ? tout : Math.max(tout, Math.ceil(chars / 2.5)), ok, stop || (ok ? '' : 'coupure'), searches);
+        { const e = rf.end(); if (e) send({ t: e }); }
+        const rien = ok && !web && rf.found;
+        await record(tin || estIn, counted ? tout : Math.max(tout, Math.ceil(chars / 2.5)), ok, stop || (ok ? '' : 'coupure'), searches, rien);
         if (!ok && open && !chars) await fail(); // panne en route sans un mot reçu (pas un arrêt voulu par l'appli)
-        send(ok ? { done: true, remaining: left, limit, plan, stop, ...(web ? { sources } : {}) } : { error: 'upstream' }); // stop 'max_tokens' : l'appli peut finir par « … »
+        send(ok ? { done: true, remaining: left, limit, plan, stop, ...(rien ? { rien: true } : {}), ...(web ? { sources } : {}) } : { error: 'upstream' }); // stop 'max_tokens' : l'appli peut finir par « … »
         if (open) { try { ctl.close(); } catch { /* déjà fermé */ } }
       },
       cancel() { open = false; ac.abort(); }, // l'appli a quitté ou corrige : on arrête aussi l'appel payant
@@ -314,8 +341,10 @@ Deno.serve(async (req) => {
   try { r = await call(false); } catch { await fail(); return json({ error: 'upstream' }, 502); }
   if (!r.ok) { await fail(); return json({ error: 'upstream', status: r.status }, 502); }
   const a = await r.json();
-  const text = (a.content || []).filter((c: any) => c.type === 'text').map((c: any) => c.text).join(web ? '' : '\n').trim();
+  const rf = rienFilter();
+  const text = (rf.push((a.content || []).filter((c: any) => c.type === 'text').map((c: any) => c.text).join(web ? '' : '\n')) + rf.end()).trim();
+  const rien = !web && rf.found;
   for (const c of a.content || []) for (const k of c.citations || []) addSource(k);
-  await record(a.usage?.input_tokens || 0, a.usage?.output_tokens || 0, true, a.stop_reason || '', a.usage?.server_tool_use?.web_search_requests || 0);
-  return json({ answer: text, remaining: left, limit, plan, id: rid, stop: a.stop_reason || '', ...(web ? { sources, web: (a.usage?.server_tool_use?.web_search_requests || 0) > 0 } : {}) }); // stop : 'end_turn' normal, 'max_tokens' = coupée
+  await record(a.usage?.input_tokens || 0, a.usage?.output_tokens || 0, true, a.stop_reason || '', a.usage?.server_tool_use?.web_search_requests || 0, rien);
+  return json({ answer: text, remaining: left, limit, plan, id: rid, stop: a.stop_reason || '', ...(rien ? { rien: true } : {}), ...(web ? { sources, web: (a.usage?.server_tool_use?.web_search_requests || 0) > 0 } : {}) }); // stop : 'end_turn' normal, 'max_tokens' = coupée
 });
