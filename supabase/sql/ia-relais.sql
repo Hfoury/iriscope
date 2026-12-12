@@ -129,3 +129,6 @@ alter table public.iri_ia_usage add column if not exists rien boolean not null d
 -- 12 déc 2026 (carte d'Hervé, 1 h 36) : RETOUR du web automatique. Quand IriScope n'a rien, l'IA cherche seule sur le web, une seule question comptée.
 -- Sans effet sur les versions qui n'envoient pas web_auto (43 à 49). Retour au bouton seul : web_auto = false.
 update public.iri_ia_reglages set web_auto = true where id = 1;
+
+-- 12 déc 2026 : « J'ai compris » pour les non-essayeurs (ouverture à tous) : 10 par jour au plus.
+alter table public.iri_ia_reglages add column if not exists comprendre_per_day_autres int not null default 10;
