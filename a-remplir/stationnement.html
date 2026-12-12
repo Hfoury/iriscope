@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IriScope : stationnement, grandes villes à compléter</title>
+<meta name="robots" content="noindex"><meta name="x-claude-search" content="Petite page pour compléter, ville par ville, l'application qui sert à payer le stationnement dans les grandes villes que le robot n'a pas pu lire. Une ville à la fois en gros caractères, un bouton pour lancer la recherche, et des boutons de réponse rapides. Les réponses sont enregistrées au fur et à mesure.">
+<style>
+/* VOICE calme et lisible, pour une tablette, sans fatigue des yeux
+   IDEA un carnet de relevé : une fiche par ville, on tourne la page
+   PICTURE la fiche de la ville elle-même, en très grand
+   COLOUR bleu nuit IriScope, orange pour l'action avec texte marine
+   TYPE Atkinson Hyperlegible, conçue pour la lisibilité ; LAYOUT une colonne */
+:root{color-scheme:light dark;--bg:light-dark(#eef4f9,#0d1b26);--card:light-dark(#fff,#152a38);--ink:light-dark(#152a38,#eef4f9);--soft:light-dark(#4a5d6b,#a9bccb);--line:light-dark(#c9d8e4,#2b4458);--or:#F58426;--marine:#152A38;--sky:light-dark(#d9eefa,#1d3a50);--ok:light-dark(#1f7a4d,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:24px;line-height:1.2;margin:0 0 4px}
+.sub{color:var(--soft);font-size:16px;margin:0 0 16px}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:0 0 6px}.bar i{display:block;height:100%;background:var(--or);transition:width .3s}
+.count{font-size:16px;color:var(--soft);margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px;box-shadow:0 6px 20px rgba(0,20,40,.12)}
+.tag{display:inline-block;font-size:15px;padding:3px 12px;border-radius:99px;background:var(--sky);margin-bottom:10px}
+.ville{font-size:clamp(34px,9vw,48px);line-height:1.05;font-weight:700;margin:0 0 8px;text-wrap:balance}
+.hint{font-size:18px;color:var(--soft);margin:0 0 18px}
+.search{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.search a{flex:1 1 200px;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:14px;font-weight:700;text-decoration:none;font-size:19px;border:2px solid var(--or);color:var(--ink)}
+.search a.main{background:var(--or);color:var(--marine)}
+.copy{flex:1 1 100%;display:flex;gap:10px;align-items:center;background:var(--sky);border-radius:14px;padding:8px 8px 8px 14px}
+.copy span{flex:1;font-size:18px;user-select:all;-webkit-user-select:all}
+.copy button{min-height:48px;padding:0 14px;border-radius:12px;border:2px solid var(--or);background:var(--card);color:var(--ink);font-weight:700;font-size:16px}
+.lab{font-size:16px;color:var(--soft);margin:4px 0 8px}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+button{font:inherit;cursor:pointer}
+.apps button{min-height:56px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;font-weight:700}
+.apps button.on{border-color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}
+.free{display:flex;gap:10px;margin-top:12px}
+.free input{flex:1;min-height:56px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;padding:0 14px}
+.free button{min-height:56px;padding:0 18px;border-radius:14px;border:0;background:var(--or);color:var(--marine);font-weight:700}
+.saved{min-height:28px;margin-top:12px;font-size:17px;color:var(--ok);font-weight:700}
+.nav{display:flex;gap:10px;margin-top:16px}
+.nav button{flex:1;min-height:56px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:700}
+.list{margin-top:28px}.list summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.list ol{padding-left:1.4em;margin:8px 0;font-size:17px}.list li{padding:4px 0;cursor:pointer}.list li b{color:var(--ok)}
+.note{font-size:15px;color:var(--soft);margin-top:18px}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+</head>
+<body>
+<main>
+<h1>Stationnement : les grandes villes qui manquent</h1>
+<p class="sub">Les villes de plus de 50 000 habitants que le robot n'a pas pu lire, de la plus grande à la plus petite. Une fiche à la fois. Tes réponses restent sur cet appareil, tu peux fermer et revenir quand tu veux. Quand tu as fini (ou en cours de route), touche « Envoyer mes réponses ».</p>
+<div class="bar"><i id="bar"></i></div>
+<div class="count" id="count"></div>
+<section class="card" aria-live="polite">
+  <span class="tag" id="tag"></span>
+  <h2 class="ville" id="ville"></h2>
+  <p class="hint" id="hint"></p>
+  <div class="search" id="search"></div>
+  <p class="lab">Ta réponse</p>
+  <div class="apps" id="apps"></div>
+  <form class="free" id="free"><input id="autre" placeholder="Autre appli ou remarque" autocomplete="off"><button type="submit">OK</button></form>
+  <div class="saved" id="saved"></div>
+</section>
+<div class="nav"><button id="prev" type="button">‹ Précédente</button><button id="next" type="button">Suivante ›</button></div>
+<details class="list"><summary>Voir toutes les villes</summary><ol id="all"></ol></details>
+<div class="nav"><button id="send" type="button" style="background:var(--or);color:var(--marine);border-color:var(--or)">✉️ Envoyer mes réponses</button></div>
+<div class="nav"><button id="copyall" type="button">📋 Copier mes réponses</button></div>
+<p class="note" id="note">« Envoyer » ouvre ta messagerie avec un mail tout prêt pour contact@iriscope-app.fr. Si rien ne s'ouvre, « Copier » met tes réponses en mémoire : colle-les dans un mail ou un message.</p>
+</main>
+<script>
+{
+// [ville, département, catégorie, applis citées par la mairie, code INSEE]
+const V=[["Boulogne-Billancourt", "92", "rien", "", "92012"], ["Argenteuil", "95", "illisible", "", "95018"], ["Tourcoing", "59", "payant", "", "59599"], ["Vitry-sur-Seine", "94", "payant", "", "94081"], ["Asnières-sur-Seine", "92", "payant", "", "92004"], ["Créteil", "94", "payant", "", "94028"], ["Colombes", "92", "illisible", "", "92025"], ["Aubervilliers", "93", "rien", "", "93001"], ["Dunkerque", "59", "illisible", "", "59183"], ["Nouméa", "988", "rien", "", "98818"], ["Béziers", "34", "gratuit", "", "34032"], ["Pau", "64", "illisible", "", "64445"], ["Antibes", "06", "conf", "Flowbird", "06004"], ["Saint-Maur-des-Fossés", "94", "payant", "", "94068"], ["Fort-de-France", "972", "rien", "", "97209"], ["Noisy-le-Grand", "93", "illisible", "", "93051"], ["Drancy", "93", "conf", "EasyPark", "93029"], ["Mamoudzou", "976", "payant", "", "97611"], ["Cergy", "95", "rien", "", "95127"], ["Levallois-Perret", "92", "rien", "", "92044"], ["Issy-les-Moulineaux", "92", "payant", "", "92040"], ["Calais", "62", "rien", "", "62193"], ["Pessac", "33", "illisible", "", "33318"], ["Évry-Courcouronnes", "91", "illisible", "", "91228"], ["Vénissieux", "69", "payant", "", "69259"], ["Valence", "26", "illisible", "", "26362"], ["Clichy", "92", "payant", "", "92024"], ["Bourges", "18", "illisible", "", "18033"], ["La Seyne-sur-Mer", "83", "illisible", "", "83126"], ["Montauban", "82", "illisible", "", "82121"], ["Villeneuve-d'Ascq", "59", "payant", "", "59009"], ["Cayenne", "973", "illisible", "", "97302"], ["Le Blanc-Mesnil", "93", "rien", "", "93007"], ["Pantin", "93", "illisible", "", "93055"], ["Sarcelles", "95", "payant", "", "95585"], ["Saint-André", "974", "rien", "", "97409"], ["Clamart", "92", "illisible", "", "92023"], ["Narbonne", "11", "illisible", "", "11262"], ["Bobigny", "93", "illisible", "", "93008"], ["Meaux", "77", "illisible", "", "77284"], ["Maisons-Alfort", "94", "payant", "", "94046"], ["Hyères", "83", "conf", "Flowbird", "83069"], ["Beauvais", "60", "illisible", "", "60057"], ["Saint-Louis", "974", "rien", "", "97414"], ["Corbeil-Essonnes", "91", "illisible", "", "91174"], ["Saint-Laurent-du-Maroni", "973", "payant", "", "97311"], ["Cholet", "49", "conf", "PayByPhone", "49099"], ["Bayonne", "64", "illisible", "", "64102"], ["Fontenay-sous-Bois", "94", "rien", "", "94033"], ["Saint-Ouen-sur-Seine", "93", "rien", "", "93070"], ["Cagnes-sur-Mer", "06", "payant", "", "06027"], ["Vaulx-en-Velin", "69", "payant", "", "69256"], ["Épinay-sur-Seine", "93", "payant", "", "93031"], ["Sevran", "93", "rien", "", "93071"], ["Arles", "13", "illisible", "", "13004"], ["Les Abymes", "971", "illisible", "", "97101"], ["Gennevilliers", "92", "payant", "", "92036"], ["Saint-Herblain", "44", "rien", "", "44162"], ["Six-Fours-les-Plages", "83", "conf", "Flowbird", "83129"], ["Villeneuve-Saint-Georges", "94", "conf", "Whoosh", "94078"], ["Dreux", "28", "conf", "Whoosh", "28134"], ["Armentières", "59", "conf", "Flowbird", "59017"], ["Millau", "12", "conf", "Flowbird+Stationner à", "12145"], ["Mitry-Mory", "77", "conf", "Flowbird+EasyPark", "77294"], ["Royan", "17", "conf", "Flowbird", "17306"]];
+const TAG={conf:"À confirmer",illisible:"Le site de la mairie refuse le robot",payant:"Payant, mais la mairie ne cite pas d'appli",rien:"Page stationnement pas trouvée",gratuit:"Peut-être gratuit"};
+const HINT={illisible:"Je n'ai pas pu lire le site de cette mairie.",payant:"Le site de la mairie parle d'horodateurs ou de zones payantes, sans nommer d'appli. Il n'y en a peut-être pas.",rien:"Je n'ai pas trouvé la page stationnement sur le site de la mairie.",gratuit:"Le site de la mairie semble dire que le stationnement est gratuit."};
+const APPS=["PayByPhone","EasyPark","Indigo Neo","PrestoPark","TIMO","City Park"];
+const SOLO=["Pas d'appli, horodateur seul","Gratuit, pas payant","Je ne sais pas"];
+const $=id=>document.getElementById(id);
+const key=v=>(v[0]+" "+v[1]).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/gi,"-").toLowerCase();
+let ans={},i=0;
+try{ans=JSON.parse(localStorage.getItem("iri-park2")||"{}")}catch(e){}
+try{i=Math.min(+localStorage.getItem("iri-park2-i")||0,V.length-1)}catch(e){}
+const enc=s=>encodeURIComponent(s);
+function render(){
+  const v=V[i],k=key(v),a=ans[k]||"";
+  const done=V.filter(x=>ans[key(x)]).length;
+  $("bar").style.width=(done/V.length*100)+"%";
+  $("count").textContent=`Fiche ${i+1} sur ${V.length} · ${done} répondue${done>1?"s":""}`;
+  $("tag").textContent=TAG[v[2]];
+  $("ville").textContent=`${v[0]} (${v[1]})`;
+  $("hint").textContent=v[2]==="conf"?`Le site de la mairie cite : ${v[3].replace(/\+/g,", ")}. Mais la phrase n'est pas nette, ou l'appli est en fin de vie. Touche la ou les bonnes applis.`:HINT[v[2]];
+  const q=`appli paiement stationnement ${v[0]}`;
+  $("search").innerHTML=`<div class="copy"><span id="q"></span><button type="button" id="cp">📋 Copier</button></div><a class="main" href="https://www.ecosia.org/search?q=${enc(q)}" target="_blank" rel="noopener">🔎 Chercher sur Ecosia</a><a href="https://www.google.com/search?q=${enc(q)}" target="_blank" rel="noopener">Sur Google</a>`;
+  $("q").textContent=q;
+  $("cp").onclick=()=>{const ok=()=>{$("cp").textContent="✓ Copié"};try{navigator.clipboard.writeText(q).then(ok,()=>sel())}catch(e){sel()}};
+  const cur=a?a.split(" + "):[];
+  const opts=APPS.concat(SOLO);
+  $("apps").innerHTML=opts.map((o,n)=>`<button type="button" data-o="${n}" class="${cur.includes(o)?"on":""}">${o}</button>`).join("");
+  $("apps").querySelectorAll("button").forEach(b=>b.onclick=()=>pick(opts[+b.dataset.o]));
+  $("autre").value="";
+  $("saved").textContent=a?`✓ Enregistré : ${a}`:"Tu peux toucher plusieurs applis.";
+  $("prev").disabled=i===0;$("next").textContent=i===V.length-1?"Terminé ✓":"Suivante ›";
+  $("all").innerHTML=V.map((x,n)=>`<li data-n="${n}">${x[0]} (${x[1]})${ans[key(x)]?" · <b></b>":""}</li>`).join("");
+  $("all").querySelectorAll("li").forEach(li=>{const x=V[+li.dataset.n],b=li.querySelector("b");if(b)b.textContent=ans[key(x)];li.onclick=()=>go(+li.dataset.n)});
+  try{localStorage.setItem("iri-park2-i",i)}catch(e){}
+}
+function sel(){const r=document.createRange();r.selectNodeContents($("q"));const s=getSelection();s.removeAllRanges();s.addRange(r);$("cp").textContent="Sélectionné : appuie long, Copier"}
+function pick(o){const k=key(V[i]);let cur=ans[k]?ans[k].split(" + "):[];
+  if(SOLO.includes(o))cur=cur.includes(o)?[]:[o];
+  else{cur=cur.filter(x=>!SOLO.includes(x));cur=cur.includes(o)?cur.filter(x=>x!==o):cur.concat(o)}
+  save(cur.join(" + "))}
+function go(n){i=Math.max(0,Math.min(V.length-1,n));render();window.scrollTo({top:0})}
+function save(val){
+  const v=V[i],k=key(v);if(val)ans[k]=val;else delete ans[k];
+  try{localStorage.setItem("iri-park2",JSON.stringify(ans))}catch(e){}
+  render();
+const bilan=()=>"Relevé stationnement IriScope ("+new Date().toLocaleDateString("fr-FR")+")\n\n"+V.filter(x=>ans[key(x)]).map(x=>`${x[0]} (${x[1]}, ${x[4]}) : ${ans[key(x)]}`).join("\n");
+$("send").onclick=()=>{const n=V.filter(x=>ans[key(x)]).length;if(!n){$("saved").textContent="Aucune réponse pour l'instant.";return}location.href="mailto:contact@iriscope-app.fr?subject="+encodeURIComponent("Relevé stationnement : "+n+" villes")+"&body="+encodeURIComponent(bilan())};
+$("copyall").onclick=()=>{const t=bilan();try{navigator.clipboard.writeText(t).then(()=>{$("copyall").textContent="✓ Copié"},()=>alert(t))}catch(e){alert(t)}};
+  
+}
+$("free").addEventListener("submit",e=>{e.preventDefault();const t=$("autre").value.trim();if(!t)return;const c=(ans[key(V[i])]||"").split(" + ").filter(x=>x&&!SOLO.includes(x));if(!c.includes(t))c.push(t);save(c.join(" + "))});
+$("prev").onclick=()=>go(i-1);
+$("next").onclick=()=>{if(i<V.length-1)go(i+1);else{$("saved").textContent="Merci ! Tout est enregistré."}};
+render();
+}
+</script>
+</body>
+</html>

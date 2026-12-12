@@ -29,6 +29,8 @@ jobs:
           if [ -n "$BIS" ]; then mkdir -p site/bis && unzip -q "$BIS" -d site/bis && test -f site/bis/index.html; fi
           # page de présentation pour les salles (23 nov 2026) : publiée sur /iriscope/salles/
           if [ -d salles ]; then mkdir -p site/salles && cp -r salles/. site/salles/; fi
+          # pages à remplir par Hervé, ouvertes sans compte (12 déc 2026) : publiées sur /iriscope/a-remplir/
+          if [ -d a-remplir ]; then mkdir -p site/a-remplir && cp -r a-remplir/. site/a-remplir/; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
