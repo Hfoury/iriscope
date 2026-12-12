@@ -38,6 +38,10 @@ const rienFilter = () => {
   };
 };
 
+// 12 déc 2026 (essai 51, Hervé) : « Saint-Ouen » dicté pour Saint-Thois → l'IA a trouvé un Saint-Ouen de l'Eure. Une commune citée qui n'est pas dans la liste
+// mais dont un nom de la liste se prononce presque pareil = la commune de la liste, jamais un homonyme lointain ; et on ne pose pas la question « quelle commune ? ».
+const COMMUNE_PROCHE = `
+Communes : si la question cite une commune absente de la liste des communes voisines, mais qu'une commune de cette liste (ou la zone) se prononce presque pareil (« Saint-Ouen » pour « Saint-Thois »), c'est celle de la liste, jamais un homonyme lointain. Ne demande pas « quelle commune ? » : cherche autour de la zone et des communes voisines, et dis la commune que tu as retenue.`;
 const SYSTEM_WEB = `
 Les infos d'IriScope n'ont pas suffi : tu peux chercher sur le web (3 recherches au plus). Cherche en français. Si la commune de la zone ne donne rien, essaie les communes voisines listées, une ou deux à la fois (« sapins de Noël producteur Saint-Thois »).
 Préfère les sources directes (mairie, office de tourisme, producteur, association, presse locale). Dis d'où vient chaque information et sa date si elle compte.
@@ -310,9 +314,9 @@ const handle = async (req: Request): Promise<Response> => {
   const zone = String(body?.zone || '').slice(0, 60);
   // 6 déc 2026 (Hervé) : chercher aussi avec les communes voisines de la zone (liste envoyée par l'appli, 12 au plus)
   const vlist = Array.isArray(body?.communes) ? body.communes : Array.isArray(body?.voisines) ? body.voisines : []; // « communes » (appli 42) ou « voisines »
-  const voisines = vlist.map((v: unknown) => String(v || '').replace(/[\n<>]/g, ' ').trim().slice(0, 50)).filter(Boolean).filter((v: string) => v !== zone).slice(0, 12);
+  const voisines = vlist.map((v: unknown) => String(v || '').replace(/[\n<>]/g, ' ').trim().slice(0, 50)).filter(Boolean).filter((v: string) => v !== zone).slice(0, 80); // 12 déc 2026 : jusqu'à 80 (comme « comprendre ») pour rattraper une commune mal dictée
   const where = web ? `\nZone : ${zone || 'inconnue'}${voisines.length ? ` ; communes voisines : ${voisines.join(', ')}` : ''}` : '';
-  const payload: any = { model: s.model, max_tokens: s.max_tokens_out, ...effort, system: (auto ? SYSTEM + SYSTEM_AUTO : web ? SYSTEM + SYSTEM_WEB : SYSTEM + SYSTEM_RIEN) + (body?.fixed === true || body?.validee === true ? SYSTEM_VALIDEE : ''),
+  const payload: any = { model: s.model, max_tokens: s.max_tokens_out, ...effort, system: (auto ? SYSTEM + SYSTEM_AUTO + COMMUNE_PROCHE : web ? SYSTEM + SYSTEM_WEB + COMMUNE_PROCHE : SYSTEM + SYSTEM_RIEN) + (body?.fixed === true || body?.validee === true ? SYSTEM_VALIDEE : ''),
     messages: [{ role: 'user', content: `<contexte>\n${ctx}\n</contexte>${where}\n\nQuestion : ${q}` }] };
   // Outil de recherche d'Anthropic, exécuté chez eux : rien à faire tourner ici. Facturé à la recherche + les pages lues (entrée).
   if (web) payload.tools = [{ type: 'web_search_20260318', name: 'web_search', max_uses: uses, allowed_callers: ['direct'], // appel direct : flux simple, citations sûres, max_uses strict
