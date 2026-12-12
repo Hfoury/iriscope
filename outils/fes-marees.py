@@ -100,6 +100,31 @@ def lon_indices(lon, lo0, lo1):
     return np.array(sorted(jj, key=lambda j: l180[j]), dtype=int)
 
 
+def neighbours(vals, grid, wrap):
+    """Pour chaque valeur, les indices (bas, haut) des mailles de « grid » (pas régulier) qui l'encadrent ; bas = haut si elle tombe sur une maille."""
+    step = (grid[-1] - grid[0]) / (len(grid) - 1)
+    f = (vals - grid[0]) / step
+    lo, hi = np.floor(f + 1e-3).astype(int), np.ceil(f - 1e-3).astype(int)
+    if wrap:
+        n = len(grid) - 1 if abs((grid[-1] - grid[0]) - 360) < step / 2 else len(grid)  # 360 = 0 répété ou non
+        f = ((vals - grid[0]) % 360) / step
+        lo, hi = np.floor(f + 1e-3).astype(int) % n, np.ceil(f - 1e-3).astype(int) % n
+    else:
+        lo, hi = np.clip(lo, 0, len(grid) - 1), np.clip(hi, 0, len(grid) - 1)
+    return lo, hi
+
+
+def true_flags(valid, lat_t, lon_t, lats, lons):
+    """Tableau lats × lons : True si toutes les mailles de la grille non prolongée qui entourent le point sont valides."""
+    i0, i1 = neighbours(lats, lat_t, False)
+    j0, j1 = neighbours(lons, lon_t, True)
+    out = np.ones((len(lats), len(lons)), dtype=bool)
+    for i in (i0, i1):
+        for j in (j0, j1):
+            out &= valid[np.ix_(i, j)]
+    return out
+
+
 def box(V, ii, jj):
     """Lit la boîte lignes ii (contiguës) × colonnes jj (une ou deux plages contiguës) d'une variable, NaN là où elle est masquée."""
     runs, start = [], 0
@@ -188,14 +213,15 @@ def main():
     if nc is None:
         raise SystemExit("Téléchargement du M2 non prolongé raté")
     ds, lat_t, lon_t, A, G, _ = read_grid(nc)
-    true = {}
-    for z, (la0, la1, lo0, lo1) in ZONES.items():
-        ii = np.where((lat_t >= la0) & (lat_t <= la1))[0]
-        jj = lon_indices(lon_t, lo0, lo1)
-        true[z] = ~np.isnan(box(A, ii, jj)) & ~np.isnan(box(G, ii, jj))
-        print(z, ": mailles vraies", int(true[z].sum()), "sur", true[z].size, flush=True)
+    # 13 déc 2026 : la grille non prolongée n'est PAS la même que la prolongée (run 49037582694) : on garde tout son masque
+    # et chaque point publié est « vrai » si toutes les mailles non prolongées qui l'entourent (1, 2 ou 4) sont valides.
+    valid_t = ~(np.ma.getmaskarray(A[:]) | np.ma.getmaskarray(G[:]))
+    valid_t &= ~np.isnan(np.ma.filled(A[:].astype(float), np.nan))
+    lat_t, lon_t = np.array(lat_t, dtype=float), np.array(lon_t, dtype=float)
+    print("Grille non prolongée :", valid_t.shape, "lat", lat_t[:2], lat_t[-1], "lon", lon_t[:2], lon_t[-1], "; mailles valides", int(valid_t.sum()), flush=True)
     ds.close()
     nc.unlink()
+    true = {}
 
     for n in files:
         w = wave_of(n)
@@ -209,14 +235,17 @@ def main():
             print("Abandon à", w, ": on publie les ondes déjà lues", flush=True)
             break
         ds, lat, lon, A, G, scale = read_grid(nc)
-        if lat.shape != lat_t.shape or lon.shape != lon_t.shape or not (np.allclose(lat, lat_t, atol=1e-4) and np.allclose(lon, lon_t, atol=1e-4)):
-            raise SystemExit("La grille prolongée et la grille non prolongée diffèrent : drapeau impossible")
+        if not true:
+            print("Grille prolongée :", (len(lat), len(lon)), "lat", lat[:2], lat[-1], "lon", lon[:2], lon[-1], flush=True)
         lon180 = np.where(lon > 180, lon - 360, lon)
         for z, (la0, la1, lo0, lo1) in ZONES.items():
             ii = np.where((lat >= la0) & (lat <= la1))[0]
             jj = lon_indices(lon, lo0, lo1)
             if not len(ii) or not len(jj):
                 continue
+            if z not in true:
+                true[z] = true_flags(valid_t, lat_t, lon_t, np.array(lat[ii.min():ii.max() + 1], dtype=float), np.array(lon[jj], dtype=float))
+                print(z, ": points vrais", int(true[z].sum()), "sur", true[z].size, flush=True)
             a = box(A, ii, jj) * scale
             g = box(G, ii, jj)
             # le fichier « extrapolated » est prolongé sur les terres : pas de masque de rivage possible, on garde toutes les mailles valides de la boîte
