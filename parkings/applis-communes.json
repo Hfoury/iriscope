@@ -195,6 +195,17 @@
    "sure": true
   },
   {
+   "insee": "56005",
+   "name": "Arzon",
+   "dep": "56",
+   "depName": "Morbihan",
+   "app": "EasyPark",
+   "src": "https://www.arzon.fr/stationnement-payant/",
+   "lu": "TIONNEMENT PAYANT Arzon STATIONNEMENT PAYANT Vous avez la possibilité de régler votre stationnement de deux façons différentes. Soit directement à l’horodateur, soit en utilisant l’application mobile EasyPark Le paiement à l’horodateur 1 Payez votre stationnement soit avec des pièces de monnaie ou a",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "92004",
    "name": "Asnières-sur-Seine",
    "dep": "92",
@@ -301,6 +312,17 @@
    "sure": true
   },
   {
+   "insee": "06011",
+   "name": "Beaulieu-sur-Mer",
+   "dep": "06",
+   "depName": "Alpes-Maritimes",
+   "app": "EasyPark",
+   "src": "https://ville.beaulieusurmer.fr/vivre-a-beaulieu/cadre-de-vie/stationnement-resident-et-commercant/",
+   "lu": "t moyens de paiement Résident : 2 € / jour et 6 € / semaine 12€ / 15 jours Commerçant : 3€ / jour et 10 € / semaine 20€ / 15 jours Paiement à l’horodateur (avec pièces, carte CB) ou sur l’application Easypark. Horaires du stationnement payant Du lundi au samedi de 9H à 12H et de 14H à 18H (hors jour",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "21054",
    "name": "Beaune",
    "dep": "21",
@@ -333,6 +355,17 @@
    "app": "EasyPark",
    "src": "https://www.belley.fr/demarches-services/transports-et-stationnement/stationner/",
    "lu": "uel auprès de la Police Municipale sur rendez-vous au 04 79 42 31 71. Le paiement du stationnement se fait via : Les horodateurs (règlement par pièces et carte bancaire) L’application pour smartphone EasyPark Zone bleue : boulevard de Verdun / place des Terreaux / rue de la Résistance Gratuit pendan",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
+   "insee": "14059",
+   "name": "Benerville-sur-Mer",
+   "dep": "14",
+   "depName": "Calvados",
+   "app": "Indigo Neo",
+   "src": "https://benerville.fr/fr/rb/1563616/stationnement-17",
+   "lu": "Marché à Deauville. Les pièces justificatives à apporter sont la taxe foncière ou la taxe d’habitation et la carte d’immatriculation du véhicule. Le règlement s’effectue directement sur l’application Indigo Néo ou sur l’horodateur. Carte Résident : - Les résidents des rues Rue Victor Cailliau et de ",
    "date": "2026-12-13",
    "sure": true
   },
@@ -614,6 +647,17 @@
    "sure": true
   },
   {
+   "insee": "06032",
+   "name": "Cap-d'Ail",
+   "dep": "06",
+   "depName": "Alpes-Maritimes",
+   "app": "EasyPark",
+   "src": "https://www.cap-dail.fr/vivre-a-cap-dail/voirie/stationnement-payant-mode-demploi-dans-notre-commune/",
+   "lu": "ples sont à votre disposition dès votre arrivée sur l’emplacement : • Aux horodateurs : par carte bancaire (avec ou sans contact) ou en monnaie. • Par l’application mobile : téléchargez l’application EasyPark. Elle vous permet de payer à distance, d’étendre votre durée de stationnement sans vous dép",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "11069",
    "name": "Carcassonne",
    "dep": "11",
@@ -659,6 +703,17 @@
    "src": "",
    "by": "équipe",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "80182",
+   "name": "Cayeux-sur-Mer",
+   "dep": "80",
+   "depName": "Somme",
+   "app": "PayByPhone",
+   "src": "https://www.cayeux-sur-mer.fr/vie-municipale-2/infos-pratiques/stationnement/",
+   "lu": "ing-cars en dehors des espaces aménagés n'est pas autorisé. Pour toute question complémentaire concernant le stationnement : ASVP asvp@cayeux-sur-mer.fr 03.22.26.57.46 Cayeux-sur-Mer le 25 avril 2025 PayByPhone : une appli pour faciliter le règlement du stationnement à Cayeux-sur-Mer Les automobilis",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -1059,6 +1114,20 @@
    "sure": true
   },
   {
+   "insee": "80333",
+   "name": "Fort-Mahon-Plage",
+   "dep": "80",
+   "depName": "Somme",
+   "app": "EasyPark",
+   "also": [
+    "PayByPhone"
+   ],
+   "src": "https://www.fort-mahon-plage.com/pratique/stationnement-payant/",
+   "lu": "n Ambiances Photo Galerie Maxime Boone Galerie Bernard Cadart Galerie Bruno Micheli, Pilote de Drone Galerie Fort Mahon d’Antan Mes vidéos Pratique Stationnement Payant Payez votre Stationnement avec EasyPark PayByPhone Secours S N S M – Poste de Secours – CROSS Police municipale 03 22 24 31 37 Cont",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "97209",
    "name": "Fort-de-France",
    "dep": "972",
@@ -1079,6 +1148,17 @@
    "src": "https://fougeres.fr/infos-pratiques/stationnement/",
    "lu": "l’accès au centre-ville. Au Château ou en centre-ville, les modalités correspondent aux usages. Règles de stationnement Parkings au Château Parking du Jardin des Fêtes Parking de la Douve Horodateurs EasyPark Campings cars Défaut de règlement ou dépassement de durée Règles de stationnement La plupar",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "17168",
+   "name": "Fouras",
+   "dep": "17",
+   "depName": "Charente-Maritime",
+   "app": "EasyPark",
+   "src": "https://www.fouras-les-bains.fr/vivre-ensemble/mobilite/",
+   "lu": "dres (Payant) Place des Cèdres Au plus proche des halles et du centre-ville. Parking payant toute l’année. Il est possible de régler votre stationnement en espèce, carte bancaire et via l’application EasyPark . Parking du Fort l’Aiguille Avenue du 11 novembre Parking et places de stationnement Place",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -1169,6 +1249,17 @@
    "src": "https://www.ville-grasse.fr/stationnements-en-ville/",
    "lu": "stationnez_zen 2024 Français pdf 2 Mo Feuilleter Consulter Télécharger Transcription textuelle Plan de stationnement - Stationnez Zen Vous pouvez payez votre stationnement en cliquant sur le lien www.prestopark.com ou en téléchargeant l’application sur votre mobile. Stationnement véhicule utilitaire",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "83068",
+   "name": "Grimaud",
+   "dep": "83",
+   "depName": "Var",
+   "app": "EasyPark",
+   "src": "https://www.mairie-grimaud.com/Parkings/",
+   "lu": "isme | Démarches     Parkings UNE APPLICATION POUR VOUS SIMPLIFIER LE STATIONNEMENT Pour faciliter votre stationnement sur les parkings communaux , la Mairie de Grimaud a mis en place la solution EasyPark , qui permet de régler votre stationnement directement depuis votre téléphone mobile. Trois",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -1294,6 +1385,17 @@
    "sure": true
   },
   {
+   "insee": "83048",
+   "name": "La Croix-Valmer",
+   "dep": "83",
+   "depName": "Var",
+   "app": "PayByPhone",
+   "src": "https://www.lacroixvalmer.fr/Abonnement-stationnement",
+   "lu": "carte d’identité du titulaire de la carte grise Pour les visiteurs Un abonnement de 40€ est proposé pour 7 jours glissants. Aucun justificatif n’est requis. Sa souscription s’opère via l’application \"Pay By Phone\". Demandes d’abonnement Police municipale 149 rue Louis Martin 04 98 12 68 90 police.mu",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "92035",
    "name": "La Garenne-Colombes",
    "dep": "92",
@@ -1335,6 +1437,28 @@
    "src": "",
    "by": "équipe",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "85294",
+   "name": "La Tranche-sur-Mer",
+   "dep": "85",
+   "depName": "Vendée",
+   "app": "PayByPhone",
+   "src": "https://www.latranchesurmer.fr/stationnement/",
+   "lu": "80€ par quart d’heure. La grille des tarifs est présente sur les horodateurs. Les parkings avec barrières automatiques sont payables uniquement par CB et les horodateurs par CB ou application mobile (Pay By Phone sans frais supplémentaire) Informations abonnement Résidents tranchais Pour les résiden",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
+   "insee": "56258",
+   "name": "La Trinité-sur-Mer",
+   "dep": "56",
+   "depName": "Morbihan",
+   "app": "PayByPhone",
+   "src": "https://www.latrinitesurmer.fr/acces-stationnement/je-decouvre-plans-de-stationnement/",
+   "lu": "r-Mer Page Linkedin de la Trinité-sur-Mer Accueil Accès Stationnement Plans de stationnement Plans de stationnement Faciliter le stationnement Sommaire Sommaire Trouver où se stationner Horodateurs & Pay by Phone Stationnement abusif GIG-GIC Camping-cars et vans Attention aux autres usagers Trouver ",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -1404,6 +1528,17 @@
    "sure": true
   },
   {
+   "insee": "29040",
+   "name": "Le Conquet",
+   "dep": "29",
+   "depName": "Finistère",
+   "app": "EasyPark",
+   "src": "https://www.leconquet.bzh/actualites/parking-kennedy-le-conquet/",
+   "lu": "y est destiné aux usagers des compagnies maritimes et aux visiteurs du CONQUET. Le parking est payant, comme l’était le parking des îles. Les usagers peuvent utiliser les horodateurs ou l'application Easypark, qui permet le paiement et le renouvellement du stationnement à distance. STATIONNEMENT PAR",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "30133",
    "name": "Le Grau-du-Roi",
    "dep": "30",
@@ -1445,6 +1580,17 @@
    "src": "",
    "by": "équipe",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "2A139",
+   "name": "Lecci",
+   "dep": "2A",
+   "depName": "Corse-du-Sud",
+   "app": "PrestoPark",
+   "src": "https://www.commune-lecci.fr/contact-8",
+   "lu": "reste gratuit pour : les deux-roues les véhicules disposant d’un stationnement PMR Moyens de paiement Le règlement du stationnement peut s’effectuer uniquement : par carte bancaire via l’application Presto Park Durée maximale de stationnement Pour permettre à chacun de profiter des parkings dans les",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -1599,6 +1745,17 @@
    "src": "https://www.menton.fr/-stationnement-menton-.html",
    "lu": "s ci-dessous : • DEMANDE EN LIGNE CARTE MENTON MA VILLE RÉSIDENTS • DEMANDE EN LIGNE CARTE MENTON MA VILLE PROFESSIONNELS ET COMMERÇANTS • DEMANDE EN LIGNE CARTE MENTON MA VILLE ACTIFS En savoir plus PayByPhone Paybyphone est une solution de paiement dématérialisé pour le stationnement qui s’adresse",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "80533",
+   "name": "Mers-les-Bains",
+   "dep": "80",
+   "depName": "Somme",
+   "app": "EasyPark",
+   "src": "https://www.merslesbains.fr/stationner-a-mers-les-bains/",
+   "lu": "i le « Rapo » n’aboutit pas, vous pouvez saisir la Commission du contentieux du stationnement payant (CCSP). DÉTAILS : Le paiement des droits de stationnement peut se faire via l’application mobile « Easypark », ou directement sur les Horodateurs présents en zone payante . En cas de panne d’un horod",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -2000,6 +2157,17 @@
    "sure": true
   },
   {
+   "insee": "56186",
+   "name": "Quiberon",
+   "dep": "56",
+   "depName": "Morbihan",
+   "app": "PrestoPark",
+   "src": "https://www.ville-quiberon.fr/listes/stationnement/",
+   "lu": "st organisé pour les habitants, professionnels et visiteurs. Des cartes de stationnement (résidentielle et professionnelle) permettent de se garer plus longtemps dans certains secteurs. L’application Prestopark facilite le paiement du stationnement selon le temps réellement consommé. En haute saison",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "78517",
    "name": "Rambouillet",
    "dep": "78",
@@ -2059,6 +2227,17 @@
    "src": "https://www.roquebrune-cap-martin.fr/16782-stationnement-payant.htm",
    "lu": "les paiements effectués. Payer le stationnement Via les horodateurs : avec de la monnaie ou par CB Via un serveur vocal : avec un téléphone mobile ou fixe, au prix d’un appel local : 01.74.18.18.18 (PayByPhone) ou 0800 250 030 (Flowbird). Via Internet : paybyphone.fr ou flowbird.fr Via les applicati",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "29239",
+   "name": "Roscoff",
+   "dep": "29",
+   "depName": "Finistère",
+   "app": "EasyPark",
+   "src": "https://www.roscoff.bzh/connaitre-roscoff/stationnement-mobilites/stationnement-mobilites-2/",
+   "lu": "(38€ si réglé dans les 72h) Tarifs 30 minutes : gratuit 1h00 : 0.60 € 2h00 : 2,80 € 4h00 : 6 € 6h00 : 9,80 € 8h00 : 13,50 € 9h50 : 17,20 € Au-delà : 44 € (= Forfait Post Stationnement) L’application Easypark pour régler le stationnement à distance Le stationnement peut être payé grâce à une applicat",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -2603,6 +2782,20 @@
    "sure": true
   },
   {
+   "insee": "06138",
+   "name": "Théoule-sur-Mer",
+   "dep": "06",
+   "depName": "Alpes-Maritimes",
+   "app": "EasyPark",
+   "also": [
+    "PayByPhone"
+   ],
+   "src": "https://theoule-sur-mer.fr/mobilite-et-transport/stationnement/",
+   "lu": "Renseignements Police Municipale Rue Jean-Baptiste Pastor 06560 Théoule-sur-Mer Tél. : 04 92 97 37 40 (7j/7j) police@ville-theoulesurmer.fr Payez votre stationnement Avec les applications PayByPhone EasyPark Stationnement Stationnement Payant du 1er avril au 31 octobre, tous les jours de 9h à 19h, d",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "54528",
    "name": "Toul",
    "dep": "54",
@@ -2623,6 +2816,20 @@
    "src": "",
    "by": "équipe",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "14715",
+   "name": "Trouville-sur-Mer",
+   "dep": "14",
+   "depName": "Calvados",
+   "app": "PayByPhone",
+   "also": [
+    "Indigo Neo"
+   ],
+   "src": "https://www.trouville.fr/infos-pratiques/les-transports/stationnement/",
+   "lu": "Gratuité les jours de marchés traditionnels de 6h00 à 15h00 (mercredi et dimanche) Tarification au 1/4 d’heure à partir de 15h00 directement à la caisse Plan de la ville Payer son stationnement avec Paybyphone Payer son stationnement avec INDIGO NEO VOUS RÉSIDEZ À Trouville-sur-Mer ? Bénéficiez du s",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -2663,6 +2870,17 @@
    "src": "https://www.valenciennes.fr/decouvrir-la-ville/deplacements-stationnements/bien-stationner/",
    "lu": "eurs préviennent directement le gestionnaire par informatique et même par SMS d’éventuels problèmes ou pannes. Les applications mobiles Pas besoin de monnaie ! Téléchargez l’application Indigo Neo ou EasyPark gratuitement sur le Play Store ou l’App Store. La première fois, inscrivez-vous et renseign",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "34324",
+   "name": "Valras-Plage",
+   "dep": "34",
+   "depName": "Hérault",
+   "app": "PayByPhone",
+   "src": "https://www.ville-valrasplage.fr/Stationnement-&-parkings/89/",
+   "lu": "la liste des rues concernées par le stationnement payant Grille tarifaire Carte résidents : 30 pour les 3 mois Forfait semaine : 35 . Montant du FPS : 20 . Payez et prolongez facilement avec l’appli paybyphone Plus besoin de chercher l’horodateur et de garder vos re us. L’application permet de gérer",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -2810,6 +3028,17 @@
    "src": "https://www.ville-villeneuve-sur-lot.fr/horodateur-mode-d-emploi-566.html",
    "lu": "z l'eau aux moustiques ! Présentation et mode de vie Savoir-vivre : rappel de quelques règles de bon voisinage... Foires et marchés Transports et stationnement Stationnement Stationnement facile avec EasyPark Transports La Maison de la Mobilité : un lieu unique pour tous les transports. Urbanisme Av",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "14754",
+   "name": "Villers-sur-Mer",
+   "dep": "14",
+   "depName": "Calvados",
+   "app": "Indigo Neo",
+   "src": "https://www.villers-sur-mer.fr/fiche-information/mobilite/stationnement/",
+   "lu": "ing de la Comtesse de Béarn Cliquez sur le plan pour l’agrandir 🔎 Le paiement sur horodateurs s’effectue en carte bleue et en espèce. Il est également possible de payer directement via l’application IndigoNeo . Les tarifs de stationnement : 1 heure : 1,50€ 2 heures : 2,80€ 3 heures : 4€ 4 heures : 5",
+   "date": "2026-12-13",
    "sure": true
   },
   {
