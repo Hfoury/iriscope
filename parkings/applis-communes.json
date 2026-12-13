@@ -1092,6 +1092,17 @@
    "sure": true
   },
   {
+   "insee": "66124",
+   "name": "Font-Romeu-Odeillo-Via",
+   "dep": "66",
+   "depName": "Pyrénées-Orientales",
+   "app": "PayByPhone",
+   "src": "https://www.mairie-fontromeu.fr/vivre-a-font-romeu/stationnement-et-transports/le-stationnement-voiture/",
+   "lu": "à 18h30. La 1ère heure est gratuite. Lors du stationnement sur les emplacements payants, le ticket doit être apposé obligatoirement derrière le pare-brise de manière visible. Une application dénommée PayByPhone vous permet de payer et de gérer votre stationnement à distance. Partager Nos horaires Du",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "69088",
    "name": "Fontaines-sur-Saône",
    "dep": "69",
@@ -1385,6 +1396,17 @@
    "sure": true
   },
   {
+   "insee": "74080",
+   "name": "La Clusaz",
+   "dep": "74",
+   "depName": "Haute-Savoie",
+   "app": "EasyPark",
+   "src": "https://www.laclusaz.org/parkings-stationnements/",
+   "lu": "Les horodateurs Le stationnement sur les autres parkings du village reste payant . Le tarif des horodateurs est le suivant : 0,60 € /15 minutes et 2,40 € /1 heure . Vous pouvez utiliser l’application Easy park pour payer votre stationnement. La Commune a fait le choix d’équiper les horodateurs de fo",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "83048",
    "name": "La Croix-Valmer",
    "dep": "83",
@@ -1426,6 +1448,17 @@
    "src": "https://larochesuryon.fr/stationner-en-voiture/",
    "lu": "mois. Pour obtenir l’abonnement résident, téléchargez, remplissez et envoyez le formulaire accompagné des pièces justificatives par courriel. Le paiement se fait sur le site internet ou l’application EasyPark ou sur un horodateur. * Sous réserve de justificatifs : taxe d’habitation ou bail, facture ",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "05161",
+   "name": "La Salle-les-Alpes",
+   "dep": "05",
+   "depName": "Hautes-Alpes",
+   "app": "EasyPark",
+   "src": "https://www.lasallelesalpes.net/ma-commune/mobilite",
+   "lu": "historiques, hameaux…). Nouveauté 2024 : Parking du Pontillas 🚗 Organisation du parking 🅿️ Zone payante : Une partie du parking est désormais dédiée au stationnement payant (payable à distance avec Easy park ) 🔵 Zone de dépose-minute : Profitez d'une zone gratuite limitée à 30 minutes pour déposer v",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -1726,6 +1759,17 @@
    "sure": true
   },
   {
+   "insee": "74173",
+   "name": "Megève",
+   "dep": "74",
+   "depName": "Haute-Savoie",
+   "app": "PrestoPark",
+   "src": "https://mairie.megeve.fr/les-services-de-la-commune/stationnement/",
+   "lu": "h à 7 h Gratuité Saison Gratuit 30 minutes 1 Saison Jour 1,00 € Saison Nuit Gratuit Gratuité Intersaison Gratuit 1 heure 2 Intersaison Jour 1,00 € Intersaison Nuit Gratuit Parkings Aériens Extérieurs PrestoPark Demandez 30 minutes gratuites ou payez votre stationnement aérien en Zone Centre-Ville di",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "48095",
    "name": "Mende",
    "dep": "48",
@@ -1855,6 +1899,20 @@
    "src": "https://www.morlaix.bzh/pratique/se-deplacer",
    "lu": "tager Partager sur Facebook Partager sur Twitter Partager sur LinkedIn Partager par email Se déplacer Code de la Rue Gratuité des transports Le vélo à Morlaix L’application Flowbird est remplacée par Easy Park Le stationnement à Morlaix évolue : l’application Flowbird est remplacée par EasyPark . Le",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "74191",
+   "name": "Morzine",
+   "dep": "74",
+   "depName": "Haute-Savoie",
+   "app": "PrestoPark",
+   "also": [
+    "PayByPhone"
+   ],
+   "src": "https://www.mairie-morzine-avoriaz.com/decouverte/stationner-a-morzine-avoriaz/",
+   "lu": "gratuit, pensez à enregistrer votre stationnement dès votre arrivée. Le règlement/enregistrement peut s’effectuer aux horodateurs ou via les applications mobiles PrestoPark (avec géolocalisation) et PayByPhone (en saisissant le code zone 74110). Nouveauté hiver 2026-27 : Les parkings du Bourg et de ",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -2001,6 +2059,17 @@
    "src": "https://www.ville-orange.fr/stationnement/",
    "lu": "ne fois par jour. Tarif préférentiel le jeudi matin : à l’occasion du marché, de 9 h à 12 h. Le paiement peut être effectué directement aux horodateurs ou depuis votre téléphone grâce à l’application PrestoPark. Le parking souterrain Pourtoules Situé cours Pourtoules, à proximité du centre-ville et ",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "05096",
+   "name": "Orcières",
+   "dep": "05",
+   "depName": "Hautes-Alpes",
+   "app": "PrestoPark",
+   "src": "https://www.orcieres-mairie.fr/tarifs-reglements/parkings",
+   "lu": "quart d’heure : 0.25 € Journée : 8 € 6 Jours : 48 € Saison : 250 € Forfait post stationnement 48 € Des horodateurs sont installés aux endroits stratégiques pour permettre le paiement, l'application \"PRESTO PARK\" facilite le paiement à distance. Les abonnements au parking, ne garantissent pas l’accès",
+   "date": "2026-12-13",
    "sure": true
   },
   {
@@ -2870,6 +2939,17 @@
    "src": "https://www.valenciennes.fr/decouvrir-la-ville/deplacements-stationnements/bien-stationner/",
    "lu": "eurs préviennent directement le gestionnaire par informatique et même par SMS d’éventuels problèmes ou pannes. Les applications mobiles Pas besoin de monnaie ! Téléchargez l’application Indigo Neo ou EasyPark gratuitement sur le Play Store ou l’App Store. La première fois, inscrivez-vous et renseign",
    "date": "2026-12-12",
+   "sure": true
+  },
+  {
+   "insee": "74290",
+   "name": "Vallorcine",
+   "dep": "74",
+   "depName": "Haute-Savoie",
+   "app": "PrestoPark",
+   "src": "https://www.vallorcine.fr/Regles-de-stationnement",
+   "lu": "r ne rend pas la monnaie, la durée de stationnement est modulée en fonction du montant mis dans l’appareil. - Concernant vos séjours, vous avez la possibilité de vous inscrire directement via le site Presto Park ainsi régler votre abonnement pour la durée de vos vacances. L’agent de contrôle vérifie",
+   "date": "2026-12-13",
    "sure": true
   },
   {
