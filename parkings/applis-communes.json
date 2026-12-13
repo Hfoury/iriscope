@@ -838,6 +838,18 @@
    "sure": true
   },
   {
+   "insee": "74063",
+   "name": "Châtel",
+   "dep": "74",
+   "depName": "Haute-Savoie",
+   "app": "EasyPark",
+   "how": "EasyPark à partir du 17 décembre 2026.",
+   "src": "",
+   "by": "équipe",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "92023",
    "name": "Clamart",
    "dep": "92",
