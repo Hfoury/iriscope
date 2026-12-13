@@ -2660,6 +2660,17 @@
    "sure": true
   },
   {
+   "insee": "83119",
+   "name": "Saint-Tropez",
+   "dep": "83",
+   "depName": "Var",
+   "app": "EasyPark",
+   "src": "",
+   "by": "équipe",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "13103",
    "name": "Salon-de-Provence",
    "dep": "13",
