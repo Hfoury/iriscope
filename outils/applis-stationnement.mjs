@@ -46,7 +46,16 @@ async function one(c) {
 let all = await (await get('https://geo.api.gouv.fr/communes?fields=nom,code,population,codeDepartement', 60000)).json();
 all = all.filter(c => c.population).sort((a, b) => b.population - a.population); const nz = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ''); const cnt = {}; for (const c of all) cnt[nz(c.nom)] = (cnt[nz(c.nom)] || 0) + 1; for (const c of all) c.homo = cnt[nz(c.nom)];
 if (process.argv[4] === 'homo') { console.log('HOMO ' + JSON.stringify(all.slice(0, +process.argv[3]).filter(c => c.homo > 1).map(c => [c.code, c.nom, c.homo]))); process.exit(0); }
-const lot = all.slice(FROM, FROM + COUNT);
+// 13 déc 2026 (Hervé) : sous 10 000 hab., seulement les stations balnéaires et de ski. « ski » : liste les communes des domaines skiables (OpenStreetMap).
+if (process.argv[4] === 'ski') {
+  const ov = await (await fetch('https://overpass-api.de/api/interpreter', { method: 'POST', headers: { 'user-agent': UA }, body: 'data=' + encodeURIComponent('[out:json][timeout:120];area["ISO3166-1"="FR"][admin_level=2]->.f;(way["landuse"="winter_sports"](area.f);relation["landuse"="winter_sports"](area.f););out center tags;'), signal: AbortSignal.timeout(150000) })).json();
+  const seen = new Map();
+  for (const e of ov.elements || []) { const c = e.center; if (!c) continue; try { const r = await (await get(`https://geo.api.gouv.fr/communes?lat=${c.lat}&lon=${c.lon}&fields=nom,code,population`)).json(); for (const x of r) if (!seen.has(x.code)) seen.set(x.code, [x.code, x.nom, x.population || 0, e.tags?.name || '']); } catch (er) { } }
+  console.log('SKI ' + JSON.stringify([...seen.values()])); process.exit(0);
+}
+let base = all;
+if (process.argv[4] === 'cible') { const fs = await import('node:fs'); const L = JSON.parse(fs.readFileSync(new URL('./cibles-stationnement.json', import.meta.url), 'utf8')); const want = new Set(L.map(x => Array.isArray(x) ? nz(x[0]) + '|' + x[1] : x)); base = all.filter((c, i) => i >= 2185 && (want.has(c.code) || want.has(nz(c.nom) + '|' + c.codeDepartement))); console.log('CIBLES ' + base.length); }
+const lot = base.slice(FROM, FROM + COUNT);
 console.log(`Lot : rangs ${FROM + 1} à ${FROM + lot.length} (${lot[0].nom} ${lot[0].population} hab. → ${lot.at(-1).nom} ${lot.at(-1).population} hab.)`);
 const res = [], q = [...lot];
 await Promise.all(Array.from({ length: 10 }, async () => { while (q.length && Date.now() - T0 < BUDGET) { const o = await one(q.shift()); res.push(o); console.log('@@ ' + JSON.stringify(o)); } }));
