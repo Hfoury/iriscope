@@ -1606,6 +1606,18 @@
    "sure": true
   },
   {
+   "insee": "83086",
+   "name": "Le Muy",
+   "dep": "83",
+   "depName": "Var",
+   "app": "EasyPark",
+   "how": "Ou à l'horodateur.",
+   "src": "",
+   "by": "équipe",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "43157",
    "name": "Le Puy-en-Velay",
    "dep": "43",
