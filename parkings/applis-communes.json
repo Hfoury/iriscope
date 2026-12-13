@@ -1397,6 +1397,18 @@
    "sure": true
   },
   {
+   "insee": "54274",
+   "name": "Jarville-la-Malgrange",
+   "dep": "54",
+   "depName": "Meurthe-et-Moselle",
+   "gratis": true,
+   "free": "Entièrement gratuit depuis avril 2026.",
+   "src": "",
+   "by": "équipe",
+   "date": "2026-12-13",
+   "sure": true
+  },
+  {
    "insee": "44055",
    "name": "La Baule-Escoublac",
    "dep": "44",
