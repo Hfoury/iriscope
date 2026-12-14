@@ -54,7 +54,7 @@ if (process.argv[4] === 'ski') {
   console.log('SKI ' + JSON.stringify([...seen.values()])); process.exit(0);
 }
 let base = all;
-if (process.argv[4] === 'cible') { const fs = await import('node:fs'); const L = JSON.parse(fs.readFileSync(new URL('./cibles-' + (process.argv[5] || 'stationnement') + '.json', import.meta.url), 'utf8')); const want = new Set(L.map(x => Array.isArray(x) ? nz(x[0]) + '|' + x[1] : x)); base = all.filter((c, i) => i >= 2185 && (want.has(c.code) || want.has(nz(c.nom) + '|' + c.codeDepartement))); console.log('CIBLES ' + base.length); }
+if (process.argv[4] === 'cible') { const fs = await import('node:fs'); const L = JSON.parse(fs.readFileSync(new URL('./cibles-' + (process.argv[5] || 'stationnement') + '.json', import.meta.url), 'utf8')); const want = new Set(L.map(x => Array.isArray(x) ? nz(x[0]) + '|' + x[1] : x)); base = all.filter((c, i) => (process.argv[5] === 'retry' || i >= 2185) && (want.has(c.code) || want.has(nz(c.nom) + '|' + c.codeDepartement))); console.log('CIBLES ' + base.length); }
 const lot = base.slice(FROM, FROM + COUNT);
 console.log(`Lot : rangs ${FROM + 1} à ${FROM + lot.length} (${lot[0].nom} ${lot[0].population} hab. → ${lot.at(-1).nom} ${lot.at(-1).population} hab.)`);
 const res = [], q = [...lot];
