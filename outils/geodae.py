@@ -31,9 +31,12 @@ def read_text():
     else:
         import requests
         url, seen = "", []
-        for q in ("geodae", "geo dae", "defibrillateurs", "defibrillateur"):
+        for q in ("@geo-dae-base-nationale-des-defibrillateurs", "referentiel dae geodae", "base nationale des defibrillateurs", "geodae"):
             try:
-                api = requests.get("https://www.data.gouv.fr/api/1/datasets/", params={"q": q, "page_size": 20}, timeout=60).json()
+                if q.startswith("@"):
+                    api = {"data": [requests.get(f"https://www.data.gouv.fr/api/1/datasets/{q[1:]}/", timeout=60).json()]}
+                else:
+                    api = requests.get("https://www.data.gouv.fr/api/1/datasets/", params={"q": q, "page_size": 20}, timeout=60).json()
             except Exception as e:
                 print(f"data.gouv.fr ({q}) : {e}", flush=True)
                 continue
@@ -41,7 +44,7 @@ def read_text():
                 for r in d.get("resources", []):
                     u, ti, fm = r.get("url") or "", (r.get("title") or ""), (r.get("format") or "").lower()
                     seen.append(f"{d.get('title')} | {ti} | {fm} | {u}")
-                    if not url and fm in ("csv", "zip") and ("geodae" in (u + ti).lower().replace("'", "").replace("é", "e") or "referentiel-dae" in u.lower()):
+                    if not url and fm in ("csv", "zip") and ("geodae" in (u + ti).lower().replace("'", "").replace("é", "e") or "referentiel-dae" in u.lower()) and "region" not in (u + ti).lower():
                         url = u
             if url:
                 break
