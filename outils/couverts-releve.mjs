@@ -30,7 +30,8 @@ async function one(u){
   if(!o.name){const m=h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);if(m)o.name=dec(m[1].replace(/<[^>]+>/g,' ')).replace(/\s+/g,' ').trim()}
   if(!o.h){const m=t.match(/Hauteur[^0-9]{0,30}(\d[.,]\d{1,2})\s*m/i);if(m)o.h=+m[1].replace(',','.')}
   const pl=t.match(/Places de stationnement\s*:\s*(\d+)|(\d+)\s*places voitures/i);if(pl)o.places=+(pl[1]||pl[2]);
-  if(/abonnés|uniquement aux clients|réservé aux/i.test(t.slice(0,4000)+(t.match(/accessible uniquement[^.]{0,80}/i)||[''])[0]))o.prive=(t.match(/(accessible uniquement|réservé aux)[^.]{0,80}/i)||[''])[0].trim()||undefined;
+  {const m=t.match(/(accessible uniquement aux[^.!]{0,90}|réservé aux (abonnés|clients|résidents|spectateurs|patients|locataires)[^.!]{0,60}|Parking (privé|fermé au public)[^.!]{0,60}|définitivement fermé[^.!]{0,40})/i);if(m)o.prive=m[0].trim()}
+  if(/Réserver un stationnement|Stationner dans ce parking|Tarifs/i.test(t))o.public=1;
   if(op==='parcus'){const m=t.match(/(\d{5})\s+([A-ZÉ][\wÉéèêàç' -]+?)\s+(?:J'y vais|Accéder|France)/);if(m){o.cp=m[1];o.city=m[2]}}
   console.log('@@',JSON.stringify(o));
 }
