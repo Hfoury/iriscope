@@ -30,15 +30,25 @@ def read_text():
         b = Path(SRC).read_bytes()
     else:
         import requests
-        api = requests.get("https://www.data.gouv.fr/api/1/datasets/?q=geodae%20defibrillateurs&page_size=20", timeout=60).json()
-        url = ""
-        for d in api.get("data", []):
-            for r in d.get("resources", []):
-                u = r.get("url") or ""
-                if "geodae" in u.lower() and (r.get("format") or "").lower() in ("csv", "zip"):
-                    url = url or u
+        url, seen = "", []
+        for q in ("geodae", "geo dae", "defibrillateurs", "defibrillateur"):
+            try:
+                api = requests.get("https://www.data.gouv.fr/api/1/datasets/", params={"q": q, "page_size": 20}, timeout=60).json()
+            except Exception as e:
+                print(f"data.gouv.fr ({q}) : {e}", flush=True)
+                continue
+            for d in api.get("data", []):
+                for r in d.get("resources", []):
+                    u, ti, fm = r.get("url") or "", (r.get("title") or ""), (r.get("format") or "").lower()
+                    seen.append(f"{d.get('title')} | {ti} | {fm} | {u}")
+                    if not url and fm in ("csv", "zip") and ("geodae" in (u + ti).lower().replace("'", "").replace("é", "e") or "referentiel-dae" in u.lower()):
+                        url = u
+            if url:
+                break
         if not url:
-            print("Référentiel Géo'DAE introuvable sur data.gouv.fr : rien n'est publié.", flush=True)
+            print("Référentiel Géo'DAE introuvable sur data.gouv.fr : rien n'est publié. Ressources vues :", flush=True)
+            for x in seen[:80]:
+                print("  " + x, flush=True)
             sys.exit(3)
         print(f"Source : {url}", flush=True)
         b = requests.get(url, timeout=300).content
