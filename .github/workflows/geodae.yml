@@ -4,7 +4,7 @@ name: Défibrillateurs Géo'DAE
 # publié sur la branche « geodae » (lue par l'appli avant les tuiles OpenStreetMap). Un fichier introuvable ou incomplet ne remplace jamais les tuiles en ligne.
 on:
   schedule:
-    - cron: '20 3 * * 2'
+    - cron: '37 3 * * 2'
   workflow_dispatch:
 
 permissions:
