@@ -1867,12 +1867,14 @@
    "depName": "Monaco",
    "app": "PayByPhone",
    "also": [
+    "Monapass",
     "EasyPark"
    ],
-   "src": "https://www.paybyphone.fr/nos-villes/monaco",
+   "src": "https://www.mairie.mc/le-stationnement-sur-la-voie-publique-1",
    "by": "opérateur",
    "date": "2026-12-14",
-   "sure": true
+   "sure": true,
+   "how": "Monapass est l'appli publique de la Principauté."
   },
   {
    "insee": "40192",
