@@ -11,7 +11,8 @@ const CFG={
 }[op];
 const rb=(await get(CFG.robots))[1];
 const dis=[];let star=false;for(const l of rb.split('\n')){const m=l.match(/^\s*([\w-]+)\s*:\s*(.*)$/);if(!m)continue;const k=m[1].toLowerCase();if(k==='user-agent')star=m[2].trim()==='*';else if(k==='disallow'&&star&&m[2].trim())dis.push(m[2].trim())}
-const ok=u=>{const p=new URL(u).pathname;return !dis.some(d=>p.startsWith(d.replace(/\*.*$/,'')))};
+const rx=dis.map(d=>new RegExp('^'+d.replace(/[.+?^{}()|[\]\\]/g,'\\$&').replace(/\*/g,'.*').replace(/\\\$$/,'$')));
+const ok=u=>{const x=new URL(u);const p=x.pathname+x.search;return !rx.some(r=>r.test(p))};
 const all=(await locs(CFG.sm)).filter(CFG.keep);
 const list=all.slice(+from,+from+ +cnt);
 console.log('TOTAL',op,all.length,'slice',list.length,'disallow',JSON.stringify(dis));
