@@ -62,7 +62,9 @@ def read_text():
 
 
 def main():
-    rows = csv.DictReader(io.StringIO(read_text()), delimiter=";")
+    global TXT
+    TXT = read_text()
+    rows = csv.DictReader(io.StringIO(TXT), delimiter=";")
     items, seen = {}, set()
     for r in rows:
         if r.get("etat_fonctionnement") != "En fonctionnement" or r.get("dae_mobile") == "Oui" or r.get("doublon_signale_source") == "Oui":
@@ -100,6 +102,7 @@ def main():
         i = "gdae" + clean(r.get("identifiant_geodae_gid"), 20)
         items[i] = {"i": i, "lat": round(lat, 5), "lon": round(lon, 5), "t": t}
     if len(items) < 100000 and not SRC:
+        print("Début du fichier lu :\n" + TXT[:1500], flush=True)
         print(f"Collecte anormale ({len(items)} défibrillateurs) : rien n'est publié.", flush=True)
         sys.exit(3)
     now = datetime.now(timezone.utc).isoformat()
