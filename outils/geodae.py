@@ -61,10 +61,28 @@ def read_text():
     return b.decode("utf-8-sig")
 
 
+# Le fichier national de data.gouv.fr (geodae.csv) a des noms de colonnes courts (c_…) et des booléens t/f :
+# on les ramène aux noms du référentiel fourni par Hervé le 14 déc 2026.
+NAT = {"identifiant_geodae_gid": "gid", "etat_fonctionnement": "c_etat_fonct", "latitude": "c_lat_coor1", "longitude": "c_long_coor1",
+       "complement_emplacement": "c_acc_complt", "etage": "c_acc_etg", "situation_normalisee": "c_acc", "horaires_acces": "c_dispo_horaires",
+       "derniere_maintenance": "c_dermnt", "exploitant_raison_sociale": "c_expt_rais", "commune_declaree": "c_com_nom"}
+YES = {"t": "Oui", "true": "Oui", "f": "Non", "false": "Non"}
+
+
+def norm(r):
+    if "c_gid" not in r:
+        return r
+    o = {k: r.get(v, "") for k, v in NAT.items()}
+    o["adresse_complete"] = " ".join(filter(None, [clean(r.get("c_adr_num")), clean(r.get("c_adr_voie"))]))
+    for k, v in (("dae_mobile", "c_dae_mobile"), ("doublon_signale_source", "c_doublon"), ("acces_libre", "c_acc_lib")):
+        o[k] = YES.get(str(r.get(v, "")).strip().lower(), r.get(v, ""))
+    return o
+
+
 def main():
     global TXT
     TXT = read_text()
-    rows = csv.DictReader(io.StringIO(TXT), delimiter=";")
+    rows = map(norm, csv.DictReader(io.StringIO(TXT), delimiter=";"))
     items, seen = {}, set()
     for r in rows:
         if r.get("etat_fonctionnement") != "En fonctionnement" or r.get("dae_mobile") == "Oui" or r.get("doublon_signale_source") == "Oui":
