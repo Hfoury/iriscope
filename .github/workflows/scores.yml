@@ -4,7 +4,7 @@ name: Scores de foot (prono entre amis)
 # (Wikipédia, CC BY-SA), publiés sur la branche « scores » lue par l'appli pour le prono entre amis. Gratuit, sans clé.
 on:
   schedule:
-    - cron: '30 22 * * *'
+    - cron: '33 22 * * *'
   workflow_dispatch:
 
 permissions:

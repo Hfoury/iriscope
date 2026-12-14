@@ -5,7 +5,7 @@ name: Evenements DATAtourisme
 # Gratuit. La clé reste dans le secret DATATOURISME_KEY.
 on:
   schedule:
-    - cron: '20 2 * * *'
+    - cron: '23 2 * * *'
   workflow_dispatch:
 
 permissions:

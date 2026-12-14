@@ -4,7 +4,7 @@ name: Fonds d'écran
 # avec le nom du photographe et la licence, publiée sur la branche « fonds ». Gratuit, sans clé.
 on:
   schedule:
-    - cron: '40 3 * * 1'
+    - cron: '47 3 * * 1'
   workflow_dispatch:
 
 permissions:

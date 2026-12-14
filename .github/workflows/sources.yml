@@ -6,7 +6,7 @@ name: Chef des sources
 # Gratuit, sans clé, ne publie que des données.
 on:
   schedule:
-    - cron: '40 3 * * *'
+    - cron: '49 3 * * *'
   workflow_dispatch:
     inputs:
       decouverte:

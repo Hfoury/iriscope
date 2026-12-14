@@ -5,7 +5,7 @@ name: Lieux OpenStreetMap (restaurants, cinémas, bornes, déchèteries, pharmac
 # Gratuit, sans clé. Une collecte incomplète ne remplace jamais les tuiles déjà en ligne.
 on:
   schedule:
-    - cron: '10 2 * * 1'
+    - cron: '13 2 * * 1'
   workflow_dispatch:
 
 permissions:

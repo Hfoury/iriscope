@@ -5,7 +5,7 @@ name: Bornes de recharge IRVE (tuiles)
 # Une collecte vide ou trop petite ne remplace jamais les tuiles déjà en ligne.
 on:
   schedule:
-    - cron: '40 4 * * *'
+    - cron: '43 4 * * *'
   workflow_dispatch:
 
 permissions:

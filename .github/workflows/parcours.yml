@@ -6,7 +6,7 @@ name: Parcours (randonnée, marche, vélo et VTT)
 # Le dénivelé est gardé d'une nuit sur l'autre : seuls les nouveaux parcours sont recalculés.
 on:
   schedule:
-    - cron: '10 2 * * *'
+    - cron: '17 2 * * *'
   workflow_dispatch:
 
 permissions:

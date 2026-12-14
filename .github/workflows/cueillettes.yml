@@ -4,7 +4,7 @@ name: Cueillettes à la ferme (OpenStreetMap)
 # découpées en tuiles d un quart de degré et publiées sur la branche « cueillettes » (lue par l appli, jamais Overpass en direct).
 on:
   schedule:
-    - cron: '50 3 * * 1'
+    - cron: '53 3 * * 1'
   workflow_dispatch:
 
 permissions:

@@ -5,7 +5,7 @@ name: Transports urbains (métro, RER, tram, téléphérique)
 # Gratuit, sans clé. Une ville en échec garde ses données de la semaine précédente.
 on:
   schedule:
-    - cron: '30 3 * * 1'
+    - cron: '29 3 * * 1'
   workflow_dispatch:
     inputs:
       ville:

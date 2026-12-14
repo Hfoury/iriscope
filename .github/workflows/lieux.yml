@@ -4,7 +4,7 @@ name: Lieux (boulangeries et stations)
 # les découpe en petites tuiles géographiques et les publie sur la branche « lieux » (lue par l'appli). Gratuit, sans clé.
 on:
   schedule:
-    - cron: '40 3 * * *'
+    - cron: '41 3 * * *'
   workflow_dispatch:
 
 permissions:
