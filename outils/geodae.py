@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+# Défibrillateurs de la base nationale Géo'DAE (ministère de la Santé, Licence Ouverte), en tuiles d'un quart de degré,
+# au même format que les tuiles OpenStreetMap (outils/osm-lieux.py) : l'appli les lit d'abord, OpenStreetMap ne sert qu'en secours.
+# 14 déc 2026 (Hervé a fourni le référentiel : 194 000 lignes contre 28 000 défibrillateurs dans OpenStreetMap).
+# Usage : python outils/geodae.py <dossier de sortie> [fichier.csv ou .zip]   (sans fichier : recherche sur data.gouv.fr)
+import csv, io, json, math, sys, zipfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "sortie") / "geodae"
+SRC = sys.argv[2] if len(sys.argv) > 2 else ""
+NO_HOURS = {"", "mo-su off", "off"}  # horaires non renseignés
+
+
+def clean(v, n=160):
+    return " ".join(str(v or "").split())[:n]
+
+
+def nice(s):
+    s = clean(s, 90)
+    return s.title() if s.isupper() and len(s) > 3 else s
+
+
+def tile(lat, lon):
+    return f"{math.floor(lat * 4)}_{math.floor(lon * 4)}"
+
+
+def read_text():
+    if SRC:
+        b = Path(SRC).read_bytes()
+    else:
+        import requests
+        api = requests.get("https://www.data.gouv.fr/api/1/datasets/?q=geodae%20defibrillateurs&page_size=20", timeout=60).json()
+        url = ""
+        for d in api.get("data", []):
+            for r in d.get("resources", []):
+                u = r.get("url") or ""
+                if "geodae" in u.lower() and (r.get("format") or "").lower() in ("csv", "zip"):
+                    url = url or u
+        if not url:
+            print("Référentiel Géo'DAE introuvable sur data.gouv.fr : rien n'est publié.", flush=True)
+            sys.exit(3)
+        print(f"Source : {url}", flush=True)
+        b = requests.get(url, timeout=300).content
+    if b[:2] == b"PK":
+        z = zipfile.ZipFile(io.BytesIO(b))
+        b = z.read(next(n for n in z.namelist() if n.lower().endswith(".csv")))
+    return b.decode("utf-8-sig")
+
+
+def main():
+    rows = csv.DictReader(io.StringIO(read_text()), delimiter=";")
+    items, seen = {}, set()
+    for r in rows:
+        if r.get("etat_fonctionnement") != "En fonctionnement" or r.get("dae_mobile") == "Oui" or r.get("doublon_signale_source") == "Oui":
+            continue
+        try:
+            lat, lon = float(r["latitude"]), float(r["longitude"])
+        except (TypeError, ValueError):
+            continue
+        if not (-60 < lat < 60 or 40 < lat < 52) or (lat == 0 and lon == 0):
+            continue
+        loc = clean(r.get("complement_emplacement"))
+        et = clean(r.get("etage"), 20)
+        if et and et not in ("0", "RDC", "rdc") and "étage" not in loc.lower():
+            loc = f"{loc} ({'étage ' + et if et.lstrip('-').isdigit() else et})".strip()
+        k = (round(lat, 4), round(lon, 4), loc.lower())
+        if k in seen:
+            continue
+        seen.add(k)
+        t = {"emergency": "defibrillator", "source": "geodae", "name": nice(r.get("exploitant_raison_sociale")),
+             "addr:street": clean(r.get("adresse_complete") or " ".join(filter(None, [r.get("adresse_numero"), r.get("adresse_voie")]))),
+             "addr:city": clean(r.get("commune_declaree"), 60)}
+        if loc:
+            t["defibrillator:location"] = loc
+        sit = r.get("situation_normalisee")
+        t["indoor"] = "yes" if sit == "Intérieur" else "no" if sit == "Extérieur" else ""
+        h = clean(r.get("horaires_acces"), 120)
+        if h.lower() not in NO_HOURS:
+            t["opening_hours"] = h
+        m = clean(r.get("derniere_maintenance"), 10)
+        if len(m) >= 7 and "2001" <= m[:4] <= str(datetime.now().year):
+            t["check_date"] = m[:7]  # date d'entretien déclarée (AAAA-MM) ; les dates fantaisistes (an 2000, 1970…) sont écartées
+        if r.get("acces_libre") == "Oui":
+            t["dae:libre"] = "yes"
+        t = {a: b for a, b in t.items() if b}
+        i = "gdae" + clean(r.get("identifiant_geodae_gid"), 20)
+        items[i] = {"i": i, "lat": round(lat, 5), "lon": round(lon, 5), "t": t}
+    if len(items) < 100000 and not SRC:
+        print(f"Collecte anormale ({len(items)} défibrillateurs) : rien n'est publié.", flush=True)
+        sys.exit(3)
+    now = datetime.now(timezone.utc).isoformat()
+    by = {}
+    for it in items.values():
+        by.setdefault(tile(it["lat"], it["lon"]), []).append(it)
+    folder = OUT / "defibrillateurs"
+    folder.mkdir(parents=True, exist_ok=True)
+    big = 0
+    for k, lst in by.items():
+        txt = json.dumps({"updated": now, "items": sorted(lst, key=lambda x: x["i"])}, ensure_ascii=False, separators=(",", ":"))
+        big = max(big, len(txt.encode()))
+        (folder / f"{k}.json").write_text(txt, encoding="utf-8")
+    (OUT / "index.json").write_text(json.dumps({"updated": now, "step": 0.25, "defibrillateurs": {"count": len(items), "tiles": len(by)}}), encoding="utf-8")
+    (OUT.parent / "README.md").write_text("Défibrillateurs publiés chaque semaine pour l'appli IriScope, en tuiles d'un quart de degré.\n\n"
+                                         "Données : base nationale Géo'DAE (ministère chargé de la Santé), Licence Ouverte Etalab.\n", encoding="utf-8")
+    print(f"defibrillateurs : {len(items)} lieux, {len(by)} tuiles, la plus lourde {big // 1024} Ko", flush=True)
+    print("PUBLICATION PRÊTE", flush=True)
+
+
+if __name__ == "__main__":
+    main()

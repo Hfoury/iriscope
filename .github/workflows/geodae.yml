@@ -1,0 +1,37 @@
+name: Défibrillateurs Géo'DAE
+
+# Chaque mardi (et à la demande) : référentiel national Géo'DAE (data.gouv.fr, Licence Ouverte) découpé en tuiles d'un quart de degré,
+# publié sur la branche « geodae » (lue par l'appli avant les tuiles OpenStreetMap). Un fichier introuvable ou incomplet ne remplace jamais les tuiles en ligne.
+on:
+  schedule:
+    - cron: '20 3 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geodae
+  cancel-in-progress: false
+
+jobs:
+  geodae:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "requests>=2.32,<3"
+      - name: Collecte
+        run: python outils/geodae.py sortie
+      - name: Publication sur la branche geodae
+        run: |
+          cd sortie
+          git init -q -b geodae
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Défibrillateurs Géo'DAE du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" geodae
