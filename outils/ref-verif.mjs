@@ -1,8 +1,8 @@
 // Vérifie les pages sources d'un relevé (ref-herve.json) : la page répond-elle, cite-t-elle la ville et l'appli ?
 import fs from 'node:fs';
 const UA='IriScope-releve-stationnement/1.0 (+https://iriscope-app.fr)';
-const [from='0',cnt='300']=process.argv.slice(2);
-const L=JSON.parse(fs.readFileSync(new URL('./ref-herve.json',import.meta.url))).slice(+from,+from+ +cnt);
+const [from='0',cnt='300',file='ref-herve.json']=process.argv.slice(2);
+const L=JSON.parse(fs.readFileSync(new URL('./'+file,import.meta.url))).slice(+from,+from+ +cnt);
 const nz=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const cache={};
 const get=u=>cache[u]??=(async()=>{try{const r=await fetch(u,{headers:{'user-agent':UA,'accept-language':'fr'},redirect:'follow',signal:AbortSignal.timeout(20000)});const ct=r.headers.get('content-type')||'';return [r.status,/pdf/.test(ct)?'[pdf]':await r.text()]}catch(e){return [0,String(e).slice(0,60)]}})();
