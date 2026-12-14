@@ -1861,6 +1861,20 @@
    "sure": true
   },
   {
+   "insee": "99138",
+   "name": "Monaco",
+   "dep": "MC",
+   "depName": "Monaco",
+   "app": "PayByPhone",
+   "also": [
+    "EasyPark"
+   ],
+   "src": "https://www.paybyphone.fr/nos-villes/monaco",
+   "by": "opérateur",
+   "date": "2026-12-14",
+   "sure": true
+  },
+  {
    "insee": "40192",
    "name": "Mont-de-Marsan",
    "dep": "40",
