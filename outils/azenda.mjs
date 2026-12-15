@@ -1,8 +1,8 @@
 // Azenda.re (La Réunion) : lecteur du flux RSS, accord écrit d'Azenda du 10 déc 2026.
 // Conditions : FAITS SEULS (titre, date, heure, lieu), « Source : Azenda.re » + lien vers l'article d'origine, sorties de La Réunion
-// toujours gratuites pour tous (jamais derrière le Premium). Aucun texte, aucune image reprise (d vide, pas de photo).
+// toujours gratuites pour tous (jamais derrière le Premium). Aucun texte repris (d vide). Image : autorisée depuis le 15 déc 2026 (voir plus bas).
 // Le flux ne donne ni date ni lieu d'événement : on les lit dans le texte de l'article (règles ci-dessous), les articles sans
-// date lisible sont écartés. Enregistré dans AGENDAS (agendas.mjs) SUR LA BRANCHE azenda-reunion seulement : ne pas fusionner sans l'ordre d'Hervé.
+// date lisible sont écartés. Branché dans AGENDAS (agendas.mjs) ; lecture des pages d'article branchée le 15 déc 2026 sur l'ordre d'Hervé.
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const MOIS = { janvier: 1, fevrier: 2, mars: 3, avril: 4, mai: 5, juin: 6, juillet: 7, aout: 8, septembre: 9, octobre: 10, novembre: 11, decembre: 12 };
@@ -18,12 +18,12 @@ export const COMMUNES = [
   ['Bras-Panon', 97412, -20.9987, 55.6823, 'bras[- ]?panon'], ['Salazie', 97433, -21.0280, 55.5390, 'salazie|hell[- ]?bourg'],
   ['Saint-Benoît', 97470, -21.0339, 55.7127, 'saint[- ]?beno[iî]t|st[- ]?beno[iî]t'], ['La Plaine-des-Palmistes', 97431, -21.1342, 55.6310, 'plaine[- ]?des[- ]?palmistes'],
   ['Sainte-Rose', 97439, -21.1285, 55.7937, 'sainte[- ]?rose|ste[- ]?rose'], ['Saint-Philippe', 97442, -21.3585, 55.7677, 'saint[- ]?philippe|st[- ]?philippe'],
-  ['Le Tampon', 97430, -21.2778, 55.5170, 'tampon|plaine[- ]?des[- ]?cafres|bois[- ]?court'], ['Saint-Joseph', 97480, -21.3830, 55.6180, 'saint[- ]?joseph|st[- ]?jo\\b|st[- ]?joseph'],
+  ['Le Tampon', 97430, -21.2778, 55.5170, 'tampon|plaine[- ]?des[- ]?cafres|bois[- ]?court|bourg[- ]?murat'], ['Saint-Joseph', 97480, -21.3830, 55.6180, 'saint[- ]?joseph|st[- ]?jo\\b|st[- ]?joseph'],
   ['Petite-Île', 97429, -21.3550, 55.5690, 'petite[- ]?[iî]le'], ['Saint-Pierre', 97410, -21.3393, 55.4781, 'saint[- ]?pierre|st[- ]?pierre'],
   ['Les Avirons', 97425, -21.2400, 55.3350, 'avirons'], ["L'Étang-Salé", 97427, -21.2650, 55.3380, 'etang[- ]?sal[ée]|[ée]tang[- ]?sal[ée]'],
   ['Saint-Louis', 97450, -21.2860, 55.4110, 'saint[- ]?louis|st[- ]?louis'], ['Cilaos', 97413, -21.1340, 55.4710, 'cilaos'],
   ["L'Entre-Deux", 97414, -21.2400, 55.4690, 'entre[- ]?deux'], ['Saint-Leu', 97436, -21.1700, 55.2890, 'saint[- ]?leu|st[- ]?leu'],
-  ['Les Trois-Bassins', 97426, -21.1030, 55.3000, 'trois[- ]?bassins'], ['Saint-Paul', 97460, -21.0090, 55.2700, 'saint[- ]?paul|st[- ]?paul|saint[- ]?gilles|boucan|hermitage|st[- ]?gilles'],
+  ['Les Trois-Bassins', 97426, -21.1030, 55.3000, 'trois[- ]?bassins'], ['Saint-Paul', 97460, -21.0090, 55.2700, 'saint[- ]?paul|st[- ]?paul|saint[- ]?gilles|boucan|hermitage|st[- ]?gilles|saline[- ]les[- ]bains'],
   ['La Possession', 97419, -20.9270, 55.3350, 'la possession|possession'], ['Le Port', 97420, -20.9390, 55.2920, 'le port\\b'],
 ].map(([nom, cp, lat, lon, re]) => ({ nom, cp: String(cp), lat, lon, re: new RegExp(`(?<![a-zà-ÿ])(?:${re})(?![a-zà-ÿ])`, 'i') }));
 
@@ -141,9 +141,125 @@ export function dedoublonner(evs) {
   return [...m.values()];
 }
 
+// ---- Pages d'article (accord écrit de Pierre, Azenda, du 15 déc 2026 : « récupérer la date, l'heure, le lieu ainsi que l'image sur chaque fiche »).
+// On ne lit QUE le tableau des dates (table.post-ticket-table) et l'image principale (og:image). Aucun texte.
+// Pierre prévient : une date passée n'est jamais retirée de la page → c'est à nous de l'écarter (filtre from/to dans enSortiePage).
+const cell = (tr, c) => ent((tr.match(new RegExp(`<td class="${c}"[^>]*>([\\s\\S]*?)</td>`)) || [, ''])[1]);
+export function lirePage(html) {
+  const tb = (html.match(/<table class="post-ticket-table">([\s\S]*?)<\/table>/) || [, ''])[1];
+  const dates = [];
+  for (const tr of tb.split(/<tr\b/).slice(1)) {
+    const d = (tr.match(/[?&]date=(\d{4}-\d{2}-\d{2})/) || [])[1]; if (!d) continue;
+    const h = cell(tr, 'time').match(/(\d{1,2})\s*h\s*(\d{2})?/);
+    dates.push({ s: d, st: h && +h[1] < 24 ? `${String(+h[1]).padStart(2, '0')}:${h[2] || '00'}` : '', lieu: cell(tr, 'artists'), zone: cell(tr, 'location'), gratuit: /gratuit/i.test(cell(tr, 'price')) });
+  }
+  // Image : l'AFFICHE est dans le texte de l'article, après le tableau des dates et avant « T'as vu ça aussi ? » ;
+  // og:image n'est souvent qu'une photo d'ambiance du site (ex. tambours pour tout le maloya) : seulement en dernier recours.
+  const og = (html.match(/<meta property="og:image" content="(https:\/\/azenda\.re\/wp-content\/uploads\/[^"]+)"/) || [])[1] || '';
+  const i0 = html.indexOf('post-ticket-table"><tr'), i1 = html.search(/T.AS VU [CÇ]A AUSSI|t.as vu [cç]a aussi/i);
+  const corps = i0 >= 0 ? html.slice(i0, i1 > i0 ? i1 : undefined) : '';
+  const brute = u => u.replace(/-\d{2,4}x\d{2,4}(?=\.\w+$)/, '');
+  const aff = [...corps.matchAll(/<img[^>]+src="(https:\/\/azenda\.re\/wp-content\/uploads\/[^"]+\.(?:jpe?g|png|webp))"/gi)].map(m => m[1])
+    .find(u => !/\/logo|icon|avatar/i.test(u) && brute(u) !== brute(og));
+  return { dates, img: aff || og, affiche: !!aff };
+}
+export async function chargerPage(url) {
+  for (let k = 0; k < 3; k++) {
+    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return null; if (r.ok) return lirePage(await r.text()); } catch (e) { /* nouvel essai */ }
+    await sleep(3000 * (k + 1));
+  }
+  return null;
+}
+const communeDe = txt => COMMUNES.map(k => ({ k, i: String(txt || '').search(k.re) })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i)[0]?.k || null;
+// Article + sa page → sortie. Le lieu vient du tableau ; s'il nomme une salle et non une commune, on cherche la commune dans le texte du flux.
+export function enSortiePage(a, pg, from, to, salle = null) {
+  if (!pg || !pg.dates.length) return { motif: 'page sans tableau de dates' };
+  const av = pg.dates.filter(x => x.s >= from && x.s <= to).sort((x, y) => x.s.localeCompare(y.s));
+  if (!av.length) return { motif: 'dates passées' };
+  const lieu = av[0].lieu, c = communeDe(lieu) || lireLieu(a.texte).commune || (salle ? { nom: salle.c, cp: salle.cp, lat: salle.lat, lon: salle.lon } : null);
+  if (!c) return { motif: 'salle sans commune', lieu, zone: av[0].zone };
+  const k = a.cats.map(norm).filter(x => !/^(sorties|toute l.ile|nord|sud|est|ouest|marmay)$/.test(x) && x.length < 25).slice(0, 3);
+  if (av[0].gratuit) k.push('gratuit');
+  const ev = { id: `azenda-${a.lien.replace(/^https?:\/\/azenda\.re\//, '').replace(/\W+/g, '-').replace(/-$/, '')}`, t: a.titre.slice(0, 140), lat: c.lat, lon: c.lon,
+    c: c.nom, a: salle && !communeDe(lieu) ? (salle.a ? `${lieu.slice(0, 50)}, ${salle.a}` : lieu.slice(0, 50)).slice(0, 160) : communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
+  if (pg.img) { ev.i = pg.img; ev.ic = 'Azenda.re'; ev.il = 1; } // image autorisée par écrit (Pierre, 15 déc 2026) : il = 1 comme une licence qui permet l'usage
+  return { ev, parTableau: !!communeDe(lieu) };
+}
+
+// Salle sans commune (« Burrito Bros », « Ciné Cambaie ») : on cherche son adresse dans l'annuaire officiel des entreprises
+// (recherche-entreprises.api.gouv.fr, open data, département 974, idée d'Hervé du 15 déc 2026). On n'accepte QUE s'il y a UN SEUL
+// établissement actif dont le nom ou l'enseigne contient tous les mots du nom de la salle ; sinon la sortie reste écartée (jamais d'adresse devinée).
+const MOTS_VIDES = new Set(['le', 'la', 'les', 'de', 'du', 'des', 'l', 'd', 'a', 'au', 'aux', 'et', 'chez']);
+export async function adresseSalle(nom) {
+  const mots = norm(nom).split(/[^a-z0-9]+/).filter(m => m && !MOTS_VIDES.has(m));
+  if (!mots.length) return null;
+  let j = null;
+  for (let k = 0; k < 3 && !j; k++) {
+    try { const r = await fetch(`https://recherche-entreprises.api.gouv.fr/search?q=${encodeURIComponent(nom)}&departement=974&per_page=10&limite_matching_etablissements=5`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) }); if (r.ok) j = await r.json(); } catch (e) { /* nouvel essai */ }
+    if (!j) await sleep(2000 * (k + 1));
+  }
+  if (!j) return undefined; // injoignable : on ne mémorise pas
+  const bons = [];
+  for (const e of j.results || []) {
+    if (e.etat_administratif !== 'A') continue;
+    for (const m of [e.siege, ...(e.matching_etablissements || [])].filter(Boolean)) {
+      if (m.etat_administratif && m.etat_administratif !== 'A') continue;
+      const txt = norm(`${e.nom_complet} ${(m.liste_enseignes || []).join(' ')}`).split(' ');
+      if (mots.every(w => txt.includes(w)) && m.latitude && m.longitude && /\d{5}\s+\S/.test(m.adresse || '')) bons.push(m);
+    }
+  }
+  const uniques = [...new Map(bons.map(m => [`${(+m.latitude).toFixed(4)},${(+m.longitude).toFixed(4)}`, m])).values()];
+  if (!uniques.length) return null;
+  const titre0 = x => x.toLowerCase().replace(/(^|[\s'’-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
+  const dec = m => { const f = m.adresse.match(/^(.*?)\s*(\d{5})\s+(.+)$/); return { rue: titre0(f[1] || ''), cp: f[2], c: titre0(f[3]) }; };
+  if (uniques.length > 1) {
+    // Plusieurs établissements (ex. Burrito Bros : 47 et 51 rue du Général Lambert) : si TOUS sont dans la même commune, la commune est certaine ;
+    // on place la sortie au milieu d'eux et on n'affiche PAS de numéro de rue (il pourrait être faux). Communes différentes : on s'abstient.
+    const ds = uniques.map(dec);
+    if (new Set(ds.map(d => `${d.cp}|${d.c}`)).size !== 1) return null;
+    const moy = k => +(uniques.reduce((t, m) => t + +m[k], 0) / uniques.length).toFixed(5);
+    // Même rue pour tous (Burrito Bros) : on affiche la rue SANS numéro (décision d'Hervé, 15 déc) ; sinon commune seule.
+    const rues = new Set(ds.map(d => d.rue.replace(/^\d+\s*(?:bis|ter|a|b)?\s+/i, '').trim()));
+    return { a: rues.size === 1 && [...rues][0] ? [...rues][0].slice(0, 60) : '', cp: ds[0].cp, c: ds[0].c, lat: moy('latitude'), lon: moy('longitude') };
+  }
+  const m = uniques[0], f = m.adresse.match(/^(.*?)\s*(\d{5})\s+(.+)$/);
+  const titre = x => x.toLowerCase().replace(/(^|[\s'’-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
+  return { a: titre(f[1] || '').slice(0, 60), cp: f[2], c: titre(f[3]), lat: +(+m.latitude).toFixed(5), lon: +(+m.longitude).toFixed(5) };
+}
+
+import CONFIRMEES from './salles-confirmees.json' with { type: 'json' };
+
+// Pages déjà lues : gardées d'une nuit à l'autre dans evenements/azenda-pages.json (branche donnees), pour ne relire que les
+// articles nouveaux ou modifiés (date de parution changée). Lecture LENTE (2,5 s entre deux pages) : c'est le site d'un particulier.
+const CACHE_URL = 'https://raw.githubusercontent.com/Hfoury/iriscope/donnees/evenements/azenda-pages.json';
+export async function lireAvecPages(from, to, { maxPages = 60, dossier = null, log = () => {} } = {}) {
+  const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10));
+  let cache = {};
+  try { const r = await fetch(CACHE_URL, { signal: AbortSignal.timeout(20000) }); if (r.ok) cache = await r.json(); } catch (e) { /* première nuit : pas de cache */ }
+  const salles = cache.__salles || {}, neuf = { __salles: salles }, evs = []; let lues = 0, reprises = 0, secours = 0, parSalle = 0;
+  for (const a of items) {
+    let pg = a.lien !== '__salles' && cache[a.lien] && cache[a.lien].pub === a.pub ? cache[a.lien].pg : null;
+    if (pg) reprises++;
+    else if (lues < maxPages) { if (lues) await sleep(2500); pg = await chargerPage(a.lien); lues++; }
+    if (pg) neuf[a.lien] = { pub: a.pub, pg };
+    let r = pg ? enSortiePage(a, pg, from, to) : enSortie(a, from, to); // page illisible ou pas encore lue : ancien lecteur (texte du flux)
+    if (pg && r.motif === 'salle sans commune' && r.lieu) {
+      const cle = norm(r.lieu);
+      if (CONFIRMEES[cle]) salles[cle] = CONFIRMEES[cle];
+      else if (!(cle in salles)) { const x = await adresseSalle(r.lieu); if (x !== undefined) salles[cle] = x; await sleep(1200); }
+      if (salles[cle]) { r = enSortiePage(a, pg, from, to, salles[cle]); if (r.ev) parSalle++; }
+    }
+    if (!pg) secours++;
+    if (r.ev) evs.push(r.ev);
+  }
+  log(`Azenda : ${items.length} articles, ${lues} pages lues, ${reprises} reprises du cache, ${secours} par le texte du flux, ${parSalle} placées par l'adresse de la salle, ${evs.length} sorties`);
+  if (dossier) { const fs = await import('node:fs'), path = await import('node:path'); fs.mkdirSync(dossier, { recursive: true }); fs.writeFileSync(path.join(dossier, 'azenda-pages.json'), JSON.stringify(neuf)); }
+  return dedoublonner(evs);
+}
+
 export const AZENDA = {
   id: 'azenda', s: 'Azenda.re',
-  async lire(from, to) { const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10)); return dedoublonner(items.map(a => enSortie(a, from, to).ev).filter(Boolean)); },
+  async lire(from, to) { return lireAvecPages(from, to, { dossier: `${process.argv[2] || 'sortie'}/evenements`, log: console.log }); },
 };
 
 // Diagnostic : node outils/azenda.mjs [--diag]  (ne publie rien)
