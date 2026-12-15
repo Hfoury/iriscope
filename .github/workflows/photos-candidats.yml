@@ -1,5 +1,5 @@
-name: Photos candidates
-# Manuel uniquement : rapporte des photos libres de Wikimedia Commons sur la branche de travail « photos-candidats ».
+name: Photos des espèces
+# Manuel uniquement : rapporte des photos libres de Wikimedia Commons sur la branche de travail « photos-especes ».
 # Rien n'est publié dans l'appli : le tri se fait ensuite à la main.
 on:
   workflow_dispatch:
@@ -8,21 +8,21 @@ permissions:
 jobs:
   photos:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node outils/photos-candidats.mjs
+      - run: node outils/photos-especes.mjs
       - name: Ranger sur la branche de travail
         run: |
           mv candidats /tmp/candidats
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan photos-candidats
+          git checkout --orphan photos-especes
           git rm -rfq .
           mv /tmp/candidats candidats
           git add candidats
-          git commit -qm "Photos candidates"
-          git push -f origin photos-candidats
+          git commit -qm "Photos des espèces (pêche, cueillette)"
+          git push -f origin photos-especes
