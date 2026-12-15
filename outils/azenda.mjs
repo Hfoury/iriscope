@@ -181,7 +181,7 @@ export function enSortiePage(a, pg, from, to, salle = null) {
   const k = a.cats.map(norm).filter(x => !/^(sorties|toute l.ile|nord|sud|est|ouest|marmay)$/.test(x) && x.length < 25).slice(0, 3);
   if (av[0].gratuit) k.push('gratuit');
   const ev = { id: `azenda-${a.lien.replace(/^https?:\/\/azenda\.re\//, '').replace(/\W+/g, '-').replace(/-$/, '')}`, t: a.titre.slice(0, 140), lat: c.lat, lon: c.lon,
-    c: c.nom, a: salle && !communeDe(lieu) ? (salle.a ? `${lieu.slice(0, 50)}, ${salle.a}` : lieu.slice(0, 50)).slice(0, 90) : communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
+    c: c.nom, a: salle && !communeDe(lieu) ? (salle.a ? `${lieu.slice(0, 50)}, ${salle.a}` : lieu.slice(0, 50)).slice(0, 160) : communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
   if (pg.img) { ev.i = pg.img; ev.ic = 'Azenda.re'; ev.il = 1; } // image autorisée par écrit (Pierre, 15 déc 2026) : il = 1 comme une licence qui permet l'usage
   return { ev, parTableau: !!communeDe(lieu) };
 }
