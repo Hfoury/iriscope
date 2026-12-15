@@ -230,9 +230,10 @@ export async function adresseSalle(nom) {
 import CONFIRMEES from './salles-confirmees.json' with { type: 'json' };
 
 // Pages déjà lues : gardées d'une nuit à l'autre dans evenements/azenda-pages.json (branche donnees), pour ne relire que les
-// articles nouveaux ou modifiés (date de parution changée). Lecture LENTE (2,5 s entre deux pages) : c'est le site d'un particulier.
+// articles nouveaux ou modifiés (date de parution changée). Plus de plafond de pages (Hervé, 15 déc : accord écrit de Pierre) ; 2,5 s entre deux pages
+// gardées pour raison technique : le site a cessé de nous répondre ~20 min le 15 déc au matin après 150 pages enchaînées.
 const CACHE_URL = 'https://raw.githubusercontent.com/Hfoury/iriscope/donnees/evenements/azenda-pages.json';
-export async function lireAvecPages(from, to, { maxPages = 60, dossier = null, log = () => {} } = {}) {
+export async function lireAvecPages(from, to, { maxPages = 400, dossier = null, log = () => {} } = {}) {
   const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10));
   let cache = {};
   try { const r = await fetch(CACHE_URL, { signal: AbortSignal.timeout(20000) }); if (r.ok) cache = await r.json(); } catch (e) { /* première nuit : pas de cache */ }
