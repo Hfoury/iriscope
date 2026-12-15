@@ -153,8 +153,15 @@ export function lirePage(html) {
     const h = cell(tr, 'time').match(/(\d{1,2})\s*h\s*(\d{2})?/);
     dates.push({ s: d, st: h && +h[1] < 24 ? `${String(+h[1]).padStart(2, '0')}:${h[2] || '00'}` : '', lieu: cell(tr, 'artists'), zone: cell(tr, 'location'), gratuit: /gratuit/i.test(cell(tr, 'price')) });
   }
-  const img = (html.match(/<meta property="og:image" content="(https:\/\/azenda\.re\/wp-content\/uploads\/[^"]+)"/) || [])[1] || '';
-  return { dates, img };
+  // Image : l'AFFICHE est dans le texte de l'article, après le tableau des dates et avant « T'as vu ça aussi ? » ;
+  // og:image n'est souvent qu'une photo d'ambiance du site (ex. tambours pour tout le maloya) : seulement en dernier recours.
+  const og = (html.match(/<meta property="og:image" content="(https:\/\/azenda\.re\/wp-content\/uploads\/[^"]+)"/) || [])[1] || '';
+  const i0 = html.indexOf('post-ticket-table"><tr'), i1 = html.search(/T.AS VU [CÇ]A AUSSI|t.as vu [cç]a aussi/i);
+  const corps = i0 >= 0 ? html.slice(i0, i1 > i0 ? i1 : undefined) : '';
+  const brute = u => u.replace(/-\d{2,4}x\d{2,4}(?=\.\w+$)/, '');
+  const aff = [...corps.matchAll(/<img[^>]+src="(https:\/\/azenda\.re\/wp-content\/uploads\/[^"]+\.(?:jpe?g|png|webp))"/gi)].map(m => m[1])
+    .find(u => !/\/logo|icon|avatar/i.test(u) && brute(u) !== brute(og));
+  return { dates, img: aff || og, affiche: !!aff };
 }
 export async function chargerPage(url) {
   for (let k = 0; k < 3; k++) {
