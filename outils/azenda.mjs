@@ -208,7 +208,7 @@ export async function adresseSalle(nom) {
       if (mots.every(w => txt.includes(w)) && m.latitude && m.longitude && /\d{5}\s+\S/.test(m.adresse || '')) bons.push(m);
     }
   }
-  const uniques = [...new Map(bons.map(m => [m.adresse, m])).values()];
+  const uniques = [...new Map(bons.map(m => [m.siret || m.adresse, m])).values()];
   if (uniques.length !== 1) return null;
   const m = uniques[0], f = m.adresse.match(/^(.*?)\s*(\d{5})\s+(.+)$/);
   const titre = x => x.toLowerCase().replace(/(^|[\s'’-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
