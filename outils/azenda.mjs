@@ -141,6 +141,44 @@ export function dedoublonner(evs) {
   return [...m.values()];
 }
 
+// ---- Pages d'article (accord écrit de Pierre, Azenda, du 15 déc 2026 : « récupérer la date, l'heure, le lieu ainsi que l'image sur chaque fiche »).
+// On ne lit QUE le tableau des dates (table.post-ticket-table) et l'image principale (og:image). Aucun texte.
+// Pierre prévient : une date passée n'est jamais retirée de la page → c'est à nous de l'écarter (filtre from/to dans enSortiePage).
+const cell = (tr, c) => ent((tr.match(new RegExp(`<td class="${c}"[^>]*>([\\s\\S]*?)</td>`)) || [, ''])[1]);
+export function lirePage(html) {
+  const tb = (html.match(/<table class="post-ticket-table">([\s\S]*?)<\/table>/) || [, ''])[1];
+  const dates = [];
+  for (const tr of tb.split(/<tr\b/).slice(1)) {
+    const d = (tr.match(/[?&]date=(\d{4}-\d{2}-\d{2})/) || [])[1]; if (!d) continue;
+    const h = cell(tr, 'time').match(/(\d{1,2})\s*h\s*(\d{2})?/);
+    dates.push({ s: d, st: h && +h[1] < 24 ? `${String(+h[1]).padStart(2, '0')}:${h[2] || '00'}` : '', lieu: cell(tr, 'artists'), zone: cell(tr, 'location'), gratuit: /gratuit/i.test(cell(tr, 'price')) });
+  }
+  const img = (html.match(/<meta property="og:image" content="(https:\/\/azenda\.re\/wp-content\/uploads\/[^"]+)"/) || [])[1] || '';
+  return { dates, img };
+}
+export async function chargerPage(url) {
+  for (let k = 0; k < 3; k++) {
+    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return null; if (r.ok) return lirePage(await r.text()); } catch (e) { /* nouvel essai */ }
+    await sleep(3000 * (k + 1));
+  }
+  return null;
+}
+const communeDe = txt => COMMUNES.map(k => ({ k, i: String(txt || '').search(k.re) })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i)[0]?.k || null;
+// Article + sa page → sortie. Le lieu vient du tableau ; s'il nomme une salle et non une commune, on cherche la commune dans le texte du flux.
+export function enSortiePage(a, pg, from, to) {
+  if (!pg || !pg.dates.length) return { motif: 'page sans tableau de dates' };
+  const av = pg.dates.filter(x => x.s >= from && x.s <= to).sort((x, y) => x.s.localeCompare(y.s));
+  if (!av.length) return { motif: 'dates passées' };
+  const lieu = av[0].lieu, c = communeDe(lieu) || lireLieu(a.texte).commune;
+  if (!c) return { motif: 'salle sans commune', lieu, zone: av[0].zone };
+  const k = a.cats.map(norm).filter(x => !/^(sorties|toute l.ile|nord|sud|est|ouest|marmay)$/.test(x) && x.length < 25).slice(0, 3);
+  if (av[0].gratuit) k.push('gratuit');
+  const ev = { id: `azenda-${a.lien.replace(/^https?:\/\/azenda\.re\//, '').replace(/\W+/g, '-').replace(/-$/, '')}`, t: a.titre.slice(0, 140), lat: c.lat, lon: c.lon,
+    c: c.nom, a: communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
+  if (pg.img) ev.img = pg.img;
+  return { ev, parTableau: !!communeDe(lieu) };
+}
+
 export const AZENDA = {
   id: 'azenda', s: 'Azenda.re',
   async lire(from, to) { const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10)); return dedoublonner(items.map(a => enSortie(a, from, to).ev).filter(Boolean)); },
