@@ -2,7 +2,7 @@
 // Conditions : FAITS SEULS (titre, date, heure, lieu), « Source : Azenda.re » + lien vers l'article d'origine, sorties de La Réunion
 // toujours gratuites pour tous (jamais derrière le Premium). Aucun texte repris (d vide). Image : autorisée depuis le 15 déc 2026 (voir plus bas).
 // Le flux ne donne ni date ni lieu d'événement : on les lit dans le texte de l'article (règles ci-dessous), les articles sans
-// date lisible sont écartés. Enregistré dans AGENDAS (agendas.mjs) SUR LA BRANCHE azenda-reunion seulement : ne pas fusionner sans l'ordre d'Hervé.
+// date lisible sont écartés. Branché dans AGENDAS (agendas.mjs) ; lecture des pages d'article branchée le 15 déc 2026 sur l'ordre d'Hervé.
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const MOIS = { janvier: 1, fevrier: 2, mars: 3, avril: 4, mai: 5, juin: 6, juillet: 7, aout: 8, septembre: 9, octobre: 10, novembre: 11, decembre: 12 };
