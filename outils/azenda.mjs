@@ -1,6 +1,6 @@
 // Azenda.re (La Réunion) : lecteur du flux RSS, accord écrit d'Azenda du 10 déc 2026.
 // Conditions : FAITS SEULS (titre, date, heure, lieu), « Source : Azenda.re » + lien vers l'article d'origine, sorties de La Réunion
-// toujours gratuites pour tous (jamais derrière le Premium). Aucun texte, aucune image reprise (d vide, pas de photo).
+// toujours gratuites pour tous (jamais derrière le Premium). Aucun texte repris (d vide). Image : autorisée depuis le 15 déc 2026 (voir plus bas).
 // Le flux ne donne ni date ni lieu d'événement : on les lit dans le texte de l'article (règles ci-dessous), les articles sans
 // date lisible sont écartés. Enregistré dans AGENDAS (agendas.mjs) SUR LA BRANCHE azenda-reunion seulement : ne pas fusionner sans l'ordre d'Hervé.
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
@@ -186,9 +186,31 @@ export function enSortiePage(a, pg, from, to) {
   return { ev, parTableau: !!communeDe(lieu) };
 }
 
+// Pages déjà lues : gardées d'une nuit à l'autre dans evenements/azenda-pages.json (branche donnees), pour ne relire que les
+// articles nouveaux ou modifiés (date de parution changée). Lecture LENTE (2,5 s entre deux pages) : c'est le site d'un particulier.
+const CACHE_URL = 'https://raw.githubusercontent.com/Hfoury/iriscope/donnees/evenements/azenda-pages.json';
+export async function lireAvecPages(from, to, { maxPages = 60, dossier = null, log = () => {} } = {}) {
+  const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10));
+  let cache = {};
+  try { const r = await fetch(CACHE_URL, { signal: AbortSignal.timeout(20000) }); if (r.ok) cache = await r.json(); } catch (e) { /* première nuit : pas de cache */ }
+  const neuf = {}, evs = []; let lues = 0, reprises = 0, secours = 0;
+  for (const a of items) {
+    let pg = cache[a.lien] && cache[a.lien].pub === a.pub ? cache[a.lien].pg : null;
+    if (pg) reprises++;
+    else if (lues < maxPages) { if (lues) await sleep(2500); pg = await chargerPage(a.lien); lues++; }
+    if (pg) neuf[a.lien] = { pub: a.pub, pg };
+    const r = pg ? enSortiePage(a, pg, from, to) : enSortie(a, from, to); // page illisible ou pas encore lue : ancien lecteur (texte du flux)
+    if (!pg) secours++;
+    if (r.ev) evs.push(r.ev);
+  }
+  log(`Azenda : ${items.length} articles, ${lues} pages lues, ${reprises} reprises du cache, ${secours} par le texte du flux, ${evs.length} sorties`);
+  if (dossier) { const fs = await import('node:fs'), path = await import('node:path'); fs.mkdirSync(dossier, { recursive: true }); fs.writeFileSync(path.join(dossier, 'azenda-pages.json'), JSON.stringify(neuf)); }
+  return dedoublonner(evs);
+}
+
 export const AZENDA = {
   id: 'azenda', s: 'Azenda.re',
-  async lire(from, to) { const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10)); return dedoublonner(items.map(a => enSortie(a, from, to).ev).filter(Boolean)); },
+  async lire(from, to) { return lireAvecPages(from, to, { dossier: `${process.argv[2] || 'sortie'}/evenements`, log: console.log }); },
 };
 
 // Diagnostic : node outils/azenda.mjs [--diag]  (ne publie rien)
