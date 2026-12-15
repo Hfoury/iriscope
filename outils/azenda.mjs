@@ -227,6 +227,8 @@ export async function adresseSalle(nom) {
   return { a: titre(f[1] || '').slice(0, 60), cp: f[2], c: titre(f[3]), lat: +(+m.latitude).toFixed(5), lon: +(+m.longitude).toFixed(5) };
 }
 
+import CONFIRMEES from './salles-confirmees.json' with { type: 'json' };
+
 // Pages déjà lues : gardées d'une nuit à l'autre dans evenements/azenda-pages.json (branche donnees), pour ne relire que les
 // articles nouveaux ou modifiés (date de parution changée). Lecture LENTE (2,5 s entre deux pages) : c'est le site d'un particulier.
 const CACHE_URL = 'https://raw.githubusercontent.com/Hfoury/iriscope/donnees/evenements/azenda-pages.json';
@@ -243,7 +245,8 @@ export async function lireAvecPages(from, to, { maxPages = 60, dossier = null, l
     let r = pg ? enSortiePage(a, pg, from, to) : enSortie(a, from, to); // page illisible ou pas encore lue : ancien lecteur (texte du flux)
     if (pg && r.motif === 'salle sans commune' && r.lieu) {
       const cle = norm(r.lieu);
-      if (!(cle in salles)) { const x = await adresseSalle(r.lieu); if (x !== undefined) salles[cle] = x; await sleep(1200); }
+      if (CONFIRMEES[cle]) salles[cle] = CONFIRMEES[cle];
+      else if (!(cle in salles)) { const x = await adresseSalle(r.lieu); if (x !== undefined) salles[cle] = x; await sleep(1200); }
       if (salles[cle]) { r = enSortiePage(a, pg, from, to, salles[cle]); if (r.ev) parSalle++; }
     }
     if (!pg) secours++;
