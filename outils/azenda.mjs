@@ -172,18 +172,47 @@ export async function chargerPage(url) {
 }
 const communeDe = txt => COMMUNES.map(k => ({ k, i: String(txt || '').search(k.re) })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i)[0]?.k || null;
 // Article + sa page → sortie. Le lieu vient du tableau ; s'il nomme une salle et non une commune, on cherche la commune dans le texte du flux.
-export function enSortiePage(a, pg, from, to) {
+export function enSortiePage(a, pg, from, to, salle = null) {
   if (!pg || !pg.dates.length) return { motif: 'page sans tableau de dates' };
   const av = pg.dates.filter(x => x.s >= from && x.s <= to).sort((x, y) => x.s.localeCompare(y.s));
   if (!av.length) return { motif: 'dates passées' };
-  const lieu = av[0].lieu, c = communeDe(lieu) || lireLieu(a.texte).commune;
+  const lieu = av[0].lieu, c = communeDe(lieu) || lireLieu(a.texte).commune || (salle ? { nom: salle.c, cp: salle.cp, lat: salle.lat, lon: salle.lon } : null);
   if (!c) return { motif: 'salle sans commune', lieu, zone: av[0].zone };
   const k = a.cats.map(norm).filter(x => !/^(sorties|toute l.ile|nord|sud|est|ouest|marmay)$/.test(x) && x.length < 25).slice(0, 3);
   if (av[0].gratuit) k.push('gratuit');
   const ev = { id: `azenda-${a.lien.replace(/^https?:\/\/azenda\.re\//, '').replace(/\W+/g, '-').replace(/-$/, '')}`, t: a.titre.slice(0, 140), lat: c.lat, lon: c.lon,
-    c: c.nom, a: communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
+    c: c.nom, a: salle && !communeDe(lieu) ? `${lieu.slice(0, 50)}, ${salle.a}`.slice(0, 90) : communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
   if (pg.img) { ev.i = pg.img; ev.ic = 'Azenda.re'; ev.il = 1; } // image autorisée par écrit (Pierre, 15 déc 2026) : il = 1 comme une licence qui permet l'usage
   return { ev, parTableau: !!communeDe(lieu) };
+}
+
+// Salle sans commune (« Burrito Bros », « Ciné Cambaie ») : on cherche son adresse dans l'annuaire officiel des entreprises
+// (recherche-entreprises.api.gouv.fr, open data, département 974, idée d'Hervé du 15 déc 2026). On n'accepte QUE s'il y a UN SEUL
+// établissement actif dont le nom ou l'enseigne contient tous les mots du nom de la salle ; sinon la sortie reste écartée (jamais d'adresse devinée).
+const MOTS_VIDES = new Set(['le', 'la', 'les', 'de', 'du', 'des', 'l', 'd', 'a', 'au', 'aux', 'et', 'chez']);
+export async function adresseSalle(nom) {
+  const mots = norm(nom).split(/[^a-z0-9]+/).filter(m => m && !MOTS_VIDES.has(m));
+  if (!mots.length) return null;
+  let j = null;
+  for (let k = 0; k < 3 && !j; k++) {
+    try { const r = await fetch(`https://recherche-entreprises.api.gouv.fr/search?q=${encodeURIComponent(nom)}&departement=974&per_page=10&limite_matching_etablissements=5`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) }); if (r.ok) j = await r.json(); } catch (e) { /* nouvel essai */ }
+    if (!j) await sleep(2000 * (k + 1));
+  }
+  if (!j) return undefined; // injoignable : on ne mémorise pas
+  const bons = [];
+  for (const e of j.results || []) {
+    if (e.etat_administratif !== 'A') continue;
+    for (const m of [e.siege, ...(e.matching_etablissements || [])].filter(Boolean)) {
+      if (m.etat_administratif && m.etat_administratif !== 'A') continue;
+      const txt = norm(`${e.nom_complet} ${(m.liste_enseignes || []).join(' ')}`).split(' ');
+      if (mots.every(w => txt.includes(w)) && m.latitude && m.longitude && /\d{5}\s+\S/.test(m.adresse || '')) bons.push(m);
+    }
+  }
+  const uniques = [...new Map(bons.map(m => [m.adresse, m])).values()];
+  if (uniques.length !== 1) return null;
+  const m = uniques[0], f = m.adresse.match(/^(.*?)\s*(\d{5})\s+(.+)$/);
+  const titre = x => x.toLowerCase().replace(/(^|[\s'’-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
+  return { a: titre(f[1] || '').slice(0, 60), cp: f[2], c: titre(f[3]), lat: +(+m.latitude).toFixed(5), lon: +(+m.longitude).toFixed(5) };
 }
 
 // Pages déjà lues : gardées d'une nuit à l'autre dans evenements/azenda-pages.json (branche donnees), pour ne relire que les
@@ -193,17 +222,22 @@ export async function lireAvecPages(from, to, { maxPages = 60, dossier = null, l
   const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10));
   let cache = {};
   try { const r = await fetch(CACHE_URL, { signal: AbortSignal.timeout(20000) }); if (r.ok) cache = await r.json(); } catch (e) { /* première nuit : pas de cache */ }
-  const neuf = {}, evs = []; let lues = 0, reprises = 0, secours = 0;
+  const salles = cache.__salles || {}, neuf = { __salles: salles }, evs = []; let lues = 0, reprises = 0, secours = 0, parSalle = 0;
   for (const a of items) {
-    let pg = cache[a.lien] && cache[a.lien].pub === a.pub ? cache[a.lien].pg : null;
+    let pg = a.lien !== '__salles' && cache[a.lien] && cache[a.lien].pub === a.pub ? cache[a.lien].pg : null;
     if (pg) reprises++;
     else if (lues < maxPages) { if (lues) await sleep(2500); pg = await chargerPage(a.lien); lues++; }
     if (pg) neuf[a.lien] = { pub: a.pub, pg };
-    const r = pg ? enSortiePage(a, pg, from, to) : enSortie(a, from, to); // page illisible ou pas encore lue : ancien lecteur (texte du flux)
+    let r = pg ? enSortiePage(a, pg, from, to) : enSortie(a, from, to); // page illisible ou pas encore lue : ancien lecteur (texte du flux)
+    if (pg && r.motif === 'salle sans commune' && r.lieu) {
+      const cle = norm(r.lieu);
+      if (!(cle in salles)) { const x = await adresseSalle(r.lieu); if (x !== undefined) salles[cle] = x; await sleep(1200); }
+      if (salles[cle]) { r = enSortiePage(a, pg, from, to, salles[cle]); if (r.ev) parSalle++; }
+    }
     if (!pg) secours++;
     if (r.ev) evs.push(r.ev);
   }
-  log(`Azenda : ${items.length} articles, ${lues} pages lues, ${reprises} reprises du cache, ${secours} par le texte du flux, ${evs.length} sorties`);
+  log(`Azenda : ${items.length} articles, ${lues} pages lues, ${reprises} reprises du cache, ${secours} par le texte du flux, ${parSalle} placées par l'adresse de la salle, ${evs.length} sorties`);
   if (dossier) { const fs = await import('node:fs'), path = await import('node:path'); fs.mkdirSync(dossier, { recursive: true }); fs.writeFileSync(path.join(dossier, 'azenda-pages.json'), JSON.stringify(neuf)); }
   return dedoublonner(evs);
 }
