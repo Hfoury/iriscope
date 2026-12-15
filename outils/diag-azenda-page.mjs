@@ -7,7 +7,7 @@ const cnt = {}, salles = {}; let ok = [], img = 0, tab = 0, t0 = Date.now();
 for (const a of items) {
   const pg = await chargerPage(a.lien); const r = enSortiePage(a, pg, today, to);
   const m = r.ev ? 'ok' : r.motif; cnt[m] = (cnt[m] || 0) + 1;
-  if (r.ev) { ok.push(r.ev); if (r.ev.img) img++; if (r.parTableau) tab++; console.log(`OK  ${r.ev.t} | ${r.ev.p.map(x => `${x.s} ${x.st}`).join('; ')} | ${r.ev.c} | ${r.ev.a} | ${r.ev.img ? 'image' : 'sans image'}`); }
+  if (r.ev) { ok.push(r.ev); if (r.ev.i) img++; if (r.parTableau) tab++; console.log(`OK  ${r.ev.t} | ${r.ev.p.map(x => `${x.s} ${x.st}`).join('; ')} | ${r.ev.c} | ${r.ev.a} | ${r.ev.i ? 'image' : 'sans image'}`); }
   else { if (r.lieu) salles[`${r.lieu} (${r.zone})`] = (salles[`${r.lieu} (${r.zone})`] || 0) + 1; console.log(`--  [${m}] ${a.titre} ${a.lien} ${r.lieu || ''} ${pg ? pg.dates.map(x => x.s).slice(-2).join(',') : 'page illisible'}`); }
   await new Promise(z => setTimeout(z, 700));
 }

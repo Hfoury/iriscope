@@ -18,12 +18,12 @@ export const COMMUNES = [
   ['Bras-Panon', 97412, -20.9987, 55.6823, 'bras[- ]?panon'], ['Salazie', 97433, -21.0280, 55.5390, 'salazie|hell[- ]?bourg'],
   ['Saint-Benoît', 97470, -21.0339, 55.7127, 'saint[- ]?beno[iî]t|st[- ]?beno[iî]t'], ['La Plaine-des-Palmistes', 97431, -21.1342, 55.6310, 'plaine[- ]?des[- ]?palmistes'],
   ['Sainte-Rose', 97439, -21.1285, 55.7937, 'sainte[- ]?rose|ste[- ]?rose'], ['Saint-Philippe', 97442, -21.3585, 55.7677, 'saint[- ]?philippe|st[- ]?philippe'],
-  ['Le Tampon', 97430, -21.2778, 55.5170, 'tampon|plaine[- ]?des[- ]?cafres|bois[- ]?court'], ['Saint-Joseph', 97480, -21.3830, 55.6180, 'saint[- ]?joseph|st[- ]?jo\\b|st[- ]?joseph'],
+  ['Le Tampon', 97430, -21.2778, 55.5170, 'tampon|plaine[- ]?des[- ]?cafres|bois[- ]?court|bourg[- ]?murat'], ['Saint-Joseph', 97480, -21.3830, 55.6180, 'saint[- ]?joseph|st[- ]?jo\\b|st[- ]?joseph'],
   ['Petite-Île', 97429, -21.3550, 55.5690, 'petite[- ]?[iî]le'], ['Saint-Pierre', 97410, -21.3393, 55.4781, 'saint[- ]?pierre|st[- ]?pierre'],
   ['Les Avirons', 97425, -21.2400, 55.3350, 'avirons'], ["L'Étang-Salé", 97427, -21.2650, 55.3380, 'etang[- ]?sal[ée]|[ée]tang[- ]?sal[ée]'],
   ['Saint-Louis', 97450, -21.2860, 55.4110, 'saint[- ]?louis|st[- ]?louis'], ['Cilaos', 97413, -21.1340, 55.4710, 'cilaos'],
   ["L'Entre-Deux", 97414, -21.2400, 55.4690, 'entre[- ]?deux'], ['Saint-Leu', 97436, -21.1700, 55.2890, 'saint[- ]?leu|st[- ]?leu'],
-  ['Les Trois-Bassins', 97426, -21.1030, 55.3000, 'trois[- ]?bassins'], ['Saint-Paul', 97460, -21.0090, 55.2700, 'saint[- ]?paul|st[- ]?paul|saint[- ]?gilles|boucan|hermitage|st[- ]?gilles'],
+  ['Les Trois-Bassins', 97426, -21.1030, 55.3000, 'trois[- ]?bassins'], ['Saint-Paul', 97460, -21.0090, 55.2700, 'saint[- ]?paul|st[- ]?paul|saint[- ]?gilles|boucan|hermitage|st[- ]?gilles|saline[- ]les[- ]bains'],
   ['La Possession', 97419, -20.9270, 55.3350, 'la possession|possession'], ['Le Port', 97420, -20.9390, 55.2920, 'le port\\b'],
 ].map(([nom, cp, lat, lon, re]) => ({ nom, cp: String(cp), lat, lon, re: new RegExp(`(?<![a-zà-ÿ])(?:${re})(?![a-zà-ÿ])`, 'i') }));
 
@@ -175,7 +175,7 @@ export function enSortiePage(a, pg, from, to) {
   if (av[0].gratuit) k.push('gratuit');
   const ev = { id: `azenda-${a.lien.replace(/^https?:\/\/azenda\.re\//, '').replace(/\W+/g, '-').replace(/-$/, '')}`, t: a.titre.slice(0, 140), lat: c.lat, lon: c.lon,
     c: c.nom, a: communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
-  if (pg.img) ev.img = pg.img;
+  if (pg.img) { ev.i = pg.img; ev.ic = 'Azenda.re'; ev.il = 1; } // image autorisée par écrit (Pierre, 15 déc 2026) : il = 1 comme une licence qui permet l'usage
   return { ev, parTableau: !!communeDe(lieu) };
 }
 
