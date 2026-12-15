@@ -218,7 +218,9 @@ export async function adresseSalle(nom) {
     const ds = uniques.map(dec);
     if (new Set(ds.map(d => `${d.cp}|${d.c}`)).size !== 1) return null;
     const moy = k => +(uniques.reduce((t, m) => t + +m[k], 0) / uniques.length).toFixed(5);
-    return { a: '', cp: ds[0].cp, c: ds[0].c, lat: moy('latitude'), lon: moy('longitude') };
+    // Même rue pour tous (Burrito Bros) : on affiche la rue SANS numéro (décision d'Hervé, 15 déc) ; sinon commune seule.
+    const rues = new Set(ds.map(d => d.rue.replace(/^\d+\s*(?:bis|ter|a|b)?\s+/i, '').trim()));
+    return { a: rues.size === 1 && [...rues][0] ? [...rues][0].slice(0, 60) : '', cp: ds[0].cp, c: ds[0].c, lat: moy('latitude'), lon: moy('longitude') };
   }
   const m = uniques[0], f = m.adresse.match(/^(.*?)\s*(\d{5})\s+(.+)$/);
   const titre = x => x.toLowerCase().replace(/(^|[\s'’-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
