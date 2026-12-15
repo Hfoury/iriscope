@@ -181,7 +181,7 @@ export function enSortiePage(a, pg, from, to, salle = null) {
   const k = a.cats.map(norm).filter(x => !/^(sorties|toute l.ile|nord|sud|est|ouest|marmay)$/.test(x) && x.length < 25).slice(0, 3);
   if (av[0].gratuit) k.push('gratuit');
   const ev = { id: `azenda-${a.lien.replace(/^https?:\/\/azenda\.re\//, '').replace(/\W+/g, '-').replace(/-$/, '')}`, t: a.titre.slice(0, 140), lat: c.lat, lon: c.lon,
-    c: c.nom, a: salle && !communeDe(lieu) ? `${lieu.slice(0, 50)}, ${salle.a}`.slice(0, 90) : communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
+    c: c.nom, a: salle && !communeDe(lieu) ? (salle.a ? `${lieu.slice(0, 50)}, ${salle.a}` : lieu.slice(0, 50)).slice(0, 90) : communeDe(lieu) && norm(lieu).replace(/[- ]/g, '') === norm(c.nom).replace(/[- ]/g, '') ? '' : lieu.slice(0, 80), cp: c.cp, p: av.slice(0, 6).map(x => ({ s: x.s, e: x.s, st: x.st, et: '' })), d: '', k, u: a.lien };
   if (pg.img) { ev.i = pg.img; ev.ic = 'Azenda.re'; ev.il = 1; } // image autorisée par écrit (Pierre, 15 déc 2026) : il = 1 comme une licence qui permet l'usage
   return { ev, parTableau: !!communeDe(lieu) };
 }
@@ -208,9 +208,18 @@ export async function adresseSalle(nom) {
       if (mots.every(w => txt.includes(w)) && m.latitude && m.longitude && /\d{5}\s+\S/.test(m.adresse || '')) bons.push(m);
     }
   }
-  console.log('DEBUG', nom, bons.length, JSON.stringify(bons.map(m => [m.siret, m.adresse])));
   const uniques = [...new Map(bons.map(m => [`${(+m.latitude).toFixed(4)},${(+m.longitude).toFixed(4)}`, m])).values()];
-  if (uniques.length !== 1) return null;
+  if (!uniques.length) return null;
+  const titre0 = x => x.toLowerCase().replace(/(^|[\s'’-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
+  const dec = m => { const f = m.adresse.match(/^(.*?)\s*(\d{5})\s+(.+)$/); return { rue: titre0(f[1] || ''), cp: f[2], c: titre0(f[3]) }; };
+  if (uniques.length > 1) {
+    // Plusieurs établissements (ex. Burrito Bros : 47 et 51 rue du Général Lambert) : si TOUS sont dans la même commune, la commune est certaine ;
+    // on place la sortie au milieu d'eux et on n'affiche PAS de numéro de rue (il pourrait être faux). Communes différentes : on s'abstient.
+    const ds = uniques.map(dec);
+    if (new Set(ds.map(d => `${d.cp}|${d.c}`)).size !== 1) return null;
+    const moy = k => +(uniques.reduce((t, m) => t + +m[k], 0) / uniques.length).toFixed(5);
+    return { a: '', cp: ds[0].cp, c: ds[0].c, lat: moy('latitude'), lon: moy('longitude') };
+  }
   const m = uniques[0], f = m.adresse.match(/^(.*?)\s*(\d{5})\s+(.+)$/);
   const titre = x => x.toLowerCase().replace(/(^|[\s'’-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
   return { a: titre(f[1] || '').slice(0, 60), cp: f[2], c: titre(f[3]), lat: +(+m.latitude).toFixed(5), lon: +(+m.longitude).toFixed(5) };
