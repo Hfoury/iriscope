@@ -44,6 +44,8 @@ for (const line of lines) {
     if (r.action === 'refuser') { refused[p.id] = clean(r.motif, 120) || 'refusée'; refusals++; continue; }
     const c = r.corrections || {}, fix = { ...p };
     for (const [k, n] of [['title', 90], ['place', 90], ['city', 60], ['start', 25], ['end', 25]]) if (typeof c[k] === 'string') fix[k] = clean(c[k], n);
+    // 16 déc 2026 (Hervé) : le responsable peut aussi donner le lien de l'organisateur
+    if (typeof c.url === 'string' && /^https:\/\/\S{4,290}$/.test(c.url.trim())) fix.url = c.url.trim().slice(0, 300);
     if (Number.isFinite(Number(c.lat)) && Number.isFinite(Number(c.lon))) { fix.lat = Math.round(Number(c.lat) * 1e4) / 1e4; fix.lon = Math.round(Number(c.lon) * 1e4) / 1e4; }
     if (!fix.title || !fix.start) { pend.set(p.id, p); continue; }
     delete fix.attente; fix.ok = 1; // vérifiée par le responsable
