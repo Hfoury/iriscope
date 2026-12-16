@@ -141,3 +141,8 @@ update public.iri_ia_reglages set testers_only = false, ouvert_le = current_date
 
 -- 12 déc 2026 : quota mensuel PROPRE à un essayeur (vide = user_max_month). Ex. : update public.iri_ia_testeurs set max_month = 100 where user_id = '…';
 alter table public.iri_ia_testeurs add column if not exists max_month int;
+
+-- 16 déc 2026 (carte d'Hervé, 14 h 27) : la console perso paie (crédit mensuel de 100 $) → plafonds montés.
+-- Seulement depuis les anciennes valeurs : un réglage fait à la main plus tard n'est pas écrasé par une réinstallation.
+update public.iri_ia_reglages set cap_usd_month = 60 where id = 1 and cap_usd_month in (10, 15);
+update public.iri_ia_reglages set free_cap_usd_month = 20 where id = 1 and free_cap_usd_month = 2;
