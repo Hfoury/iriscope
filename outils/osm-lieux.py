@@ -128,6 +128,10 @@ def more_kinds(t):
         out.append("jeux")
     if t.get("emergency") == "defibrillator" and acc not in ("private", "no"):
         out.append("defibrillateurs")
+    # 16 déc 2026 (Hervé : « je n'ai pas le nom des stations-service ») : stations et supermarchés nommés, pour retrouver l'enseigne
+    # d'une station du fichier officiel des prix (qui ne donne que l'adresse) sans interroger Overpass depuis le téléphone
+    if (a == "fuel" or t.get("shop") in ("supermarket", "hypermarket")) and (t.get("brand") or t.get("name") or t.get("operator")):
+        out.append("enseignes")
     return out
 
 
@@ -190,7 +194,7 @@ class Handler(osmium.SimpleHandler):
         self.cines = {}
         self.om = False  # vrai pendant la lecture d'un extrait d'outre-mer
         self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}, "marches": {}, "hebergements": {}, "boulangeries-om": {}, "stations-om": {},
-                      "parkings-gabarit": {}, "parkings": {}, "cueillettes": {}, "toilettes": {}, "eau": {}, "douches": {}, "laveries": {}, "vidange": {}, "campingcars": {}, "jeux": {}, "defibrillateurs": {}}
+                      "parkings-gabarit": {}, "parkings": {}, "cueillettes": {}, "toilettes": {}, "eau": {}, "douches": {}, "laveries": {}, "vidange": {}, "campingcars": {}, "jeux": {}, "defibrillateurs": {}, "enseignes": {}}
 
     def keep(self, obj, kind, t, ek):
         if kind == "n":
