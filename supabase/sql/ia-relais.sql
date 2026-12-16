@@ -130,6 +130,13 @@ alter table public.iri_ia_usage add column if not exists rien boolean not null d
 -- Sans effet sur les versions qui n'envoient pas web_auto (43 à 49). Retour au bouton seul : web_auto = false.
 update public.iri_ia_reglages set web_auto = true where id = 1;
 
+-- 16 déc 2026 (Hervé, 14 h 19) : d'abord la réponse avec ce que l'appli sait, puis « aller plus loin » sur le web SEULEMENT sur le bouton.
+-- Retour au bouton seul (web_auto = false). La recherche web, demandée exprès, part avec un modèle moins cher (Sonnet, ses propres tarifs).
+alter table public.iri_ia_reglages add column if not exists web_model text not null default 'claude-sonnet-5-5';
+alter table public.iri_ia_reglages add column if not exists web_usd_per_m_in numeric not null default 2;
+alter table public.iri_ia_reglages add column if not exists web_usd_per_m_out numeric not null default 10;
+update public.iri_ia_reglages set web_auto = false where id = 1;
+
 -- 12 déc 2026 : « J'ai compris » pour les non-essayeurs (ouverture à tous) : 10 par jour au plus.
 alter table public.iri_ia_reglages add column if not exists comprendre_per_day_autres int not null default 10;
 

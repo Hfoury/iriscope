@@ -301,8 +301,11 @@ const handle = async (req: Request): Promise<Response> => {
 
   // 6. Plafonds : global (dur), enveloppe des gratuits, quota de la formule. On refuse AVANT de dépasser.
   const uses = Math.min(5, Math.max(1, Number(s.web_max_uses) || 3));
-  const worst = ((MAX_Q + MAX_CTX) / 3 * Number(s.usd_per_m_in) + Number(s.max_tokens_out) * Number(s.usd_per_m_out)) / 1e6
-    + (web ? uses * (Number(s.usd_per_search) + 15000 * Number(s.usd_per_m_in) / 1e6) : 0); // web : la recherche + les pages lues en entrée
+  // 16 déc 2026 (Hervé) : la recherche web demandée exprès (bouton) part avec web_model (Sonnet) et ses tarifs ; le reste garde s.model
+  const viaWeb = web && !auto && !!s.web_model;
+  const M = viaWeb ? { model: String(s.web_model), pin: Number(s.web_usd_per_m_in ?? 2), pout: Number(s.web_usd_per_m_out ?? 10) } : { model: s.model, pin: Number(s.usd_per_m_in), pout: Number(s.usd_per_m_out) };
+  const worst = ((MAX_Q + MAX_CTX) / 3 * M.pin + Number(s.max_tokens_out) * M.pout) / 1e6
+    + (web ? uses * (Number(s.usd_per_search) + 15000 * M.pin / 1e6) : 0); // web : la recherche + les pages lues en entrée
   if (spent + worst > Number(s.cap_usd_month)) return json({ error: 'cap' }, 429);
   if (plan === 'gratuit' && spentFree + worst > Number(s.free_cap_usd_month)) return json({ error: 'quota', why: 'enveloppe', plan, remaining: 0 }, 429);
   if (!free && remaining <= 0) return json({ error: 'quota', why: 'formule', plan, remaining: 0 }, 429);
@@ -313,7 +316,7 @@ const handle = async (req: Request): Promise<Response> => {
   const { data: row } = await db.from('iri_ia_usage').insert({ user_id: uid, kind: web && !auto ? 'web' : endroit ? 'endroit' : kind, plan, counted: !free, complete: false, ...(de ? { parent: de } : endroit ? { parent: endroit } : {}) }).select('id').maybeSingle();
   const rid = row?.id;
   if (!rid) return json({ error: 'db' }, 500);
-  const cost = (tin: number, tout: number, searches = 0) => (tin * Number(s.usd_per_m_in) + tout * Number(s.usd_per_m_out)) / 1e6 + searches * Number(s.usd_per_search || 0);
+  const cost = (tin: number, tout: number, searches = 0) => (tin * M.pin + tout * M.pout) / 1e6 + searches * Number(s.usd_per_search || 0);
   // stop : raison de fin donnée par Anthropic ('end_turn' = normale, 'max_tokens' = coupée par la limite), pour le diagnostic
   const record = (tin: number, tout: number, complete: boolean, stop = '', searches = 0, rien = false) =>
     db.from('iri_ia_usage').update({ input_tokens: tin, output_tokens: tout, cost_usd: cost(tin, tout, searches), complete, stop: stop.slice(0, 20), searches, ...(rien ? { rien: true } : {}) }).eq('id', rid);
@@ -326,7 +329,7 @@ const handle = async (req: Request): Promise<Response> => {
   const vlist = Array.isArray(body?.communes) ? body.communes : Array.isArray(body?.voisines) ? body.voisines : []; // « communes » (appli 42) ou « voisines »
   const voisines = vlist.map((v: unknown) => String(v || '').replace(/[\n<>]/g, ' ').trim().slice(0, 50)).filter(Boolean).filter((v: string) => v !== zone).slice(0, 80); // 12 déc 2026 : jusqu'à 80 (comme « comprendre ») pour rattraper une commune mal dictée
   const where = web ? `\nZone : ${zone || 'inconnue'}${voisines.length ? ` ; communes voisines : ${voisines.join(', ')}` : ''}` : '';
-  const payload: any = { model: s.model, max_tokens: s.max_tokens_out, ...effort, system: (auto ? SYSTEM + SYSTEM_AUTO + COMMUNE_PROCHE : web ? SYSTEM + SYSTEM_WEB + COMMUNE_PROCHE : SYSTEM + SYSTEM_RIEN) + (body?.fixed === true || body?.validee === true ? SYSTEM_VALIDEE : ''),
+  const payload: any = { model: M.model, max_tokens: s.max_tokens_out, ...effort, system: (auto ? SYSTEM + SYSTEM_AUTO + COMMUNE_PROCHE : web ? SYSTEM + SYSTEM_WEB + COMMUNE_PROCHE : SYSTEM + SYSTEM_RIEN) + (body?.fixed === true || body?.validee === true ? SYSTEM_VALIDEE : ''),
     messages: [{ role: 'user', content: `<contexte>\n${ctx}\n</contexte>${where}\n\nQuestion : ${q}` }] };
   // Outil de recherche d'Anthropic, exécuté chez eux : rien à faire tourner ici. Facturé à la recherche + les pages lues (entrée).
   if (web) payload.tools = [{ type: 'web_search_20260318', name: 'web_search', max_uses: uses, allowed_callers: ['direct'], // appel direct : flux simple, citations sûres, max_uses strict
