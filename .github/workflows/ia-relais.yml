@@ -1,7 +1,7 @@
 name: "IA : relais Demande à IriScope"
 
 # À la main seulement (Actions › « IA : relais » › Run workflow), depuis le téléphone.
-# Secrets du dépôt nécessaires : SUPABASE_ACCESS_TOKEN (jeton personnel Supabase) et ANTHROPIC_API_KEY (clé « iriscope-relais »).
+# Secrets du dépôt nécessaires : SUPABASE_ACCESS_TOKEN (jeton personnel Supabase) et ANTHROPIC_API_KEY (clé du relais ; « installer » l'essaie avant de l'installer).
 # Dépôt PUBLIC : ce workflow n'affiche jamais de clé ni d'adresse e-mail. Les essayeurs s'ajoutent dans l'éditeur SQL de Supabase.
 on:
   workflow_dispatch:
@@ -35,6 +35,43 @@ jobs:
           [ -n "$T" ] || { echo "Secret SUPABASE_ACCESS_TOKEN manquant"; exit 1; }
           if [ "${{ inputs.action }}" = installer ] && [ -z "$K" ]; then echo "Secret ANTHROPIC_API_KEY manquant"; exit 1; fi
           echo "Secrets présents."
+      # 12 déc 2026 : la clé est ESSAYÉE avant de rien changer (même modèle, même effort, recherche web déclarée).
+      # Clé refusée (mal collée, crédit épuisé, recherche web coupée, modèle absent) : le run s'arrête ici,
+      # la clé déjà rangée dans Supabase continue de servir. Rien n'est affiché de la clé.
+      - name: Essayer la clé Anthropic (avant de rien changer)
+        if: inputs.action == 'installer'
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          node -e '
+            (async () => {
+              const env = process.env;
+              const key = (env.ANTHROPIC_API_KEY || "").replace(/\s+/g, "");
+              let model = "claude-opus-5-5", effort = "low";
+              try {
+                const q = await fetch(`https://api.supabase.com/v1/projects/${env.REF}/database/query`, { method: "POST",
+                  headers: { Authorization: `Bearer ${env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
+                  body: JSON.stringify({ query: "select model, effort from public.iri_ia_reglages where id = 1;" }) });
+                const l = q.ok ? await q.json() : [];
+                if (Array.isArray(l) && l[0]?.model) model = l[0].model;
+                if (Array.isArray(l) && ["low", "medium", "high"].includes(l[0]?.effort)) effort = l[0].effort;
+              } catch {}
+              const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+                headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+                body: JSON.stringify({ model, max_tokens: 1000, output_config: { effort },
+                  tools: [{ type: "web_search_20260318", name: "web_search", max_uses: 1, allowed_callers: ["direct"] }],
+                  messages: [{ role: "user", content: "Essai de clé. Réponds seulement : ok. Ne cherche pas sur le web." }] }) });
+              const t = await r.text();
+              let j = {}; try { j = JSON.parse(t); } catch {}
+              if (!r.ok) {
+                console.log(`Clé REFUSÉE par Anthropic : ${r.status} ${j.error?.type || ""} ${j.error?.message || t.slice(0, 200)}`);
+                console.log("Rien n’a été changé : la clé déjà installée continue de servir.");
+                process.exit(1);
+              }
+              const u = j.usage || {};
+              console.log(`Clé acceptée : modèle ${model}, effort ${effort}, recherche web permise. Essai : ${u.input_tokens || 0} jetons en entrée, ${u.output_tokens || 0} en sortie, ${u.server_tool_use?.web_search_requests || 0} recherche(s), fin ${j.stop_reason}.`);
+            })().catch(e => { console.log("Essai de la clé impossible :", e.message); console.log("Rien n’a été changé."); process.exit(1); });'
       - name: Installer (tables, fonction, clé)
         if: inputs.action == 'installer'
         env:
@@ -46,7 +83,8 @@ jobs:
             fetch(`https://api.supabase.com/v1/projects/${process.env.REF}/database/query`, { method: "POST",
               headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
               body: JSON.stringify({ query: q }) }).then(async r => { console.log("Tables :", r.status); if (!r.ok) { console.log(await r.text()); process.exit(1); } });'
-          printf 'ANTHROPIC_API_KEY=%s\n' "$ANTHROPIC_API_KEY" > /tmp/ia.env
+          # Espaces et retours à la ligne collés par erreur retirés (une clé n'en contient jamais).
+          printf 'ANTHROPIC_API_KEY=%s\n' "$(printf %s "$ANTHROPIC_API_KEY" | tr -d '[:space:]')" > /tmp/ia.env
           npx --yes supabase@2 secrets set --env-file /tmp/ia.env --project-ref "$REF" > /dev/null && echo "Clé rangée en secret Supabase."
           rm -f /tmp/ia.env
           npx --yes supabase@2 functions deploy demande-iriscope --project-ref "$REF" --no-verify-jwt --use-api
