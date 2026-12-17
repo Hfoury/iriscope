@@ -21,11 +21,13 @@ async function run(file, want, prefix, natural) {
       const pages = Object.values((j && j.query && j.query.pages) || {}).sort((a, b) => a.index - b.index);
       let per = 0;
       for (const p of pages) {
-        if (res[th].length >= want || per >= (natural ? 3 : 10) || seen.has(p.title)) continue;
+        if (res[th].length >= want || per >= (natural ? 3 : 5) || seen.has(p.title)) continue;
         if (natural && BAD.test(p.title)) continue;
         const ii = p.imageinfo && p.imageinfo[0];
-        if (!ii || ii.width < ii.height * 1.25 || ii.width < 900) continue;
-        const m = ii.extmetadata || {}; const lic = (m.LicenseShortName || {}).value || '';
+        if (!ii || ii.width < ii.height * (natural ? 1.0 : 1.25) || ii.width < 900) continue;
+        const m = ii.extmetadata || {};
+        const yr = +((String((m.DateTimeOriginal || {}).value || (m.DateTime || {}).value || '').match(/(19|20)\d\d/) || [0])[0]); if (!natural && yr && yr < 2005) continue; // 17 déc : sport surtout vieux noir et blanc au 1er passage
+        const lic = (m.LicenseShortName || {}).value || '';
         if (!/^(CC BY(-SA)? [0-9.]+|CC0|Public domain)/i.test(lic)) continue;
         const desc = String((m.ImageDescription || {}).value || '').replace(/<[^>]+>/g, ' ');
         if (natural && BAD.test(desc)) continue;
@@ -44,8 +46,10 @@ async function run(file, want, prefix, natural) {
   }
   return res;
 }
-const sorties = await run('photos-sorties.json', 40, 'sortie-', false);
-fs.writeFileSync(`${out}/sorties.json`, JSON.stringify(sorties, null, 1));
-const lot2 = await run('photos-especes-lot2.json', 3, '', true);
-fs.writeFileSync(`${out}/especes-lot2.json`, JSON.stringify(lot2, null, 1));
+// 17 déc 2026 soir (Hervé : « il en manque beaucoup au niveau sportif ») : 2e passage sport (tous sports, photos récentes en couleur) et marchés,
+// puis lot 3 des espèces restées sans photo (animal entier, dans l'eau)
+const sorties = await run('photos-sorties-2.json', 60, 'sortie2-', false);
+fs.writeFileSync(`${out}/sorties-2.json`, JSON.stringify(sorties, null, 1));
+const lot3 = await run('photos-especes-lot3.json', 3, '', true);
+fs.writeFileSync(`${out}/especes-lot3.json`, JSON.stringify(lot3, null, 1));
 console.log('FIN');

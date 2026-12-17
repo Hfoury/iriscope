@@ -1,4 +1,4 @@
-name: Banque de photos (sorties + espèces lot 2)
+name: Banque de photos (sport, marchés, espèces lot 3)
 # Manuel uniquement : rapporte des photos libres de Wikimedia Commons sur la branche de travail « photos-banque ».
 # Rien n'est publié dans l'appli : le tri se fait ensuite à la main.
 on:
@@ -8,7 +8,7 @@ permissions:
 jobs:
   photos:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,9 +20,9 @@ jobs:
           mv candidats /tmp/candidats
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan photos-banque
+          git checkout --orphan photos-banque-2
           git rm -rfq .
           mv /tmp/candidats candidats
           git add candidats
-          git commit -qm "Banque de photos : sorties et espèces lot 2"
-          git push -f origin photos-banque
+          git commit -qm "Banque de photos : sport, marchés, espèces lot 3"
+          git push -f origin photos-banque-2
