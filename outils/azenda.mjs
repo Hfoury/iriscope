@@ -151,7 +151,7 @@ export function lirePage(html) {
   for (const tr of tb.split(/<tr\b/).slice(1)) {
     const d = (tr.match(/[?&]date=(\d{4}-\d{2}-\d{2})/) || [])[1]; if (!d) continue;
     const h = cell(tr, 'time').match(/(\d{1,2})\s*h\s*(\d{2})?/);
-    dates.push({ s: d, st: h && +h[1] < 24 ? `${String(+h[1]).padStart(2, '0')}:${h[2] || '00'}` : '', lieu: cell(tr, 'artists'), zone: cell(tr, 'location'), gratuit: /gratuit/i.test(cell(tr, 'price')) });
+    dates.push({ s: d, st: h && +h[1] < 24 ? `${String(+h[1]).padStart(2, '0')}:${h[2] || '00'}` : '', lieu: cell(tr, 'artists'), lienLieu: (tr.match(/<td class="artists"[^>]*>\s*<a href="(https:\/\/azenda\.re\/[^"]+)"/) || [])[1] || '', zone: cell(tr, 'location'), gratuit: /gratuit/i.test(cell(tr, 'price')) });
   }
   // Image : l'AFFICHE est dans le texte de l'article, après le tableau des dates et avant « T'as vu ça aussi ? » ;
   // og:image n'est souvent qu'une photo d'ambiance du site (ex. tambours pour tout le maloya) : seulement en dernier recours.
@@ -229,6 +229,32 @@ export async function adresseSalle(nom) {
 
 import CONFIRMEES from './salles-confirmees.json' with { type: 'json' };
 
+// Page « lieux » d'Azenda (accord écrit de Pierre du 17 déc 2026 : lire l'adresse des salles). L'adresse est le titre de la carte
+// « J'Y VAIS ! » (iframe Google Maps). On la garde ENTIÈRE (accès décrits à La Réunion), la commune est lue dedans, le point est
+// géocodé par l'IGN (data.geopf.fr) ; si l'IGN répond une autre commune, on se contente du centre de la commune lue.
+export async function adresseLieuAzenda(url) {
+  let h = '';
+  for (let k = 0; k < 3 && !h; k++) {
+    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return null; if (r.ok) h = await r.text(); } catch (e) { /* nouvel essai */ }
+    if (!h) await sleep(3000 * (k + 1));
+  }
+  if (!h) return undefined;
+  const t = (h.match(/data-widget_type="google_maps\.default"[\s\S]{0,600}?title="([^"]+)"/) || [])[1];
+  if (!t) return null;
+  const txt = ent(t).replace(/^\s*,|\s*,?\s*(?:La\s+)?R[ée]union\s*(?:,\s*(?:La\s+)?R[ée]union\s*)*$/i, '').replace(/\s+,/g, ',').trim();
+  let c = communeDe(txt), lat = null, lon = null;
+  try {
+    const g = await (await fetch(`https://data.geopf.fr/geocodage/search?q=${encodeURIComponent(txt + (c ? '' : ' La Réunion'))}&limit=1`, { signal: AbortSignal.timeout(20000) })).json();
+    const f = (g.features || [])[0], pr = f?.properties || {};
+    const cg = String(pr.postcode || '').startsWith('974') ? COMMUNES.find(k => k.re.test(pr.city || '')) : null;
+    if (!c) c = cg;
+    if (c && cg === c && (pr.score || 0) >= 0.4) [lon, lat] = f.geometry.coordinates;
+  } catch (e) { /* géocodeur muet : centre de la commune */ }
+  if (!c) return null;
+  const a = txt.replace(/\s*,?\s*\b97\d{3}\b/g, '').trim();
+  return { a: a.slice(0, 140), cp: c.cp, c: c.nom, lat: lat != null ? +lat.toFixed(5) : c.lat, lon: lon != null ? +lon.toFixed(5) : c.lon, src: 'azenda-lieux' };
+}
+
 // Pages déjà lues : gardées d'une nuit à l'autre dans evenements/azenda-pages.json (branche donnees), pour ne relire que les
 // articles nouveaux ou modifiés (date de parution changée). Plus de plafond de pages (Hervé, 15 déc : accord écrit de Pierre) ; 2,5 s entre deux pages
 // gardées pour raison technique : le site a cessé de nous répondre ~20 min le 15 déc au matin après 150 pages enchaînées.
@@ -239,15 +265,19 @@ export async function lireAvecPages(from, to, { maxPages = 400, dossier = null, 
   try { const r = await fetch(CACHE_URL, { signal: AbortSignal.timeout(20000) }); if (r.ok) cache = await r.json(); } catch (e) { /* première nuit : pas de cache */ }
   const salles = cache.__salles || {}, neuf = { __salles: salles }, evs = []; let lues = 0, reprises = 0, secours = 0, parSalle = 0;
   for (const a of items) {
-    let pg = a.lien !== '__salles' && cache[a.lien] && cache[a.lien].pub === a.pub ? cache[a.lien].pg : null;
+    let pg = a.lien !== '__salles' && cache[a.lien] && cache[a.lien].pub === a.pub && cache[a.lien].pg.dates.every(d => 'lienLieu' in d) ? cache[a.lien].pg : null; // pages lues avant le 17 déc (sans lien du lieu) : relues une fois
     if (pg) reprises++;
     else if (lues < maxPages) { if (lues) await sleep(2500); pg = await chargerPage(a.lien); lues++; }
     if (pg) neuf[a.lien] = { pub: a.pub, pg };
     let r = pg ? enSortiePage(a, pg, from, to) : enSortie(a, from, to); // page illisible ou pas encore lue : ancien lecteur (texte du flux)
     if (pg && r.motif === 'salle sans commune' && r.lieu) {
       const cle = norm(r.lieu);
+      const lien = (pg.dates.find(x => x.lieu === r.lieu) || {}).lienLieu || '';
       if (CONFIRMEES[cle]) salles[cle] = CONFIRMEES[cle];
-      else if (!(cle in salles)) { const x = await adresseSalle(r.lieu); if (x !== undefined) salles[cle] = x; await sleep(1200); }
+      else if (lien && /\/lieux\//.test(lien) && !(salles[cle] && salles[cle].src === 'azenda-lieux')) {
+        const x = await adresseLieuAzenda(lien); await sleep(2500);
+        if (x) salles[cle] = x; else if (x === null && !(cle in salles)) { const y = await adresseSalle(r.lieu); if (y !== undefined) salles[cle] = y; }
+      } else if (!(cle in salles)) { const x = await adresseSalle(r.lieu); if (x !== undefined) salles[cle] = x; await sleep(1200); }
       if (salles[cle]) { r = enSortiePage(a, pg, from, to, salles[cle]); if (r.ev) parSalle++; }
     }
     if (!pg) secours++;
