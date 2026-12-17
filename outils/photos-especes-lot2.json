@@ -1,0 +1,282 @@
+{
+ "peche-bar": [
+  "Dicentrarchus labrax underwater",
+  "Dicentrarchus labrax habitat",
+  "Dicentrarchus labrax"
+ ],
+ "peche-merlan": [
+  "Merlangius merlangus underwater",
+  "Merlangius merlangus habitat",
+  "Merlangius merlangus"
+ ],
+ "peche-dorade-grise": [
+  "Spondyliosoma cantharus underwater",
+  "Spondyliosoma cantharus habitat",
+  "Spondyliosoma cantharus"
+ ],
+ "peche-brochet": [
+  "Esox lucius underwater",
+  "Esox lucius habitat",
+  "Esox lucius"
+ ],
+ "peche-gardon": [
+  "Rutilus rutilus underwater",
+  "Rutilus rutilus habitat",
+  "Rutilus rutilus"
+ ],
+ "peche-truite": [
+  "Salmo trutta underwater",
+  "Salmo trutta habitat",
+  "Salmo trutta"
+ ],
+ "peche-carpe": [
+  "Cyprinus carpio underwater",
+  "Cyprinus carpio habitat",
+  "Cyprinus carpio"
+ ],
+ "peche-black-bass": [
+  "Micropterus salmoides underwater",
+  "Micropterus salmoides habitat",
+  "Micropterus salmoides"
+ ],
+ "peche-truite-fario": [
+  "Salmo trutta fario underwater",
+  "Salmo trutta fario habitat",
+  "Salmo trutta fario"
+ ],
+ "peche-palourde": [
+  "Ruditapes decussatus underwater",
+  "Ruditapes decussatus habitat",
+  "Ruditapes decussatus"
+ ],
+ "peche-coque": [
+  "Cerastoderma edule underwater",
+  "Cerastoderma edule habitat",
+  "Cerastoderma edule"
+ ],
+ "peche-huitre-creuse": [
+  "Magallana gigas underwater",
+  "Magallana gigas habitat",
+  "Magallana gigas"
+ ],
+ "peche-bar-mouchete": [
+  "Dicentrarchus punctatus underwater",
+  "Dicentrarchus punctatus habitat",
+  "Dicentrarchus punctatus"
+ ],
+ "peche-barbue": [
+  "Scophthalmus rhombus underwater",
+  "Scophthalmus rhombus habitat",
+  "Scophthalmus rhombus"
+ ],
+ "peche-cabillaud": [
+  "Gadus morhua underwater",
+  "Gadus morhua habitat",
+  "Gadus morhua"
+ ],
+ "peche-cardine": [
+  "Lepidorhombus whiffiagonis underwater",
+  "Lepidorhombus whiffiagonis habitat",
+  "Lepidorhombus whiffiagonis"
+ ],
+ "peche-chinchard": [
+  "Trachurus trachurus underwater",
+  "Trachurus trachurus habitat",
+  "Trachurus trachurus"
+ ],
+ "peche-dorade-royale": [
+  "Sparus aurata underwater",
+  "Sparus aurata habitat",
+  "Sparus aurata"
+ ],
+ "peche-eglefin": [
+  "Melanogrammus aeglefinus underwater",
+  "Melanogrammus aeglefinus habitat",
+  "Melanogrammus aeglefinus"
+ ],
+ "peche-hareng": [
+  "Clupea harengus underwater",
+  "Clupea harengus habitat",
+  "Clupea harengus"
+ ],
+ "peche-lieu-noir": [
+  "Pollachius virens underwater",
+  "Pollachius virens habitat",
+  "Pollachius virens"
+ ],
+ "peche-limande": [
+  "Limanda limanda underwater",
+  "Limanda limanda habitat",
+  "Limanda limanda"
+ ],
+ "peche-limande-sole": [
+  "Microstomus kitt underwater",
+  "Microstomus kitt habitat",
+  "Microstomus kitt"
+ ],
+ "peche-lingue": [
+  "Molva molva underwater",
+  "Molva molva habitat",
+  "Molva molva"
+ ],
+ "peche-lotte-baudroie": [
+  "Lophius piscatorius underwater",
+  "Lophius piscatorius habitat",
+  "Lophius piscatorius"
+ ],
+ "peche-merlu": [
+  "Merluccius merluccius underwater",
+  "Merluccius merluccius habitat",
+  "Merluccius merluccius"
+ ],
+ "peche-mostelle": [
+  "Phycis phycis underwater",
+  "Phycis phycis habitat",
+  "Phycis phycis"
+ ],
+ "peche-plie-carrelet": [
+  "Pleuronectes platessa underwater",
+  "Pleuronectes platessa habitat",
+  "Pleuronectes platessa"
+ ],
+ "peche-rouget": [
+  "Mullus surmuletus underwater",
+  "Mullus surmuletus habitat",
+  "Mullus surmuletus"
+ ],
+ "peche-sar-commun": [
+  "Diplodus sargus underwater",
+  "Diplodus sargus habitat",
+  "Diplodus sargus"
+ ],
+ "peche-sardine": [
+  "Sardina pilchardus underwater",
+  "Sardina pilchardus habitat",
+  "Sardina pilchardus"
+ ],
+ "peche-saumon": [
+  "Salmo salar underwater",
+  "Salmo salar habitat",
+  "Salmo salar"
+ ],
+ "peche-sole": [
+  "Solea solea underwater",
+  "Solea solea habitat",
+  "Solea solea"
+ ],
+ "peche-truite-de-mer": [
+  "Salmo trutta trutta underwater",
+  "Salmo trutta trutta habitat",
+  "Salmo trutta trutta"
+ ],
+ "peche-araignee-de-mer": [
+  "Maja brachydactyla underwater",
+  "Maja brachydactyla habitat",
+  "Maja brachydactyla"
+ ],
+ "peche-crevette-grise-et-autres": [
+  "Crangon crangon underwater",
+  "Crangon crangon habitat",
+  "Crangon crangon"
+ ],
+ "peche-homard": [
+  "Homarus gammarus underwater",
+  "Homarus gammarus habitat",
+  "Homarus gammarus"
+ ],
+ "peche-langouste": [
+  "Palinurus elephas underwater",
+  "Palinurus elephas habitat",
+  "Palinurus elephas"
+ ],
+ "peche-bulot-buccin": [
+  "Buccinum undatum underwater",
+  "Buccinum undatum habitat",
+  "Buccinum undatum"
+ ],
+ "peche-clovisse": [
+  "Ruditapes decussatus underwater",
+  "Ruditapes decussatus habitat",
+  "Ruditapes decussatus"
+ ],
+ "peche-couteau": [
+  "Ensis underwater",
+  "Ensis habitat",
+  "Ensis"
+ ],
+ "peche-coquille-saint-jacques": [
+  "Pecten maximus underwater",
+  "Pecten maximus habitat",
+  "Pecten maximus"
+ ],
+ "peche-huitre-plate": [
+  "Ostrea edulis underwater",
+  "Ostrea edulis habitat",
+  "Ostrea edulis"
+ ],
+ "peche-mactre": [
+  "Spisula solida underwater",
+  "Spisula solida habitat",
+  "Spisula solida"
+ ],
+ "peche-ormeau": [
+  "Haliotis tuberculata underwater",
+  "Haliotis tuberculata habitat",
+  "Haliotis tuberculata"
+ ],
+ "peche-oursin": [
+  "Paracentrotus lividus underwater",
+  "Paracentrotus lividus habitat",
+  "Paracentrotus lividus"
+ ],
+ "peche-praire": [
+  "Venus verrucosa underwater",
+  "Venus verrucosa habitat",
+  "Venus verrucosa"
+ ],
+ "peche-petoncle-vanneau": [
+  "Aequipecten opercularis underwater",
+  "Aequipecten opercularis habitat",
+  "Aequipecten opercularis"
+ ],
+ "peche-anguille-jaune": [
+  "Anguilla anguilla underwater",
+  "Anguilla anguilla habitat",
+  "Anguilla anguilla"
+ ],
+ "peche-grenouille-verte-ou-rousse": [
+  "Rana temporaria underwater",
+  "Rana temporaria habitat",
+  "Rana temporaria"
+ ],
+ "peche-breme": [
+  "Abramis brama underwater",
+  "Abramis brama habitat",
+  "Abramis brama"
+ ],
+ "peche-tanche": [
+  "Tinca tinca underwater",
+  "Tinca tinca habitat",
+  "Tinca tinca"
+ ],
+ "peche-silure": [
+  "Silurus glanis underwater",
+  "Silurus glanis habitat",
+  "Silurus glanis"
+ ],
+ "peche-anchois": [
+  "Engraulis encrasicolus underwater",
+  "Engraulis encrasicolus habitat",
+  "Engraulis encrasicolus"
+ ],
+ "peche-dorade-rose-pageot-rose": [
+  "Pagellus bogaraveo underwater",
+  "Pagellus bogaraveo habitat",
+  "Pagellus bogaraveo"
+ ],
+ "peche-maigre": [
+  "Argyrosomus regius underwater",
+  "Argyrosomus regius habitat",
+  "Argyrosomus regius"
+ ]
+}

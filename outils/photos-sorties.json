@@ -1,0 +1,7 @@
+{
+ "marches": ["marché France étals", "marché provençal", "marché couvert France", "Wochenmarkt France market stalls", "marché Bretagne"],
+ "marches-noel": ["marché de Noël", "marché de Noël Strasbourg", "marché de Noël Colmar", "Christmas market France", "chalets marché de Noël"],
+ "expositions": ["exposition salle musée France", "art exhibition gallery visitors", "exposition peinture galerie", "exposition photographie", "musée visiteurs salle"],
+ "courses": ["course à pied France", "marathon France coureurs", "trail running France", "semi-marathon", "foulées course"],
+ "sport": ["match football amateur France", "rugby match France", "cyclisme course France peloton", "tournoi tennis club", "handball match"]
+}
