@@ -241,7 +241,8 @@ export async function adresseLieuAzenda(url) {
   if (!h) return undefined;
   const t = (h.match(/data-widget_type="google_maps\.default"[\s\S]{0,600}?title="([^"]+)"/) || [])[1];
   if (!t) return null;
-  const txt = ent(t).replace(/^\s*,|\s*,?\s*(?:La\s+)?R[ée]union\s*(?:,\s*(?:La\s+)?R[ée]union\s*)*$/i, '').replace(/\s+,/g, ',').trim();
+  let txt = ent(t).normalize('NFC').replace(/^\s*,/, '').replace(/\s+,/g, ',').trim();
+  for (let k = 0; k < 4; k++) txt = txt.replace(/\s*,?\s*(?:La\s+)?R\S{1,3}union\.?\s*$/i, '').trim(); // « …, Réunion, Réunion »
   let c = communeDe(txt), lat = null, lon = null;
   try {
     const g = await (await fetch(`https://data.geopf.fr/geocodage/search?q=${encodeURIComponent(txt + (c ? '' : ' La Réunion'))}&limit=1`, { signal: AbortSignal.timeout(20000) })).json();
@@ -274,7 +275,7 @@ export async function lireAvecPages(from, to, { maxPages = 400, dossier = null, 
       const cle = norm(r.lieu);
       const lien = (pg.dates.find(x => x.lieu === r.lieu) || {}).lienLieu || '';
       if (CONFIRMEES[cle]) salles[cle] = CONFIRMEES[cle];
-      else if (lien && /\/lieux\//.test(lien) && !(salles[cle] && salles[cle].src === 'azenda-lieux')) {
+      else if (lien && /\/lieux\//.test(lien) && !(salles[cle] && salles[cle].src === 'azenda-lieux' && !/union$/i.test(salles[cle].a))) {
         const x = await adresseLieuAzenda(lien); await sleep(2500);
         if (x) salles[cle] = x; else if (x === null && !(cle in salles)) { const y = await adresseSalle(r.lieu); if (y !== undefined) salles[cle] = y; }
       } else if (!(cle in salles)) { const x = await adresseSalle(r.lieu); if (x !== undefined) salles[cle] = x; await sleep(1200); }
