@@ -1,0 +1,846 @@
+{
+ "peche-bar": [],
+ "peche-merlan": [
+  {
+   "f": "peche-merlan-00.jpg",
+   "title": "File:Otolithes de merlan (Merlangius merlangus) (Ifremer 00785-89648 - 49960).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Romain (1) Elleboode",
+   "link": "https://commons.wikimedia.org/wiki/File:Otolithes_de_merlan_(Merlangius_merlangus)_(Ifremer_00785-89648_-_49960).jpg",
+   "q": "Merlangius merlangus"
+  },
+  {
+   "f": "peche-merlan-01.jpg",
+   "title": "File:Otolithes de merlan (Merlangius merlangus) (Ifremer 00785-89648 - 49961).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Romain (1) Elleboode",
+   "link": "https://commons.wikimedia.org/wiki/File:Otolithes_de_merlan_(Merlangius_merlangus)_(Ifremer_00785-89648_-_49961).jpg",
+   "q": "Merlangius merlangus"
+  },
+  {
+   "f": "peche-merlan-02.jpg",
+   "title": "File:Wijting002.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Georges Jansoone (JoJan) -",
+   "link": "https://commons.wikimedia.org/wiki/File:Wijting002.jpg",
+   "q": "Merlangius merlangus"
+  }
+ ],
+ "peche-dorade-grise": [],
+ "peche-brochet": [
+  {
+   "f": "peche-brochet-00.jpg",
+   "title": "File:Fig2 habitat restoration pike factory.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Gräsgård",
+   "link": "https://commons.wikimedia.org/wiki/File:Fig2_habitat_restoration_pike_factory.jpg",
+   "q": "Esox lucius habitat"
+  }
+ ],
+ "peche-gardon": [
+  {
+   "f": "peche-gardon-00.jpg",
+   "title": "File:Jezioro Powsinkowskie, zdjęcie podwodne 3.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Dariusz Kowalczyk",
+   "link": "https://commons.wikimedia.org/wiki/File:Jezioro_Powsinkowskie,_zdj%C4%99cie_podwodne_3.jpg",
+   "q": "Rutilus rutilus underwater"
+  }
+ ],
+ "peche-truite": [
+  {
+   "f": "peche-truite-00.jpg",
+   "title": "File:Brown Trout (Salmo trutta).jpg",
+   "lic": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "link": "https://commons.wikimedia.org/wiki/File:Brown_Trout_(Salmo_trutta).jpg",
+   "q": "Salmo trutta"
+  },
+  {
+   "f": "peche-truite-01.jpg",
+   "title": "File:Brown Trout (Salmo trutta) Garrison Dam.jpg",
+   "lic": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "link": "https://commons.wikimedia.org/wiki/File:Brown_Trout_(Salmo_trutta)_Garrison_Dam.jpg",
+   "q": "Salmo trutta"
+  },
+  {
+   "f": "peche-truite-02.jpg",
+   "title": "File:Brown trout (Salmo trutta).png",
+   "lic": "Public domain",
+   "artist": "USFWS",
+   "link": "https://commons.wikimedia.org/wiki/File:Brown_trout_(Salmo_trutta).png",
+   "q": "Salmo trutta"
+  }
+ ],
+ "peche-carpe": [],
+ "peche-black-bass": [
+  {
+   "f": "peche-black-bass-00.jpg",
+   "title": "File:1351 largemouth bass (Micropterus salmoides) 300 dpi.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Robert Pos",
+   "link": "https://commons.wikimedia.org/wiki/File:1351_largemouth_bass_(Micropterus_salmoides)_300_dpi.jpg",
+   "q": "Micropterus salmoides habitat"
+  }
+ ],
+ "peche-truite-fario": [],
+ "peche-palourde": [
+  {
+   "f": "peche-palourde-00.jpg",
+   "title": "File:Ruditapes decussatus 03.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Ruditapes_decussatus_03.jpg",
+   "q": "Ruditapes decussatus"
+  },
+  {
+   "f": "peche-palourde-01.jpg",
+   "title": "File:Ruditapes decussatus 04.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Ruditapes_decussatus_04.jpg",
+   "q": "Ruditapes decussatus"
+  },
+  {
+   "f": "peche-palourde-02.jpg",
+   "title": "File:Ruditapes decussatus 01.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Ruditapes_decussatus_01.jpg",
+   "q": "Ruditapes decussatus"
+  }
+ ],
+ "peche-coque": [
+  {
+   "f": "peche-coque-00.jpg",
+   "title": "File:Cerastoderma edule 01.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Cerastoderma_edule_01.jpg",
+   "q": "Cerastoderma edule"
+  },
+  {
+   "f": "peche-coque-01.jpg",
+   "title": "File:Cerastoderma edule loppensi 01.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Cerastoderma_edule_loppensi_01.jpg",
+   "q": "Cerastoderma edule"
+  },
+  {
+   "f": "peche-coque-02.jpg",
+   "title": "File:Cerastoderma edule maculatum 02.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Cerastoderma_edule_maculatum_02.jpg",
+   "q": "Cerastoderma edule"
+  }
+ ],
+ "peche-huitre-creuse": [
+  {
+   "f": "peche-huitre-creuse-00.jpg",
+   "title": "File:Pacific oyster from Brofjorden on a chopping board in Tuntorp.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "W.carter",
+   "link": "https://commons.wikimedia.org/wiki/File:Pacific_oyster_from_Brofjorden_on_a_chopping_board_in_Tuntorp.jpg",
+   "q": "Magallana gigas"
+  },
+  {
+   "f": "peche-huitre-creuse-01.jpg",
+   "title": "File:Crassostrea gigas 02.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_02.jpg",
+   "q": "Magallana gigas"
+  },
+  {
+   "f": "peche-huitre-creuse-02.jpg",
+   "title": "File:Magallana gigas - Mytilus edulis - Centre Ostréicole - Leucate.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Magallana_gigas_-_Mytilus_edulis_-_Centre_Ostr%C3%A9icole_-_Leucate.jpg",
+   "q": "Magallana gigas"
+  }
+ ],
+ "peche-bar-mouchete": [
+  {
+   "f": "peche-bar-mouchete-00.jpg",
+   "title": "File:Dicentrarchus punctatus 1.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Anatolij Michailov",
+   "link": "https://commons.wikimedia.org/wiki/File:Dicentrarchus_punctatus_1.jpg",
+   "q": "Dicentrarchus punctatus"
+  },
+  {
+   "f": "peche-bar-mouchete-01.jpg",
+   "title": "File:Dicentrarchus punctatus 1 (cropped).jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Anatolij Michailov",
+   "link": "https://commons.wikimedia.org/wiki/File:Dicentrarchus_punctatus_1_(cropped).jpg",
+   "q": "Dicentrarchus punctatus"
+  },
+  {
+   "f": "peche-bar-mouchete-02.jpg",
+   "title": "File:FMIB 38065 Bodianus punctatus (Linnaeus) Black Guativere.jpeg",
+   "lic": "Public domain",
+   "artist": "Barton Warren Evermann / Millard Caleb Marsh",
+   "link": "https://commons.wikimedia.org/wiki/File:FMIB_38065_Bodianus_punctatus_(Linnaeus)_Black_Guativere.jpeg",
+   "q": "Dicentrarchus punctatus"
+  }
+ ],
+ "peche-barbue": [],
+ "peche-cabillaud": [
+  {
+   "f": "peche-cabillaud-00.jpg",
+   "title": "File:Gadus morhua-Atlantic cod 2.png",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Gadus_morhua-Atlantic_cod.png: User:Aotearoa derivative work: Haplochr",
+   "link": "https://commons.wikimedia.org/wiki/File:Gadus_morhua-Atlantic_cod_2.png",
+   "q": "Gadus morhua habitat"
+  }
+ ],
+ "peche-cardine": [
+  {
+   "f": "peche-cardine-00.jpg",
+   "title": "File:Lepidorhombus whiffiagonis 4G.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Etrusko25",
+   "link": "https://commons.wikimedia.org/wiki/File:Lepidorhombus_whiffiagonis_4G.jpg",
+   "q": "Lepidorhombus whiffiagonis"
+  },
+  {
+   "f": "peche-cardine-01.jpg",
+   "title": "File:Otolithes de cardine Franche (Lepidorhombus whiffiagonis) (Ifremer 00683-79517 - 32252).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Isabelle Cheret",
+   "link": "https://commons.wikimedia.org/wiki/File:Otolithes_de_cardine_Franche_(Lepidorhombus_whiffiagonis)_(Ifremer_00683-79517_-_32252).jpg",
+   "q": "Lepidorhombus whiffiagonis"
+  },
+  {
+   "f": "peche-cardine-02.jpg",
+   "title": "File:Otolithes de cardine Franche (Lepidorhombus whiffiagonis) (Ifremer 00683-79517 - 32254).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Isabelle Cheret",
+   "link": "https://commons.wikimedia.org/wiki/File:Otolithes_de_cardine_Franche_(Lepidorhombus_whiffiagonis)_(Ifremer_00683-79517_-_32254).jpg",
+   "q": "Lepidorhombus whiffiagonis"
+  }
+ ],
+ "peche-chinchard": [
+  {
+   "f": "peche-chinchard-00.jpg",
+   "title": "File:Jurel (Trachurus trachurus), Parque natural de la Arrábida, Portugal, 2023-07-28, DD 42.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Jurel_(Trachurus_trachurus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-28,_DD_42.jpg",
+   "q": "Trachurus trachurus underwater"
+  },
+  {
+   "f": "peche-chinchard-01.jpg",
+   "title": "File:Jurel (Trachurus trachurus), Parque natural de la Arrábida, Portugal, 2023-07-28, DD 43.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Jurel_(Trachurus_trachurus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-28,_DD_43.jpg",
+   "q": "Trachurus trachurus underwater"
+  },
+  {
+   "f": "peche-chinchard-02.jpg",
+   "title": "File:Κοκκάλι, Mediterranean horse mackerel, Trachurus mediterraneus.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Dimitris Siskopoulos from Alexandroupolis, Greece",
+   "link": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CE%BA%CE%BA%CE%AC%CE%BB%CE%B9,_Mediterranean_horse_mackerel,_Trachurus_mediterraneus.jpg",
+   "q": "Trachurus trachurus underwater"
+  }
+ ],
+ "peche-dorade-royale": [
+  {
+   "f": "peche-dorade-royale-00.jpg",
+   "title": "File:Chopa (Spondyliosoma cantharus), Cabo de Palos, España, 2022-07-14, DD 14.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Chopa_(Spondyliosoma_cantharus),_Cabo_de_Palos,_Espa%C3%B1a,_2022-07-14,_DD_14.jpg",
+   "q": "Sparus aurata"
+  },
+  {
+   "f": "peche-dorade-royale-01.jpg",
+   "title": "File:Gilt-head bream.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Carmekayak &amp; EsMynt",
+   "link": "https://commons.wikimedia.org/wiki/File:Gilt-head_bream.jpg",
+   "q": "Sparus aurata"
+  },
+  {
+   "f": "peche-dorade-royale-02.jpg",
+   "title": "File:Daurades royales (Sparus aurata) en bassin (Ifremer 00633-74539 - 29678).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Isabelle Cheret",
+   "link": "https://commons.wikimedia.org/wiki/File:Daurades_royales_(Sparus_aurata)_en_bassin_(Ifremer_00633-74539_-_29678).jpg",
+   "q": "Sparus aurata"
+  }
+ ],
+ "peche-eglefin": [],
+ "peche-hareng": [
+  {
+   "f": "peche-hareng-00.jpg",
+   "title": "File:Clupea harengus Gervais.flipped.jpg",
+   "lic": "Public domain",
+   "artist": "Gervais et Boulart, 1877",
+   "link": "https://commons.wikimedia.org/wiki/File:Clupea_harengus_Gervais.flipped.jpg",
+   "q": "Clupea harengus"
+  },
+  {
+   "f": "peche-hareng-01.jpg",
+   "title": "File:Clupea harengus Gervais.jpg",
+   "lic": "Public domain",
+   "artist": "Gervais et Boulart",
+   "link": "https://commons.wikimedia.org/wiki/File:Clupea_harengus_Gervais.jpg",
+   "q": "Clupea harengus"
+  },
+  {
+   "f": "peche-hareng-02.jpg",
+   "title": "File:Clupea harengus New Jersey.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "zakqaryroy",
+   "link": "https://commons.wikimedia.org/wiki/File:Clupea_harengus_New_Jersey.jpg",
+   "q": "Clupea harengus"
+  }
+ ],
+ "peche-lieu-noir": [
+  {
+   "f": "peche-lieu-noir-00.jpg",
+   "title": "File:Pollachius virens Gervais.jpg",
+   "lic": "Public domain",
+   "artist": "Gervais et Boulart",
+   "link": "https://commons.wikimedia.org/wiki/File:Pollachius_virens_Gervais.jpg",
+   "q": "Pollachius virens"
+  },
+  {
+   "f": "peche-lieu-noir-01.jpg",
+   "title": "File:Seelachs, Köhler (Pollachius virens).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Wilhelm Thomas Fiege",
+   "link": "https://commons.wikimedia.org/wiki/File:Seelachs,_K%C3%B6hler_(Pollachius_virens).jpg",
+   "q": "Pollachius virens"
+  },
+  {
+   "f": "peche-lieu-noir-02.jpg",
+   "title": "File:Gadidae Pollachius virens 1.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "NasserHalaweh",
+   "link": "https://commons.wikimedia.org/wiki/File:Gadidae_Pollachius_virens_1.jpg",
+   "q": "Pollachius virens"
+  }
+ ],
+ "peche-limande": [
+  {
+   "f": "peche-limande-00.jpg",
+   "title": "File:Limanda noruega (Phrynorhombus norvegicus), Parque natural de la Arrábida, Portugal, 2023-07-27, DD 28.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Limanda_noruega_(Phrynorhombus_norvegicus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-27,_DD_28.jpg",
+   "q": "Limanda limanda underwater"
+  },
+  {
+   "f": "peche-limande-01.jpg",
+   "title": "File:Limanda noruega (Phrynorhombus norvegicus), Parque natural de la Arrábida, Portugal, 2023-07-27, DD 31.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Limanda_noruega_(Phrynorhombus_norvegicus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-27,_DD_31.jpg",
+   "q": "Limanda limanda underwater"
+  }
+ ],
+ "peche-limande-sole": [],
+ "peche-lingue": [],
+ "peche-lotte-baudroie": [
+  {
+   "f": "peche-lotte-baudroie-00.jpg",
+   "title": "File:Lophius piscatorius MHNT.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Didier Descouens",
+   "link": "https://commons.wikimedia.org/wiki/File:Lophius_piscatorius_MHNT.jpg",
+   "q": "Lophius piscatorius"
+  },
+  {
+   "f": "peche-lotte-baudroie-01.jpg",
+   "title": "File:Campagne IBTS 2010 - Baudroie (Lophius piscatorius) (Ifremer 00569-68112).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Olivier Dugornay (IFREMER, Pôle Images, Centre Bretagne - ZI de la Poi",
+   "link": "https://commons.wikimedia.org/wiki/File:Campagne_IBTS_2010_-_Baudroie_(Lophius_piscatorius)_(Ifremer_00569-68112).jpg",
+   "q": "Lophius piscatorius"
+  },
+  {
+   "f": "peche-lotte-baudroie-02.jpg",
+   "title": "File:Lophius piscatorius - Seeteufel.jpg",
+   "lic": "CC0",
+   "artist": "5snake5",
+   "link": "https://commons.wikimedia.org/wiki/File:Lophius_piscatorius_-_Seeteufel.jpg",
+   "q": "Lophius piscatorius"
+  }
+ ],
+ "peche-merlu": [],
+ "peche-mostelle": [],
+ "peche-plie-carrelet": [],
+ "peche-rouget": [],
+ "peche-sar-commun": [],
+ "peche-sardine": [
+  {
+   "f": "peche-sardine-00.jpg",
+   "title": "File:Photo Sardines 1965 - Touring Club Italiano 2.2082.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Unknown authorUnknown author",
+   "link": "https://commons.wikimedia.org/wiki/File:Photo_Sardines_1965_-_Touring_Club_Italiano_2.2082.jpg",
+   "q": "Sardina pilchardus underwater"
+  }
+ ],
+ "peche-saumon": [
+  {
+   "f": "peche-saumon-00.jpg",
+   "title": "File:Atlantic salmon in hatchery (4742427244).jpg",
+   "lic": "Public domain",
+   "artist": "U. S. Fish and Wildlife Service - Northeast Region",
+   "link": "https://commons.wikimedia.org/wiki/File:Atlantic_salmon_in_hatchery_(4742427244).jpg",
+   "q": "Salmo salar underwater"
+  },
+  {
+   "f": "peche-saumon-01.jpg",
+   "title": "File:Atlantic salmon fish.jpg",
+   "lic": "Public domain",
+   "artist": "Timothy Knepp, U.S. Fish and Wildlife Service",
+   "link": "https://commons.wikimedia.org/wiki/File:Atlantic_salmon_fish.jpg",
+   "q": "Salmo salar"
+  },
+  {
+   "f": "peche-saumon-02.jpg",
+   "title": "File:Salmo salar-Atlantic Salmon-Atlanterhavsparken Norway (cropped).JPG",
+   "lic": "CC BY-SA 2.5",
+   "artist": "Hans-Petter Fjeld",
+   "link": "https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG",
+   "q": "Salmo salar"
+  }
+ ],
+ "peche-sole": [
+  {
+   "f": "peche-sole-00.jpg",
+   "title": "File:Lenguado común (Solea solea), Parque natural de la Arrábida, Portugal, 2023-07-28, DD 08.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Lenguado_com%C3%BAn_(Solea_solea),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-28,_DD_08.jpg",
+   "q": "Solea solea underwater"
+  },
+  {
+   "f": "peche-sole-01.jpg",
+   "title": "File:Lenguado común (Solea solea), Parque natural de la Arrábida, Portugal, 2023-07-28, DD 06.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Lenguado_com%C3%BAn_(Solea_solea),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-28,_DD_06.jpg",
+   "q": "Solea solea underwater"
+  },
+  {
+   "f": "peche-sole-02.jpg",
+   "title": "File:Lenguado común (Solea solea), Parque natural de la Arrábida, Portugal, 2020-07-23, DD 04.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Lenguado_com%C3%BAn_(Solea_solea),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-23,_DD_04.jpg",
+   "q": "Solea solea underwater"
+  }
+ ],
+ "peche-truite-de-mer": [
+  {
+   "f": "peche-truite-de-mer-00.jpg",
+   "title": "File:Brown trout fry Pudisoo river.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Jürgen Karvak",
+   "link": "https://commons.wikimedia.org/wiki/File:Brown_trout_fry_Pudisoo_river.jpg",
+   "q": "Salmo trutta trutta underwater"
+  },
+  {
+   "f": "peche-truite-de-mer-01.jpg",
+   "title": "File:Brown Trout (51238488071).jpg",
+   "lic": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "link": "https://commons.wikimedia.org/wiki/File:Brown_Trout_(51238488071).jpg",
+   "q": "Salmo trutta trutta underwater"
+  },
+  {
+   "f": "peche-truite-de-mer-02.jpg",
+   "title": "File:Brown Trout (51238488071) (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "link": "https://commons.wikimedia.org/wiki/File:Brown_Trout_(51238488071)_(cropped).jpg",
+   "q": "Salmo trutta trutta underwater"
+  }
+ ],
+ "peche-araignee-de-mer": [
+  {
+   "f": "peche-araignee-de-mer-00.jpg",
+   "title": "File:Araignée de mer (Maja brachydactyla) et ophiures noires (Ophiocomina nigra) (Ifremer 00559-67151 - 21622).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Olivier Dugornay (Ifremer)",
+   "link": "https://commons.wikimedia.org/wiki/File:Araign%C3%A9e_de_mer_(Maja_brachydactyla)_et_ophiures_noires_(Ophiocomina_nigra)_(Ifremer_00559-67151_-_21622).jpg",
+   "q": "Maja brachydactyla underwater"
+  },
+  {
+   "f": "peche-araignee-de-mer-01.jpg",
+   "title": "File:Araignée de mer (Maja brachydactyla) et ophiures noires (Ophiocomina nigra) (Ifremer 00559-67151 - 21624).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Olivier Dugornay (Ifremer)",
+   "link": "https://commons.wikimedia.org/wiki/File:Araign%C3%A9e_de_mer_(Maja_brachydactyla)_et_ophiures_noires_(Ophiocomina_nigra)_(Ifremer_00559-67151_-_21624).jpg",
+   "q": "Maja brachydactyla underwater"
+  },
+  {
+   "f": "peche-araignee-de-mer-02.jpg",
+   "title": "File:Araignée de mer (Maja brachydactyla) et ophiures noires (Ophiocomina nigra) (Ifremer 00559-67151 - 21621).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Olivier Dugornay (Ifremer)",
+   "link": "https://commons.wikimedia.org/wiki/File:Araign%C3%A9e_de_mer_(Maja_brachydactyla)_et_ophiures_noires_(Ophiocomina_nigra)_(Ifremer_00559-67151_-_21621).jpg",
+   "q": "Maja brachydactyla underwater"
+  }
+ ],
+ "peche-crevette-grise-et-autres": [
+  {
+   "f": "peche-crevette-grise-et-autres-00.jpg",
+   "title": "File:Crevette grise européenne (Crangon crangon) lamiot Mimétisme Détroit Pas de Calais 2016 a 04.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Lamiot",
+   "link": "https://commons.wikimedia.org/wiki/File:Crevette_grise_europ%C3%A9enne_(Crangon_crangon)_lamiot_Mim%C3%A9tisme_D%C3%A9troit_Pas_de_Calais_2016_a_04.jpg",
+   "q": "Crangon crangon underwater"
+  },
+  {
+   "f": "peche-crevette-grise-et-autres-01.jpg",
+   "title": "File:Crevette grise européenne (Crangon crangon) lamiot Mimétisme Détroit Pas de Calais 2016 a 06.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Lamiot",
+   "link": "https://commons.wikimedia.org/wiki/File:Crevette_grise_europ%C3%A9enne_(Crangon_crangon)_lamiot_Mim%C3%A9tisme_D%C3%A9troit_Pas_de_Calais_2016_a_06.jpg",
+   "q": "Crangon crangon underwater"
+  },
+  {
+   "f": "peche-crevette-grise-et-autres-02.jpg",
+   "title": "File:Crevette grise européenne (Crangon crangon) lamiot Mimétisme Détroit Pas de Calais 2016 a 01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Lamiot",
+   "link": "https://commons.wikimedia.org/wiki/File:Crevette_grise_europ%C3%A9enne_(Crangon_crangon)_lamiot_Mim%C3%A9tisme_D%C3%A9troit_Pas_de_Calais_2016_a_01.jpg",
+   "q": "Crangon crangon underwater"
+  }
+ ],
+ "peche-homard": [
+  {
+   "f": "peche-homard-00.jpg",
+   "title": "File:Homarus gammarus – Carantec.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "This photo has been taken by Matthieu Sontag (User:Mirgolth) and relea",
+   "link": "https://commons.wikimedia.org/wiki/File:Homarus_gammarus_%E2%80%93_Carantec.jpg",
+   "q": "Homarus gammarus underwater"
+  },
+  {
+   "f": "peche-homard-01.jpg",
+   "title": "File:BogavanteSpainTarifa.JPG",
+   "lic": "CC BY-SA 3.0",
+   "artist": "No machine-readable author provided. Pedrosanch assumed (based on copy",
+   "link": "https://commons.wikimedia.org/wiki/File:BogavanteSpainTarifa.JPG",
+   "q": "Homarus gammarus underwater"
+  }
+ ],
+ "peche-langouste": [
+  {
+   "f": "peche-langouste-00.jpg",
+   "title": "File:Langouste rouge (Palinurus elephas) (Ifremer 00563-67524 - 23687).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Olivier Dugornay",
+   "link": "https://commons.wikimedia.org/wiki/File:Langouste_rouge_(Palinurus_elephas)_(Ifremer_00563-67524_-_23687).jpg",
+   "q": "Palinurus elephas habitat"
+  },
+  {
+   "f": "peche-langouste-01.jpg",
+   "title": "File:Langouste rouge (Palinurus elephas) (Ifremer 00563-67524 - 23681).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Olivier Dugornay",
+   "link": "https://commons.wikimedia.org/wiki/File:Langouste_rouge_(Palinurus_elephas)_(Ifremer_00563-67524_-_23681).jpg",
+   "q": "Palinurus elephas habitat"
+  },
+  {
+   "f": "peche-langouste-02.jpg",
+   "title": "File:Langouste rouge (Palinurus elephas) (Ifremer 00563-67524 - 23688).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Olivier Dugornay",
+   "link": "https://commons.wikimedia.org/wiki/File:Langouste_rouge_(Palinurus_elephas)_(Ifremer_00563-67524_-_23688).jpg",
+   "q": "Palinurus elephas habitat"
+  }
+ ],
+ "peche-bulot-buccin": [
+  {
+   "f": "peche-bulot-buccin-00.jpg",
+   "title": "File:Caracola de mar (Buccinum undatum), Cabo de Palos, España, 2022-07-15, DD 28.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Caracola_de_mar_(Buccinum_undatum),_Cabo_de_Palos,_Espa%C3%B1a,_2022-07-15,_DD_28.jpg",
+   "q": "Buccinum undatum underwater"
+  },
+  {
+   "f": "peche-bulot-buccin-01.jpg",
+   "title": "File:Buccinum undatum.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Hans Hillewaert",
+   "link": "https://commons.wikimedia.org/wiki/File:Buccinum_undatum.jpg",
+   "q": "Buccinum undatum"
+  },
+  {
+   "f": "peche-bulot-buccin-02.jpg",
+   "title": "File:Buccinum undatum 145617385.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Michel Langeveld",
+   "link": "https://commons.wikimedia.org/wiki/File:Buccinum_undatum_145617385.jpg",
+   "q": "Buccinum undatum"
+  }
+ ],
+ "peche-clovisse": [
+  {
+   "f": "peche-clovisse-00.jpg",
+   "title": "File:Ruditapes decussatus 02.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Ruditapes_decussatus_02.jpg",
+   "q": "Ruditapes decussatus"
+  },
+  {
+   "f": "peche-clovisse-01.jpg",
+   "title": "File:Ameixa fina 2.jpg",
+   "lic": "Public domain",
+   "artist": "User:Lameiro",
+   "link": "https://commons.wikimedia.org/wiki/File:Ameixa_fina_2.jpg",
+   "q": "Ruditapes decussatus"
+  },
+  {
+   "f": "peche-clovisse-02.jpg",
+   "title": "File:Ary Hricha حريشة coke ordinaire.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Lucyin",
+   "link": "https://commons.wikimedia.org/wiki/File:Ary_Hricha_%D8%AD%D8%B1%D9%8A%D8%B4%D8%A9_coke_ordinaire.jpg",
+   "q": "Ruditapes decussatus"
+  }
+ ],
+ "peche-couteau": [],
+ "peche-coquille-saint-jacques": [],
+ "peche-huitre-plate": [],
+ "peche-mactre": [],
+ "peche-ormeau": [
+  {
+   "f": "peche-ormeau-00.jpg",
+   "title": "File:Haliotis tuberculata coccinea.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Philippe Guillaume",
+   "link": "https://commons.wikimedia.org/wiki/File:Haliotis_tuberculata_coccinea.jpg",
+   "q": "Haliotis tuberculata underwater"
+  },
+  {
+   "f": "peche-ormeau-01.jpg",
+   "title": "File:Haliotis tuberculata tuberculata 01.JPG",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Haliotis_tuberculata_tuberculata_01.JPG",
+   "q": "Haliotis tuberculata"
+  },
+  {
+   "f": "peche-ormeau-02.jpg",
+   "title": "File:Haliotis tuberculata lamellosa 01.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "H. Zell",
+   "link": "https://commons.wikimedia.org/wiki/File:Haliotis_tuberculata_lamellosa_01.jpg",
+   "q": "Haliotis tuberculata"
+  }
+ ],
+ "peche-oursin": [
+  {
+   "f": "peche-oursin-00.jpg",
+   "title": "File:Erizo de mar (Paracentrotus lividus), Catania, Sicilia, Italia, 2025-04-04, DD 93.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Erizo_de_mar_(Paracentrotus_lividus),_Catania,_Sicilia,_Italia,_2025-04-04,_DD_93.jpg",
+   "q": "Paracentrotus lividus underwater"
+  },
+  {
+   "f": "peche-oursin-01.jpg",
+   "title": "File:Erizos de mar (Paracentrotus lividus), Parque natural de la Arrábida, Portugal, 2020-07-31, DD 23.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Erizos_de_mar_(Paracentrotus_lividus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-31,_DD_23.jpg",
+   "q": "Paracentrotus lividus underwater"
+  },
+  {
+   "f": "peche-oursin-02.jpg",
+   "title": "File:Paracentrotus lividus 2.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Vasilis Andreou",
+   "link": "https://commons.wikimedia.org/wiki/File:Paracentrotus_lividus_2.jpg",
+   "q": "Paracentrotus lividus underwater"
+  }
+ ],
+ "peche-praire": [],
+ "peche-petoncle-vanneau": [
+  {
+   "f": "peche-petoncle-vanneau-00.jpg",
+   "title": "File:Pétoncle blanc sur un fond d'Haploops (Ifremer 00665-77748).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Xavier Caisey",
+   "link": "https://commons.wikimedia.org/wiki/File:P%C3%A9toncle_blanc_sur_un_fond_d%27Haploops_(Ifremer_00665-77748).jpg",
+   "q": "Aequipecten opercularis underwater"
+  }
+ ],
+ "peche-anguille-jaune": [
+  {
+   "f": "peche-anguille-jaune-00.jpg",
+   "title": "File:Banded Snake Eel.jpg",
+   "lic": "CC0",
+   "artist": "Unknown authorUnknown author",
+   "link": "https://commons.wikimedia.org/wiki/File:Banded_Snake_Eel.jpg",
+   "q": "Anguilla anguilla underwater"
+  },
+  {
+   "f": "peche-anguille-jaune-01.jpg",
+   "title": "File:Head of New Zealand longfin eel.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Jimdare",
+   "link": "https://commons.wikimedia.org/wiki/File:Head_of_New_Zealand_longfin_eel.jpg",
+   "q": "Anguilla anguilla underwater"
+  },
+  {
+   "f": "peche-anguille-jaune-02.jpg",
+   "title": "File:Anguilla anguilla France 1.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "mr_capgras",
+   "link": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_France_1.jpg",
+   "q": "Anguilla anguilla"
+  }
+ ],
+ "peche-grenouille-verte-ou-rousse": [
+  {
+   "f": "peche-grenouille-verte-ou-rousse-00.jpg",
+   "title": "File:Rana temporaria in nature park Trhoň in 2014 (2).jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Chmee2",
+   "link": "https://commons.wikimedia.org/wiki/File:Rana_temporaria_in_nature_park_Trho%C5%88_in_2014_(2).jpg",
+   "q": "Rana temporaria"
+  },
+  {
+   "f": "peche-grenouille-verte-ou-rousse-01.jpg",
+   "title": "File:European Common Frog Rana temporaria.jpg",
+   "lic": "CC BY-SA 2.5",
+   "artist": "Richard Bartz, Munich aka Makro Freak Image:MFB.jpg",
+   "link": "https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg",
+   "q": "Rana temporaria"
+  },
+  {
+   "f": "peche-grenouille-verte-ou-rousse-02.jpg",
+   "title": "File:Grasfrosch-Rana-temporaria-side.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Holger Krisp",
+   "link": "https://commons.wikimedia.org/wiki/File:Grasfrosch-Rana-temporaria-side.jpg",
+   "q": "Rana temporaria"
+  }
+ ],
+ "peche-breme": [
+  {
+   "f": "peche-breme-00.jpg",
+   "title": "File:Abramis-brama-laichausschlag.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Holger Krisp",
+   "link": "https://commons.wikimedia.org/wiki/File:Abramis-brama-laichausschlag.jpg",
+   "q": "Abramis brama"
+  },
+  {
+   "f": "peche-breme-01.jpg",
+   "title": "File:Abramis brama (Seine river).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Nervurax Fishing",
+   "link": "https://commons.wikimedia.org/wiki/File:Abramis_brama_(Seine_river).jpg",
+   "q": "Abramis brama"
+  },
+  {
+   "f": "peche-breme-02.jpg",
+   "title": "File:Bronze coloured Abramis brama.jpg",
+   "lic": "CC BY-SA 2.5",
+   "artist": "Piet Spaans (viridiflavus)",
+   "link": "https://commons.wikimedia.org/wiki/File:Bronze_coloured_Abramis_brama.jpg",
+   "q": "Abramis brama"
+  }
+ ],
+ "peche-tanche": [
+  {
+   "f": "peche-tanche-00.jpg",
+   "title": "File:Tordo (Symphodus tinca), Catania, Sicilia, Italia, 2025-04-04, DD 56.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Tordo_(Symphodus_tinca),_Catania,_Sicilia,_Italia,_2025-04-04,_DD_56.jpg",
+   "q": "Tinca tinca"
+  },
+  {
+   "f": "peche-tanche-01.jpg",
+   "title": "File:Tordo (Symphodus tinca), Catania, Sicilia, Italia, 2025-04-05, DD 26.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Diego Delso",
+   "link": "https://commons.wikimedia.org/wiki/File:Tordo_(Symphodus_tinca),_Catania,_Sicilia,_Italia,_2025-04-05,_DD_26.jpg",
+   "q": "Tinca tinca"
+  },
+  {
+   "f": "peche-tanche-02.jpg",
+   "title": "File:Tinca tinca Prague Vltava 2.jpg",
+   "lic": "Public domain",
+   "artist": "Karelj",
+   "link": "https://commons.wikimedia.org/wiki/File:Tinca_tinca_Prague_Vltava_2.jpg",
+   "q": "Tinca tinca"
+  }
+ ],
+ "peche-silure": [],
+ "peche-anchois": [],
+ "peche-dorade-rose-pageot-rose": [
+  {
+   "f": "peche-dorade-rose-pageot-rose-00.jpg",
+   "title": "File:Dorade rose (Pagellus bogaraveo) (Ifremer 00710-82225).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Isabelle Cheret, null",
+   "link": "https://commons.wikimedia.org/wiki/File:Dorade_rose_(Pagellus_bogaraveo)_(Ifremer_00710-82225).jpg",
+   "q": "Pagellus bogaraveo"
+  },
+  {
+   "f": "peche-dorade-rose-pageot-rose-01.jpg",
+   "title": "File:Pagellus bogaraveo - Julien Renoult - 763891054.jpeg",
+   "lic": "CC BY 4.0",
+   "artist": "Julien Renoult",
+   "link": "https://commons.wikimedia.org/wiki/File:Pagellus_bogaraveo_-_Julien_Renoult_-_763891054.jpeg",
+   "q": "Pagellus bogaraveo"
+  },
+  {
+   "f": "peche-dorade-rose-pageot-rose-02.jpg",
+   "title": "File:Dorade rose (Pagellus bogaraveo) (Ifremer 00666-77780 - 31280).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Isabelle Cheret, Luisa Metral, null",
+   "link": "https://commons.wikimedia.org/wiki/File:Dorade_rose_(Pagellus_bogaraveo)_(Ifremer_00666-77780_-_31280).jpg",
+   "q": "Pagellus bogaraveo"
+  }
+ ],
+ "peche-maigre": [
+  {
+   "f": "peche-maigre-00.jpg",
+   "title": "File:Histoire naturelle des poissons (Pl. 100) (7949992004).jpg",
+   "lic": "Public domain",
+   "artist": "Buffon, Georges Louis Leclerc; Cuvier, Georges; Valenciennes",
+   "link": "https://commons.wikimedia.org/wiki/File:Histoire_naturelle_des_poissons_(Pl._100)_(7949992004).jpg",
+   "q": "Argyrosomus regius"
+  },
+  {
+   "f": "peche-maigre-01.jpg",
+   "title": "File:Argyrosomus regius, arrainak.eus.png",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Ebachiller",
+   "link": "https://commons.wikimedia.org/wiki/File:Argyrosomus_regius,_arrainak.eus.png",
+   "q": "Argyrosomus regius"
+  },
+  {
+   "f": "peche-maigre-02.jpg",
+   "title": "File:Argyrosomus regius LoroParqueTenerife stone basse IMG 4967.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Bjoertvedt",
+   "link": "https://commons.wikimedia.org/wiki/File:Argyrosomus_regius_LoroParqueTenerife_stone_basse_IMG_4967.JPG",
+   "q": "Argyrosomus regius"
+  }
+ ]
+}
