@@ -264,7 +264,9 @@ export async function lireAvecPages(from, to, { maxPages = 400, dossier = null, 
   const items = await lireFlux(new Date(Date.parse(from) - 45 * 86400000).toISOString().slice(0, 10));
   let cache = {};
   try { const r = await fetch(CACHE_URL, { signal: AbortSignal.timeout(20000) }); if (r.ok) cache = await r.json(); } catch (e) { /* première nuit : pas de cache */ }
-  const salles = cache.__salles || {}, neuf = { __salles: salles }, evs = []; let lues = 0, reprises = 0, secours = 0, parSalle = 0;
+  const salles = cache.__salles || {};
+  for (const v of Object.values(salles)) if (v && v.a) for (let k = 0; k < 4; k++) v.a = v.a.normalize('NFC').replace(/\s*,?\s*(?:La\s+)?R\S{1,3}union\.?\s*$/i, '').trim(); // nettoyage des adresses déjà gardées
+  const neuf = { __salles: salles }, evs = []; let lues = 0, reprises = 0, secours = 0, parSalle = 0;
   for (const a of items) {
     let pg = a.lien !== '__salles' && cache[a.lien] && cache[a.lien].pub === a.pub && cache[a.lien].pg.dates.every(d => 'lienLieu' in d) ? cache[a.lien].pg : null; // pages lues avant le 17 déc (sans lien du lieu) : relues une fois
     if (pg) reprises++;
