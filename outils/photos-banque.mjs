@@ -5,7 +5,7 @@ const UA = { headers: { 'User-Agent': 'iriscope-photos/1.0 (tri manuel)' } };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const out = 'candidats'; fs.mkdirSync(out + '/img', { recursive: true });
 const BAD = /market|march[eé]|fishmonger|poissonn|[ée]tal|plate|assiette|cuisin|cooked|dish|food|recipe|sale|vente|dead|mort|catch|p[eê]che du jour|museum specimen|specimen|preserved|drawing|illustration|plate \d/i;
-const seen = new Set();
+const seen = new Set(JSON.parse(fs.readFileSync(new URL('./photos-deja-vus.json', import.meta.url))));
 async function api(q, n) {
   const u = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&gsrnamespace=6&gsrlimit=${n}&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=960&format=json`;
   for (let k = 0; k < 5; k++) { try { const r = await fetch(u, UA); if (r.status === 429) { await sleep(30000); continue; } return await r.json(); } catch (e) { await sleep(5000); } }
@@ -21,7 +21,7 @@ async function run(file, want, prefix, natural) {
       const pages = Object.values((j && j.query && j.query.pages) || {}).sort((a, b) => a.index - b.index);
       let per = 0;
       for (const p of pages) {
-        if (res[th].length >= want || per >= (natural ? 3 : 5) || seen.has(p.title)) continue;
+        if (res[th].length >= want || per >= (natural ? 3 : 2) || seen.has(p.title)) continue;
         if (natural && BAD.test(p.title)) continue;
         const ii = p.imageinfo && p.imageinfo[0];
         if (!ii || ii.width < ii.height * (natural ? 1.0 : 1.25) || ii.width < 900) continue;
@@ -46,10 +46,10 @@ async function run(file, want, prefix, natural) {
   }
   return res;
 }
-// 17 déc 2026 soir (Hervé : « il en manque beaucoup au niveau sportif ») : 2e passage sport (tous sports, photos récentes en couleur) et marchés,
-// puis lot 3 des espèces restées sans photo (animal entier, dans l'eau)
-const sorties = await run('photos-sorties-2.json', 60, 'sortie2-', false);
-fs.writeFileSync(`${out}/sorties-2.json`, JSON.stringify(sorties, null, 1));
-const lot3 = await run('photos-especes-lot3.json', 3, '', true);
-fs.writeFileSync(`${out}/especes-lot3.json`, JSON.stringify(lot3, null, 1));
+// 17 déc 2026 23 h (Hervé : « tu refais un passage cette nuit ») : 3e passage sport (40 sports, requêtes en anglais, photos déjà vues écartées)
+// et lot 4 : les 9 espèces toujours sans photo
+const sorties = await run('photos-sorties-3.json', 80, 'sortie3-', false);
+fs.writeFileSync(`${out}/sorties-3.json`, JSON.stringify(sorties, null, 1));
+const lot4 = await run('photos-especes-lot4.json', 3, '', true);
+fs.writeFileSync(`${out}/especes-lot4.json`, JSON.stringify(lot4, null, 1));
 console.log('FIN');

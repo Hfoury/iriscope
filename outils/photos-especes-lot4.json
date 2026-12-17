@@ -1,0 +1,49 @@
+{
+ "peche-bar": [
+  "Dicentrarchus labrax underwater",
+  "European seabass underwater",
+  "Dicentrarchus labrax"
+ ],
+ "peche-carpe": [
+  "Cyprinus carpio underwater",
+  "common carp swimming",
+  "Cyprinus carpio"
+ ],
+ "peche-dorade-grise": [
+  "Spondyliosoma cantharus underwater",
+  "black seabream underwater",
+  "Spondyliosoma cantharus"
+ ],
+ "peche-barbue": [
+  "Scophthalmus rhombus",
+  "brill fish underwater",
+  "Scophthalmus rhombus aquarium"
+ ],
+ "peche-limande-sole": [
+  "Microstomus kitt underwater",
+  "lemon sole fish",
+  "Microstomus kitt"
+ ],
+ "peche-lingue": [
+  "Molva molva underwater",
+  "common ling fish",
+  "Molva molva"
+ ],
+ "peche-plie": [
+  "Pleuronectes platessa underwater",
+  "European plaice underwater",
+  "Pleuronectes platessa"
+ ],
+ "peche-sar": [
+  "Diplodus sargus underwater",
+  "Diplodus vulgaris underwater",
+  "white seabream underwater",
+  "Diplodus sargus"
+ ],
+ "cueillette-mactre": [
+  "Mactra stultorum",
+  "Spisula solida",
+  "Mactra stultorum shell beach",
+  "Mactra glauca"
+ ]
+}
