@@ -93,18 +93,27 @@ const plain = (h: string) => h.replace(/<(script|style|noscript|svg)[\s\S]*?<\/\
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;|&rsquo;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&eacute;/g, 'é').replace(/&egrave;/g, 'è').replace(/&agrave;/g, 'à').replace(/&#(\d+);/g, (_m, n) => String.fromCharCode(Number(n)))
   .replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
 const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-// la page d'une sortie précise dans un agenda : un lien dont le texte porte le mot le plus parlant du titre
+// la page d'une sortie précise dans un agenda : le lien (texte ou adresse) qui porte le plus de mots parlants du titre
+// 18 déc 2026 (Hervé, « Mikak la fille de l'océan, conte en musique ») : avant, seul le mot le plus long (« musique ») était cherché,
+// absent du lien « Mikak la fille de l'océan » : la fiche gardait la liste addes.bzh/randonnees/. On compte maintenant tous les mots,
+// dans le texte du lien ET dans son adresse (/randonnee/mikak-la-fille-de-locean/), et on garde le meilleur.
 function eventLink(html: string, base: string, title: string) {
-  const words = fold(title).split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^(pour|avec|dans|fete|spectacle|concert|soiree|noel|marche|atelier|sortie|grand|petit|fille|les|des)$/.test(w)).sort((a, b) => b.length - a.length);
+  const words = [...new Set(fold(title).replace(/['’]/g, '').split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^(pour|avec|dans|fete|spectacle|concert|soiree|noel|marche|atelier|sortie|grand|petit|fille|conte|contes|musique|musiques)$/.test(w)))];
   if (!words.length) return '';
   const re = /<a\s[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi;
-  let m: RegExpExecArray | null;
+  let m: RegExpExecArray | null, best = '', score = 0;
   while ((m = re.exec(html))) {
-    const txt = fold(plain(m[2]));
-    if (!txt.includes(words[0])) continue;
-    try { const abs = cleanUrl(new URL(m[1], base).toString()); if (abs && abs !== base && safeHost(abs)) return abs; } catch { /* lien illisible */ }
+    let abs = '';
+    try { abs = cleanUrl(new URL(m[1], base).toString()); } catch { continue; }
+    if (!abs || abs === base || !safeHost(abs)) continue;
+    let path = ''; try { path = fold(decodeURIComponent(new URL(abs).pathname)).replace(/[^a-z0-9]+/g, ' '); } catch { path = ''; }
+    const txt = fold(plain(m[2])).replace(/['’]/g, '');
+    const hit = words.filter(w => txt.includes(w) || path.includes(w));
+    const sc = hit.length * 10 + hit.reduce((n, w) => n + w.length, 0) / 100;
+    if (sc > score) { score = sc; best = abs; }
   }
-  return '';
+  // un seul mot commun ne suffit que si le titre n'a qu'un ou deux mots parlants
+  return score >= (words.length >= 3 ? 20 : 10) ? best : '';
 }
 
 const SYSTEM_SHARE = `Tu lis une publication partagée par un membre d'IriScope (texte et parfois capture d'écran d'un réseau social) et tu en tires UNE fiche de sortie locale.
