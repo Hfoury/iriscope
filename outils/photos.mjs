@@ -14,6 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { checkText, hasPhone } from './moderation.mjs';
+import { adminOk } from './admin-signature.mjs';
 
 const TOPIC = 'iriscope-photos-5e81c0a9d47b';
 const args = process.argv.slice(2);
@@ -41,7 +42,7 @@ for (const line of lines) {
   if (m.event !== 'message' || !r || r.v !== 1) continue;
   if (r.del) {
     const old = items.get(r.del);
-    const ok = (old && r.s && sha(r.s) === old.h) || (ADMIN && r.a && sha(r.a) === ADMIN);
+    const ok = (old && r.s && sha(r.s) === old.h) || adminOk(r, ADMIN);
     if (ok) { removed.add(clean(r.del, 40)); items.delete(r.del); }
     continue;
   }

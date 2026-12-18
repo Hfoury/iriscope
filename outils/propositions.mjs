@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { checkText } from './moderation.mjs';
+import { adminOk } from './admin-signature.mjs';
 
 const TOPIC = 'iriscope-propositions-7d3a91c4b2e6';
 const args = process.argv.slice(2);
@@ -25,7 +26,7 @@ const map = new Map(idx.items.map(e => [e.id, e]));
 // responsable l'approuve (avec corrections éventuelles) ou la refuse. Ordres signés par la phrase secrète du responsable
 // (même empreinte que pour les photos : outils/admin-photos.txt).
 const ADMIN = (() => { try { return fs.readFileSync(new URL('./admin-photos.txt', import.meta.url), 'utf8').trim(); } catch (e) { return ''; } })();
-const isAdmin = r => !!(ADMIN && r.a && crypto.createHash('sha256').update(String(r.a)).digest('hex').slice(0, 32) === ADMIN);
+const isAdmin = r => adminOk(r, ADMIN); // 19 déc 2026 : ordre signé, plus de phrase en clair (outils/admin-signature.mjs)
 const pend = new Map((idx.pending || []).map(e => [e.id, e]));
 const refused = { ...(idx.refused || {}) };
 let waiting = 0, approved = 0, refusals = 0;
