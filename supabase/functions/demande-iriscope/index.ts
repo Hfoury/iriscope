@@ -289,7 +289,8 @@ const handle = async (req: Request): Promise<Response> => {
     const day = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
     const { data: sh, error: esh } = await lire(() => db.from('iri_ia_usage').select('id').eq('user_id', uid).eq('kind', 'partage').gte('at', day).limit(100));
     if (esh) return down('db');
-    if ((sh || []).length >= Number(s.share_per_day)) return json({ error: 'quota', why: 'partages' }, 429);
+    // 18 déc 2026 (Hervé bloqué à 5 pendant ses essais : chaque lecture compte, même annulée) : 30 par jour pour les essayeurs, 5 pour les autres
+    if ((sh || []).length >= (tester ? Math.max(30, Number(s.share_per_day)) : Number(s.share_per_day))) return json({ error: 'quota', why: 'partages' }, 429);
     const worstS = ((3000 + 2500 + 3000) * Number(s.usd_per_m_in) + 2500 * Number(s.usd_per_m_out)) / 1e6;
     if (spent + worstS > Number(s.cap_usd_month)) return json({ error: 'cap' }, 429);
     if (plan === 'gratuit' && spentFree + worstS > Number(s.free_cap_usd_month)) return json({ error: 'quota', why: 'enveloppe', plan, remaining: 0 }, 429); // 12 déc : les partages se paient aussi sur l'enveloppe gratuite
