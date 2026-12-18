@@ -57,7 +57,7 @@ update public.iri_ia_reglages set max_tokens_out = 450 where id = 1 and max_toke
 --   gratuit : 3 questions / mois, payées par une ENVELOPPE À PART (free_cap_usd_month) : épuisée, le Premium n'est jamais touché ;
 --   premium : 30 / mois ; famille : 100 / mois partagées par le foyer. Même modèle pour tous.
 --   Tant que testers_only = true, RIEN de tout cela n'est ouvert : seuls les essayeurs passent (user_max_month).
-alter table public.iri_ia_reglages add column if not exists free_per_month int not null default 5;
+alter table public.iri_ia_reglages add column if not exists free_per_month int not null default 3;
 alter table public.iri_ia_reglages add column if not exists premium_per_month int not null default 30;
 alter table public.iri_ia_reglages add column if not exists family_per_month int not null default 100;
 alter table public.iri_ia_reglages add column if not exists free_cap_usd_month numeric not null default 2;
@@ -146,7 +146,3 @@ alter table public.iri_ia_testeurs add column if not exists max_month int;
 -- Seulement depuis les anciennes valeurs : un réglage fait à la main plus tard n'est pas écrasé par une réinstallation.
 update public.iri_ia_reglages set cap_usd_month = 60 where id = 1 and cap_usd_month in (10, 15);
 update public.iri_ia_reglages set free_cap_usd_month = 20 where id = 1 and free_cap_usd_month = 2;
-
--- 18 déc 2026 (Hervé, 9 h 52 : « Et pour chacun, 5 questions gratuites. Pas 3, ça fait chiche. 5. ») : gratuits 3 → 5 par mois.
--- Seulement depuis l'ancienne valeur : un réglage fait à la main plus tard n'est pas écrasé par une réinstallation.
-update public.iri_ia_reglages set free_per_month = 5 where id = 1 and free_per_month = 3;
