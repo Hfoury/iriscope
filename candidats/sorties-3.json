@@ -1,0 +1,396 @@
+{
+ "sport": [
+  {
+   "f": "sortie3-sport-00.jpg",
+   "title": "File:Marathon runners near the end of the race - geograph.org.uk - 6142899.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Stephen Craven",
+   "link": "https://commons.wikimedia.org/wiki/File:Marathon_runners_near_the_end_of_the_race_-_geograph.org.uk_-_6142899.jpg",
+   "q": "marathon runners street race"
+  },
+  {
+   "f": "sortie3-sport-01.jpg",
+   "title": "File:Runners celebrate after finishing a race in a city street during a summer event.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Shixart1985",
+   "link": "https://commons.wikimedia.org/wiki/File:Runners_celebrate_after_finishing_a_race_in_a_city_street_during_a_summer_event.jpg",
+   "q": "marathon runners street race"
+  },
+  {
+   "f": "sortie3-sport-02.jpg",
+   "title": "File:Japan Cup Cycle Road Race 2019 PA200848.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Fukumoto",
+   "link": "https://commons.wikimedia.org/wiki/File:Japan_Cup_Cycle_Road_Race_2019_PA200848.jpg",
+   "q": "cycling race peloton road"
+  },
+  {
+   "f": "sortie3-sport-03.jpg",
+   "title": "File:The women's Olympic Road Race, the peloton in the rain - geograph.org.uk - 3058501.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Stefan Czapski",
+   "link": "https://commons.wikimedia.org/wiki/File:The_women%27s_Olympic_Road_Race,_the_peloton_in_the_rain_-_geograph.org.uk_-_3058501.jpg",
+   "q": "cycling race peloton road"
+  },
+  {
+   "f": "sortie3-sport-04.jpg",
+   "title": "File:Women football youth olympic games.JPG",
+   "lic": "CC BY 2.5",
+   "artist": "مانفی (Monfie)",
+   "link": "https://commons.wikimedia.org/wiki/File:Women_football_youth_olympic_games.JPG",
+   "q": "women's football match"
+  },
+  {
+   "f": "sortie3-sport-05.jpg",
+   "title": "File:2025-02-25 Women Association Football Zambia - Malawi match inc Yamikani Kawonga.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "ChaloNiZambia",
+   "link": "https://commons.wikimedia.org/wiki/File:2025-02-25_Women_Association_Football_Zambia_-_Malawi_match_inc_Yamikani_Kawonga.jpg",
+   "q": "women's football match"
+  },
+  {
+   "f": "sortie3-sport-06.jpg",
+   "title": "File:May 2017 in England Rugby JDW 8906-1 (34509514102).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "John Walton (51) from West Sussex, United Kingdom",
+   "link": "https://commons.wikimedia.org/wiki/File:May_2017_in_England_Rugby_JDW_8906-1_(34509514102).jpg",
+   "q": "rugby union match tackle"
+  },
+  {
+   "f": "sortie3-sport-07.jpg",
+   "title": "File:ST vs SUA - 2012-02-18 - Match - 29 - Giraud tackles Poux.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Pierre-Selim",
+   "link": "https://commons.wikimedia.org/wiki/File:ST_vs_SUA_-_2012-02-18_-_Match_-_29_-_Giraud_tackles_Poux.jpg",
+   "q": "rugby union match tackle"
+  },
+  {
+   "f": "sortie3-sport-08.jpg",
+   "title": "File:Mara Friton 2006.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Armin Kuebelbeck",
+   "link": "https://commons.wikimedia.org/wiki/File:Mara_Friton_2006.jpg",
+   "q": "handball match women"
+  },
+  {
+   "f": "sortie3-sport-09.jpg",
+   "title": "File:Beach handball Euro 2019 Bronze Medal Match Women CRO-NED 030.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Marcus Cyron",
+   "link": "https://commons.wikimedia.org/wiki/File:Beach_handball_Euro_2019_Bronze_Medal_Match_Women_CRO-NED_030.jpg",
+   "q": "handball match women"
+  },
+  {
+   "f": "sortie3-sport-10.jpg",
+   "title": "File:The Miami Hurricanes Men's Basketball Team hosts Clemson for an ACC conference game on January 3, 2024.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Gatorfan252525",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Miami_Hurricanes_Men%27s_Basketball_Team_hosts_Clemson_for_an_ACC_conference_game_on_January_3,_2024.jpg",
+   "q": "basketball game indoor"
+  },
+  {
+   "f": "sortie3-sport-11.jpg",
+   "title": "File:BSKT005 Cameron Indoor Stadium DiscoverDurham.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Discover Durham",
+   "link": "https://commons.wikimedia.org/wiki/File:BSKT005_Cameron_Indoor_Stadium_DiscoverDurham.jpg",
+   "q": "basketball game indoor"
+  },
+  {
+   "f": "sortie3-sport-12.jpg",
+   "title": "File:NCAA beach volleyball match at Stanford in 2016 (26517288255).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "John Loo from Sunnyvale, USA",
+   "link": "https://commons.wikimedia.org/wiki/File:NCAA_beach_volleyball_match_at_Stanford_in_2016_(26517288255).jpg",
+   "q": "volleyball match spike"
+  },
+  {
+   "f": "sortie3-sport-13.jpg",
+   "title": "File:NCAA beach volleyball match at Stanford in 2016 (26424954512).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "John Loo from Sunnyvale, USA",
+   "link": "https://commons.wikimedia.org/wiki/File:NCAA_beach_volleyball_match_at_Stanford_in_2016_(26424954512).jpg",
+   "q": "beach volleyball match"
+  },
+  {
+   "f": "sortie3-sport-14.jpg",
+   "title": "File:NCAA beach volleyball match at Stanford in 2016 (26491334766).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "John Loo from Sunnyvale, USA",
+   "link": "https://commons.wikimedia.org/wiki/File:NCAA_beach_volleyball_match_at_Stanford_in_2016_(26491334766).jpg",
+   "q": "beach volleyball match"
+  },
+  {
+   "f": "sortie3-sport-15.jpg",
+   "title": "File:Tennis Court Brushing Ritual.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Timothy Akolamazima",
+   "link": "https://commons.wikimedia.org/wiki/File:Tennis_Court_Brushing_Ritual.jpg",
+   "q": "tennis match clay court"
+  },
+  {
+   "f": "sortie3-sport-16.jpg",
+   "title": "File:Tennis Court Watering Ritual.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Timothy Akolamazima",
+   "link": "https://commons.wikimedia.org/wiki/File:Tennis_Court_Watering_Ritual.jpg",
+   "q": "tennis match clay court"
+  },
+  {
+   "f": "sortie3-sport-17.jpg",
+   "title": "File:Mix Relay Badminton 2018 YOG Theta vs Zeta Match 5 01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "BugWarp",
+   "link": "https://commons.wikimedia.org/wiki/File:Mix_Relay_Badminton_2018_YOG_Theta_vs_Zeta_Match_5_01.jpg",
+   "q": "badminton match"
+  },
+  {
+   "f": "sortie3-sport-18.jpg",
+   "title": "File:A badminton match S.V.I.T. sports programs.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Sivakrishna.t",
+   "link": "https://commons.wikimedia.org/wiki/File:A_badminton_match_S.V.I.T._sports_programs.jpg",
+   "q": "badminton match"
+  },
+  {
+   "f": "sortie3-sport-19.jpg",
+   "title": "File:Table tennis at the 2018 Summer Youth Olympics – Mixed Bronze Medal Match Women 021.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Marcus Cyron",
+   "link": "https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Mixed_Bronze_Medal_Match_Women_021.jpg",
+   "q": "table tennis match"
+  },
+  {
+   "f": "sortie3-sport-20.jpg",
+   "title": "File:Table tennis at the 2018 Summer Youth Olympics – Women's Singles Gold Medal Match 027.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Marcus Cyron",
+   "link": "https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Women%27s_Singles_Gold_Medal_Match_027.jpg",
+   "q": "table tennis match"
+  },
+  {
+   "f": "sortie3-sport-21.jpg",
+   "title": "File:IDM Müritz O-Jolle (Regatta).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Font2004",
+   "link": "https://commons.wikimedia.org/wiki/File:IDM_M%C3%BCritz_O-Jolle_(Regatta).jpg",
+   "q": "sailing regatta dinghies"
+  },
+  {
+   "f": "sortie3-sport-22.jpg",
+   "title": "File:CH Regatta (14) (12506660815).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Isles Yacht Club",
+   "link": "https://commons.wikimedia.org/wiki/File:CH_Regatta_(14)_(12506660815).jpg",
+   "q": "sailing regatta dinghies"
+  },
+  {
+   "f": "sortie3-sport-23.jpg",
+   "title": "File:Mountain bike in downhill race.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Paul Jerry from Medicine Hat, Canada",
+   "link": "https://commons.wikimedia.org/wiki/File:Mountain_bike_in_downhill_race.jpg",
+   "q": "mountain bike race"
+  },
+  {
+   "f": "sortie3-sport-24.jpg",
+   "title": "File:Cranky Monkey Mountain Bike Race 150425-M-RU287-511.jpg",
+   "lic": "Public domain",
+   "artist": "Pfc. Terry Miller",
+   "link": "https://commons.wikimedia.org/wiki/File:Cranky_Monkey_Mountain_Bike_Race_150425-M-RU287-511.jpg",
+   "q": "mountain bike race"
+  },
+  {
+   "f": "sortie3-sport-25.jpg",
+   "title": "File:Kamal Bahamdan & Noblesse Des Tess - 2013 Longines Global Champions Tour.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Fanny Schertzer",
+   "link": "https://commons.wikimedia.org/wiki/File:Kamal_Bahamdan_%26_Noblesse_Des_Tess_-_2013_Longines_Global_Champions_Tour.jpg",
+   "q": "horse show jumping"
+  },
+  {
+   "f": "sortie3-sport-26.jpg",
+   "title": "File:Paris Eiffel Jumping 2018 - Sergio Alvarez Moya et Carlo 02.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Amélie Tsaag Valren",
+   "link": "https://commons.wikimedia.org/wiki/File:Paris_Eiffel_Jumping_2018_-_Sergio_Alvarez_Moya_et_Carlo_02.jpg",
+   "q": "horse show jumping"
+  },
+  {
+   "f": "sortie3-sport-27.jpg",
+   "title": "File:Dressage, one of the numbers in equestrian.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Almarams",
+   "link": "https://commons.wikimedia.org/wiki/File:Dressage,_one_of_the_numbers_in_equestrian.jpg",
+   "q": "dressage competition"
+  },
+  {
+   "f": "sortie3-sport-28.jpg",
+   "title": "File:Dressage Competition Horse Rider.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Revital Salomon",
+   "link": "https://commons.wikimedia.org/wiki/File:Dressage_Competition_Horse_Rider.JPG",
+   "q": "dressage competition"
+  },
+  {
+   "f": "sortie3-sport-29.jpg",
+   "title": "File:Karting Sports.jpg",
+   "lic": "CC0",
+   "artist": "VickyOmondi",
+   "link": "https://commons.wikimedia.org/wiki/File:Karting_Sports.jpg",
+   "q": "karting race"
+  },
+  {
+   "f": "sortie3-sport-30.jpg",
+   "title": "File:SuperTuxKart in-race (2018).png",
+   "lic": "CC BY-SA 4.0",
+   "artist": "QwertyChouskie",
+   "link": "https://commons.wikimedia.org/wiki/File:SuperTuxKart_in-race_(2018).png",
+   "q": "karting race"
+  },
+  {
+   "f": "sortie3-sport-31.jpg",
+   "title": "File:Women's 100m T36 - 2013 IPC Athletics World Championships.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Fanny Schertzer",
+   "link": "https://commons.wikimedia.org/wiki/File:Women%27s_100m_T36_-_2013_IPC_Athletics_World_Championships.jpg",
+   "q": "athletics sprint race"
+  },
+  {
+   "f": "sortie3-sport-32.jpg",
+   "title": "File:Japan's Ayako Jinnouchi (3) Sprints Through The middle To Win The Women's 1500m First Round Race From India's Chitra P U (4) And North Korea's Hyo Sim.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Athletics Federation of India",
+   "link": "https://commons.wikimedia.org/wiki/File:Japan%27s_Ayako_Jinnouchi_(3)_Sprints_Through_The_middle_To_Win_The_Women%27s_1500m_First_Round_Race_From_India%27s_Chitra_P_U_(4)_And_North_Korea%27s_Hyo_Sim.jpg",
+   "q": "athletics sprint race"
+  },
+  {
+   "f": "sortie3-sport-33.jpg",
+   "title": "File:PG2024-athletics-men-high-jump-T63-medals.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Eponimm",
+   "link": "https://commons.wikimedia.org/wiki/File:PG2024-athletics-men-high-jump-T63-medals.jpg",
+   "q": "high jump athletics"
+  },
+  {
+   "f": "sortie3-sport-34.jpg",
+   "title": "File:2017 European Athletics U23 Championships, high jump men qualifications2 13-07-2017.jpg",
+   "lic": "CC0",
+   "artist": "Pit1233",
+   "link": "https://commons.wikimedia.org/wiki/File:2017_European_Athletics_U23_Championships,_high_jump_men_qualifications2_13-07-2017.jpg",
+   "q": "high jump athletics"
+  },
+  {
+   "f": "sortie3-sport-35.jpg",
+   "title": "File:Henk Grol winning the bronze medal match Judo at the 2012 Summer Olympics.JPG",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Sander.v.Ginkel",
+   "link": "https://commons.wikimedia.org/wiki/File:Henk_Grol_winning_the_bronze_medal_match_Judo_at_the_2012_Summer_Olympics.JPG",
+   "q": "judo match"
+  },
+  {
+   "f": "sortie3-sport-36.jpg",
+   "title": "File:Judo newaza.jpg",
+   "lic": "Public domain",
+   "artist": "",
+   "link": "https://commons.wikimedia.org/wiki/File:Judo_newaza.jpg",
+   "q": "judo match"
+  },
+  {
+   "f": "sortie3-sport-37.jpg",
+   "title": "File:Boxing080905 photoshop.jpg",
+   "lic": "Public domain",
+   "artist": "Wayne Short",
+   "link": "https://commons.wikimedia.org/wiki/File:Boxing080905_photoshop.jpg",
+   "q": "boxing match"
+  },
+  {
+   "f": "sortie3-sport-38.jpg",
+   "title": "File:Roomaif best boxing fight.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Roomaif Ger",
+   "link": "https://commons.wikimedia.org/wiki/File:Roomaif_best_boxing_fight.jpg",
+   "q": "boxing match"
+  },
+  {
+   "f": "sortie3-sport-39.jpg",
+   "title": "File:2010 mavericks competition edit1.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "2010_mavericks_competition.jpg: Shalom Jacobovitz derivative work: Bro",
+   "link": "https://commons.wikimedia.org/wiki/File:2010_mavericks_competition_edit1.jpg",
+   "q": "surfing competition wave"
+  },
+  {
+   "f": "sortie3-sport-40.jpg",
+   "title": "File:Pro Surfing Competition.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Faypearse",
+   "link": "https://commons.wikimedia.org/wiki/File:Pro_Surfing_Competition.jpg",
+   "q": "surfing competition wave"
+  },
+  {
+   "f": "sortie3-sport-41.jpg",
+   "title": "File:Windsurfing Race.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Windsurf ro",
+   "link": "https://commons.wikimedia.org/wiki/File:Windsurfing_Race.JPG",
+   "q": "windsurfing race"
+  },
+  {
+   "f": "sortie3-sport-42.jpg",
+   "title": "File:Varkiza Long Distance Windsurfing Race 22-23 Oct 2011 (34608760375).jpg",
+   "lic": "CC0",
+   "artist": "Ontheway Advice",
+   "link": "https://commons.wikimedia.org/wiki/File:Varkiza_Long_Distance_Windsurfing_Race_22-23_Oct_2011_(34608760375).jpg",
+   "q": "windsurfing race"
+  },
+  {
+   "f": "sortie3-sport-43.jpg",
+   "title": "File:Jesse Richman - Pierre Bouras 1.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Pierre Bouras",
+   "link": "https://commons.wikimedia.org/wiki/File:Jesse_Richman_-_Pierre_Bouras_1.jpg",
+   "q": "kitesurfing"
+  },
+  {
+   "f": "sortie3-sport-44.jpg",
+   "title": "File:Cape Verde Sal kitesurfing.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Cayambe",
+   "link": "https://commons.wikimedia.org/wiki/File:Cape_Verde_Sal_kitesurfing.jpg",
+   "q": "kitesurfing"
+  },
+  {
+   "f": "sortie3-sport-45.jpg",
+   "title": "File:NLA, Lausanne HC vs. Rapperswil-Jona Lakers, 11th November 2014 03.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Fabien Perissinotto",
+   "link": "https://commons.wikimedia.org/wiki/File:NLA,_Lausanne_HC_vs._Rapperswil-Jona_Lakers,_11th_November_2014_03.JPG",
+   "q": "ice hockey match"
+  },
+  {
+   "f": "sortie3-sport-46.jpg",
+   "title": "File:2024-10-14 Harbin Ice Hockey Arena Shanghai Cooperation Organization Ice Hockey Match 2.png",
+   "lic": "CC BY 4.0",
+   "artist": "This video, screenshot, or audio excerpt was released on YouTube under",
+   "link": "https://commons.wikimedia.org/wiki/File:2024-10-14_Harbin_Ice_Hockey_Arena_Shanghai_Cooperation_Organization_Ice_Hockey_Match_2.png",
+   "q": "ice hockey match"
+  },
+  {
+   "f": "sortie3-sport-47.jpg",
+   "title": "File:Golfer swing.jpg",
+   "lic": "CC0",
+   "artist": "Lilrizz",
+   "link": "https://commons.wikimedia.org/wiki/File:Golfer_swing.jpg",
+   "q": "golf tournament"
+  },
+  {
+   "f": "sortie3-sport-48.jpg",
+   "title": "File:Clash of the Titans Golf Tournament trophy.jpg",
+   "lic": "CC0",
+   "artist": "Samson Ssemakadde",
+   "link": "https://commons.wikimedia.org/wiki/File:Clash_of_the_Titans_Golf_Tournament_trophy.jpg",
+   "q": "golf tournament"
+  }
+ ]
+}
