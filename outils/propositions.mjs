@@ -73,7 +73,7 @@ for (const line of lines) {
     lat: Math.round(Number(e.lat) * 1e4) / 1e4, lon: Math.round(Number(e.lon) * 1e4) / 1e4, description: clean(e.description, 300), category: clean(e.category, 40),
     free: !!e.free, by: clean(e.by, 30), h, t,
     // 1.05.42 « Partager vers IriScope » : nom de la source (page de la mairie…) et lien vers la publication d'origine (https seulement)
-    ...(clean(e.src, 80) && checkText(clean(e.src, 80), 80).ok ? { src: clean(e.src, 80) } : {}), ...(/^https:\/\/[^\s"<>]{4,300}$/.test(e.url || '') ? { url: e.url } : {}), ...(/^[0-9a-f]{32}$/.test(e.hv || '') ? { hv: e.hv } : {}) };
+    ...(clean(e.src, 80) && checkText(clean(e.src, 80), 80).ok ? { src: clean(e.src, 80) } : {}), ...(/^https:\/\/[^\s"<>]{4,300}$/.test(e.url || '') ? { url: e.url } : {}), ...(/^[0-9a-f]{32}$/.test(e.hv || '') ? { hv: e.hv } : {}), ...(/^https:\/\/[^\s"<>]{4,300}$/.test(e.home || '') ? { home: e.home } : {}) };
   if (e.attente) { pend.set(rec.id, { ...rec, attente: 1 }); waiting++; } else { map.set(rec.id, rec); added++; }
 }
 const limit = Date.now() - 86400000;
