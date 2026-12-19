@@ -71,7 +71,7 @@ async function tools() {
   nsfw = await nsfwjs.load('MobileNetV2');
   try { const { createWorker } = await import('tesseract.js'); ocr = await createWorker('fra'); } catch (e) { ocr = null; console.log(`Lecture du texte indisponible : ${e.message}`); }
 }
-async function judgePhoto(buf) {
+async function judgePhoto(buf, org = false) {
   await tools();
   const img = sharp(buf, { failOn: 'error' }).rotate();
   const meta = await img.metadata();
@@ -83,6 +83,9 @@ async function judgePhoto(buf) {
   const pred = await nsfw.classify(t); t.dispose();
   const p = Object.fromEntries(pred.map(x => [x.className, x.probability]));
   if ((p.Porn || 0) + (p.Hentai || 0) > 0.45 || (p.Sexy || 0) > 0.75) return { why: 'Photo refusée : nudité ou contenu suggestif' };
+  // 19 déc 2026 (Hervé) : l'affiche officielle d'un événement (accord écrit de l'organisateur coché par l'auteur) porte souvent un lien ou un numéro :
+  // on ne lit pas son texte ; le tri de la nudité reste, et le responsable peut la retirer
+  if (org) return { jpg };
   // texte écrit sur la photo (affiche, pancarte, t-shirt) : seuls les mots lus avec assurance comptent
   if (!ocr) return { wait: true }; // sans lecture du texte, on ne publie pas : la photo attend le passage suivant
   const { data: o } = await ocr.recognize(jpg);
@@ -115,7 +118,7 @@ for (const [id, p] of pending) {
     try {
       if (f.size > 15 * 1024 * 1024) { why = 'Photo trop lourde'; break; }
       const buf = Buffer.from(await (await fetch(f.url)).arrayBuffer());
-      const v = await judgePhoto(buf);
+      const v = await judgePhoto(buf, !!r.org);
       if (v.wait) { why = 'wait'; break; }
       if (v.why) { why = v.why; break; }
       const name = `${id}-${f.i}.jpg`;

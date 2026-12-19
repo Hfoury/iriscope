@@ -38,6 +38,8 @@ for (const line of lines) {
   const dev = clean(r.d, 40);
   const sh = r.s ? crypto.createHash('sha256').update(String(r.s)).digest('hex').slice(0, 32) : '';
   if (r.del) { const old = map.get(r.del) || pend.get(r.del); if (sh && old && old.h === sh) { removed.add(String(r.del).slice(0, 40)); map.delete(r.del); pend.delete(r.del); dels++; } continue; }
+  // 19 déc 2026 (Hervé) : l'auteur ajoute l'affiche officielle après la publication ; preuve = son secret, il donne la nouvelle empreinte (h) et celle du visuel (hv)
+  if (r.upd) { const old = map.get(r.upd) || pend.get(r.upd); if (sh && old && old.h === sh && /^[0-9a-f]{32}$/.test(r.h || '')) { old.h = r.h; if (/^[0-9a-f]{32}$/.test(r.hv || '')) old.hv = r.hv; } continue; }
   if (r.action === 'approuver' || r.action === 'refuser') {
     const p = isAdmin(r) ? pend.get(r.id) : null;
     if (!p) continue;
