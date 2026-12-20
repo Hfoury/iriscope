@@ -1,0 +1,17 @@
+[
+  {
+    "i": "iri-29027-1",
+    "lat": 48.18658,
+    "lon": -3.81129,
+    "t": {
+      "name": "Marché de Châteauneuf-du-Faou",
+      "addr:street": "Place du Marché",
+      "addr:city": "Châteauneuf-du-Faou",
+      "opening_hours": "2e et 4e mercredis du mois, de 8 h à 13 h",
+      "iri:oh": "We[2,4] 08:00-13:00",
+      "description": "Produits alimentaires uniquement",
+      "website": "https://haute-cornouaille.bzh/restaurants/le-marche-de-chateauneuf-du-faou/",
+      "iri:vu": "2026-12-20"
+    }
+  }
+]

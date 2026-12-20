@@ -363,6 +363,24 @@ def main():
         if not any((a + x, b + y) in cells for x in (-1, 0, 1) for y in (-1, 0, 1)):
             cov[i] = v
     h.extra["covoiturage"] = cov if (len(cov) > 1000 or LOCAL) else {}
+    # 20 déc 2026 (Hervé : le marché de Châteauneuf-du-Faou manquait) : notre liste de complément des marchés, vérifiés un par un
+    # (outils/marches-plus.json). Elle passe devant : un marché de la collecte situé à moins de 250 m environ lui cède la place.
+    try:
+        plus = json.loads((Path(__file__).parent / "marches-plus.json").read_text(encoding="utf-8"))
+    except Exception as e:
+        plus = []
+        print(f"marches-plus.json illisible : {e}", flush=True)
+    for m in plus:
+        if not isinstance(m, dict) or not m.get("i") or not isinstance(m.get("lat"), (int, float)) or not isinstance(m.get("lon"), (int, float)):
+            continue
+        for i, v in list(h.extra["marches"].items()):
+            if abs(v["lat"] - m["lat"]) < 0.0022 and abs(v["lon"] - m["lon"]) < 0.0033:
+                del h.extra["marches"][i]
+        t = dict(m.get("t") or {})
+        t.setdefault("amenity", "marketplace")
+        h.extra["marches"][m["i"]] = {"i": m["i"], "lat": round(m["lat"], 5), "lon": round(m["lon"], 5), "t": t}
+    if plus:
+        print(f"marchés de complément : {len(plus)}", flush=True)
     for k, v in h.extra.items():
         if v or k != "covoiturage":
             index[k] = write(k, v, now)
