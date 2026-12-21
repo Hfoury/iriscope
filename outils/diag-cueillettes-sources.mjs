@@ -1,43 +1,65 @@
-// Diagnostic (ne publie rien) : combien de fermes de cueillette dans DATAtourisme et dans OpenStreetMap (par le nom) ?
+// Diagnostic (ne publie rien) : combien de fermes de cueillette dans DATAtourisme (recherche plein texte) et dans OpenStreetMap (par le nom) ?
 const KEY = process.env.DATATOURISME_KEY;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-async function get(url, h = {}) {
-  try { const r = await fetch(url, { headers: { 'X-API-Key': KEY, Accept: 'application/json', ...h } }); const t = await r.text(); return { s: r.status, t }; }
-  catch (e) { return { s: 0, t: String(e) }; }
-}
 const fr = v => v == null ? '' : typeof v === 'string' ? v : Array.isArray(v) ? fr(v[0]) : typeof v === 'object' ? fr(v.fr ?? v['@fr'] ?? Object.values(v)[0]) : String(v);
-// 1. paramètres du point placeOfInterest
-const o = await get('https://api.datatourisme.fr/v1/openapi.json');
-try {
-  const j = JSON.parse(o.t);
-  for (const [p, d] of Object.entries(j.paths || {})) if (/placeOfInterest$|catalog$|^\/v1\/?$/.test(p)) console.log('PATH', p, JSON.stringify((d.get || {}).parameters || []).slice(0, 1500));
-  const s = JSON.stringify(j); for (const w of ['like', 'search', 'contains', 'regex', 'match', 'text']) console.log('openapi mot', w, (s.match(new RegExp(w, 'gi')) || []).length);
-  const i = s.indexOf('filters'); console.log('FILTERS DOC', s.slice(i, i + 2500));
-} catch { console.log('openapi', o.s, o.t.slice(0, 300)); }
-// 2. essais de filtres texte
-const F = 'uuid,label,type,isLocatedAt.address,hasTheme';
-const tries = ['label[like]=cueillette', 'label[like]=*cueillette*', 'label[contains]=cueillette', 'label[regex]=ueillette', 'hasDescription.shortDescription[like]=cueillette'];
-for (const f of tries) {
-  const r = await get(`https://api.datatourisme.fr/v1/placeOfInterest?page_size=5&lang=fr&fields=${F}&filters=${encodeURIComponent(f)}`);
-  console.log('ESSAI', f, r.s, r.t.slice(0, 600)); await sleep(1500);
+const arr = v => v == null ? [] : Array.isArray(v) ? v : [v];
+async function get(url) {
+  for (let k = 0; k < 4; k++) {
+    const r = await fetch(url, { headers: { 'X-API-Key': KEY, Accept: 'application/json' } });
+    if (r.ok) return r.json();
+    if (r.status === 429 || r.status >= 500) { await sleep(4000 * (k + 1)); continue; }
+    return { err: r.status + ' ' + (await r.text()).slice(0, 300) };
+  }
+  return { err: 'trop d\'essais' };
 }
-for (const q of ['q=cueillette', 'search=cueillette', 'query=cueillette']) {
-  const r = await get(`https://api.datatourisme.fr/v1/placeOfInterest?page_size=5&lang=fr&fields=${F}&${q}`);
-  console.log('ESSAI', q, r.s, r.t.slice(0, 600)); await sleep(1500);
+const F = 'uuid,label,type,isLocatedAt.address,hasTheme,hasDescription.shortDescription,hasContact.homepage';
+const all = new Map(); let firstKeys = null;
+async function sweep(name, params) {
+  let url = `https://api.datatourisme.fr/v1/placeOfInterest?page_size=100&lang=fr&fields=${F}&${params}`, n = 0, pages = 0;
+  while (url && pages < 40) {
+    const j = await get(url); pages++;
+    if (j.err) { console.log('BALAYAGE', name, 'erreur', j.err); return; }
+    if (!firstKeys) { firstKeys = Object.keys(j); console.log('CLES', JSON.stringify(firstKeys), JSON.stringify(j.meta || j.pagination || {}).slice(0, 400)); }
+    for (const o of j.objects || []) { n++; if (!all.has(o.uuid)) all.set(o.uuid, { o, via: name }); }
+    const next = j.meta?.next || j.next || j.links?.next;
+    url = next ? String(next).replace(/^http:/, 'https:').replace(/([?&])api_key=[^&]*&?/, '$1') : null;
+    await sleep(800);
+  }
+  console.log('BALAYAGE', name, n, 'objets,', pages, 'pages');
 }
-// 3. OpenStreetMap par le nom (une seule requête, cadre Hexagone + Corse)
-const Q = '[out:json][timeout:170];(nwr["name"~"[Cc]ueillette|[Aa]uto-?cueillette|[Ll]ibre[- ]cueillette"](41.2,-5.3,51.2,9.7);nwr["pick_your_own"="yes"](41.2,-5.3,51.2,9.7);nwr["self_harvesting"="yes"](41.2,-5.3,51.2,9.7););out tags;';
-for (const srv of ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']) {
+for (const s of ['cueillette', 'autocueillette', 'auto-cueillette', 'libre cueillette', 'cueillir', 'cueillez']) await sweep('search=' + s, 'search=' + encodeURIComponent(s));
+await sweep('label[text]', 'filters=' + encodeURIComponent('label[text]=cueillette'));
+// tri : vraie ferme de cueillette = « cueill » dans le nom ou la description, et pas un restaurant / sortie nature / champignons
+const NOT = /restaurant|champignon|plantes sauvages|balade|randonn|atelier|stage|sortie nature|cueilleur de|thé|tisane/i;
+const rows = [];
+for (const { o, via } of all.values()) {
+  const label = fr(o.label), desc = arr(o.hasDescription).map(d => fr(d.shortDescription)).join(' ');
+  const types = arr(o.type).filter(t => !/^(PointOfInterest|PlaceOfInterest|schema:)/.test(t));
+  const ad = arr(arr(o.isLocatedAt)[0]?.address)[0] || {}; const dep = ad.hasAddressCity?.isPartOfDepartment?.insee || String(ad.postalCode || '').slice(0, 2);
+  const inName = /cueill/i.test(label), inDesc = /cueill|ramass(ez|er) vous|r[ée]coltez vous/i.test(desc);
+  const farm = (inName || inDesc) && !NOT.test(label) && !/Restaurant|FoodEstablishment/.test(types.join(' '));
+  rows.push({ label, dep, types: types.join(','), inName, inDesc, farm, via });
+}
+const ok = rows.filter(r => r.farm);
+console.log('TOTAL objets distincts', rows.length, '| probables fermes de cueillette', ok.length, '| dont « cueill » dans le nom', ok.filter(r => r.inName).length);
+const byDep = {}; for (const r of ok) byDep[r.dep] = (byDep[r.dep] || 0) + 1;
+console.log('PAR DEPARTEMENT', Object.keys(byDep).length, 'départements', JSON.stringify(Object.fromEntries(Object.entries(byDep).sort((a, b) => b[1] - a[1]))));
+const byType = {}; for (const r of ok) for (const t of r.types.split(',')) byType[t] = (byType[t] || 0) + 1;
+console.log('TYPES', JSON.stringify(byType));
+console.log('EXEMPLES OUI', ok.slice(0, 60).map(r => `${r.label} (${r.dep})`).join(' | '));
+console.log('EXEMPLES ECARTES', rows.filter(r => !r.farm).slice(0, 40).map(r => `${r.label} (${r.dep}) [${r.types}]`).join(' | '));
+// OpenStreetMap par le nom
+const Q = '[out:json][timeout:170];(nwr["name"~"[Cc]ueillette"](41.2,-5.3,51.2,9.7);nwr["pick_your_own"="yes"](41.2,-5.3,51.2,9.7);nwr["self_harvesting"="yes"](41.2,-5.3,51.2,9.7););out tags;';
+for (const srv of ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']) {
   try {
-    const r = await fetch(srv, { method: 'POST', body: 'data=' + encodeURIComponent(Q), headers: { 'Content-Type': 'application/x-www-form-urlencoded' } });
-    if (!r.ok) { console.log('OSM', srv, r.status); continue; }
+    const r = await fetch(srv, { method: 'POST', body: 'data=' + encodeURIComponent(Q), headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'IriScope-diagnostic/1.0', Accept: 'application/json' } });
+    if (!r.ok) { console.log('OSM', srv, r.status, (await r.text()).slice(0, 200)); await sleep(20000); continue; }
     const j = await r.json(); const els = j.elements || [];
-    const tag = k => els.filter(e => e.tags && e.tags[k]).length;
     const nm = els.filter(e => /cueillette/i.test(e.tags?.name || ''));
     const kinds = {}; for (const e of nm) { const k = ['shop', 'amenity', 'landuse', 'place', 'tourism', 'craft', 'leisure', 'highway'].find(x => e.tags[x]); const v = k ? k + '=' + e.tags[k] : 'autre'; kinds[v] = (kinds[v] || 0) + 1; }
-    console.log('OSM total', els.length, 'nom cueillette', nm.length, 'pick_your_own', tag('pick_your_own'), 'self_harvesting', tag('self_harvesting'));
+    console.log('OSM total', els.length, 'nom cueillette', nm.length, 'pick_your_own', els.filter(e => e.tags?.pick_your_own).length, 'self_harvesting', els.filter(e => e.tags?.self_harvesting).length);
     console.log('OSM sortes', JSON.stringify(kinds));
-    console.log('OSM exemples', nm.slice(0, 40).map(e => e.tags.name + ' (' + (e.tags['addr:city'] || '') + ')').join(' | '));
+    console.log('OSM exemples', nm.slice(0, 50).map(e => e.tags.name + ' (' + (e.tags['addr:city'] || '') + ')').join(' | '));
     break;
   } catch (e) { console.log('OSM', srv, String(e)); }
 }
