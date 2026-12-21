@@ -1,26 +1,35 @@
 // Cueillettes à la ferme (fruits, légumes, fleurs à cueillir soi-même) : OpenStreetMap, balises self_harvesting=yes et pick_your_own=yes.
-// Lues UNE fois par semaine (le robot réessaie : Overpass est souvent saturé), découpées en tuiles d'un quart de degré et publiées
+// Lues UNE fois par semaine, secteur par secteur (le robot réessaie : Overpass est souvent saturé), découpées en tuiles d'un quart de degré et publiées
 // sur la branche « cueillettes ». L'appli ne lit JAMAIS Overpass pour cette rubrique. ODbL : © les contributeurs d'OpenStreetMap.
 // Usage : node outils/cueillettes.mjs <dossier de sortie>
 import fs from 'node:fs';
 import path from 'node:path';
 const OUT = process.argv[2] || 'sortie';
 const SERVERS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'];
-const Q = `[out:json][timeout:240];
-area["ISO3166-1"="FR"][admin_level=2]->.fr;
-(nwr["self_harvesting"="yes"](area.fr);nwr["pick_your_own"="yes"](area.fr);nwr["self_harvest"="yes"](area.fr););
-out center tags;`;
-async function overpass() {
-  for (let t = 0; t < 6; t++) {
-    const u = SERVERS[t % SERVERS.length];
+// 21 déc 2026 (Hervé : « plusieurs secteurs concaténés plutôt que la France entière ») : la demande « toute la France d'un coup » était refusée
+// chaque semaine (serveurs saturés, 502/504). On demande maintenant secteur par secteur (cadres de 2 à 3 degrés, plus l'outre-mer), on patiente
+// entre deux demandes, et on assemble. Si un secteur manque encore après tous les essais, rien n'est publié (jamais de liste à trous).
+const BOXES = [];
+for (let la = 41; la < 51.5; la += 2.5) for (let lo = -5.5; lo < 9.8; lo += 3.1) BOXES.push([la, lo, Math.min(51.5, la + 2.5), Math.min(9.9, lo + 3.1)]);
+BOXES.push([-21.5, 55.1, -20.8, 55.9], [14.3, -61.3, 14.95, -60.7], [15.8, -61.9, 16.6, -60.9], [2.0, -54.7, 5.9, -51.5], [-13.1, 44.9, -12.6, 45.4], [17.8, -63.2, 18.2, -62.7], [46.7, -56.5, 47.2, -56.0]);
+const Q = b => `[out:json][timeout:90];(nwr["self_harvesting"="yes"](${b});nwr["pick_your_own"="yes"](${b});nwr["self_harvest"="yes"](${b}););out center tags;`;
+const wait = ms => new Promise(r => setTimeout(r, ms));
+async function sector(b, n) {
+  for (let t = 0; t < 7; t++) {
+    const u = SERVERS[(t + n) % SERVERS.length];
     try {
-      const r = await fetch(u, { method: 'POST', body: 'data=' + encodeURIComponent(Q), headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'Iriscope/1.0 (https://iriscope-app.fr ; cueillettes hebdomadaires)' } });
+      const r = await fetch(u, { method: 'POST', body: 'data=' + encodeURIComponent(Q(b.join(','))), headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'Iriscope/1.0 (https://iriscope-app.fr ; cueillettes hebdomadaires)' }, signal: AbortSignal.timeout(120000) });
       if (r.ok) { const j = await r.json(); if (j.elements) return j.elements; }
-      console.log('Overpass', u, r.status);
-    } catch (e) { console.log('Overpass', u, e.message); }
-    await new Promise(r => setTimeout(r, 15000 * (t + 1)));
+      console.log('secteur', n, u, r.status);
+    } catch (e) { console.log('secteur', n, u, e.message); }
+    await wait(20000 * (t + 1));
   }
-  throw new Error('Overpass injoignable');
+  throw new Error(`secteur ${n} (${b.join(',')}) sans réponse`);
+}
+async function overpass() {
+  const all = [];
+  for (let n = 0; n < BOXES.length; n++) { const e = await sector(BOXES[n], n); console.log('secteur', n, BOXES[n].join(','), e.length); all.push(...e); await wait(4000); }
+  return all;
 }
 const clean = (v, n = 160) => String(v || '').replace(/\s+/g, ' ').trim().slice(0, n);
 const web = t => { const w = clean(t.website || t['contact:website'] || t.url, 200); return /^https?:\/\//.test(w) ? w : (w ? 'https://' + w : ''); };
