@@ -51,6 +51,11 @@ export function billetterie(html) {
 }
 // Leur mail du 21 déc 2026 : la billetterie de la saison 2026-2027 pour les spectacles (sert quand la fiche ne porte pas le lien).
 const SAISON = 'https://tropiques-atrium.notre-billetterie.fr/billets?kld=2627';
+// Affiches envoyées par la scène (accord écrit du 10 déc 2026, envoi du 21 déc), rangées dans affiches/tropiques/.
+const AFFICHES_URL = 'https://raw.githubusercontent.com/Hfoury/iriscope/main/affiches/tropiques/';
+const AFFICHES = [[/beethova obas/, 'beethova-obas'], [/chimen chyen/, 'chimen-chyen'], [/la politesse/, 'la-politesse'], [/architectes du rire/, 'les-architectes-du-rire'], [/raul paz/, 'raul-paz'], [/bruissement de fourmilieres/, 'un-bruissement-de-fourmilieres']];
+const simple = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ');
+export const affiche = titre => { const a = AFFICHES.find(x => x[0].test(simple(titre))); return a ? AFFICHES_URL + a[1] + '.jpg' : ''; };
 const VIVANT = /^event_type-(spectacle-vivant|musique|theatre|danse|cirque|conte-pawol)$/;
 export async function lireTropiques(from, to, { maxPages = 150, dossier = null, log = () => {} } = {}) {
   const liste = [];
@@ -78,7 +83,8 @@ export async function lireTropiques(from, to, { maxPages = 150, dossier = null, 
     if (!pg.p.length) sansDate++;
     if (!p.length) continue;
     const k = [...new Set(cls.map(c => GENRES[(c.match(/^event_type-(.+)$/) || [])[1]]).filter(Boolean))];
-    evs.push({ id: `ta-${r.id}`, t: ent(r.title && r.title.rendered).replace(PREFIXE, '').slice(0, 140), lat: ICI.lat, lon: ICI.lon, c: ICI.c, a: ICI.a,
+    const img = affiche(r.title && r.title.rendered);
+    evs.push({ ...(img ? { i: img, ic: 'Tropiques Atrium', il: 1 } : {}), id: `ta-${r.id}`, t: ent(r.title && r.title.rendered).replace(PREFIXE, '').slice(0, 140), lat: ICI.lat, lon: ICI.lon, c: ICI.c, a: ICI.a,
       n: SALLES[lieu] ? `Tropiques Atrium · ${SALLES[lieu]}` : 'Tropiques Atrium', cp: ICI.cp, p, d: '', k: /entreelibre/.test(pg.b || '') ? [...k, 'gratuit'] : k, u: pg.b || (cls.some(c => VIVANT.test(c)) && p[p.length - 1].e <= '2027-08-31' ? SAISON : r.link) });
   }
   log(`Tropiques Atrium : ${liste.length} fiches, ${ailleurs} hors les murs ou salle inconnue, ${lues} pages lues, ${reprises} reprises du cache, ${sansDate} sans date, ${evs.length} sorties`);
