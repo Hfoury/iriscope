@@ -43,6 +43,12 @@ export function periodes(html) {
   }
   return out.sort((x, y) => `${x.s}${x.st}`.localeCompare(`${y.s}${y.st}`));
 }
+// 21 déc 2026, mail de Tropiques Atrium : le lien pour réserver est celui de leur billetterie (payant, ou « entrée libre »).
+// Il est sur chaque fiche : on le lit là, plutôt que de le recopier, pour suivre leurs changements. Fiche sans billetterie : lien de la fiche.
+export function billetterie(html) {
+  const m = String(html).match(/href="(https:\/\/tropiques-atrium\.notre-billetterie\.fr\/billets\?[^"\s<>]{3,120})"/);
+  return m ? m[1].replace(/&amp;|&#038;/g, '&') : '';
+}
 export async function lireTropiques(from, to, { maxPages = 150, dossier = null, log = () => {} } = {}) {
   const liste = [];
   for (let p = 1; p <= 2; p++) { // les 200 fiches les plus récentes : la saison en cours et au-delà
@@ -57,11 +63,11 @@ export async function lireTropiques(from, to, { maxPages = 150, dossier = null, 
     const cls = r.class_list || [];
     const lieu = cls.map(c => (c.match(/^event_location-(.+)$/) || [])[1]).find(Boolean) || '';
     if (!(lieu in SALLES)) { ailleurs++; continue; }
-    let pg = cache[r.link] && cache[r.link].modified === r.modified ? cache[r.link] : null;
+    let pg = cache[r.link] && cache[r.link].modified === r.modified && 'b' in cache[r.link] ? cache[r.link] : null; // sans « b » : page lue avant le 21 déc au soir, relue une fois
     if (pg) reprises++;
     else if (lues < maxPages) {
       if (lues) await sleep(1500);
-      try { pg = { modified: r.modified, p: periodes(await get(r.link)) }; lues++; } catch (e) { log(`Tropiques Atrium : page illisible ${r.link} (${e.message})`); }
+      try { const h = await get(r.link); pg = { modified: r.modified, p: periodes(h), b: billetterie(h) }; lues++; } catch (e) { log(`Tropiques Atrium : page illisible ${r.link} (${e.message})`); }
     }
     if (!pg) continue;
     neuf[r.link] = pg;
@@ -70,7 +76,7 @@ export async function lireTropiques(from, to, { maxPages = 150, dossier = null, 
     if (!p.length) continue;
     const k = [...new Set(cls.map(c => GENRES[(c.match(/^event_type-(.+)$/) || [])[1]]).filter(Boolean))];
     evs.push({ id: `ta-${r.id}`, t: ent(r.title && r.title.rendered).replace(PREFIXE, '').slice(0, 140), lat: ICI.lat, lon: ICI.lon, c: ICI.c, a: ICI.a,
-      n: SALLES[lieu] ? `Tropiques Atrium · ${SALLES[lieu]}` : 'Tropiques Atrium', cp: ICI.cp, p, d: '', k, u: r.link });
+      n: SALLES[lieu] ? `Tropiques Atrium · ${SALLES[lieu]}` : 'Tropiques Atrium', cp: ICI.cp, p, d: '', k: /entreelibre/.test(pg.b || '') ? [...k, 'gratuit'] : k, u: pg.b || r.link });
   }
   log(`Tropiques Atrium : ${liste.length} fiches, ${ailleurs} hors les murs ou salle inconnue, ${lues} pages lues, ${reprises} reprises du cache, ${sansDate} sans date, ${evs.length} sorties`);
   if (dossier) { const fs = await import('node:fs'); fs.mkdirSync(dossier, { recursive: true }); fs.writeFileSync(`${dossier}/tropiques-pages.json`, JSON.stringify(neuf)); }
