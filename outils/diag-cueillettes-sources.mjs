@@ -27,8 +27,7 @@ async function sweep(name, params) {
   }
   console.log('BALAYAGE', name, n, 'objets,', pages, 'pages');
 }
-for (const s of ['cueillette', 'autocueillette', 'auto-cueillette', 'libre cueillette', 'cueillir', 'cueillez']) await sweep('search=' + s, 'search=' + encodeURIComponent(s));
-await sweep('label[text]', 'filters=' + encodeURIComponent('label[text]=cueillette'));
+for (const s of ['cueillette', 'autocueillette', 'cueillir', 'cueillez', '"libre cueillette"', '"auto-cueillette"']) await sweep('search=' + s, 'search=' + encodeURIComponent(s));
 // tri : vraie ferme de cueillette = « cueill » dans le nom ou la description, et pas un restaurant / sortie nature / champignons
 const NOT = /restaurant|champignon|plantes sauvages|balade|randonn|atelier|stage|sortie nature|cueilleur de|thé|tisane/i;
 const rows = [];
@@ -37,7 +36,9 @@ for (const { o, via } of all.values()) {
   const types = arr(o.type).filter(t => !/^(PointOfInterest|PlaceOfInterest|schema:)/.test(t));
   const ad = arr(arr(o.isLocatedAt)[0]?.address)[0] || {}; const dep = ad.hasAddressCity?.isPartOfDepartment?.insee || String(ad.postalCode || '').slice(0, 2);
   const inName = /cueill/i.test(label), inDesc = /cueill|ramass(ez|er) vous|r[ée]coltez vous/i.test(desc);
-  const farm = (inName || inDesc) && !NOT.test(label) && !/Restaurant|FoodEstablishment/.test(types.join(' '));
+  const STRICT = /cueillette (à|a) la ferme|libre[- ]cueillette|auto-?cueillette|cueillez[- ]vous[- ]m[eê]me|venez cueillir|cueillir (vous-m[eê]me|soi-m[eê]me|vos|ses)|cueillette (de|des) (fraises|fruits|l[ée]gumes|pommes|framboises|fleurs|tulipes|cerises|myrtilles|potirons|citrouilles|asperges)|cueillette en libre/i;
+  const t = types.join(' ');
+  const farm = (/cueillette/i.test(label) || STRICT.test(desc)) && !NOT.test(label) && !/Restaurant|FoodEstablishment|LodgingBusiness|Accommodation|Library|Course|Tour|ReligiousSite|Museum/.test(t);
   rows.push({ label, dep, types: types.join(','), inName, inDesc, farm, via });
 }
 const ok = rows.filter(r => r.farm);
