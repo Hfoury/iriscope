@@ -1,7 +1,8 @@
-name: Cueillettes à la ferme (OpenStreetMap)
+name: Cueillettes à la ferme (DATAtourisme)
 
-# Chaque lundi (et à la demande) : les cueillettes à la ferme d OpenStreetMap (self_harvesting, pick_your_own) sont lues une fois,
-# découpées en tuiles d un quart de degré et publiées sur la branche « cueillettes » (lue par l appli, jamais Overpass en direct).
+# Chaque lundi (et à la demande) : les cueillettes à la ferme de DATAtourisme (Licence Ouverte) sont lues une fois,
+# découpées en tuiles d un quart de degré et publiées sur la branche « cueillettes ». Les fermes OpenStreetMap (balises et
+# noms « Cueillette de… ») sont dans les tuiles du robot osm-lieux ; l appli réunit les deux. Plus d Overpass (refusé chaque semaine).
 on:
   schedule:
     - cron: '53 3 * * 1'
@@ -17,13 +18,15 @@ concurrency:
 jobs:
   cueillettes:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Collecte
+        env:
+          DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
         run: node outils/cueillettes.mjs sortie
       - name: Publication sur la branche cueillettes
         run: |

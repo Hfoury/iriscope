@@ -93,6 +93,18 @@ def extra_kind(t):
     return None
 
 
+CUEILLETTE_NOM = re.compile(r"(^|[^a-zà-ÿ])(auto-?|libre[- ])?cueillettes?([^a-zà-ÿ]|$)", re.I)
+CUEILLETTE_PAS = re.compile(r"champignon|plantes sauvages|cbd|restaurant|bistrot|tisane", re.I)
+
+
+def cueillette_par_nom(t):
+    n = t.get("name") or ""
+    if not CUEILLETTE_NOM.search(n) or CUEILLETTE_PAS.search(n) or t.get("highway") or t.get("amenity") or t.get("place") in ("village", "hamlet", "town", "city"):
+        return False
+    return t.get("shop") in ("farm", "greengrocer") or t.get("landuse") in ("farmland", "orchard", "farmyard", "vineyard", "greenhouse_horticulture") \
+        or t.get("place") == "farm" or t.get("building") in ("farm", "barn")
+
+
 def more_kinds(t):
     """Catégories de « Mes lieux » (3 déc 2026) : un même objet peut compter dans plusieurs (une aire de camping-cars est aussi un hébergement)."""
     a, out = t.get("amenity"), []
@@ -122,7 +134,9 @@ def more_kinds(t):
         if t.get("name") or t.get("parking") in ("multi-storey", "underground") or cap >= 30:
             out.append("parkings")
     # 3 déc 2026 (Hervé) : cueillettes à la ferme (on cueille soi-même), lues dans les extraits plutôt que sur Overpass (saturé)
-    if "yes" in (t.get("self_harvesting"), t.get("pick_your_own"), t.get("self_harvest")):
+    # 21 déc 2026 (choix d'Hervé : sources libres) : ces balises ne couvrent qu'une poignée de fermes en France ; on prend aussi les fermes
+    # NOMMÉES « Cueillette de… » (ferme, primeur de la ferme, verger, champ), sans les rues, restaurants, épiceries ni crèches « L'Accueillette »
+    if "yes" in (t.get("self_harvesting"), t.get("pick_your_own"), t.get("self_harvest")) or cueillette_par_nom(t):
         out.append("cueillettes")
     if t.get("leisure") == "playground" and acc not in ("private", "no"):
         out.append("jeux")
