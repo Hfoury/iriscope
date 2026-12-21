@@ -1,0 +1,3 @@
+{ "v": 1, "partenaires": [
+  { "id": "tropiques", "v": 2, "source": "Tropiques Atrium", "logo": "partenaire-tropiques-atrium.png", "cadrage": "contain", "pastille": "Programmation de Tropiques Atrium", "bouton": "Réserver" }
+] }
