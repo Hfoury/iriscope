@@ -1,3 +1,9 @@
+// Diagnostic (21 déc 2026) : site de Tropiques Atrium (accord écrit du 10 déc 2026). Ne publie rien.
+const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
+async function get(u) {
+  try { const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); const t = await r.text(); console.log(`\n=== ${u} → HTTP ${r.status} ${t.length} car.`); return t; }
+  catch (e) { console.log(`\n=== ${u} → ERREUR ${e.message}`); return ''; }
+}
 // Logo (pour l'appli) : imprimé en base64 entre deux repères
 try { const r = await fetch('https://tropiques-atrium.fr/scene-nationale/wp-content/uploads/sites/13/2023/11/Logo-Tropiques-Atrium-1020x620-1.png', { headers: { 'User-Agent': UA } });
   const b = Buffer.from(await r.arrayBuffer()); console.log('LOGO', r.status, b.length); console.log('LOGO64-DEBUT'); console.log(b.toString('base64')); console.log('LOGO64-FIN'); } catch (e) { console.log('LOGO ERREUR', e.message); }
