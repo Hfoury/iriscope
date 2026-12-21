@@ -46,9 +46,12 @@ export function periodes(html) {
 // 21 déc 2026, mail de Tropiques Atrium : le lien pour réserver est celui de leur billetterie (payant, ou « entrée libre »).
 // Il est sur chaque fiche : on le lit là, plutôt que de le recopier, pour suivre leurs changements. Fiche sans billetterie : lien de la fiche.
 export function billetterie(html) {
-  const m = String(html).match(/href="(https:\/\/tropiques-atrium\.notre-billetterie\.fr\/billets\?[^"\s<>]{3,120})"/);
-  return m ? m[1].replace(/&amp;|&#038;/g, '&') : '';
+  const m = String(html).replace(/\\\//g, '/').match(/https?:\/\/tropiques-atrium\.notre-billetterie\.fr\/billets\?[A-Za-z0-9=&;#_.\-]{3,120}/);
+  return m ? m[0].replace(/^http:/, 'https:').replace(/&amp;|&#038;/g, '&') : '';
 }
+// Leur mail du 21 déc 2026 : la billetterie de la saison 2026-2027 pour les spectacles (sert quand la fiche ne porte pas le lien).
+const SAISON = 'https://tropiques-atrium.notre-billetterie.fr/billets?kld=2627';
+const VIVANT = /^event_type-(spectacle-vivant|musique|theatre|danse|cirque|conte-pawol)$/;
 export async function lireTropiques(from, to, { maxPages = 150, dossier = null, log = () => {} } = {}) {
   const liste = [];
   for (let p = 1; p <= 2; p++) { // les 200 fiches les plus récentes : la saison en cours et au-delà
@@ -76,7 +79,7 @@ export async function lireTropiques(from, to, { maxPages = 150, dossier = null, 
     if (!p.length) continue;
     const k = [...new Set(cls.map(c => GENRES[(c.match(/^event_type-(.+)$/) || [])[1]]).filter(Boolean))];
     evs.push({ id: `ta-${r.id}`, t: ent(r.title && r.title.rendered).replace(PREFIXE, '').slice(0, 140), lat: ICI.lat, lon: ICI.lon, c: ICI.c, a: ICI.a,
-      n: SALLES[lieu] ? `Tropiques Atrium · ${SALLES[lieu]}` : 'Tropiques Atrium', cp: ICI.cp, p, d: '', k: /entreelibre/.test(pg.b || '') ? [...k, 'gratuit'] : k, u: pg.b || r.link });
+      n: SALLES[lieu] ? `Tropiques Atrium · ${SALLES[lieu]}` : 'Tropiques Atrium', cp: ICI.cp, p, d: '', k: /entreelibre/.test(pg.b || '') ? [...k, 'gratuit'] : k, u: pg.b || (cls.some(c => VIVANT.test(c)) && p[p.length - 1].e <= '2027-08-31' ? SAISON : r.link) });
   }
   log(`Tropiques Atrium : ${liste.length} fiches, ${ailleurs} hors les murs ou salle inconnue, ${lues} pages lues, ${reprises} reprises du cache, ${sansDate} sans date, ${evs.length} sorties`);
   if (dossier) { const fs = await import('node:fs'); fs.mkdirSync(dossier, { recursive: true }); fs.writeFileSync(`${dossier}/tropiques-pages.json`, JSON.stringify(neuf)); }
