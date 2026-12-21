@@ -1,1 +1,81 @@
-{ "v": 1, "items": {} }
+{
+ "v": 1,
+ "items": {
+  "repas": {
+   "png": "repas.png",
+   "v": 1
+  },
+  "pharma": {
+   "png": "pharmacie.png",
+   "v": 1
+  },
+  "route": {
+   "png": "route.png",
+   "v": 1
+  },
+  "memo": {
+   "png": "memo.png",
+   "v": 1
+  },
+  "marches": {
+   "png": "marches.png",
+   "v": 1
+  },
+  "dechets": {
+   "png": "dechets.png",
+   "v": 1
+  },
+  "heberg": {
+   "png": "dormir.png",
+   "v": 1
+  },
+  "spots": {
+   "png": "pleinair.png",
+   "v": 1
+  },
+  "itineraire": {
+   "png": "itineraire.png",
+   "v": 1
+  },
+  "cine": {
+   "png": "cine.png",
+   "v": 1
+  },
+  "escapade": {
+   "png": "weekend.png",
+   "v": 1
+  },
+  "weekend": {
+   "png": "weekend.png",
+   "v": 1
+  },
+  "vacances": {
+   "png": "vacances.png",
+   "v": 1
+  },
+  "chien": {
+   "png": "chien.png",
+   "v": 1
+  },
+  "baignade": {
+   "png": "baignade.png",
+   "v": 1
+  },
+  "peche": {
+   "png": "peche-module.png",
+   "v": 1
+  },
+  "pechepied": {
+   "png": "peche-pied.png",
+   "v": 1
+  },
+  "pechemont": {
+   "png": "peche-douce.png",
+   "v": 1
+  },
+  "moto": {
+   "png": "moto.png",
+   "v": 1
+  }
+ }
+}
