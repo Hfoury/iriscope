@@ -47,7 +47,7 @@ for (const s of SEARCHES) {
 // Tri : une vraie ferme où l'on cueille soi-même. Écartés : restaurants « La Cueillette », hébergements, stages et sorties
 // « cueillette de plantes sauvages » ou de champignons, boutiques de tisanes.
 const STRICT = /cueillette (à|a) la ferme|libre[- ]cueillette|auto-?cueillette|cueillez[- ]vous[- ]m[eê]me|venez cueillir|cueillir (vous-m[eê]me|soi-m[eê]me|vos|ses)|cueillette (de|des) (fraises|fruits|l[ée]gumes|pommes|framboises|fleurs|tulipes|cerises|myrtilles|potirons|citrouilles|asperges)|cueillette en libre/i;
-const NOT = /restaurant|bistrot|champignon|plantes sauvages|balade|randonn|atelier|stage|sortie nature|cueilleur de|th[ée]s?\b|tisane|herboristerie/i;
+const NOT = /restaurant|bistrot|champignon|sauvages?\b|aromatiques?\b|[àa] l.assiette|balade|randonn|atelier|stage|sortie nature|cueilleur de|th[ée]s?\b|tisane|herboristerie/i;
 const BAD_TYPE = /Restaurant|FoodEstablishment|LodgingBusiness|Accommodation|Library|Course|Tour\b|ReligiousSite|Museum/;
 const PROD = [['fraises', /fraise/i], ['framboises', /framboise/i], ['myrtilles', /myrtille/i], ['cerises', /cerise/i], ['pommes', /pomme(?!s? de terre)/i], ['poires', /poire/i],
   ['légumes', /l[ée]gume/i], ['pommes de terre', /pommes? de terre/i], ['tomates', /tomate/i], ['asperges', /asperge/i], ['citrouilles', /citrouille|potiron|courge/i],
