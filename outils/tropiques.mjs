@@ -14,7 +14,7 @@ const ent = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;
 const ICI = { lat: 14.60559, lon: -61.0673, c: 'Fort-de-France', cp: '97200', a: '6 rue Jacques Cazotte' };
 const SALLES = {
   'salle-aime-cesaire': 'Salle Aimé Césaire', 'salle-frantz-fanon': 'Salle Frantz Fanon',
-  'galerie-andre-arsenec-hall-christiane-eda-pierre': 'Galerie André Arsenec', 'galerie-la-veranda': 'Galerie La Véranda',
+  'galerie-andre-arsenec-hall-christiane-eda-pierre': 'Galerie André Arsenec', 'galerie-la-veranda': '', // nommée « Galerie Jean-Paul Césaire » dans leurs textes : on ne nomme pas la salle
 };
 const GENRES = { musique: 'Concert', theatre: 'Théâtre', danse: 'Danse', expositions: 'Exposition', cinema: 'Cinéma', 'jeune-public': 'Jeune public',
   'spectacle-vivant': 'Spectacle', cirque: 'Cirque', 'conte-pawol': 'Conte', festivals: 'Festival' };
@@ -38,11 +38,12 @@ export function periodes(html) {
     if (vus.has(m[0])) continue; vus.add(m[0]);
     const a = local(+m[1]), b = local(+m[2]);
     // sans heure de fin saisie, EventON met la fin du jour (23 h 50 et plus) : on ne l'annonce pas
-    out.push({ s: a.j, e: b.j < a.j ? a.j : b.j, st: a.h === '00:00' ? '' : a.h, et: b.h >= '23:45' || (b.j === a.j && b.h <= a.h) ? '' : b.h });
+    const e = b.j < a.j ? a.j : b.j, long = e !== a.j; // exposition sur plusieurs jours : l'heure saisie est celle du vernissage, on ne l'annonce pas
+    out.push({ s: a.j, e, st: long || a.h === '00:00' ? '' : a.h, et: long || b.h >= '23:45' || b.h <= a.h ? '' : b.h });
   }
   return out.sort((x, y) => `${x.s}${x.st}`.localeCompare(`${y.s}${y.st}`));
 }
-export async function lireTropiques(from, to, { maxPages = 80, dossier = null, log = () => {} } = {}) {
+export async function lireTropiques(from, to, { maxPages = 150, dossier = null, log = () => {} } = {}) {
   const liste = [];
   for (let p = 1; p <= 2; p++) { // les 200 fiches les plus récentes : la saison en cours et au-delà
     const rows = await get(`${API}?per_page=100&page=${p}&orderby=date&order=desc&_fields=id,link,title,class_list,modified`, true);
@@ -55,7 +56,7 @@ export async function lireTropiques(from, to, { maxPages = 80, dossier = null, l
   for (const r of liste) {
     const cls = r.class_list || [];
     const lieu = cls.map(c => (c.match(/^event_location-(.+)$/) || [])[1]).find(Boolean) || '';
-    if (!SALLES[lieu]) { ailleurs++; continue; }
+    if (!(lieu in SALLES)) { ailleurs++; continue; }
     let pg = cache[r.link] && cache[r.link].modified === r.modified ? cache[r.link] : null;
     if (pg) reprises++;
     else if (lues < maxPages) {
@@ -69,7 +70,7 @@ export async function lireTropiques(from, to, { maxPages = 80, dossier = null, l
     if (!p.length) continue;
     const k = [...new Set(cls.map(c => GENRES[(c.match(/^event_type-(.+)$/) || [])[1]]).filter(Boolean))];
     evs.push({ id: `ta-${r.id}`, t: ent(r.title && r.title.rendered).replace(PREFIXE, '').slice(0, 140), lat: ICI.lat, lon: ICI.lon, c: ICI.c, a: ICI.a,
-      n: `Tropiques Atrium · ${SALLES[lieu]}`, cp: ICI.cp, p, d: '', k, u: r.link });
+      n: SALLES[lieu] ? `Tropiques Atrium · ${SALLES[lieu]}` : 'Tropiques Atrium', cp: ICI.cp, p, d: '', k, u: r.link });
   }
   log(`Tropiques Atrium : ${liste.length} fiches, ${ailleurs} hors les murs ou salle inconnue, ${lues} pages lues, ${reprises} reprises du cache, ${sansDate} sans date, ${evs.length} sorties`);
   if (dossier) { const fs = await import('node:fs'); fs.mkdirSync(dossier, { recursive: true }); fs.writeFileSync(`${dossier}/tropiques-pages.json`, JSON.stringify(neuf)); }
