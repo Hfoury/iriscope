@@ -1,0 +1,47 @@
+name: Couverture mobile (ligne Réseau)
+
+# Le 3 de chaque mois (et à la demande) : cartes de couverture 4G déclarées par les opérateurs à l'Arcep (« Mon Réseau Mobile », Licence Ouverte),
+# découpées en morceaux de 50 km (cases de 250 m) et publiées sur la branche « reseau », lue par la ligne « Réseau » du van et de la moto.
+# Les cartes ne changent que quatre fois par an : tant que le trimestre en ligne est le dernier paru, le robot ne refait rien.
+# Une carte introuvable ou anormalement vide ne remplace jamais les morceaux en ligne.
+on:
+  schedule:
+    - cron: '43 4 3 * *'
+  workflow_dispatch:
+    inputs:
+      forcer:
+        description: 'Tout refaire même si le trimestre est déjà en ligne (oui ou non)'
+        default: 'non'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reseau
+  cancel-in-progress: false
+
+jobs:
+  reseau:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "numpy>=2,<3" "shapely>=2,<3" "rasterio>=1.4,<2" "py7zr>=0.22,<2"
+      - name: Découpage
+        env:
+          EN_LIGNE: https://raw.githubusercontent.com/${{ github.repository }}/reseau/reseau/index.json
+          FORCER: ${{ inputs.forcer == 'oui' && '1' || '' }}
+        run: python outils/reseau-couverture.py travail sortie/reseau
+      - name: Publication sur la branche reseau
+        run: |
+          if [ ! -f sortie/reseau/index.json ]; then echo "Rien de nouveau à publier."; exit 0; fi
+          cd sortie
+          git init -q -b reseau
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Couverture mobile du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" reseau
