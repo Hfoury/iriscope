@@ -1,0 +1,31 @@
+name: diag-marches-mairies-rassembler
+on:
+  push:
+    branches: [diag-marches-mairies]
+    paths: [outils/marches-mairies-run.txt]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  rassembler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: run
+        run: echo "id=$(cat outils/marches-mairies-run.txt)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ steps.run.outputs.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: sorties
+          merge-multiple: true
+      - run: |
+          git config user.name "robot"; git config user.email "robot@users.noreply.github.com"
+          mkdir -p /tmp/o && cp sorties/*.json /tmp/o/
+          git fetch origin diag-marches-mairies-sortie || true
+          git checkout --orphan tmp && git rm -rfq --cached . && git clean -fdq -e sorties
+          git checkout origin/diag-marches-mairies-sortie -- . 2>/dev/null || true
+          mkdir -p run-${{ steps.run.outputs.id }} && cp /tmp/o/*.json run-${{ steps.run.outputs.id }}/
+          git add -f run-${{ steps.run.outputs.id }}
+          git commit -qm "sorties ${{ steps.run.outputs.id }}"
+          git push -f origin tmp:diag-marches-mairies-sortie
