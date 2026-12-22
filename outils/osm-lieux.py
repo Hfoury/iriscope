@@ -378,7 +378,8 @@ def main():
             cov[i] = v
     h.extra["covoiturage"] = cov if (len(cov) > 1000 or LOCAL) else {}
     # 20 déc 2026 (Hervé : le marché de Châteauneuf-du-Faou manquait) : notre liste de complément des marchés, vérifiés un par un
-    # (outils/marches-plus.json). Elle passe devant : un marché de la collecte situé à moins de 250 m environ lui cède la place.
+    # (outils/marches-plus.json). Depuis le 22 déc : listes des villes, des départements (Finistère, Morbihan…) et des offices de
+    # tourisme (DATAtourisme), chaque marché avec sa source (iri:src) et sa date de vérification (iri:vu). Elle passe devant : un marché de la collecte situé à moins de 250 m environ lui cède la place.
     try:
         plus = json.loads((Path(__file__).parent / "marches-plus.json").read_text(encoding="utf-8"))
     except Exception as e:
@@ -390,6 +391,10 @@ def main():
         for i, v in list(h.extra["marches"].items()):
             if abs(v["lat"] - m["lat"]) < 0.0022 and abs(v["lon"] - m["lon"]) < 0.0033:
                 del h.extra["marches"][i]
+        # 22 déc 2026 : la liste officielle remplace aussi les marchés de la collecte qu'elle couvre (même marché un peu plus loin,
+        # ou commune entièrement décrite par la liste du département), calculés à l'avance dans « remplace »
+        for i in m.get("remplace") or []:
+            h.extra["marches"].pop(i, None)
         t = dict(m.get("t") or {})
         t.setdefault("amenity", "marketplace")
         h.extra["marches"][m["i"]] = {"i": m["i"], "lat": round(m["lat"], 5), "lon": round(m["lon"], 5), "t": t}
