@@ -1,17 +1,4657 @@
 [
-  {
-    "i": "iri-29027-1",
-    "lat": 48.18658,
-    "lon": -3.81129,
-    "t": {
-      "name": "Marché de Châteauneuf-du-Faou",
-      "addr:street": "Place du Marché",
-      "addr:city": "Châteauneuf-du-Faou",
-      "opening_hours": "2e et 4e mercredis du mois, de 8 h à 13 h",
-      "iri:oh": "We[2,4] 08:00-13:00",
-      "description": "Produits alimentaires uniquement",
-      "website": "https://haute-cornouaille.bzh/restaurants/le-marche-de-chateauneuf-du-faou/",
-      "iri:vu": "2026-12-20"
-    }
+ {
+  "i": "iri-29027-1",
+  "lat": 48.18658,
+  "lon": -3.81129,
+  "t": {
+   "name": "Marché de Châteauneuf-du-Faou",
+   "addr:street": "Place du Marché",
+   "addr:city": "Châteauneuf-du-Faou",
+   "opening_hours": "2e et 4e mercredis du mois, de 8 h à 13 h",
+   "iri:oh": "We[2,4] 08:00-13:00",
+   "description": "Produits alimentaires uniquement",
+   "website": "https://haute-cornouaille.bzh/restaurants/le-marche-de-chateauneuf-du-faou/",
+   "iri:vu": "2026-12-20"
   }
+ },
+ {
+  "i": "iri-ville-de-paris-16",
+  "lat": 48.85604,
+  "lon": 2.39447,
+  "t": {
+   "name": "Marché Charonne",
+   "amenity": "marketplace",
+   "addr:city": "Paris 11e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard de Charonne entre le n° 131 du bd  et la rue Alexandre-Dumas",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-22",
+  "lat": 48.84729,
+  "lon": 2.37042,
+  "t": {
+   "name": "Marché Ledru Rollin",
+   "amenity": "marketplace",
+   "addr:city": "Paris 12e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "avenue Ledru-Rollin, coté pair, entre les rues de Lyon et de Bercy",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-39",
+  "lat": 48.8313,
+  "lon": 2.31708,
+  "t": {
+   "name": "Marché Villemain",
+   "amenity": "marketplace",
+   "addr:city": "Paris 14e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "avenue Villemain sur le terre-plein, entre cette avenue et la rue d'Alésia",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-49",
+  "lat": 48.83875,
+  "lon": 2.26049,
+  "t": {
+   "name": "Marché Point du Jour",
+   "amenity": "marketplace",
+   "addr:city": "Paris 16e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "avenue de Versailles, coté impair, entre les rues Le Marois et Gudin",
+   "opening_hours": "Les mardis et jeudis, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Tu,Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-69",
+  "lat": 48.8751,
+  "lon": 2.39903,
+  "t": {
+   "name": "Marché Telegraphe",
+   "amenity": "marketplace",
+   "addr:city": "Paris 20e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les trottoirs, pair et impair, de la rue du Télégraphe entre la rue de Belleville et les n° 40 et 43",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-13",
+  "lat": 48.87198,
+  "lon": 2.36876,
+  "t": {
+   "name": "Marché Alibert",
+   "amenity": "marketplace",
+   "addr:city": "Paris 10e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "rue Alibert coté impair entre les rues Claude Vellefaux et Bichat",
+   "opening_hours": "Le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-73",
+  "lat": 48.85548,
+  "lon": 2.34766,
+  "t": {
+   "name": "Marché aux Fleurs Reine Élizabeth Ii",
+   "amenity": "marketplace",
+   "addr:city": "Paris 4e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Place Louis Lépine et Quai de la Corse",
+   "opening_hours": "Les lundis, mardis, mercredis, jeudis et vendredis, de 8 h à 19 h 30 ; le samedi, de 8 h à 19 h 30 ; le dimanche, de 8 h à 19 h 30",
+   "iri:oh": "Mo,Tu,We,Th,Fr 08:00-19:30; Sa 08:00-19:30; Su 08:00-19:30",
+   "description": "Fleurs"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-20",
+  "lat": 48.83583,
+  "lon": 2.38707,
+  "t": {
+   "name": "Marché Bercy",
+   "amenity": "marketplace",
+   "addr:city": "Paris 12e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "entre le n° 14 place Lachambeaudie et le n°11 rue Baron Leroy",
+   "opening_hours": "Le mercredi, de 10 h à 20 h ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "We 10:00-20:00; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-58",
+  "lat": 48.89355,
+  "lon": 2.34805,
+  "t": {
+   "name": "Marché Ornano",
+   "amenity": "marketplace",
+   "addr:city": "Paris 18e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les trottoirs, pair et impair, du boulevard Ornano, entre les rues du Mont-Cenis et Boisnot",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-65",
+  "lat": 48.86892,
+  "lon": 2.40916,
+  "t": {
+   "name": "Marché Mortier",
+   "amenity": "marketplace",
+   "addr:city": "Paris 20e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "boulevard Mortier, coté pair, entre le n° 60 et le 82",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-70",
+  "lat": 48.86949,
+  "lon": 2.37995,
+  "t": {
+   "name": "Marché Belleville",
+   "amenity": "marketplace",
+   "addr:city": "Paris 11e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-pleins du boulevard de Belleville",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-44",
+  "lat": 48.83046,
+  "lon": 2.29418,
+  "t": {
+   "name": "Marché Lefebvre",
+   "amenity": "marketplace",
+   "addr:city": "Paris 15e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "boulevard Lefebvre, coté impair, entre les rues Olivier-de-Serres et de Dantzig",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-53",
+  "lat": 48.89601,
+  "lon": 2.32393,
+  "t": {
+   "name": "Marché Navier",
+   "amenity": "marketplace",
+   "addr:city": "Paris 17e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur la place délimitée  par les rues Navier, Lantiez et des Epinettes",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-36",
+  "lat": 48.84118,
+  "lon": 2.32491,
+  "t": {
+   "name": "Marché de la Création Edgar Quinet",
+   "amenity": "marketplace",
+   "addr:city": "Paris 14e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard Edgar-Quinet entre les n° 38 et 72",
+   "opening_hours": "Le dimanche, de 10 h à 19 h",
+   "iri:oh": "Su 10:00-19:00",
+   "description": "Création artistique"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-37",
+  "lat": 48.83179,
+  "lon": 2.32701,
+  "t": {
+   "name": "Marché Mouton Duvernet",
+   "amenity": "marketplace",
+   "addr:city": "Paris 14e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place Jacques Demy",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-56",
+  "lat": 48.89847,
+  "lon": 2.33689,
+  "t": {
+   "name": "Marché Ney",
+   "amenity": "marketplace",
+   "addr:city": "Paris 18e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Avenue de la Porte de Montmartre, côtés pair et impair entre les n° 2 et 14 et les n° 1 et 11",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-50",
+  "lat": 48.84557,
+  "lon": 2.25689,
+  "t": {
+   "name": "Marché Porte Molitor",
+   "amenity": "marketplace",
+   "addr:city": "Paris 16e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur le trottoir bordant la place de la Porte Molitor côté centre sportif en partant de l'avenue du général Sarrail avec retour sur le boulevard Murat",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-2",
+  "lat": 48.86689,
+  "lon": 2.33214,
+  "t": {
+   "name": "Marché Saint-Honore",
+   "amenity": "marketplace",
+   "addr:city": "Paris 1er",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place du Marché Saint Honoré sur les trottoirs de la voie située coté pair",
+   "opening_hours": "Le mercredi, de 10 h à 20 h ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 10:00-20:00; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-51",
+  "lat": 48.86492,
+  "lon": 2.29678,
+  "t": {
+   "name": "Marché President Wilson",
+   "amenity": "marketplace",
+   "addr:city": "Paris 16e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein de l'avenue du Président Wilson, entre la rue Debrousse et la place d'Iéna",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-10",
+  "lat": 48.87025,
+  "lon": 2.32398,
+  "t": {
+   "name": "Marché Aguesseau",
+   "amenity": "marketplace",
+   "addr:city": "Paris 8e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place de la Madeleine, sur le mail contigu à la chaussée gauche longeant l'Eglise",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-6",
+  "lat": 48.83874,
+  "lon": 2.34097,
+  "t": {
+   "name": "Marché Port-Royal",
+   "amenity": "marketplace",
+   "addr:city": "Paris 5e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "boulevard de Port Royal, le long du Val de Grâce",
+   "opening_hours": "Les mardis et jeudis, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "Tu,Th 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-85",
+  "lat": 48.88958,
+  "lon": 2.38017,
+  "t": {
+   "name": "Marché Joinville",
+   "amenity": "marketplace",
+   "addr:city": "Paris 19e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Place de Joinville et face au n°1 rue de joinville",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-14",
+  "lat": 48.85526,
+  "lon": 2.37008,
+  "t": {
+   "name": "Marché Bastille",
+   "amenity": "marketplace",
+   "addr:city": "Paris 11e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard Richard-Lenoir, entre les rues Amelot et Saint-Sabin",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-47",
+  "lat": 48.84807,
+  "lon": 2.26474,
+  "t": {
+   "name": "Marché Auteuil",
+   "amenity": "marketplace",
+   "addr:city": "Paris 16e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place Jean Lorrain",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-84",
+  "lat": 48.85705,
+  "lon": 2.3792,
+  "t": {
+   "name": "Marché Biologique Place du Père Chaillet",
+   "amenity": "marketplace",
+   "addr:city": "Paris 11e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Place du Père Chaillet",
+   "opening_hours": "Le mercredi, de 10 h à 20 h ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 10:00-20:00; Sa 07:00-14:30",
+   "description": "Alimentaire bio"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-21",
+  "lat": 48.84759,
+  "lon": 2.40268,
+  "t": {
+   "name": "Marché Cours de Vincennes",
+   "amenity": "marketplace",
+   "addr:city": "Paris 12e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du cours de Vincennes, coté pair, entre le boulevard de Picpus et la rue du Docteur Arnold-Netter",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-61",
+  "lat": 48.87639,
+  "lon": 2.39449,
+  "t": {
+   "name": "Marché Place des Fetes",
+   "amenity": "marketplace",
+   "addr:city": "Paris 19e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les trottoirs de la rue Augustin Thierry et la rue Henri Rivière",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-23",
+  "lat": 48.83603,
+  "lon": 2.40486,
+  "t": {
+   "name": "Marché Porte Doree",
+   "amenity": "marketplace",
+   "addr:city": "Paris 12e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "avenue Daumesnil coté impair entre le boulevard Poniatowski et l'avenue du Général Bizot",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-68",
+  "lat": 48.85566,
+  "lon": 2.40077,
+  "t": {
+   "name": "Marché Reunion",
+   "amenity": "marketplace",
+   "addr:city": "Paris 20e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place de la Réunion, et sur la place formée par l'intersection des rues A. Dumas et de Terre neuve",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-17",
+  "lat": 48.86569,
+  "lon": 2.38424,
+  "t": {
+   "name": "Marché Menilmontant",
+   "amenity": "marketplace",
+   "addr:city": "Paris 11e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein boulevard de Ménilmontant, entre les rues Panoyaux et des Cendriers",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-45",
+  "lat": 48.84337,
+  "lon": 2.28269,
+  "t": {
+   "name": "Marché Saint-Charles",
+   "amenity": "marketplace",
+   "addr:city": "Paris 15e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les trottoirs, pair et impair, de la rue Saint-Charles, entre la rue de Javel et le rond-point Saint-Charles",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-38",
+  "lat": 48.8253,
+  "lon": 2.30873,
+  "t": {
+   "name": "Marché aux Puces Porte de Vanves",
+   "amenity": "marketplace",
+   "addr:city": "Paris 14e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Avenue Marc Sangnier  et avenue Georges Lafenestre",
+   "opening_hours": "Le samedi, de 7 h à 14 h ; le dimanche, de 7 h 30 à 18 h 30",
+   "iri:oh": "Sa 07:00-14:00; Su 07:30-18:30",
+   "description": "Puces"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-33",
+  "lat": 48.83704,
+  "lon": 2.321,
+  "t": {
+   "name": "Marché Biologique Brancusi",
+   "amenity": "marketplace",
+   "addr:city": "Paris 14e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place Constantin Brancousi",
+   "opening_hours": "Le samedi, de 7 h à 14 h 30",
+   "iri:oh": "Sa 07:00-14:30",
+   "description": "Alimentaire bio"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-52",
+  "lat": 48.88948,
+  "lon": 2.29822,
+  "t": {
+   "name": "Marché Berthier",
+   "amenity": "marketplace",
+   "addr:city": "Paris 17e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "boulevard de Reims le long du square A. Ulmann et du terrain de jeux de boules",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-46",
+  "lat": 48.87638,
+  "lon": 2.28374,
+  "t": {
+   "name": "Marché Maillot-Malakoff",
+   "amenity": "marketplace",
+   "addr:city": "Paris 16e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "avenue de Malakoff, côté pair, entre le n°154 et le n°162",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-40",
+  "lat": 48.8371,
+  "lon": 2.31048,
+  "t": {
+   "name": "Marché Cervantes",
+   "amenity": "marketplace",
+   "addr:city": "Paris 15e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "60 rue Bargue - entre la rue Bargue et la rue de la Procession",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-57",
+  "lat": 48.89379,
+  "lon": 2.33571,
+  "t": {
+   "name": "Marché Ordener",
+   "amenity": "marketplace",
+   "addr:city": "Paris 18e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur le trottoir pair  de la rue Ordener, entre les rues Montcalm et Championnet",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-59",
+  "lat": 48.89439,
+  "lon": 2.37308,
+  "t": {
+   "name": "Marché Crimee Curial",
+   "amenity": "marketplace",
+   "addr:city": "Paris 19e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "rue de Crimée, coté pair, entre les n° 236 et 246",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-24",
+  "lat": 48.84589,
+  "lon": 2.38794,
+  "t": {
+   "name": "Marché Saint-Eloi",
+   "amenity": "marketplace",
+   "addr:city": "Paris 12e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "36-38, rue de Reuilly",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-43",
+  "lat": 48.83664,
+  "lon": 2.28264,
+  "t": {
+   "name": "Marché Lecourbe",
+   "amenity": "marketplace",
+   "addr:city": "Paris 15e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "rue Lecourbe, coté pair, entre les rues Vasco-de-Gama et Leblanc",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-78",
+  "lat": 48.87811,
+  "lon": 2.29817,
+  "t": {
+   "name": "Marché aux Fleurs Ternes",
+   "amenity": "marketplace",
+   "addr:city": "Paris 17e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Place des Ternes",
+   "opening_hours": "Les lundis, mardis, mercredis, jeudis et vendredis, de 9 h à 21 h ; le samedi, de 9 h à 21 h ; le dimanche, de 9 h à 21 h",
+   "iri:oh": "Mo,Tu,We,Th,Fr 09:00-21:00; Sa 09:00-21:00; Su 09:00-21:00",
+   "description": "Fleurs"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-81",
+  "lat": 48.86731,
+  "lon": 2.28385,
+  "t": {
+   "name": "Marché Saint Didier",
+   "amenity": "marketplace",
+   "addr:city": "Paris 16e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Rue Mesnil",
+   "opening_hours": "Les mardis, jeudis et vendredis, de 8 h à 13 h 30 ; le samedi, de 8 h à 13 h 30",
+   "iri:oh": "Tu,Th,Fr 08:00-13:30; Sa 08:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-26",
+  "lat": 48.82985,
+  "lon": 2.35127,
+  "t": {
+   "name": "Marché Auguste Blanqui",
+   "amenity": "marketplace",
+   "addr:city": "Paris 13e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "boulevard Auguste-Blanqui, coté impair, entre la place d'Italie et la rue Barrault",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-29",
+  "lat": 48.82233,
+  "lon": 2.3583,
+  "t": {
+   "name": "Marché Maison Blanche",
+   "amenity": "marketplace",
+   "addr:city": "Paris 13e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "avenue d'Italie, coté pair,sur une seule ligne entre les rues du Docteur Laurent et la Porte d'Italie",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-31",
+  "lat": 48.8393,
+  "lon": 2.36108,
+  "t": {
+   "name": "Marché Salpetriere",
+   "amenity": "marketplace",
+   "addr:city": "Paris 13e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "boulevard de l'Hôpital, du 44 au 48",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-82",
+  "lat": 48.86919,
+  "lon": 2.31381,
+  "t": {
+   "name": "Marché aux Timbres",
+   "amenity": "marketplace",
+   "addr:city": "Paris 8e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Angle des avenues Marigny et Gabriel et contre allée de l'avenue Gabriel",
+   "opening_hours": "Le jeudi, de 9 h à 19 h ; le samedi, de 9 h à 19 h ; le dimanche, de 9 h à 19 h",
+   "iri:oh": "Th 09:00-19:00; Sa 09:00-19:00; Su 09:00-19:00",
+   "description": "Timbres"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-66",
+  "lat": 48.85593,
+  "lon": 2.41472,
+  "t": {
+   "name": "Marché aux Puces Porte de Montreuil",
+   "amenity": "marketplace",
+   "addr:city": "Paris 20e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Sur le Plateau avenue du Professeur André Lemierre entre la place de la Porte de Montreuil et Bagnolet",
+   "opening_hours": "Le lundi, de 8 h à 18 h 30 ; le samedi, de 8 h à 18 h 30 ; le dimanche, de 8 h à 18 h 30",
+   "iri:oh": "Mo 08:00-18:30; Sa 08:00-18:30; Su 08:00-18:30",
+   "description": "Puces"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-3",
+  "lat": 48.86911,
+  "lon": 2.34048,
+  "t": {
+   "name": "Marché Bourse",
+   "amenity": "marketplace",
+   "addr:city": "Paris 2e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place de la Bourse, en vis à vis des 27 et 29 rue Vivienne",
+   "opening_hours": "Les mardis et vendredis, de 10 h à 20 h",
+   "iri:oh": "Tu,Fr 10:00-20:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-9",
+  "lat": 48.84836,
+  "lon": 2.30994,
+  "t": {
+   "name": "Marché Saxe-Breteuil",
+   "amenity": "marketplace",
+   "addr:city": "Paris 7e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein de l'avenue de Saxe entre le n°17et la place de Breteuil",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-80",
+  "lat": 48.87439,
+  "lon": 2.37431,
+  "t": {
+   "name": "Marché Villette",
+   "amenity": "marketplace",
+   "addr:city": "Paris 19e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard  de la Villette, entre les n°s 27 et 41",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-42",
+  "lat": 48.84997,
+  "lon": 2.29506,
+  "t": {
+   "name": "Marché Grenelle",
+   "amenity": "marketplace",
+   "addr:city": "Paris 15e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard de Grenelle, entre la rue de Lourmel et la rue du Commerce",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-34",
+  "lat": 48.82678,
+  "lon": 2.31015,
+  "t": {
+   "name": "Marché Brune",
+   "amenity": "marketplace",
+   "addr:city": "Paris 14e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "boulevard Brune, coté impair, entre le n° 75 et l'impasse Vandal",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-1",
+  "lat": 48.86369,
+  "lon": 2.34574,
+  "t": {
+   "name": "Marché les Halles",
+   "amenity": "marketplace",
+   "addr:city": "Paris 1er",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "rue Montmartre sur la chaussée entre les rue de Turbigo et du Jour",
+   "opening_hours": "Le jeudi, de 10 h à 20 h ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 10:00-20:00; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-5",
+  "lat": 48.84296,
+  "lon": 2.3518,
+  "t": {
+   "name": "Marché Monge",
+   "amenity": "marketplace",
+   "addr:city": "Paris 5e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place Monge",
+   "opening_hours": "Les mercredis et vendredis, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "We,Fr 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-25",
+  "lat": 48.82727,
+  "lon": 2.342,
+  "t": {
+   "name": "Marché Alesia",
+   "amenity": "marketplace",
+   "addr:city": "Paris 13e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "rue de la Glacière, coté pair de la rue Boutin à la rue d'Alésia, rue de la Santé, coté impair  du n° 137 à la rue d'Alésia",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-55",
+  "lat": 48.90041,
+  "lon": 2.34234,
+  "t": {
+   "name": "Marché aux Puces de Clignancourt Django Reinhardt",
+   "amenity": "marketplace",
+   "addr:city": "Paris 18e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place Django Reinhardt - Plateau de l'avenue de la Porte de Clignancourt entre la rue Binet et la Bretelle de sortie du Périphérique et rue Jean Henri Fabre",
+   "opening_hours": "Le lundi, de 8 h à 19 h 30 ; le samedi, de 7 h à 19 h 30 ; le dimanche, de 7 h à 19 h 30",
+   "iri:oh": "Mo 08:00-19:30; Sa 07:00-19:30; Su 07:00-19:30",
+   "description": "Puces"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-71",
+  "lat": 48.83927,
+  "lon": 2.39242,
+  "t": {
+   "name": "Marché Daumesnil",
+   "amenity": "marketplace",
+   "addr:city": "Paris 12e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les trottoirs pair et impair du boulevard de Reuilly, entre la rue de Charenton et la place Félix-Eboué",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-48",
+  "lat": 48.85196,
+  "lon": 2.27489,
+  "t": {
+   "name": "Marché Gros la Fontaine",
+   "amenity": "marketplace",
+   "addr:city": "Paris 16e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "du n° 31 rue Gros au n° 1 rue la Fontaine",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-67",
+  "lat": 48.87109,
+  "lon": 2.39311,
+  "t": {
+   "name": "Marché Pyrenees",
+   "amenity": "marketplace",
+   "addr:city": "Paris 20e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les trottoirs, pair et impair, de la rue des Pyrénées, entre les rues de l'Ermitage et de Ménilmontant",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-63",
+  "lat": 48.86527,
+  "lon": 2.40201,
+  "t": {
+   "name": "Marché Belgrand",
+   "amenity": "marketplace",
+   "addr:city": "Paris 20e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "rue Belgrand, coté impair entre la rue de la Chine et la place Edith-Piaf, sur les trottoirs, pair et impair, de la rue de la Chine et place Edith Piaf",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-27",
+  "lat": 48.8231,
+  "lon": 2.34775,
+  "t": {
+   "name": "Marché Bobillot",
+   "amenity": "marketplace",
+   "addr:city": "Paris 13e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "rue Bobillot, coté impair, entre la place de Rungis et la rue de la Colonie",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-30",
+  "lat": 48.83164,
+  "lon": 2.37817,
+  "t": {
+   "name": "Marché Paris Rive Gauche",
+   "amenity": "marketplace",
+   "addr:city": "Paris 13e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Rue Jean Anouilh",
+   "opening_hours": "Le vendredi, de 10 h à 20 h",
+   "iri:oh": "Fr 10:00-20:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-76",
+  "lat": 48.87025,
+  "lon": 2.32517,
+  "t": {
+   "name": "Marché aux Fleurs Madeleine",
+   "amenity": "marketplace",
+   "addr:city": "Paris 8e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Place de la Madeleine sur le mail à droite de l'église au débouché du boulevard de la Madeleine",
+   "opening_hours": "Les lundis, mardis, mercredis, jeudis et vendredis, de 8 h à 20 h 30 ; le samedi, de 8 h à 20 h 30",
+   "iri:oh": "Mo,Tu,We,Th,Fr 08:00-20:30; Sa 08:00-20:30",
+   "description": "Fleurs"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-35",
+  "lat": 48.84123,
+  "lon": 2.32475,
+  "t": {
+   "name": "Marché Edgar Quinet",
+   "amenity": "marketplace",
+   "addr:city": "Paris 14e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard Edgar-Quinet entre le n° 36 et la rue du Départ",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-28",
+  "lat": 48.82988,
+  "lon": 2.36825,
+  "t": {
+   "name": "Marché Jeanne D'arc",
+   "amenity": "marketplace",
+   "addr:city": "Paris 13e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les deux plateaux de la place Jeanne D'Arc",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-4",
+  "lat": 48.85621,
+  "lon": 2.35537,
+  "t": {
+   "name": "Marché Baudoyer",
+   "amenity": "marketplace",
+   "addr:city": "Paris 4e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place Baudoyer",
+   "opening_hours": "Le mercredi, de 10 h à 20 h ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 10:00-20:00; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-18",
+  "lat": 48.8649,
+  "lon": 2.37032,
+  "t": {
+   "name": "Marché Popincourt",
+   "amenity": "marketplace",
+   "addr:city": "Paris 11e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein boulevard Richard Lenoir entre les rues Oberkampf et J.P. Timbault",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-19",
+  "lat": 48.84889,
+  "lon": 2.37805,
+  "t": {
+   "name": "Marché Beauvau",
+   "amenity": "marketplace",
+   "addr:city": "Paris 12e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "rue d'Aligre entre les rues Crozatier et de Charenton et sur la place d'Aligre",
+   "opening_hours": "Les mardis, mercredis, jeudis et vendredis, de 7 h 30 à 13 h 30 ; le samedi, de 7 h 30 à 14 h 30 ; le dimanche, de 7 h 30 à 14 h 30",
+   "iri:oh": "Tu,We,Th,Fr 07:30-13:30; Sa 07:30-14:30; Su 07:30-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-75",
+  "lat": 48.82253,
+  "lon": 2.32796,
+  "t": {
+   "name": "Marché Jourdan",
+   "amenity": "marketplace",
+   "addr:city": "Paris 14e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "bd Jourdan coté impair entre les rues Henri Barboux et Monticelli",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-74",
+  "lat": 48.88808,
+  "lon": 2.38996,
+  "t": {
+   "name": "Marché Jean Jaures",
+   "amenity": "marketplace",
+   "addr:city": "Paris 19e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "avenue Jean-Jaurès, sur le terre_plein, coté impair, entre la rue Adoilphe Mille et le n° 195",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-11",
+  "lat": 48.88268,
+  "lon": 2.32329,
+  "t": {
+   "name": "Marché Biologique des Batignolles",
+   "amenity": "marketplace",
+   "addr:city": "Paris 8e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard des Batignolles, entre les n° 27 et 35, coté 8ème  et les n°34 et 48, coté 17ème",
+   "opening_hours": "Le samedi, de 7 h à 14 h 30",
+   "iri:oh": "Sa 07:00-14:30",
+   "description": "Alimentaire bio"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-32",
+  "lat": 48.83404,
+  "lon": 2.36536,
+  "t": {
+   "name": "Marché Vincent Auriol",
+   "amenity": "marketplace",
+   "addr:city": "Paris 13e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard Vincent-Auriol, entre le n° 64 et la rue Jeanne d'Arc",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-54",
+  "lat": 48.88401,
+  "lon": 2.35331,
+  "t": {
+   "name": "Marché Barbes",
+   "amenity": "marketplace",
+   "addr:city": "Paris 18e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard de la Chapelle entre les rues de Maubeuge et Guy Patin",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-64",
+  "lat": 48.85491,
+  "lon": 2.41062,
+  "t": {
+   "name": "Marché Davout",
+   "amenity": "marketplace",
+   "addr:city": "Paris 20e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "bd Davout entre l'av de la Porte de Montreuil et la rue Mendelsshon et rue Mendelsshon entre le n°2 et le n°6",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-77",
+  "lat": 48.84989,
+  "lon": 2.34852,
+  "t": {
+   "name": "Marché Maubert",
+   "amenity": "marketplace",
+   "addr:city": "Paris 5e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "place Maubert",
+   "opening_hours": "Les mardis et jeudis, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "Tu,Th 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-62",
+  "lat": 48.88341,
+  "lon": 2.39588,
+  "t": {
+   "name": "Marché Porte Brunet",
+   "amenity": "marketplace",
+   "addr:city": "Paris 19e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les trottoirs, pair et impair, de l'avenue de la Porte Brunet, entre les boulevards Sérurier et d'Algérie",
+   "opening_hours": "Le mercredi, de 7 h à 13 h 30 ; le samedi, de 7 h à 14 h 30",
+   "iri:oh": "We 07:00-13:30; Sa 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-7",
+  "lat": 48.84905,
+  "lon": 2.32754,
+  "t": {
+   "name": "Marché Raspail",
+   "amenity": "marketplace",
+   "addr:city": "Paris 6e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard entre les rues de Rennes et du Cherche Midi",
+   "opening_hours": "Les mardis et vendredis, de 7 h à 13 h 30",
+   "iri:oh": "Tu,Fr 07:00-13:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-8",
+  "lat": 48.84905,
+  "lon": 2.32754,
+  "t": {
+   "name": "Marché Biologique Raspail",
+   "amenity": "marketplace",
+   "addr:city": "Paris 6e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "terre-plein du boulevard entre les rues de Rennes et du Cherche Midi",
+   "opening_hours": "Le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Su 07:00-14:30",
+   "description": "Alimentaire bio"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-41",
+  "lat": 48.83626,
+  "lon": 2.29976,
+  "t": {
+   "name": "Marché Convention",
+   "amenity": "marketplace",
+   "addr:city": "Paris 15e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "sur les trottoirs, pair et impair, de la rue de la Convention, entre les rues Alain Chartier et de l'Abbé Groult",
+   "opening_hours": "Les mardis et jeudis, de 7 h à 13 h 30 ; le dimanche, de 7 h à 14 h 30",
+   "iri:oh": "Tu,Th 07:00-13:30; Su 07:00-14:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-ville-de-paris-86",
+  "lat": 48.88199,
+  "lon": 2.34472,
+  "t": {
+   "name": "Marché Anvers",
+   "amenity": "marketplace",
+   "addr:city": "Paris 9e",
+   "iri:vu": "2026-12-22",
+   "iri:src": "Ville de Paris",
+   "addr:street": "Place d'Anvers côté square, du 2 à 10 et Av de trudaine du 15 au17",
+   "opening_hours": "Le vendredi, de 10 h à 20 h",
+   "iri:oh": "Fr 10:00-20:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40002",
+  "lat": 45.78897,
+  "lon": 4.79039,
+  "t": {
+   "name": "Marché Duchère Sauvegarde",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Duchère Sauvegarde",
+   "opening_hours": "Les jeudis et dimanches",
+   "iri:oh": "Th,Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-5509",
+  "lat": 45.7675,
+  "lon": 4.80178,
+  "t": {
+   "name": "Marché Rue Jean Zay",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue Jean Zay",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1643",
+  "lat": 45.71905,
+  "lon": 4.80094,
+  "t": {
+   "name": "Marché Place Jordery",
+   "amenity": "marketplace",
+   "addr:city": "Oullins-Pierre-Bénite",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jordery",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-13574",
+  "lat": 45.7984,
+  "lon": 4.83015,
+  "t": {
+   "name": "Marché Quai Sédaillan",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Sédaillan",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-19025",
+  "lat": 45.609,
+  "lon": 4.79227,
+  "t": {
+   "name": "Marché Place Jean Jaurès",
+   "amenity": "marketplace",
+   "addr:city": "Grigny-sur-Rhône",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jean Jaurès",
+   "opening_hours": "Les jeudis et dimanches",
+   "iri:oh": "Th,Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-4869",
+  "lat": 45.75604,
+  "lon": 4.79724,
+  "t": {
+   "name": "Marché Place Bénédict-Tessier",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 5e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Bénédict-Tessier",
+   "opening_hours": "Les mardis et vendredis",
+   "iri:oh": "Tu,Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-5188",
+  "lat": 45.76136,
+  "lon": 4.83093,
+  "t": {
+   "name": "Marché Quai Saint Antoine",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 2e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Saint Antoine",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40082",
+  "lat": 45.78153,
+  "lon": 4.70534,
+  "t": {
+   "name": "Marché Marché des Halles",
+   "amenity": "marketplace",
+   "addr:city": "Marcy-l'Étoile",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché des Halles",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3266",
+  "lat": 45.69192,
+  "lon": 4.93753,
+  "t": {
+   "name": "Marché Place Roger Salengro",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Priest",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Roger Salengro",
+   "opening_hours": "Les mardis et dimanches",
+   "iri:oh": "Tu,Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-14237",
+  "lat": 45.77396,
+  "lon": 4.82827,
+  "t": {
+   "name": "Marché Boulevard de la Croix Rousse",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 1er Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Boulevard de la Croix Rousse",
+   "opening_hours": "Les mercredis et jeudis",
+   "iri:oh": "We,Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40659",
+  "lat": 45.77763,
+  "lon": 4.8625,
+  "t": {
+   "name": "Marché Avenue Roberto Rossellini",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Avenue Roberto Rossellini",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39046",
+  "lat": 45.7135,
+  "lon": 4.80855,
+  "t": {
+   "name": "Marché OULLINS - Diderot Hôtel de Ville - Jeudi",
+   "amenity": "marketplace",
+   "addr:city": "Oullins-Pierre-Bénite",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "OULLINS - Diderot Hôtel de Ville - Jeudi",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-31201",
+  "lat": 45.76211,
+  "lon": 4.83147,
+  "t": {
+   "name": "Marché Quai Saint Antoine",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 2e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Saint Antoine",
+   "opening_hours": "Les mardis, mercredis, jeudis et vendredis",
+   "iri:oh": "Tu,We,Th,Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-12291",
+  "lat": 45.76033,
+  "lon": 4.82669,
+  "t": {
+   "name": "Marché Saint Jean - Place Commette (marché biologique)",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 5e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Saint Jean - Place Commette (marché biologique)",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-29923",
+  "lat": 45.76724,
+  "lon": 4.85309,
+  "t": {
+   "name": "Marché Brotteaux et Parc de la Tête d'Or",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 6e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Brotteaux et Parc de la Tête d'Or",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28647",
+  "lat": 45.75719,
+  "lon": 4.8648,
+  "t": {
+   "name": "Marché rue Gabillot",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "rue Gabillot",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-11010",
+  "lat": 45.75094,
+  "lon": 4.82777,
+  "t": {
+   "name": "Marché Place Carnot - Marché Animaux Domestiques",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 2e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Carnot - Marché Animaux Domestiques",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-29286",
+  "lat": 45.73444,
+  "lon": 4.8537,
+  "t": {
+   "name": "Marché Place Belleville",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Belleville",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6805",
+  "lat": 45.84606,
+  "lon": 4.83196,
+  "t": {
+   "name": "Marché Place de la Liberté",
+   "amenity": "marketplace",
+   "addr:city": "Couzon-au-Mont-d'Or",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la Liberté",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-38243",
+  "lat": 45.82262,
+  "lon": 4.87247,
+  "t": {
+   "name": "Marché SATHONAY CAMP place du marché",
+   "amenity": "marketplace",
+   "addr:city": "Sathonay-Camp",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "SATHONAY CAMP place du marché",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-4870",
+  "lat": 45.75473,
+  "lon": 4.80744,
+  "t": {
+   "name": "Marché Boulevard des Castors",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 5e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Boulevard des Castors",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-37534",
+  "lat": 45.58228,
+  "lon": 4.77349,
+  "t": {
+   "name": "Marché Place Jaurès et Vallin - Me - Ve",
+   "amenity": "marketplace",
+   "addr:city": "Givors",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jaurès et Vallin - Me - Ve",
+   "opening_hours": "Les mercredis et vendredis",
+   "iri:oh": "We,Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-12933",
+  "lat": 45.69503,
+  "lon": 4.7929,
+  "t": {
+   "name": "Marché Place Jaboulay",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Genis-Laval",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jaboulay",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39063",
+  "lat": 45.75859,
+  "lon": 4.84073,
+  "t": {
+   "name": "Marché Quai Victor Augagneur Je",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Victor Augagneur Je",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-10701",
+  "lat": 45.81411,
+  "lon": 4.81882,
+  "t": {
+   "name": "Marché Place de la République",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Cyr-au-Mont-d'Or",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la République",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-36642",
+  "lat": 45.76073,
+  "lon": 4.75776,
+  "t": {
+   "name": "Marché Place de Tassin",
+   "amenity": "marketplace",
+   "addr:city": "Tassin-la-Demi-Lune",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de Tassin",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-29288",
+  "lat": 45.72754,
+  "lon": 4.87783,
+  "t": {
+   "name": "Marché Place Général André",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Général André",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-5189",
+  "lat": 45.77962,
+  "lon": 4.83516,
+  "t": {
+   "name": "Marché Place du Commandant Arnaud",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 4e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du Commandant Arnaud",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-35729",
+  "lat": 45.76248,
+  "lon": 4.77843,
+  "t": {
+   "name": "Marché Promenade des Tuileries",
+   "amenity": "marketplace",
+   "addr:city": "Tassin-la-Demi-Lune",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Promenade des Tuileries",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40196",
+  "lat": 45.66518,
+  "lon": 4.95734,
+  "t": {
+   "name": "Marché rue du 19 Mars 1962",
+   "amenity": "marketplace",
+   "addr:city": "Mions",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "rue du 19 Mars 1962",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3268",
+  "lat": 45.6955,
+  "lon": 4.9413,
+  "t": {
+   "name": "Marché Place Ferdinand Buisson",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Priest",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Ferdinand Buisson",
+   "opening_hours": "Les lundis et vendredis",
+   "iri:oh": "Mo,Fr",
+   "description": "Mixte, Oui"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-27361",
+  "lat": 45.73008,
+  "lon": 4.83302,
+  "t": {
+   "name": "Marché Avenue Jean Jaurès",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 7e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Avenue Jean Jaurès",
+   "opening_hours": "Les mardis et dimanches",
+   "iri:oh": "Tu,Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-34722",
+  "lat": 45.77492,
+  "lon": 4.80553,
+  "t": {
+   "name": "Marché Place des Tanneurs - Ma",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place des Tanneurs - Ma",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-12294",
+  "lat": 45.77887,
+  "lon": 4.80447,
+  "t": {
+   "name": "Marché Salengro - Manufacturé",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Salengro - Manufacturé",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Non alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39138",
+  "lat": 45.76825,
+  "lon": 4.95779,
+  "t": {
+   "name": "Marché Place Roger Salengro",
+   "amenity": "marketplace",
+   "addr:city": "Décines-Charpieu",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Roger Salengro",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6809",
+  "lat": 45.89737,
+  "lon": 4.841,
+  "t": {
+   "name": "Marché Place Verdun",
+   "amenity": "marketplace",
+   "addr:city": "Genay",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Verdun",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3593",
+  "lat": 45.72516,
+  "lon": 4.85837,
+  "t": {
+   "name": "Marché Marché du Moulin à Vent - Place Ennemond Romand",
+   "amenity": "marketplace",
+   "addr:city": "Vénissieux",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché du Moulin à Vent - Place Ennemond Romand",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28324",
+  "lat": 45.75936,
+  "lon": 4.84711,
+  "t": {
+   "name": "Marché Place Guichard",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Guichard",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28643",
+  "lat": 45.73442,
+  "lon": 4.85362,
+  "t": {
+   "name": "Marché Place Belleville",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Belleville",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-21585",
+  "lat": 45.81121,
+  "lon": 4.79802,
+  "t": {
+   "name": "Marché Place Louis Pradel",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Didier-au-Mont-d'Or",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Louis Pradel",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-761",
+  "lat": 45.73466,
+  "lon": 4.9099,
+  "t": {
+   "name": "Marché Place de la Liberté",
+   "amenity": "marketplace",
+   "addr:city": "Bron",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la Liberté",
+   "opening_hours": "Les lundis et vendredis",
+   "iri:oh": "Mo,Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28001",
+  "lat": 45.74463,
+  "lon": 4.87114,
+  "t": {
+   "name": "Marché Place Ambroise Courtois",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Ambroise Courtois",
+   "opening_hours": "Les mardis et samedis",
+   "iri:oh": "Tu,Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-36595",
+  "lat": 45.8626,
+  "lon": 4.84526,
+  "t": {
+   "name": "Marché Place de la Mairie",
+   "amenity": "marketplace",
+   "addr:city": "Fleurieu-sur-Saône",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la Mairie",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-5191",
+  "lat": 45.77952,
+  "lon": 4.81987,
+  "t": {
+   "name": "Marché Camille Flamarion",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 4e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Camille Flamarion",
+   "opening_hours": "Les mercredis et vendredis",
+   "iri:oh": "We,Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-2278",
+  "lat": 45.76616,
+  "lon": 4.89971,
+  "t": {
+   "name": "Marché Place Victor Balland",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Victor Balland",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28651",
+  "lat": 45.74463,
+  "lon": 4.87121,
+  "t": {
+   "name": "Marché Place Ambroise Courtois",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Ambroise Courtois",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39842",
+  "lat": 45.61096,
+  "lon": 4.79386,
+  "t": {
+   "name": "Marché Parking du Manoir",
+   "amenity": "marketplace",
+   "addr:city": "Grigny-sur-Rhône",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Parking du Manoir",
+   "opening_hours": "Les lundis, mercredis, vendredis et dimanches",
+   "iri:oh": "Mo,We,Fr,Su",
+   "description": "Oui"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-35681",
+  "lat": 45.8185,
+  "lon": 4.75015,
+  "t": {
+   "name": "Marché Le Barriot",
+   "amenity": "marketplace",
+   "addr:city": "Dardilly",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Le Barriot",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6803",
+  "lat": 45.85238,
+  "lon": 4.87209,
+  "t": {
+   "name": "Marché Place du 8 Mai 1945",
+   "amenity": "marketplace",
+   "addr:city": "Cailloux-sur-Fontaines",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du 8 Mai 1945",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-23202",
+  "lat": 45.70396,
+  "lon": 4.82642,
+  "t": {
+   "name": "Marché Place de la Paix",
+   "amenity": "marketplace",
+   "addr:city": "Oullins-Pierre-Bénite",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la Paix",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39668",
+  "lat": 45.73352,
+  "lon": 4.77982,
+  "t": {
+   "name": "Marché Marché de La Gravière",
+   "amenity": "marketplace",
+   "addr:city": "Sainte-Foy-lès-Lyon",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché de La Gravière",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28325",
+  "lat": 45.74915,
+  "lon": 4.84807,
+  "t": {
+   "name": "Marché Place Saint Louis",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 7e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Saint Louis",
+   "opening_hours": "Les mardis, vendredis et dimanches",
+   "iri:oh": "Tu,Fr,Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-32803",
+  "lat": 45.64737,
+  "lon": 4.81247,
+  "t": {
+   "name": "Marché Place du 11 Novembre",
+   "amenity": "marketplace",
+   "addr:city": "Vernaison",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du 11 Novembre",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-5192",
+  "lat": 45.75003,
+  "lon": 4.7844,
+  "t": {
+   "name": "Marché Rue César Geoffray",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 5e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue César Geoffray",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28964",
+  "lat": 45.75666,
+  "lon": 4.85347,
+  "t": {
+   "name": "Marché Place des Matyrs de la Résistance - Manufacturé",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place des Matyrs de la Résistance - Manufacturé",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Oui"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3267",
+  "lat": 45.67237,
+  "lon": 4.82272,
+  "t": {
+   "name": "Marché Place de l'Europe",
+   "amenity": "marketplace",
+   "addr:city": "Irigny",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de l'Europe",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3589",
+  "lat": 45.78054,
+  "lon": 4.73953,
+  "t": {
+   "name": "Marché Place Sainte Luce",
+   "amenity": "marketplace",
+   "addr:city": "Charbonnières-les-Bains",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Sainte Luce",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28965",
+  "lat": 45.75739,
+  "lon": 4.86484,
+  "t": {
+   "name": "Marché rue Gabillot",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "rue Gabillot",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28645",
+  "lat": 45.73564,
+  "lon": 4.88306,
+  "t": {
+   "name": "Marché Boulevard Ambroise Paré",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Boulevard Ambroise Paré",
+   "opening_hours": "Les mercredis et dimanches",
+   "iri:oh": "We,Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-26402",
+  "lat": 45.73009,
+  "lon": 4.86606,
+  "t": {
+   "name": "Marché Place du 8 Mai 45",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du 8 Mai 45",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1634",
+  "lat": 45.73535,
+  "lon": 4.8044,
+  "t": {
+   "name": "Marché Place François-Millou",
+   "amenity": "marketplace",
+   "addr:city": "Sainte-Foy-lès-Lyon",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place François-Millou",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-4865",
+  "lat": 45.695,
+  "lon": 4.79277,
+  "t": {
+   "name": "Marché Place Jaboulay",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Genis-Laval",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jaboulay",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6807",
+  "lat": 45.83267,
+  "lon": 4.84903,
+  "t": {
+   "name": "Marché Place Carnot",
+   "amenity": "marketplace",
+   "addr:city": "Fontaines-sur-Saône",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Carnot",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-10690",
+  "lat": 45.74606,
+  "lon": 4.72345,
+  "t": {
+   "name": "Marché Place Andrée Marie Perrin - Rue Centrale",
+   "amenity": "marketplace",
+   "addr:city": "Craponne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Andrée Marie Perrin - Rue Centrale",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6808",
+  "lat": 45.8217,
+  "lon": 4.86284,
+  "t": {
+   "name": "Marché Allée de la Chardonnière",
+   "amenity": "marketplace",
+   "addr:city": "Fontaines-sur-Saône",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Allée de la Chardonnière",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-2600",
+  "lat": 45.70675,
+  "lon": 4.85662,
+  "t": {
+   "name": "Marché Place Durel",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Fons",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Durel",
+   "opening_hours": "Les mardis et samedis",
+   "iri:oh": "Tu,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28646",
+  "lat": 45.74961,
+  "lon": 4.88713,
+  "t": {
+   "name": "Marché Place du Château (Montchat)",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du Château (Montchat)",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-22241",
+  "lat": 45.60471,
+  "lon": 4.76319,
+  "t": {
+   "name": "Marché Place du Général de Gaulle",
+   "amenity": "marketplace",
+   "addr:city": "Givors",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du Général de Gaulle",
+   "opening_hours": "Les jeudis et samedis",
+   "iri:oh": "Th,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-2594",
+  "lat": 45.77412,
+  "lon": 4.89343,
+  "t": {
+   "name": "Marché Rue Pierre-Joseph Proudhon",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue Pierre-Joseph Proudhon",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-26084",
+  "lat": 45.73007,
+  "lon": 4.86647,
+  "t": {
+   "name": "Marché Place du 8 Mai 45",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du 8 Mai 45",
+   "opening_hours": "Les mardis et jeudis",
+   "iri:oh": "Tu,Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40559",
+  "lat": 45.77505,
+  "lon": 4.9666,
+  "t": {
+   "name": "Marché Place Mendès France",
+   "amenity": "marketplace",
+   "addr:city": "Décines-Charpieu",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Mendès France",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-7768",
+  "lat": 45.83572,
+  "lon": 4.77171,
+  "t": {
+   "name": "Marché Place Décurel",
+   "amenity": "marketplace",
+   "addr:city": "Limonest",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Décurel",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-13898",
+  "lat": 45.7581,
+  "lon": 4.84067,
+  "t": {
+   "name": "Marché Quai Victor Augagneur",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Victor Augagneur",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-36724",
+  "lat": 45.81822,
+  "lon": 4.90476,
+  "t": {
+   "name": "Marché Place Maréchal Juin",
+   "amenity": "marketplace",
+   "addr:city": "Rillieux-la-Pape",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Maréchal Juin",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-36564",
+  "lat": 45.73707,
+  "lon": 4.76462,
+  "t": {
+   "name": "Marché Rue de la Mairie",
+   "amenity": "marketplace",
+   "addr:city": "Francheville",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue de la Mairie",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-10674",
+  "lat": 45.7888,
+  "lon": 4.79919,
+  "t": {
+   "name": "Marché Duchère Balmont",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Duchère Balmont",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-14235",
+  "lat": 45.77408,
+  "lon": 4.82832,
+  "t": {
+   "name": "Marché Boulevard de la Croix Rousse",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 4e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Boulevard de la Croix Rousse",
+   "opening_hours": "Les mardis, vendredis, samedis et dimanches",
+   "iri:oh": "Tu,Fr,Sa,Su",
+   "description": "Séparé"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-29285",
+  "lat": 45.75922,
+  "lon": 4.84733,
+  "t": {
+   "name": "Marché Place Guichard",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Guichard",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1642",
+  "lat": 45.6929,
+  "lon": 4.80514,
+  "t": {
+   "name": "Marché Place des Collonges",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Genis-Laval",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place des Collonges",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-2593",
+  "lat": 45.78069,
+  "lon": 4.88314,
+  "t": {
+   "name": "Marché Place Croix-Luizet",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Croix-Luizet",
+   "opening_hours": "Les jeudis et samedis",
+   "iri:oh": "Th,Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3275",
+  "lat": 45.69976,
+  "lon": 4.8831,
+  "t": {
+   "name": "Marché Marché du Centre - Place Léon Sublet",
+   "amenity": "marketplace",
+   "addr:city": "Vénissieux",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché du Centre - Place Léon Sublet",
+   "opening_hours": "Les mercredis et dimanches",
+   "iri:oh": "We,Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-38692",
+  "lat": 45.71348,
+  "lon": 4.80866,
+  "t": {
+   "name": "Marché OULLINS - Diderot Hôtel de Ville - Mardi",
+   "amenity": "marketplace",
+   "addr:city": "Oullins-Pierre-Bénite",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "OULLINS - Diderot Hôtel de Ville - Mardi",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-27364",
+  "lat": 45.76408,
+  "lon": 4.86366,
+  "t": {
+   "name": "Marché Rue Bellecombe",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 6e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue Bellecombe",
+   "opening_hours": "Les mardis et jeudis",
+   "iri:oh": "Tu,Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1316",
+  "lat": 45.72996,
+  "lon": 4.90093,
+  "t": {
+   "name": "Marché Square Laurent Bonnevay",
+   "amenity": "marketplace",
+   "addr:city": "Bron",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Square Laurent Bonnevay",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-2279",
+  "lat": 45.8374,
+  "lon": 4.77118,
+  "t": {
+   "name": "Marché Place Griffon",
+   "amenity": "marketplace",
+   "addr:city": "Limonest",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Griffon",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-13265",
+  "lat": 45.73725,
+  "lon": 4.91708,
+  "t": {
+   "name": "Marché Place Baptiste Curial",
+   "amenity": "marketplace",
+   "addr:city": "Bron",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Baptiste Curial",
+   "opening_hours": "Les mercredis et dimanches",
+   "iri:oh": "We,Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-2614",
+  "lat": 45.77443,
+  "lon": 4.86872,
+  "t": {
+   "name": "Marché Place Wilson Dimanche",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Wilson Dimanche",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-35042",
+  "lat": 45.7678,
+  "lon": 4.8051,
+  "t": {
+   "name": "Marché Rue Loucheur",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue Loucheur",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6802",
+  "lat": 45.86532,
+  "lon": 4.83127,
+  "t": {
+   "name": "Marché Place Verdun",
+   "amenity": "marketplace",
+   "addr:city": "Albigny-sur-Saône",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Verdun",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1958",
+  "lat": 45.78531,
+  "lon": 4.91249,
+  "t": {
+   "name": "Marché Place François Mauriac",
+   "amenity": "marketplace",
+   "addr:city": "Vaulx-en-Velin",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place François Mauriac",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40658",
+  "lat": 45.75195,
+  "lon": 4.91498,
+  "t": {
+   "name": "Marché Place de la Paix",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la Paix",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-21265",
+  "lat": 45.81701,
+  "lon": 4.84154,
+  "t": {
+   "name": "Marché Parking Rue César Paulet",
+   "amenity": "marketplace",
+   "addr:city": "Collonges-au-Mont-d'Or",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Parking Rue César Paulet",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28972",
+  "lat": 45.72961,
+  "lon": 4.88476,
+  "t": {
+   "name": "Marché Mermoz Sud - Rue Narvick",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Mermoz Sud - Rue Narvick",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3587",
+  "lat": 45.77427,
+  "lon": 4.7813,
+  "t": {
+   "name": "Marché Place du Marché",
+   "amenity": "marketplace",
+   "addr:city": "Écully",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du Marché",
+   "opening_hours": "Les jeudis et samedis",
+   "iri:oh": "Th,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-30885",
+  "lat": 45.77365,
+  "lon": 4.86838,
+  "t": {
+   "name": "Marché Place Wilson",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Wilson",
+   "opening_hours": "Les mercredis et vendredis",
+   "iri:oh": "We,Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-18705",
+  "lat": 45.58226,
+  "lon": 4.77346,
+  "t": {
+   "name": "Marché Place Jaurès et Vallin - Dimanche",
+   "amenity": "marketplace",
+   "addr:city": "Givors",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jaurès et Vallin - Dimanche",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40131",
+  "lat": 45.64918,
+  "lon": 4.79475,
+  "t": {
+   "name": "Marché Marché place de la Mairie",
+   "amenity": "marketplace",
+   "addr:city": "Charly",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché place de la Mairie",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3906",
+  "lat": 45.74616,
+  "lon": 4.72366,
+  "t": {
+   "name": "Marché Place Andrée Marie Perrin - Rue Centrale",
+   "amenity": "marketplace",
+   "addr:city": "Craponne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Andrée Marie Perrin - Rue Centrale",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-13889",
+  "lat": 45.84036,
+  "lon": 4.83434,
+  "t": {
+   "name": "Marché Esplanade devant la Mairie",
+   "amenity": "marketplace",
+   "addr:city": "Rochetaillée-sur-Saône",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Esplanade devant la Mairie",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-8083",
+  "lat": 45.82534,
+  "lon": 4.89488,
+  "t": {
+   "name": "Marché Quartier de la Roue",
+   "amenity": "marketplace",
+   "addr:city": "Rillieux-la-Pape",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quartier de la Roue",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28969",
+  "lat": 45.73015,
+  "lon": 4.83253,
+  "t": {
+   "name": "Marché Avenue Jean Jaurès",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 7e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Avenue Jean Jaurès",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-35361",
+  "lat": 45.78609,
+  "lon": 4.79525,
+  "t": {
+   "name": "Marché Place Abbé Pierre",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Abbé Pierre",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-32482",
+  "lat": 45.8149,
+  "lon": 4.71699,
+  "t": {
+   "name": "Marché Place de la Mairie",
+   "amenity": "marketplace",
+   "addr:city": "La Tour-de-Salvagny",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la Mairie",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-32162",
+  "lat": 45.75615,
+  "lon": 4.78686,
+  "t": {
+   "name": "Marché Place Schweitzer Ménival",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 5e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Schweitzer Ménival",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-11019",
+  "lat": 45.75612,
+  "lon": 4.78688,
+  "t": {
+   "name": "Marché Place Schweitzer Ménival",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 5e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Schweitzer Ménival",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-8084",
+  "lat": 45.80569,
+  "lon": 4.88509,
+  "t": {
+   "name": "Marché Marché de Crépieu - Place Canelas",
+   "amenity": "marketplace",
+   "addr:city": "Rillieux-la-Pape",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché de Crépieu - Place Canelas",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-13896",
+  "lat": 45.69772,
+  "lon": 4.89265,
+  "t": {
+   "name": "Marché Marché du Charréard - Avenue Jacques Duclos",
+   "amenity": "marketplace",
+   "addr:city": "Vénissieux",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché du Charréard - Avenue Jacques Duclos",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28976",
+  "lat": 45.7498,
+  "lon": 4.88722,
+  "t": {
+   "name": "Marché Place du Château (Montchat)",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du Château (Montchat)",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-38325",
+  "lat": 45.8161,
+  "lon": 4.84899,
+  "t": {
+   "name": "Marché COLLONGES AU MONT D'OR - RUE DE LA PLAGE",
+   "amenity": "marketplace",
+   "addr:city": "Collonges-au-Mont-d'Or",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "COLLONGES AU MONT D'OR - RUE DE LA PLAGE",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-14213",
+  "lat": 45.77421,
+  "lon": 4.83159,
+  "t": {
+   "name": "Marché Marché Bio - Boulevard de la Croix",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 1er Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché Bio - Boulevard de la Croix",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-5193",
+  "lat": 45.75658,
+  "lon": 4.81313,
+  "t": {
+   "name": "Marché Rue des Anges",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 5e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue des Anges",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-4868",
+  "lat": 45.74348,
+  "lon": 4.82223,
+  "t": {
+   "name": "Marché Cours Bayard Je",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 2e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Cours Bayard Je",
+   "opening_hours": "Les jeudis et dimanches",
+   "iri:oh": "Th,Su",
+   "description": "Alimentaire, Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39877",
+  "lat": 45.59019,
+  "lon": 4.77021,
+  "t": {
+   "name": "Marché Square Jules Mouton",
+   "amenity": "marketplace",
+   "addr:city": "Givors",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Square Jules Mouton",
+   "opening_hours": "Les lundis, mercredis, vendredis et dimanches",
+   "iri:oh": "Mo,We,Fr,Su",
+   "description": "Oui"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-2612",
+  "lat": 45.66495,
+  "lon": 4.89461,
+  "t": {
+   "name": "Marché Avenue des Frères Lumière",
+   "amenity": "marketplace",
+   "addr:city": "Corbas",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Avenue des Frères Lumière",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6510",
+  "lat": 45.72869,
+  "lon": 4.80929,
+  "t": {
+   "name": "Marché Place Jean Moulin",
+   "amenity": "marketplace",
+   "addr:city": "La Mulatière",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jean Moulin",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1322",
+  "lat": 45.76917,
+  "lon": 4.94715,
+  "t": {
+   "name": "Marché Place de la Libération",
+   "amenity": "marketplace",
+   "addr:city": "Décines-Charpieu",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la Libération",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39091",
+  "lat": 45.75604,
+  "lon": 4.72446,
+  "t": {
+   "name": "Marché Parking Rue Jean  Piccandet",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Genis-les-Ollières",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Parking Rue Jean  Piccandet",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-22881",
+  "lat": 45.79994,
+  "lon": 4.82626,
+  "t": {
+   "name": "Marché Place Schonberg - Ve",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Schonberg - Ve",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6508",
+  "lat": 45.75828,
+  "lon": 4.8407,
+  "t": {
+   "name": "Marché Quai Victor Augagneur",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Victor Augagneur",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40612",
+  "lat": 45.74,
+  "lon": 4.97091,
+  "t": {
+   "name": "Marché Place Jean Fleury Coponat",
+   "amenity": "marketplace",
+   "addr:city": "Chassieu",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jean Fleury Coponat",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1956",
+  "lat": 45.78631,
+  "lon": 4.92638,
+  "t": {
+   "name": "Marché Place Gilbert Boissier",
+   "amenity": "marketplace",
+   "addr:city": "Vaulx-en-Velin",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Gilbert Boissier",
+   "opening_hours": "Les mardis et dimanches",
+   "iri:oh": "Tu,Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3907",
+  "lat": 45.72865,
+  "lon": 4.80931,
+  "t": {
+   "name": "Marché Place Jean Moulin",
+   "amenity": "marketplace",
+   "addr:city": "La Mulatière",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jean Moulin",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1961",
+  "lat": 45.7685,
+  "lon": 4.87832,
+  "t": {
+   "name": "Marché Place Chanoine Boursier",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Chanoine Boursier",
+   "opening_hours": "Les mardis, jeudis et samedis",
+   "iri:oh": "Tu,Th,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1963",
+  "lat": 45.76119,
+  "lon": 4.89469,
+  "t": {
+   "name": "Marché Réguillon - Frappaz",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Réguillon - Frappaz",
+   "opening_hours": "Les mardis, jeudis et dimanches",
+   "iri:oh": "Tu,Th,Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1644",
+  "lat": 45.76317,
+  "lon": 4.96463,
+  "t": {
+   "name": "Marché Place Henri Barbusse",
+   "amenity": "marketplace",
+   "addr:city": "Décines-Charpieu",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Henri Barbusse",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-742",
+  "lat": 45.64724,
+  "lon": 4.81252,
+  "t": {
+   "name": "Marché Place du 11 Novembre",
+   "amenity": "marketplace",
+   "addr:city": "Vernaison",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du 11 Novembre",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3585",
+  "lat": 45.73874,
+  "lon": 4.7739,
+  "t": {
+   "name": "Marché Place de l'Europe",
+   "amenity": "marketplace",
+   "addr:city": "Francheville",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de l'Europe",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-7765",
+  "lat": 45.74358,
+  "lon": 4.91934,
+  "t": {
+   "name": "Marché Place Jean Moulin",
+   "amenity": "marketplace",
+   "addr:city": "Bron",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jean Moulin",
+   "opening_hours": "Les mardis et samedis",
+   "iri:oh": "Tu,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39939",
+  "lat": 45.78849,
+  "lon": 4.85334,
+  "t": {
+   "name": "Marché CALUIRE Place Demonchy",
+   "amenity": "marketplace",
+   "addr:city": "Caluire-et-Cuire",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "CALUIRE Place Demonchy",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28648",
+  "lat": 45.74582,
+  "lon": 4.84252,
+  "t": {
+   "name": "Marché Place Jean Macé",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 7e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jean Macé",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6509",
+  "lat": 45.75808,
+  "lon": 4.84066,
+  "t": {
+   "name": "Marché Quai Victor Augagneur",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Victor Augagneur",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-11020",
+  "lat": 45.76378,
+  "lon": 4.79715,
+  "t": {
+   "name": "Marché Avenue Buyer",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 5e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Avenue Buyer",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1955",
+  "lat": 45.76601,
+  "lon": 5.00284,
+  "t": {
+   "name": "Marché Place Jean Monet",
+   "amenity": "marketplace",
+   "addr:city": "Meyzieu",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Jean Monet",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-4866",
+  "lat": 45.74758,
+  "lon": 4.80055,
+  "t": {
+   "name": "Marché Boulevard des Provinces et Place Soubeirat",
+   "amenity": "marketplace",
+   "addr:city": "Sainte-Foy-lès-Lyon",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Boulevard des Provinces et Place Soubeirat",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-7769",
+  "lat": 45.88077,
+  "lon": 4.86295,
+  "t": {
+   "name": "Marché Place Poype",
+   "amenity": "marketplace",
+   "addr:city": "Montanay",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Poype",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-14210",
+  "lat": 45.7583,
+  "lon": 4.8407,
+  "t": {
+   "name": "Marché Quai Victor Augagneur",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Victor Augagneur",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39880",
+  "lat": 45.81616,
+  "lon": 4.69911,
+  "t": {
+   "name": "Marché Test",
+   "amenity": "marketplace",
+   "addr:city": "La Tour-de-Salvagny",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Test",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "description": "Non alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-7761",
+  "lat": 45.69617,
+  "lon": 4.87603,
+  "t": {
+   "name": "Marché Marché des Minguettes entre les Rues Lyvet-Herriot-Lagrange",
+   "amenity": "marketplace",
+   "addr:city": "Vénissieux",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché des Minguettes entre les Rues Lyvet-Herriot-Lagrange",
+   "opening_hours": "Les jeudis et samedis",
+   "iri:oh": "Th,Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-7770",
+  "lat": 45.87762,
+  "lon": 4.83796,
+  "t": {
+   "name": "Marché Place du Marché",
+   "amenity": "marketplace",
+   "addr:city": "Neuville-sur-Saône",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du Marché",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-10675",
+  "lat": 45.80457,
+  "lon": 4.83494,
+  "t": {
+   "name": "Marché Quartier Vergoin - rue Falsan",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quartier Vergoin - rue Falsan",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Oui"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-33123",
+  "lat": 45.70383,
+  "lon": 4.82483,
+  "t": {
+   "name": "Marché Place de la Paix",
+   "amenity": "marketplace",
+   "addr:city": "Oullins-Pierre-Bénite",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la Paix",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-36610",
+  "lat": 45.79483,
+  "lon": 4.79243,
+  "t": {
+   "name": "Marché Place de la liberté",
+   "amenity": "marketplace",
+   "addr:city": "Champagne-au-Mont-d'Or",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place de la liberté",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-9717",
+  "lat": 45.74718,
+  "lon": 4.80025,
+  "t": {
+   "name": "Marché Boulevard des Provinces et Place Soubeirat",
+   "amenity": "marketplace",
+   "addr:city": "Sainte-Foy-lès-Lyon",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Boulevard des Provinces et Place Soubeirat",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-8737",
+  "lat": 45.7791,
+  "lon": 4.80429,
+  "t": {
+   "name": "Marché Rue Roger Salengro",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 9e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue Roger Salengro",
+   "opening_hours": "Les samedis et dimanches",
+   "iri:oh": "Sa,Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28641",
+  "lat": 45.72737,
+  "lon": 4.87768,
+  "t": {
+   "name": "Marché Place Général André",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 8e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Général André",
+   "opening_hours": "Les mercredis et vendredis",
+   "iri:oh": "We,Fr",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1646",
+  "lat": 45.78287,
+  "lon": 4.7079,
+  "t": {
+   "name": "Marché Allée des écoles",
+   "amenity": "marketplace",
+   "addr:city": "Marcy-l'Étoile",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Allée des écoles",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40979",
+  "lat": 45.77782,
+  "lon": 4.99446,
+  "t": {
+   "name": "Marché Place des Droits de l'Homme",
+   "amenity": "marketplace",
+   "addr:city": "Meyzieu",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place des Droits de l'Homme",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-40978",
+  "lat": 45.79617,
+  "lon": 5.04708,
+  "t": {
+   "name": "Marché Place Général De Gaulle",
+   "amenity": "marketplace",
+   "addr:city": "Jonage",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place Général De Gaulle",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-31842",
+  "lat": 45.76095,
+  "lon": 4.83077,
+  "t": {
+   "name": "Marché Quai Saint Antoine",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 2e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Quai Saint Antoine",
+   "opening_hours": "Les lundis, samedis et dimanches",
+   "iri:oh": "Mo,Sa,Su",
+   "description": "Alimentaire, Non alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-2596",
+  "lat": 45.66619,
+  "lon": 4.84987,
+  "t": {
+   "name": "Marché Le Beau Marché Place Claudius Bery",
+   "amenity": "marketplace",
+   "addr:city": "Feyzin",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Le Beau Marché Place Claudius Bery",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39011",
+  "lat": 45.77087,
+  "lon": 4.8702,
+  "t": {
+   "name": "Marché Petit marché du cours ( square Pellet )",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Petit marché du cours ( square Pellet )",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-28966",
+  "lat": 45.77195,
+  "lon": 4.84803,
+  "t": {
+   "name": "Marché Rue Boileau et Rue Mongolfier",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 6e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue Boileau et Rue Mongolfier",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1962",
+  "lat": 45.75878,
+  "lon": 4.87874,
+  "t": {
+   "name": "Marché Avenue Saint-Exupéry",
+   "amenity": "marketplace",
+   "addr:city": "Villeurbanne",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Avenue Saint-Exupéry",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-36793",
+  "lat": 45.77788,
+  "lon": 4.92566,
+  "t": {
+   "name": "Marché Avenue Georges Dimitrov -Carreau",
+   "amenity": "marketplace",
+   "addr:city": "Vaulx-en-Velin",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Avenue Georges Dimitrov -Carreau",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-39876",
+  "lat": 45.59076,
+  "lon": 4.77109,
+  "t": {
+   "name": "Marché Parking de la piscine",
+   "amenity": "marketplace",
+   "addr:city": "Givors",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Parking de la piscine",
+   "opening_hours": "Les lundis, mercredis, vendredis et dimanches",
+   "iri:oh": "Mo,We,Fr,Su",
+   "description": "Non alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-6511",
+  "lat": 45.75733,
+  "lon": 4.86482,
+  "t": {
+   "name": "Marché Rue Gabillot",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 3e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Rue Gabillot",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1967",
+  "lat": 45.78916,
+  "lon": 4.85489,
+  "t": {
+   "name": "Marché Place des Moulins du Rhône",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 4e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place des Moulins du Rhône",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-8401",
+  "lat": 45.81297,
+  "lon": 4.89666,
+  "t": {
+   "name": "Marché Place du Marché",
+   "amenity": "marketplace",
+   "addr:city": "Rillieux-la-Pape",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Place du Marché",
+   "opening_hours": "Les mercredis et dimanches",
+   "iri:oh": "We,Su",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-1966",
+  "lat": 45.79075,
+  "lon": 4.84595,
+  "t": {
+   "name": "Marché Allée de la Jeunesse",
+   "amenity": "marketplace",
+   "addr:city": "Caluire-et-Cuire",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Allée de la Jeunesse",
+   "opening_hours": "Les jeudis et samedis",
+   "iri:oh": "Th,Sa",
+   "description": "Alimentaire, Mixte"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-5190",
+  "lat": 45.77587,
+  "lon": 4.83268,
+  "t": {
+   "name": "Marché Petite Place de la + Rousse",
+   "amenity": "marketplace",
+   "addr:city": "Lyon 4e Arrondissement",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Petite Place de la + Rousse",
+   "opening_hours": "Les mardis, mercredis, jeudis, vendredis, samedis et dimanches",
+   "iri:oh": "Tu,We,Th,Fr,Sa,Su",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-metropole-de-lyon-3596",
+  "lat": 45.71937,
+  "lon": 4.88776,
+  "t": {
+   "name": "Marché Marché de Parilly - Place Grandclément",
+   "amenity": "marketplace",
+   "addr:city": "Vénissieux",
+   "iri:vu": "2026-12-21",
+   "iri:src": "Métropole de Lyon",
+   "addr:street": "Marché de Parilly - Place Grandclément",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-la-chapelle-st-mesmin-place-beraire",
+  "lat": 47.891,
+  "lon": 1.836,
+  "t": {
+   "name": "Marché Place Beraire",
+   "amenity": "marketplace",
+   "addr:city": "La Chapelle-Saint-Mesmin",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place Beraire",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-ormes-rue-de-la-poule-blanche",
+  "lat": 47.9405,
+  "lon": 1.8204,
+  "t": {
+   "name": "Marché Rue de la Poule Blanche",
+   "amenity": "marketplace",
+   "addr:city": "Ormes",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Rue de la Poule Blanche",
+   "opening_hours": "Le dimanche, de 9 h à 13 h",
+   "iri:oh": "Su 09:00-13:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-denis-en-val-place-de-l-eglise",
+  "lat": 47.8786,
+  "lon": 1.9556,
+  "t": {
+   "name": "Marché Place de L'eglise",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Denis-en-Val",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place de L'eglise",
+   "opening_hours": "Le dimanche, de 8 h à 12 h 30",
+   "iri:oh": "Su 08:00-12:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-jean-de-braye-esplanade-salle-des-fetes",
+  "lat": 47.9122,
+  "lon": 1.9717,
+  "t": {
+   "name": "Marché Esplanade Salle des Fetes",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Jean-de-Braye",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Esplanade Salle des Fetes",
+   "opening_hours": "Le vendredi, de 13 h 30 à 19 h",
+   "iri:oh": "Fr 13:30-19:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-jean-de-la-ruelle-rue-des-10-arpents",
+  "lat": 47.9077,
+  "lon": 1.8719,
+  "t": {
+   "name": "Marché Rue des 10 Arpents",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Jean-de-la-Ruelle",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Rue des 10 Arpents",
+   "opening_hours": "Le mercredi, de 8 h 30 à 12 h",
+   "iri:oh": "We 08:30-12:00",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-jean-le-blanc-rue-de-l-ile-corse",
+  "lat": 47.8943,
+  "lon": 1.9268,
+  "t": {
+   "name": "Marché Rue de L'ile Corse",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Jean-le-Blanc",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Rue de L'ile Corse",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-pryve-saint-mesmin-place-de-l-eglise",
+  "lat": 47.8816,
+  "lon": 1.8678,
+  "t": {
+   "name": "Marché Place de L'eglise",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Pryvé-Saint-Mesmin",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place de L'eglise",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-place-du-martroi",
+  "lat": 47.9024,
+  "lon": 1.9041,
+  "t": {
+   "name": "Marché Place du Martroi",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place du Martroi",
+   "opening_hours": "Le vendredi, de 16 h 30 à 21 h 30",
+   "iri:oh": "Fr 16:30-21:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-checy-place-jeanne-d-arc",
+  "lat": 47.8918,
+  "lon": 2.0243,
+  "t": {
+   "name": "Marché Place Jeanne D'arc",
+   "amenity": "marketplace",
+   "addr:city": "Chécy",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place Jeanne D'arc",
+   "opening_hours": "Le samedi, de 8 h à 12 h 30",
+   "iri:oh": "Sa 08:00-12:30",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-ingre-esplanade-lucien-feuillatre",
+  "lat": 47.9195,
+  "lon": 1.8314,
+  "t": {
+   "name": "Marché Esplanade Lucien Feuillatre",
+   "amenity": "marketplace",
+   "addr:city": "Ingré",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Esplanade Lucien Feuillatre",
+   "opening_hours": "Le mardi, de 14 h 30 à 19 h 30",
+   "iri:oh": "Tu 14:30-19:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-jean-de-braye-place-de-la-planche-de-pierre",
+  "lat": 47.9112,
+  "lon": 1.9705,
+  "t": {
+   "name": "Marché Place de la Planche de Pierre",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Jean-de-Braye",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place de la Planche de Pierre",
+   "opening_hours": "Le dimanche, de 8 h à 13 h 30",
+   "iri:oh": "Su 08:00-13:30",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-jean-le-blanc-place-de-l-eglise",
+  "lat": 47.8929,
+  "lon": 1.9159,
+  "t": {
+   "name": "Marché Place de L'eglise",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Jean-le-Blanc",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place de L'eglise",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saran-rue-de-la-fontaine",
+  "lat": 47.9519,
+  "lon": 1.8765,
+  "t": {
+   "name": "Marché Rue de la Fontaine",
+   "amenity": "marketplace",
+   "addr:city": "Saran",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Rue de la Fontaine",
+   "opening_hours": "Le mercredi, de 7 h 30 à 13 h",
+   "iri:oh": "We 07:30-13:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-place-albert-camus",
+  "lat": 47.8344,
+  "lon": 1.9359,
+  "t": {
+   "name": "Marché Place Albert Camus",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place Albert Camus",
+   "opening_hours": "Le jeudi, de 7 h 30 à 12 h 30",
+   "iri:oh": "Th 07:30-12:30",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-allee-pierre-chevalier",
+  "lat": 47.9017,
+  "lon": 1.8805,
+  "t": {
+   "name": "Marché Allee Pierre Chevalier",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Allee Pierre Chevalier",
+   "opening_hours": "Le dimanche, de 8 h à 12 h 30",
+   "iri:oh": "Su 08:00-12:30",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-place-dunois",
+  "lat": 47.9078,
+  "lon": 1.8938,
+  "t": {
+   "name": "Marché Place Dunois",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place Dunois",
+   "opening_hours": "Le jeudi, de 15 h à 19 h 30",
+   "iri:oh": "Th 15:00-19:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-rue-paul-lemesle",
+  "lat": 47.9144,
+  "lon": 1.9343,
+  "t": {
+   "name": "Marché Rue Paul Lemesle",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Rue Paul Lemesle",
+   "opening_hours": "Le vendredi, de 7 h 30 à 12 h 30",
+   "iri:oh": "Fr 07:30-12:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-quai-du-roi",
+  "lat": 47.8989,
+  "lon": 1.9214,
+  "t": {
+   "name": "Marché Quai du Roi",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Quai du Roi",
+   "opening_hours": "Le samedi, de 7 h 30 à 12 h 30",
+   "iri:oh": "Sa 07:30-12:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-chanteau-route-d-orleans",
+  "lat": 47.9701,
+  "lon": 1.9646,
+  "t": {
+   "name": "Marché Route D'orleans",
+   "amenity": "marketplace",
+   "addr:city": "Chanteau",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Route D'orleans",
+   "opening_hours": "Le samedi, de 9 h à 13 h",
+   "iri:oh": "Sa 09:00-13:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-fleury-les-aubrais-416-418-rue-du-faubourg-bannier",
+  "lat": 47.9347,
+  "lon": 1.8949,
+  "t": {
+   "name": "Marché 416-418 Rue du Faubourg Bannier",
+   "amenity": "marketplace",
+   "addr:city": "Fleury-les-Aubrais",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "416-418 Rue du Faubourg Bannier",
+   "opening_hours": "Le mercredi, de 15 h 30 à 20 h 30",
+   "iri:oh": "We 15:30-20:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-fleury-les-aubrais-boulevard-de-lamballe",
+  "lat": 47.9264,
+  "lon": 1.9201,
+  "t": {
+   "name": "Marché Boulevard de Lamballe",
+   "amenity": "marketplace",
+   "addr:city": "Fleury-les-Aubrais",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Boulevard de Lamballe",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-olivet-place-louis-salle-et-rue-marcle-belot",
+  "lat": 47.8653,
+  "lon": 1.9013,
+  "t": {
+   "name": "Marché Place Louis Salle et Rue Marcle Belot",
+   "amenity": "marketplace",
+   "addr:city": "Olivet",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place Louis Salle et Rue Marcle Belot",
+   "opening_hours": "Le vendredi, de 13 h 30 à 19 h",
+   "iri:oh": "Fr 13:30-19:00",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-cyr-en-val-halle-rue-du-8-mai",
+  "lat": 47.8319,
+  "lon": 1.968,
+  "t": {
+   "name": "Marché Halle, Rue du 8 Mai",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Cyr-en-Val",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Halle, Rue du 8 Mai",
+   "opening_hours": "Le dimanche, de 8 h à 12 h 30",
+   "iri:oh": "Su 08:00-12:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-saint-jean-de-la-ruelle-centre-commercial-des-chaises",
+  "lat": 47.9222,
+  "lon": 1.8783,
+  "t": {
+   "name": "Marché Centre Commercial des Chaises",
+   "amenity": "marketplace",
+   "addr:city": "Saint-Jean-de-la-Ruelle",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Centre Commercial des Chaises",
+   "opening_hours": "Le lundi, de 8 h 30 à 12 h",
+   "iri:oh": "Mo 08:30-12:00",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-rue-charles-le-chauve",
+  "lat": 47.9245,
+  "lon": 1.893,
+  "t": {
+   "name": "Marché Rue Charles le Chauve",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Rue Charles le Chauve",
+   "opening_hours": "Le mardi, de 7 h 30 à 12 h 30",
+   "iri:oh": "Tu 07:30-12:30",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-place-charles-d-orleans",
+  "lat": 47.9125,
+  "lon": 1.908,
+  "t": {
+   "name": "Marché Place Charles D'orleans",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place Charles D'orleans",
+   "opening_hours": "Le mercredi, de 7 h 30 à 12 h 30",
+   "iri:oh": "We 07:30-12:30",
+   "description": "Mixte"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-place-de-la-bascule",
+  "lat": 47.8943,
+  "lon": 1.9069,
+  "t": {
+   "name": "Marché Place de la Bascule",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place de la Bascule",
+   "opening_hours": "Le mardi, de 8 h à 12 h",
+   "iri:oh": "Tu 08:00-12:00",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-place-de-la-republique",
+  "lat": 47.9012,
+  "lon": 1.906,
+  "t": {
+   "name": "Marché Place de la Republique",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Place de la Republique",
+   "opening_hours": "Le mercredi, de 15 h à 19 h 30",
+   "iri:oh": "We 15:00-19:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-orleans-metropole-orleans-rue-eugene-turbat",
+  "lat": 47.888,
+  "lon": 1.9066,
+  "t": {
+   "name": "Marché Rue Eugene Turbat",
+   "amenity": "marketplace",
+   "addr:city": "Orléans",
+   "iri:vu": "2026-03-21",
+   "iri:src": "Orléans Métropole",
+   "addr:street": "Rue Eugene Turbat",
+   "opening_hours": "Le jeudi, de 7 h 30 à 12 h 30",
+   "iri:oh": "Th 07:30-12:30",
+   "description": "Alimentaire"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-2",
+  "lat": 45.77854,
+  "lon": 3.09472,
+  "t": {
+   "name": "Halle Saint-Joseph",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "4 rue d'Ambert",
+   "opening_hours": "Le vendredi, de 7 h à 13 h",
+   "iri:oh": "Fr 07:00-13:00",
+   "description": "Marché couvert"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-4",
+  "lat": 45.76383,
+  "lon": 3.0967,
+  "t": {
+   "name": "Marché Loucheur",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Rue Alexis-Piron",
+   "opening_hours": "Le mercredi, de 7 h à 13 h",
+   "iri:oh": "We 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-5",
+  "lat": 45.77953,
+  "lon": 3.08452,
+  "t": {
+   "name": "Marché place du Mazet",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place du Mazet",
+   "opening_hours": "Le samedi, de 7 h à 13 h",
+   "iri:oh": "Sa 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-12",
+  "lat": 45.76797,
+  "lon": 3.0791,
+  "t": {
+   "name": "Marché place Littré",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place Littré",
+   "opening_hours": "Le samedi, de 7 h à 13 h",
+   "iri:oh": "Sa 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-13",
+  "lat": 45.77108,
+  "lon": 3.07725,
+  "t": {
+   "name": "Marché place de Regensburg",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place de Regensburg",
+   "opening_hours": "Le jeudi, de 7 h 30 à 13 h",
+   "iri:oh": "Th 07:30-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-14",
+  "lat": 45.76536,
+  "lon": 3.08251,
+  "t": {
+   "name": "Marché place de Verdun",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place de Verdun",
+   "opening_hours": "Le vendredi, de 14 h à 20 h",
+   "iri:oh": "Fr 14:00-20:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-17",
+  "lat": 45.78563,
+  "lon": 3.06798,
+  "t": {
+   "name": "Marché des Gravouses",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "6 rue des Tardières",
+   "opening_hours": "Le dimanche, de 9 h à 12 h 30",
+   "iri:oh": "Su 09:00-12:30",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-20",
+  "lat": 45.77122,
+  "lon": 3.08162,
+  "t": {
+   "name": "Puces des salins",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place Gambetta",
+   "opening_hours": "Le dimanche, de 7 h à 13 h",
+   "iri:oh": "Su 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-7",
+  "lat": 45.77508,
+  "lon": 3.08681,
+  "t": {
+   "name": "Marché Ballainvilliers",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Rue Ballainvilliers",
+   "opening_hours": "Le mercredi, de 14 h à 20 h",
+   "iri:oh": "We 14:00-20:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-8",
+  "lat": 45.81128,
+  "lon": 3.12813,
+  "t": {
+   "name": "Marché des Vergnes",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Rue d'Aulteribe",
+   "opening_hours": "Le mercredi, de 7 h à 13 h",
+   "iri:oh": "We 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-9",
+  "lat": 45.79192,
+  "lon": 3.0797,
+  "t": {
+   "name": "Marché La Glacière",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Rue Chateaubriand",
+   "opening_hours": "Les mardis et samedis, de 7 h à 13 h",
+   "iri:oh": "Tu,Sa 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-10",
+  "lat": 45.76716,
+  "lon": 3.10125,
+  "t": {
+   "name": "Marché Neuf-Soleils",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Rue des Chambrettes",
+   "opening_hours": "Le samedi, de 7 h à 13 h",
+   "iri:oh": "Sa 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-16",
+  "lat": 45.7585,
+  "lon": 3.08024,
+  "t": {
+   "name": "Marché Vallières",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "2 Rue d'Aydat",
+   "opening_hours": "Le mercredi, de 7 h à 13 h",
+   "iri:oh": "We 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-22",
+  "lat": 45.80701,
+  "lon": 3.10993,
+  "t": {
+   "name": "Marché de Croix-de-Neyrat",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Boulevard Étienne Clémentel",
+   "opening_hours": "Le jeudi, de 7 h à 13 h",
+   "iri:oh": "Th 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-3",
+  "lat": 45.79043,
+  "lon": 3.09683,
+  "t": {
+   "name": "Marché La Gauthière",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place de la gauthière",
+   "opening_hours": "Le mardi, de 7 h à 13 h",
+   "iri:oh": "Tu 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-11",
+  "lat": 45.79328,
+  "lon": 3.10888,
+  "t": {
+   "name": "Marché de Montferrand",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place de la Rodade",
+   "opening_hours": "Le vendredi, de 7 h à 13 h",
+   "iri:oh": "Fr 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-15",
+  "lat": 45.77618,
+  "lon": 3.09867,
+  "t": {
+   "name": "Marché des 4 routes",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "1 Route de Durtol",
+   "opening_hours": "Le mardi, de 7 h à 13 h",
+   "iri:oh": "Tu 07:00-13:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-18",
+  "lat": 45.79308,
+  "lon": 3.06547,
+  "t": {
+   "name": "Marché de Trémonteix",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place Paul Eychart",
+   "opening_hours": "Le jeudi, de 17 h à 20 h",
+   "iri:oh": "Th 17:00-20:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-21",
+  "lat": 45.76827,
+  "lon": 3.0866,
+  "t": {
+   "name": "Marché Louise Bourgeois",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "25 rue de Rabanesse",
+   "opening_hours": "Le jeudi, de 16 h à 20 h",
+   "iri:oh": "Th 16:00-20:00",
+   "description": "Marché de plein-air"
+  }
+ },
+ {
+  "i": "iri-clermont-auvergne-metropole-23",
+  "lat": 45.77421,
+  "lon": 3.10598,
+  "t": {
+   "name": "Marché de la Pradelle - Anatole France",
+   "amenity": "marketplace",
+   "addr:city": "Clermont-Ferrand",
+   "iri:vu": "2026-07-13",
+   "iri:src": "Clermont Auvergne Métropole",
+   "addr:street": "Place Lapadu Hargues",
+   "opening_hours": "Le vendredi, de 16 h à 19 h",
+   "iri:oh": "Fr 16:00-19:00",
+   "description": "Marché de plein-air"
+  }
+ }
 ]
