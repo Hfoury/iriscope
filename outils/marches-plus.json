@@ -8288,6 +8288,605 @@
   }
  },
  {
+  "i": "iri-56-56184-centre",
+  "lat": 47.66559,
+  "lon": -2.43547,
+  "t": {
+   "name": "Marché de Questembert",
+   "addr:city": "Questembert",
+   "opening_hours": "Le lundi matin ; le mercredi après-midi ou soir",
+   "iri:oh": "Mo; We",
+   "website": "https://www.questembert.bzh/decouvrir-questembert/les-marches/",
+   "iri:src": "Mairie de Questembert",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56240-place-des-trinitaires",
+  "lat": 47.52659,
+  "lon": -2.76878,
+  "t": {
+   "name": "Marché de Sarzeau (Place des Trinitaires)",
+   "addr:city": "Sarzeau",
+   "addr:street": "Place des Trinitaires",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.sarzeau.fr/listes/les-marches-de-sarzeau/",
+   "iri:src": "Mairie de Sarzeau",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12725741076",
+   "node13881683060",
+   "node4367938397"
+  ]
+ },
+ {
+  "i": "iri-56-56240-place-richemont",
+  "lat": 47.52766,
+  "lon": -2.76836,
+  "t": {
+   "name": "Marché de Sarzeau (Place Richemont)",
+   "addr:city": "Sarzeau",
+   "addr:street": "Place Richemont",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "description": "Marché alimentaire, jusqu'à la place Marie Le Franc",
+   "website": "https://www.sarzeau.fr/listes/les-marches-de-sarzeau/",
+   "iri:src": "Mairie de Sarzeau",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8127277165",
+   "node8127277185"
+  ]
+ },
+ {
+  "i": "iri-56-56005-le-bourg",
+  "lat": 47.54894,
+  "lon": -2.89142,
+  "t": {
+   "name": "Marché d'Arzon",
+   "addr:city": "Arzon",
+   "addr:street": "Le bourg",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.arzon.fr/agenda/les-marches/",
+   "iri:src": "Mairie d'Arzon",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56098-centre",
+  "lat": 47.76878,
+  "lon": -3.33086,
+  "t": {
+   "name": "Marché de Lanester",
+   "addr:city": "Lanester",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.lanester.bzh/pratique/marche-hebdomadaire/",
+   "iri:src": "Mairie de Lanester",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56206-centre",
+  "lat": 47.7014,
+  "lon": -2.74254,
+  "t": {
+   "name": "Marché de Saint-Avé",
+   "addr:city": "Saint-Avé",
+   "opening_hours": "Le mardi après-midi ou soir ; le dimanche matin",
+   "iri:oh": "Tu; Su",
+   "website": "https://www.saint-ave.bzh/listes/mes-marches-et-commerces/",
+   "iri:src": "Mairie de Saint-Avé",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12522565901"
+  ]
+ },
+ {
+  "i": "iri-56-56263-centre",
+  "lat": 47.70168,
+  "lon": -2.94589,
+  "t": {
+   "name": "Marché de Sainte-Anne-d'Auray",
+   "addr:city": "Sainte-Anne-d'Auray",
+   "opening_hours": "Le lundi, de 8 h à 14 h 30",
+   "iri:oh": "Mo 08:00-14:30",
+   "description": "Marché du centre-ville",
+   "website": "https://www.sainte-anne-auray.com/le-marche/",
+   "iri:src": "Mairie de Sainte-Anne-d'Auray",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9326842030",
+   "node9326869350"
+  ]
+ },
+ {
+  "i": "iri-56-56263-centre-2",
+  "lat": 47.70168,
+  "lon": -2.94589,
+  "t": {
+   "name": "Marché de Sainte-Anne-d'Auray",
+   "addr:city": "Sainte-Anne-d'Auray",
+   "opening_hours": "Le jeudi, de 17 h à 20 h",
+   "iri:oh": "Th 17:00-20:00",
+   "description": "Marché bio",
+   "website": "https://www.sainte-anne-auray.com/le-marche/",
+   "iri:src": "Mairie de Sainte-Anne-d'Auray",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56244-place-jehan-de-serent",
+  "lat": 47.82333,
+  "lon": -2.50591,
+  "t": {
+   "name": "Marché de Sérent (Place Jéhan de Sérent)",
+   "addr:city": "Sérent",
+   "addr:street": "Place Jéhan de Sérent",
+   "opening_hours": "Le mercredi, de 8 h 30 à 12 h 30",
+   "iri:oh": "We 08:30-12:30",
+   "website": "https://serent.bzh/cadre-de-vie/quotidien/le-marche/",
+   "iri:src": "Mairie de Sérent",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56195-centre-ville",
+  "lat": 47.51971,
+  "lon": -2.30189,
+  "t": {
+   "name": "Marché de La Roche-Bernard",
+   "addr:city": "La Roche-Bernard",
+   "addr:street": "Centre-ville",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.laroche-bernard.com/le-marche/",
+   "iri:src": "Mairie de La Roche-Bernard",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56117-centre",
+  "lat": 47.8809,
+  "lon": -2.83519,
+  "t": {
+   "name": "Marché de Locminé",
+   "addr:city": "Locminé",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.locmine.bzh/services-aux-habitants/vie-quotidienne/le-marche",
+   "iri:src": "Mairie de Locminé",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56185-centre",
+  "lat": 47.78846,
+  "lon": -3.41623,
+  "t": {
+   "name": "Marché de Quéven",
+   "addr:city": "Quéven",
+   "opening_hours": "Le jeudi, de 16 h à 19 h",
+   "iri:oh": "Th 16:00-19:00",
+   "description": "Marché bio et produits locaux",
+   "website": "https://www.queven.com/economie-et-commerces/le-marche/",
+   "iri:src": "Mairie de Quéven",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56185-centre-2",
+  "lat": 47.78846,
+  "lon": -3.41623,
+  "t": {
+   "name": "Marché de Quéven",
+   "addr:city": "Quéven",
+   "opening_hours": "Le dimanche, de 8 h à 12 h",
+   "iri:oh": "Su 08:00-12:00",
+   "description": "Marché traditionnel",
+   "website": "https://www.queven.com/economie-et-commerces/le-marche/",
+   "iri:src": "Mairie de Quéven",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56008-place-du-marhalle",
+  "lat": 47.61991,
+  "lon": -2.91829,
+  "t": {
+   "name": "Marché de Baden (Place du Marhalle)",
+   "addr:city": "Baden",
+   "addr:street": "Place du Marhalle",
+   "opening_hours": "Le vendredi, de 15 h à 19 h 30",
+   "iri:oh": "Fr 15:00-19:30",
+   "description": "Producteurs locaux, le long de l'église",
+   "website": "https://www.baden.fr/decouvrir-baden/les-marches/le-marche-hebdomadaire/",
+   "iri:src": "Mairie de Baden",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56053-centre",
+  "lat": 47.72916,
+  "lon": -2.59198,
+  "t": {
+   "name": "Marché d'Elven",
+   "addr:city": "Elven",
+   "opening_hours": "Le vendredi, de 8 h 30 à 12 h 30",
+   "iri:oh": "Fr 08:30-12:30",
+   "description": "Le 2e vendredi du mois, aussi des marchands d'équipement de la personne (place de l'église et place Lefranc)",
+   "website": "https://www.elven.bzh/le-marche/",
+   "iri:src": "Mairie d'Elven",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56067-rue-de-la-poste",
+  "lat": 47.75797,
+  "lon": -2.84209,
+  "t": {
+   "name": "Marché de Grand-Champ (Rue de la Poste)",
+   "addr:city": "Grand-Champ",
+   "addr:street": "Rue de la Poste",
+   "opening_hours": "Le mercredi, de 9 h à 13 h",
+   "iri:oh": "We 09:00-13:00",
+   "description": "Parking à côté de la mairie",
+   "website": "https://www.grandchamp.fr/les-marches-hebdomadaires",
+   "iri:src": "Mairie de Grand-Champ",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56067-centre",
+  "lat": 47.76232,
+  "lon": -2.85013,
+  "t": {
+   "name": "Marché de Grand-Champ",
+   "addr:city": "Grand-Champ",
+   "opening_hours": "Le samedi, de 9 h à 12 h 30",
+   "iri:oh": "Sa 09:00-12:30",
+   "description": "Parking du Ti Kreiz Ker",
+   "website": "https://www.grandchamp.fr/les-marches-hebdomadaires",
+   "iri:src": "Mairie de Grand-Champ",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56118-centre",
+  "lat": 47.72969,
+  "lon": -3.32459,
+  "t": {
+   "name": "Marché de Locmiquélic",
+   "addr:city": "Locmiquélic",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.ville-locmiquelic.fr/",
+   "iri:src": "Mairie de Locmiquélic",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56127-place-de-l-eglise",
+  "lat": 48.08163,
+  "lon": -2.28572,
+  "t": {
+   "name": "Marché de Mauron (Place de l'Église)",
+   "addr:city": "Mauron",
+   "addr:street": "Place de l'Église",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "description": "Aux halles",
+   "website": "https://www.mauron.fr/Marche-hebdomadaire-mauron_80.html",
+   "iri:src": "Mairie de Mauron",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way144095563"
+  ]
+ },
+ {
+  "i": "iri-56-56143-place-du-marche",
+  "lat": 47.55364,
+  "lon": -2.48395,
+  "t": {
+   "name": "Marché de Muzillac (Place du Marché)",
+   "addr:city": "Muzillac",
+   "addr:street": "Place du Marché",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.muzillac.fr/",
+   "iri:src": "Mairie de Muzillac",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11291795338"
+  ]
+ },
+ {
+  "i": "iri-56-56158-centre",
+  "lat": 47.6972,
+  "lon": -2.83093,
+  "t": {
+   "name": "Marché de Plescop",
+   "addr:city": "Plescop",
+   "opening_hours": "Le vendredi, de 16 h à 19 h 30",
+   "iri:oh": "Fr 16:00-19:30",
+   "website": "https://www.plescop.bzh/marche-hebdomaire-c198.html",
+   "iri:src": "Mairie de Plescop",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56167-centre",
+  "lat": 47.65801,
+  "lon": -2.89381,
+  "t": {
+   "name": "Marché de Plougoumelen",
+   "addr:city": "Plougoumelen",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.plougoumelen.bzh/actualites/horaires-du-marche-hebdomadaire/",
+   "iri:src": "Mairie de Plougoumelen",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56168-centre",
+  "lat": 47.60406,
+  "lon": -3.11652,
+  "t": {
+   "name": "Marché de Plouharnel",
+   "addr:city": "Plouharnel",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://mairieplouharnel.fr/fr/ev/1541789/1772968/on-fete-noel-sur-le-marche",
+   "iri:src": "Mairie de Plouharnel",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56243-place-de-l-eglise",
+  "lat": 47.61926,
+  "lon": -2.73659,
+  "t": {
+   "name": "Marché de Séné (Place de l'Église)",
+   "addr:city": "Séné",
+   "addr:street": "Place de l'Église",
+   "opening_hours": "Le vendredi, de 16 h à 19 h",
+   "iri:oh": "Fr 16:00-19:00",
+   "website": "https://www.sene.bzh/vie-economique/marches/",
+   "iri:src": "Mairie de Séné",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8734385185"
+  ]
+ },
+ {
+  "i": "iri-56-56052-centre-ville",
+  "lat": 47.51854,
+  "lon": -2.58888,
+  "t": {
+   "name": "Marché de Damgan",
+   "addr:city": "Damgan",
+   "addr:street": "Centre-ville",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.damgan.fr/vie-economique/marche.html",
+   "iri:src": "Mairie de Damgan",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12877009318",
+   "node8827321674"
+  ]
+ },
+ {
+  "i": "iri-56-56054-rue-des-menhirs",
+  "lat": 47.63846,
+  "lon": -3.15286,
+  "t": {
+   "name": "Marché d'Erdeven (Rue des Menhirs)",
+   "addr:city": "Erdeven",
+   "addr:street": "Rue des Menhirs",
+   "opening_hours": "Le samedi, de 8 h à 12 h 30",
+   "iri:oh": "Sa 08:00-12:30",
+   "website": "https://www.erdeven.fr/votre-quotidien/marches-hebdomadaires/",
+   "iri:src": "Mairie d'Erdeven",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56177-esplanade-du-stang",
+  "lat": 47.78162,
+  "lon": -3.02009,
+  "t": {
+   "name": "Marché de Pluvigner (Esplanade du Stang)",
+   "addr:city": "Pluvigner",
+   "addr:street": "Esplanade du Stang",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.pluvigner.fr/marche-hebdomadaire/",
+   "iri:src": "Mairie de Pluvigner",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56179-place-de-la-maison-des-princes",
+  "lat": 47.83515,
+  "lon": -3.39839,
+  "t": {
+   "name": "Marché de Pont-Scorff (Place de la Maison des Princes)",
+   "addr:city": "Pont-Scorff",
+   "addr:street": "Place de la Maison des Princes",
+   "opening_hours": "Le mercredi, de 17 h à 19 h",
+   "iri:oh": "We 17:00-19:00",
+   "website": "https://www.pont-scorff.fr/decouvrir-pont-scorff/marches",
+   "iri:src": "Mairie de Pont-Scorff",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56181-centre",
+  "lat": 47.70972,
+  "lon": -3.3488,
+  "t": {
+   "name": "Marché de Port-Louis",
+   "addr:city": "Port-Louis",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.ville-portlouis.fr/decouvrir/les-marches/",
+   "iri:src": "Mairie de Port-Louis",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10290364342"
+  ]
+ },
+ {
+  "i": "iri-56-56106-place-de-l-eglise",
+  "lat": 47.58724,
+  "lon": -2.89763,
+  "t": {
+   "name": "Marché de Larmor-Baden (Place de l'Église)",
+   "addr:city": "Larmor-Baden",
+   "addr:street": "Place de l'Église",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.larmorbaden.com/tourisme/pratique/les-marches",
+   "iri:src": "Mairie de Larmor-Baden",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56155-centre",
+  "lat": 47.47098,
+  "lon": -2.46746,
+  "t": {
+   "name": "Marché de Pénestin",
+   "addr:city": "Pénestin",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "description": "À côté de l'église",
+   "website": "https://www.penestin.fr/decouvrir/culture/le-marche",
+   "iri:src": "Mairie de Pénestin",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-85-85191-place-du-marche",
+  "lat": 46.6702,
+  "lon": -1.42365,
+  "t": {
+   "name": "Marché de La Roche-sur-Yon (Place du Marché)",
+   "addr:city": "La Roche-sur-Yon",
+   "addr:street": "Place du Marché",
+   "opening_hours": "Du mardi au vendredi, de 8 h à 13 h ; le samedi, de 7 h à 13 h ; le dimanche, de 8 h 30 à 13 h",
+   "iri:oh": "Tu-Fr 08:00-13:00; Sa 07:00-13:00; Su 08:30-13:00",
+   "description": "Marché couvert (halles)",
+   "website": "https://larochesuryon.fr/marches/",
+   "iri:src": "Mairie de La Roche-sur-Yon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7335078710"
+  ]
+ },
+ {
+  "i": "iri-85-85191-rue-de-la-poissonnerie",
+  "lat": 46.66913,
+  "lon": -1.42371,
+  "t": {
+   "name": "Marché de La Roche-sur-Yon (Rue de la Poissonnerie)",
+   "addr:city": "La Roche-sur-Yon",
+   "addr:street": "Rue de la Poissonnerie",
+   "opening_hours": "Les jeudis et samedis, de 8 h à 13 h",
+   "iri:oh": "Th,Sa 08:00-13:00",
+   "description": "Marché de plein vent, rue de la Poissonnerie et place du Marché",
+   "website": "https://larochesuryon.fr/marches/",
+   "iri:src": "Mairie de La Roche-sur-Yon",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-85-85191-place-viollet-le-duc",
+  "lat": 46.65413,
+  "lon": -1.42694,
+  "t": {
+   "name": "Marché de La Roche-sur-Yon (Place Viollet-le-Duc)",
+   "addr:city": "La Roche-sur-Yon",
+   "addr:street": "Place Viollet-le-Duc",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "description": "Petit marché sous halle",
+   "website": "https://larochesuryon.fr/marches/",
+   "iri:src": "Mairie de La Roche-sur-Yon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way86278991"
+  ]
+ },
+ {
+  "i": "iri-85-85127-centre",
+  "lat": 46.40931,
+  "lon": -1.48806,
+  "t": {
+   "name": "Marché de Longeville-sur-Mer",
+   "addr:city": "Longeville-sur-Mer",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "description": "Sous les halles",
+   "website": "https://www.mairie-longevillesurmer.fr/marche-sous-les-halles/",
+   "iri:src": "Mairie de Longeville-sur-Mer",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-85-85011-place-du-marche",
+  "lat": 46.94162,
+  "lon": -2.17705,
+  "t": {
+   "name": "Marché de Barbâtre (Place du Marché)",
+   "addr:city": "Barbâtre",
+   "addr:street": "Place du Marché",
+   "opening_hours": "Le mercredi, de 8 h 45 à 13 h",
+   "iri:oh": "We 08:45-13:00",
+   "website": "https://www.barbatre.fr/vie-pratique/services/marches/",
+   "iri:src": "Mairie de Barbâtre",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5653617289"
+  ]
+ },
+ {
+  "i": "iri-85-85163-centre",
+  "lat": 47.00979,
+  "lon": -2.26272,
+  "t": {
+   "name": "Marché de Noirmoutier-en-l'Île",
+   "addr:city": "Noirmoutier-en-l'Île",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "description": "Marché d'hiver",
+   "website": "https://www.ville-noirmoutier.fr/actualites/trois-marches-supplementaires-a-noel/",
+   "iri:src": "Mairie de Noirmoutier-en-l'Île",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5653613467",
+   "node5653639717",
+   "way68090010"
+  ]
+ },
+ {
   "i": "iri-dt-000587b1",
   "lat": 47.90873,
   "lon": 6.97433,
