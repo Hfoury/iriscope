@@ -3,7 +3,7 @@
  "items": {
   "repas": {
    "png": "repas.png",
-   "v": 1
+   "v": 2
   },
   "pharma": {
    "png": "pharmacie.png",
@@ -19,7 +19,7 @@
   },
   "marches": {
    "png": "marches.png",
-   "v": 1
+   "v": 2
   },
   "dechets": {
    "png": "dechets.png",
@@ -30,8 +30,8 @@
    "v": 1
   },
   "spots": {
-   "png": "pleinair.png",
-   "v": 1
+   "png": "spots.png",
+   "v": 2
   },
   "itineraire": {
    "png": "itineraire.png",
@@ -59,7 +59,7 @@
   },
   "baignade": {
    "png": "baignade.png",
-   "v": 1
+   "v": 2
   },
   "peche": {
    "png": "peche-module.png",
@@ -75,6 +75,42 @@
   },
   "moto": {
    "png": "moto.png",
+   "v": 1
+  },
+  "aeration": {
+   "png": "aeration.png",
+   "v": 1
+  },
+  "peche-canal": {
+   "png": "peche-canal.png",
+   "v": 1
+  },
+  "peche-estuaire": {
+   "png": "peche-estuaire.png",
+   "v": 1
+  },
+  "peche-lac": {
+   "png": "peche-lac.png",
+   "v": 1
+  },
+  "peche-torrent": {
+   "png": "peche-torrent.png",
+   "v": 1
+  },
+  "piquenique": {
+   "png": "piquenique.png",
+   "v": 1
+  },
+  "skialpin": {
+   "png": "ski.png",
+   "v": 1
+  },
+  "champi": {
+   "png": "panier-champi.png",
+   "v": 1
+  },
+  "paniers": {
+   "png": "panier-champi.png",
    "v": 1
   }
  }
