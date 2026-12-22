@@ -1,0 +1,2021 @@
+[
+{
+"insee": "01071",
+"nom": "Cessy",
+"site": "https://www.mairie-cessy.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "01160",
+"nom": "Ferney-Voltaire",
+"site": "https://www.ferney-voltaire.fr",
+"forme": "tribe",
+"n": 16
+},
+{
+"insee": "01166",
+"nom": "Frans",
+"site": "https://www.frans.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "01401",
+"nom": "Sergy",
+"site": "https://www.sergy.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "02173",
+"nom": "Chauny",
+"site": "https://ville-chauny.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "06054",
+"nom": "Drap",
+"site": "https://www.ville-drap.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "06084",
+"nom": "Mouans-Sartoux",
+"site": "https://www.mouans-sartoux.net",
+"forme": "tribe",
+"n": 8
+},
+{
+"insee": "06128",
+"nom": "Saint-Paul-de-Vence",
+"site": "https://www.saintpauldevence.org",
+"forme": "tribe",
+"n": 31
+},
+{
+"insee": "06130",
+"nom": "Saint-Vallier-de-Thiey",
+"site": "https://saintvallierdethiey.com",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "06147",
+"nom": "Tourrette-Levens",
+"site": "https://www.tourrette-levens.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "07281",
+"nom": "Saint-Péray",
+"site": "https://www.st-peray.com",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "08367",
+"nom": "Rocroi",
+"site": "https://rocroi.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "08480",
+"nom": "Villers-Semeuse",
+"site": "https://www.villers-semeuse.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "13038",
+"nom": "Fontvieille",
+"site": "https://www.fontvieille.fr",
+"forme": "creasit"
+},
+{
+"insee": "13040",
+"nom": "Fuveau",
+"site": "https://www.mairiedefuveau.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "13066",
+"nom": "Noves",
+"site": "https://www.noves.fr",
+"forme": "tribe",
+"n": 21
+},
+{
+"insee": "13069",
+"nom": "Pélissanne",
+"site": "https://www.ville-pelissanne.fr",
+"forme": "creasit"
+},
+{
+"insee": "13086",
+"nom": "Roquevaire",
+"site": "https://ville-de-roquevaire.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "13100",
+"nom": "Saint-Rémy-de-Provence",
+"site": "https://www.mairie-saintremydeprovence.com",
+"forme": "tribe",
+"n": 33
+},
+{
+"insee": "13103",
+"nom": "Salon-de-Provence",
+"site": "https://www.salondeprovence.fr",
+"forme": "tribe",
+"n": 34
+},
+{
+"insee": "14488",
+"nom": "Ouistreham",
+"site": "https://ouistreham-rivabella.fr",
+"forme": "tribe",
+"n": 9
+},
+{
+"insee": "15014",
+"nom": "Aurillac",
+"site": "https://www.aurillac.fr",
+"forme": "tribe",
+"n": 8
+},
+{
+"insee": "16061",
+"nom": "Brie",
+"site": "https://www.brie.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "16078",
+"nom": "Champniers",
+"site": "https://www.mairie-champniers.fr",
+"forme": "creasit"
+},
+{
+"insee": "16113",
+"nom": "La Couronne",
+"site": "https://www.lacouronne.fr",
+"forme": "tribe",
+"n": 30
+},
+{
+"insee": "16138",
+"nom": "Fléac",
+"site": "https://www.fleac.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "16167",
+"nom": "Jarnac",
+"site": "https://www.ville-de-jarnac.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "16199",
+"nom": "Magnac-sur-Touvre",
+"site": "https://www.magnacsurtouvre.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "16291",
+"nom": "Ruelle-sur-Touvre",
+"site": "https://www.ville-ruellesurtouvre.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "16358",
+"nom": "Saint-Yrieix-sur-Charente",
+"site": "https://saintyrieixsurcharente.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "16374",
+"nom": "Soyaux",
+"site": "https://www.soyaux.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "17086",
+"nom": "Chaniers",
+"site": "https://www.chaniers.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "17230",
+"nom": "Meschers-sur-Gironde",
+"site": "https://www.meschers.com",
+"forme": "creasit"
+},
+{
+"insee": "17283",
+"nom": "Pons",
+"site": "https://www.pons-ville.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "17452",
+"nom": "La Tremblade",
+"site": "https://www.la-tremblade.fr",
+"forme": "creasit"
+},
+{
+"insee": "18205",
+"nom": "Saint-Doulchard",
+"site": "https://www.mairie-saintdoulchard.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "21603",
+"nom": "Semur-en-Auxois",
+"site": "https://www.ville-semur-en-auxois.fr",
+"forme": "creasit"
+},
+{
+"insee": "22025",
+"nom": "Callac",
+"site": "https://mairie-callac.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "22162",
+"nom": "Paimpol",
+"site": "https://www.ville-paimpol.fr",
+"forme": "creasit"
+},
+{
+"insee": "22213",
+"nom": "Plouër-sur-Rance",
+"site": "https://www.plouer-sur-rance.fr",
+"forme": "creasit"
+},
+{
+"insee": "22225",
+"nom": "Ploumagoar",
+"site": "https://www.ville-ploumagoar.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "22273",
+"nom": "Saint-Alban",
+"site": "https://www.saintalban.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "25367",
+"nom": "Mandeure",
+"site": "https://villemandeure.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "25527",
+"nom": "Saint-Vit",
+"site": "https://www.saintvit.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "26063",
+"nom": "Buis-les-Baronnies",
+"site": "https://www.buislesbaronnies.fr",
+"forme": "creasit"
+},
+{
+"insee": "27016",
+"nom": "Les Andelys",
+"site": "https://www.ville-andelys.fr",
+"forme": "tribe",
+"n": 24
+},
+{
+"insee": "27082",
+"nom": "La Bonneville-sur-Iton",
+"site": "https://www.labonnevillesuriton.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "27213",
+"nom": "Vexin-sur-Epte",
+"site": "https://www.vexin-sur-epte.fr",
+"forme": "tribe",
+"n": 20
+},
+{
+"insee": "28140",
+"nom": "Épernon",
+"site": "https://ville-epernon.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "29004",
+"nom": "Bannalec",
+"site": "https://www.bannalec.fr",
+"forme": "creasit"
+},
+{
+"insee": "29020",
+"nom": "Briec",
+"site": "https://www.briec.bzh",
+"forme": "creasit"
+},
+{
+"insee": "29061",
+"nom": "Gouesnou",
+"site": "https://www.gouesnou.bzh",
+"forme": "creasit"
+},
+{
+"insee": "29181",
+"nom": "Plouédern",
+"site": "https://www.plouedern.fr",
+"forme": "creasit"
+},
+{
+"insee": "29260",
+"nom": "Saint-Renan",
+"site": "https://www.saint-renan.fr",
+"forme": "creasit"
+},
+{
+"insee": "30010",
+"nom": "Anduze",
+"site": "https://www.mairie-anduze.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "30027",
+"nom": "Bagard",
+"site": "https://www.bagard.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "30032",
+"nom": "Beaucaire",
+"site": "https://www.beaucaire.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "30062",
+"nom": "Calvisson",
+"site": "https://www.calvisson.com",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "30217",
+"nom": "Rochefort-du-Gard",
+"site": "https://www.ville-rochefortdugard.fr",
+"forme": "creasit"
+},
+{
+"insee": "31066",
+"nom": "Bessières",
+"site": "https://www.bessieres.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "31182",
+"nom": "Fenouillet",
+"site": "https://www.fenouillet.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "31253",
+"nom": "Labastidette",
+"site": "https://www.labastidette.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "31263",
+"nom": "Lagardelle-sur-Lèze",
+"site": "https://www.lagardellesurleze.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "31297",
+"nom": "Lévignac",
+"site": "https://www.mairie-levignac.com",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "31410",
+"nom": "Pechbonnieu",
+"site": "https://www.ville-pechbonnieu.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "31417",
+"nom": "Pibrac",
+"site": "https://ville-pibrac.fr",
+"forme": "tribe",
+"n": 12
+},
+{
+"insee": "31445",
+"nom": "Quint-Fonsegrives",
+"site": "https://www.quint-fonsegrives.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "31517",
+"nom": "Saint-Sulpice-sur-Lèze",
+"site": "https://www.stsulpicesurleze.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "31547",
+"nom": "Seysses",
+"site": "https://www.mairie-seysses.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "31561",
+"nom": "L'Union",
+"site": "https://www.ville-lunion.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "33030",
+"nom": "Barsac",
+"site": "https://www.barsac.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "33146",
+"nom": "Cussac-Fort-Médoc",
+"site": "https://www.cussac-fort-medoc.fr",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "33225",
+"nom": "Landiras",
+"site": "https://www.landiras.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "33273",
+"nom": "Martignas-sur-Jalle",
+"site": "https://www.ville-martignas.fr",
+"forme": "creasit"
+},
+{
+"insee": "33284",
+"nom": "Mios",
+"site": "https://www.villemios.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "33327",
+"nom": "Podensac",
+"site": "https://www.podensac.fr",
+"forme": "tribe",
+"n": 8
+},
+{
+"insee": "34095",
+"nom": "Fabrègues",
+"site": "https://www.fabregues.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "34154",
+"nom": "Mauguio",
+"site": "https://mauguio-carnon.com",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "34157",
+"nom": "Mèze",
+"site": "https://www.ville-meze.fr",
+"forme": "tribe",
+"n": 29
+},
+{
+"insee": "34166",
+"nom": "Montblanc",
+"site": "https://mairie-montblanc.fr",
+"forme": "tribe",
+"n": 9
+},
+{
+"insee": "34225",
+"nom": "Puisserguier",
+"site": "https://www.ville-puisserguier.com",
+"forme": "tribe",
+"n": 10
+},
+{
+"insee": "34239",
+"nom": "Saint-André-de-Sangonis",
+"site": "https://www.saintandredesangonis.fr",
+"forme": "tribe",
+"n": 11
+},
+{
+"insee": "34259",
+"nom": "Saint-Georges-d'Orques",
+"site": "https://www.ville-st-georges-dorques.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "34272",
+"nom": "Saint-Just",
+"site": "https://saintjust34.com",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "34320",
+"nom": "Vailhauquès",
+"site": "https://www.ville-vailhauques.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "34327",
+"nom": "Vendargues",
+"site": "https://www.vendargues.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "35012",
+"nom": "Bain-de-Bretagne",
+"site": "https://www.baindebretagne.fr",
+"forme": "creasit"
+},
+{
+"insee": "35016",
+"nom": "Baulon",
+"site": "https://www.baulon.fr",
+"forme": "creasit"
+},
+{
+"insee": "35033",
+"nom": "Bourg-des-Comptes",
+"site": "https://www.bourgdescomptes.fr",
+"forme": "creasit"
+},
+{
+"insee": "35068",
+"nom": "Châteaubourg",
+"site": "https://www.chateaubourg.fr",
+"forme": "creasit"
+},
+{
+"insee": "35076",
+"nom": "Chavagne",
+"site": "https://www.chavagne.fr",
+"forme": "creasit"
+},
+{
+"insee": "35090",
+"nom": "Crevin",
+"site": "https://www.crevin.fr",
+"forme": "creasit"
+},
+{
+"insee": "35120",
+"nom": "Gévezé",
+"site": "https://www.ville-geveze.fr",
+"forme": "creasit"
+},
+{
+"insee": "35122",
+"nom": "La Gouesnière",
+"site": "https://www.lagouesniere.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "35123",
+"nom": "Goven",
+"site": "https://www.goven.fr",
+"forme": "creasit"
+},
+{
+"insee": "35126",
+"nom": "Guichen",
+"site": "https://www.guichenpontrean.fr",
+"forme": "creasit"
+},
+{
+"insee": "35127",
+"nom": "Guignen",
+"site": "https://www.guignen.fr",
+"forme": "creasit"
+},
+{
+"insee": "35176",
+"nom": "Guipry-Messac",
+"site": "https://www.guipry-messac.fr",
+"forme": "creasit"
+},
+{
+"insee": "35184",
+"nom": "Montauban-de-Bretagne",
+"site": "https://www.montauban-de-bretagne.fr",
+"forme": "creasit"
+},
+{
+"insee": "35196",
+"nom": "Mordelles",
+"site": "https://www.ville-mordelles.fr",
+"forme": "creasit"
+},
+{
+"insee": "35208",
+"nom": "Orgères",
+"site": "https://www.orgeres.fr",
+"forme": "creasit"
+},
+{
+"insee": "35256",
+"nom": "Saint-Briac-sur-Mer",
+"site": "https://www.saintbriac.fr",
+"forme": "creasit"
+},
+{
+"insee": "35299",
+"nom": "Saint-Méloir-des-Ondes",
+"site": "https://www.saintmeloirdesondes.fr",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "35353",
+"nom": "Vezin-le-Coquet",
+"site": "https://www.ville-vezinlecoquet.fr",
+"forme": "creasit"
+},
+{
+"insee": "37011",
+"nom": "Avoine",
+"site": "https://www.ville-avoine.fr",
+"forme": "creasit"
+},
+{
+"insee": "37123",
+"nom": "Langeais",
+"site": "https://langeais.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "37156",
+"nom": "Montlouis-sur-Loire",
+"site": "https://www.ville-montlouis-loire.fr",
+"forme": "creasit"
+},
+{
+"insee": "38124",
+"nom": "Corbelin",
+"site": "https://corbelin.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "38281",
+"nom": "Noyarey",
+"site": "https://www.noyarey.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "38378",
+"nom": "Saint-Clair-du-Rhône",
+"site": "https://www.st-clair-du-rhone.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "38381",
+"nom": "Saint-Didier-de-la-Tour",
+"site": "https://www.saintdidierdelatour.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "38464",
+"nom": "Saint-Victor-de-Cessieu",
+"site": "https://saintvictordecessieu.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "38468",
+"nom": "Salaise-sur-Sanne",
+"site": "https://mairie-salaise-sur-sanne.com",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "38485",
+"nom": "Seyssinet-Pariset",
+"site": "https://www.ville-seyssinet-pariset.fr",
+"forme": "tribe",
+"n": 13
+},
+{
+"insee": "38537",
+"nom": "La Verpillière",
+"site": "https://www.laverpilliere.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "39478",
+"nom": "Saint-Claude",
+"site": "https://www.saint-claude.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "41151",
+"nom": "Montrichard Val de Cher",
+"site": "https://www.montrichardvaldecher.com",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "43041",
+"nom": "Brives-Charensac",
+"site": "https://www.brives-charensac.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "43112",
+"nom": "Langeac",
+"site": "https://www.langeac.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "43152",
+"nom": "Polignac",
+"site": "https://www.mairiedepolignac.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "44009",
+"nom": "Basse-Goulaine",
+"site": "https://www.basse-goulaine.fr",
+"forme": "creasit"
+},
+{
+"insee": "44012",
+"nom": "La Bernerie-en-Retz",
+"site": "https://mairie-labernerie.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "44048",
+"nom": "Couffé",
+"site": "https://www.couffe.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "44082",
+"nom": "Ligné",
+"site": "https://www.ligne.fr",
+"forme": "creasit"
+},
+{
+"insee": "44102",
+"nom": "Montbert",
+"site": "https://www.montbert.fr",
+"forme": "creasit"
+},
+{
+"insee": "44113",
+"nom": "Nozay",
+"site": "https://www.nozay44.fr",
+"forme": "creasit"
+},
+{
+"insee": "44125",
+"nom": "Piriac-sur-Mer",
+"site": "https://www.piriac-sur-mer.fr",
+"forme": "creasit"
+},
+{
+"insee": "44154",
+"nom": "Saint-Brevin-les-Pins",
+"site": "https://www.saint-brevin.fr",
+"forme": "creasit"
+},
+{
+"insee": "44161",
+"nom": "Saint-Gildas-des-Bois",
+"site": "https://www.saintgildasdesbois.fr",
+"forme": "creasit"
+},
+{
+"insee": "44163",
+"nom": "Vair-sur-Loire",
+"site": "https://vairsurloire.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "44172",
+"nom": "Sainte-Luce-sur-Loire",
+"site": "https://www.sainte-luce-loire.com",
+"forme": "creasit"
+},
+{
+"insee": "44180",
+"nom": "Vallons-de-l'Erdre",
+"site": "https://www.vallonsdelerdre.fr",
+"forme": "creasit"
+},
+{
+"insee": "44189",
+"nom": "Sainte-Reine-de-Bretagne",
+"site": "https://www.sainte-reine-de-bretagne.fr",
+"forme": "creasit"
+},
+{
+"insee": "44210",
+"nom": "Trignac",
+"site": "https://www.mairie-trignac.fr",
+"forme": "creasit"
+},
+{
+"insee": "44212",
+"nom": "Vallet",
+"site": "https://www.vallet.fr",
+"forme": "tribe",
+"n": 9
+},
+{
+"insee": "44213",
+"nom": "Loireauxence",
+"site": "https://www.loireauxence.fr",
+"forme": "creasit"
+},
+{
+"insee": "45126",
+"nom": "Donnery",
+"site": "https://www.donnery.fr",
+"forme": "creasit"
+},
+{
+"insee": "45145",
+"nom": "Ferrières-en-Gâtinais",
+"site": "https://www.ferrieresengatinais.fr",
+"forme": "creasit"
+},
+{
+"insee": "46102",
+"nom": "Figeac",
+"site": "https://ville-figeac.fr",
+"forme": "tribe",
+"n": 15
+},
+{
+"insee": "47032",
+"nom": "Bon-Encontre",
+"site": "https://www.ville-bon-encontre.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "47215",
+"nom": "Pujols",
+"site": "https://www.pujols47.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "49018",
+"nom": "Baugé-en-Anjou",
+"site": "https://www.baugeenanjou.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "49021",
+"nom": "Beaufort-en-Anjou",
+"site": "https://beaufortenanjou.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "49035",
+"nom": "Bouchemaine",
+"site": "https://www.ville-bouchemaine.fr",
+"forme": "creasit"
+},
+{
+"insee": "49048",
+"nom": "Briollay",
+"site": "https://www.briollay.fr",
+"forme": "creasit"
+},
+{
+"insee": "49086",
+"nom": "Terranjou",
+"site": "https://mairie-terranjou.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "49129",
+"nom": "Écouflant",
+"site": "https://www.ecouflant.fr",
+"forme": "creasit"
+},
+{
+"insee": "49194",
+"nom": "Mazé-Milon",
+"site": "https://www.maze-milon.fr",
+"forme": "creasit"
+},
+{
+"insee": "49200",
+"nom": "Longuenée-en-Anjou",
+"site": "https://www.longuenee-en-anjou.fr",
+"forme": "creasit"
+},
+{
+"insee": "49248",
+"nom": "Ombrée d'Anjou",
+"site": "https://www.ombreedanjou.fr",
+"forme": "creasit"
+},
+{
+"insee": "49271",
+"nom": "Saint-Clément-de-la-Place",
+"site": "https://www.saint-clement-de-la-place.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "49278",
+"nom": "Sainte-Gemmes-sur-Loire",
+"site": "https://www.sainte-gemmes-sur-loire.fr",
+"forme": "creasit"
+},
+{
+"insee": "49307",
+"nom": "Loire-Authion",
+"site": "https://www.loire-authion.fr",
+"forme": "creasit"
+},
+{
+"insee": "49308",
+"nom": "Saint-Melaine-sur-Aubance",
+"site": "https://www.saint-melaine-sur-aubance.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "49323",
+"nom": "Verrières-en-Anjou",
+"site": "https://www.verrieresenanjou.fr",
+"forme": "creasit"
+},
+{
+"insee": "49332",
+"nom": "La Séguinière",
+"site": "https://www.mairie-laseguiniere.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "49343",
+"nom": "La Tessoualle",
+"site": "https://www.latessoualle.com",
+"forme": "tribe",
+"n": 8
+},
+{
+"insee": "50025",
+"nom": "Avranches",
+"site": "https://www.avranches.fr",
+"forme": "creasit"
+},
+{
+"insee": "50041",
+"nom": "La Hague",
+"site": "https://lahague.fr",
+"forme": "tribe",
+"n": 13
+},
+{
+"insee": "50099",
+"nom": "Carentan-les-Marais",
+"site": "https://carentanlesmarais.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "50215",
+"nom": "Gouville-sur-Mer",
+"site": "https://gouville-sur-mer.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "50402",
+"nom": "Les Pieux",
+"site": "https://lespieux.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "50410",
+"nom": "Pontorson",
+"site": "https://www.pontorson.eu",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "50444",
+"nom": "Saint-Amand-Villages",
+"site": "https://www.saint-amand-villages.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "50484",
+"nom": "Saint-Hilaire-du-Harcouët",
+"site": "https://www.st-hilaire-du-harcouet.fr",
+"forme": "creasit"
+},
+{
+"insee": "50487",
+"nom": "Saint-James",
+"site": "https://www.mairie-saintjames.com",
+"forme": "tribe",
+"n": 14
+},
+{
+"insee": "51055",
+"nom": "Bétheny",
+"site": "https://ville-betheny.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "51172",
+"nom": "Cormontreuil",
+"site": "https://www.cormontreuil.fr",
+"forme": "tribe",
+"n": 7
+},
+{
+"insee": "53119",
+"nom": "L'Huisserie",
+"site": "https://www.lhuisserie.fr",
+"forme": "creasit"
+},
+{
+"insee": "55463",
+"nom": "Saint-Mihiel",
+"site": "https://saint-mihiel.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "55545",
+"nom": "Verdun",
+"site": "https://www.verdun.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "56107",
+"nom": "Larmor-Plage",
+"site": "https://www.larmor-plage.bzh",
+"forme": "creasit"
+},
+{
+"insee": "56132",
+"nom": "Meucon",
+"site": "https://www.meucon.fr",
+"forme": "creasit"
+},
+{
+"insee": "56214",
+"nom": "Saint-Gildas-de-Rhuys",
+"site": "https://www.saint-gildas-de-rhuys.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "56231",
+"nom": "Saint-Nolff",
+"site": "https://saint-nolff.bzh",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "56240",
+"nom": "Sarzeau",
+"site": "https://www.sarzeau.fr",
+"forme": "creasit"
+},
+{
+"insee": "56263",
+"nom": "Sainte-Anne-d'Auray",
+"site": "https://www.sainte-anne-auray.com",
+"forme": "creasit"
+},
+{
+"insee": "57757",
+"nom": "Yutz",
+"site": "https://www.ville-yutz.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "58086",
+"nom": "Cosne-Cours-sur-Loire",
+"site": "https://mairiecosnesurloire.fr",
+"forme": "tribe",
+"n": 9
+},
+{
+"insee": "59098",
+"nom": "Bousbecque",
+"site": "https://www.bousbecque.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "59286",
+"nom": "Haubourdin",
+"site": "https://www.haubourdin.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "59409",
+"nom": "Monchecourt",
+"site": "https://www.monchecourt.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "59476",
+"nom": "Proville",
+"site": "https://www.proville.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "59544",
+"nom": "Saint-Saulve",
+"site": "https://www.ville-saint-saulve.fr",
+"forme": "tribe",
+"n": 9
+},
+{
+"insee": "59653",
+"nom": "Wavrin",
+"site": "https://www.wavrin.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "60149",
+"nom": "Chevrières",
+"site": "https://mairie-chevrieres.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "61145",
+"nom": "Domfront en Poiraie",
+"site": "https://www.ville-domfront.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "61484",
+"nom": "Val-au-Perche",
+"site": "https://valauperche.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "62080",
+"nom": "Bapaume",
+"site": "https://www.bapaume.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "62318",
+"nom": "Étaples",
+"site": "https://etaples-sur-mer.fr",
+"forme": "tribe",
+"n": 15
+},
+{
+"insee": "62321",
+"nom": "Évin-Malmaison",
+"site": "https://www.mairie-evin-malmaison.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "62497",
+"nom": "Leforest",
+"site": "https://www.villedeleforest.fr",
+"forme": "tribe",
+"n": 10
+},
+{
+"insee": "62617",
+"nom": "Nœux-les-Mines",
+"site": "https://www.noeux-les-mines.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "62667",
+"nom": "Le Portel",
+"site": "https://www.ville-leportel.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "62753",
+"nom": "Saint-Laurent-Blangy",
+"site": "https://www.saint-laurent-blangy.fr",
+"forme": "tribe",
+"n": 8
+},
+{
+"insee": "62757",
+"nom": "Saint-Martin-lez-Tatinghem",
+"site": "https://www.stmartinleztatinghem.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "62758",
+"nom": "Saint-Martin-Boulogne",
+"site": "https://saintmartinboulogne.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "63103",
+"nom": "Châtel-Guyon",
+"site": "https://www.chatel-guyon.fr",
+"forme": "tribe",
+"n": 11
+},
+{
+"insee": "63430",
+"nom": "Thiers",
+"site": "https://ville-thiers.fr",
+"forme": "tribe",
+"n": 9
+},
+{
+"insee": "64009",
+"nom": "Ahetze",
+"site": "https://www.ahetze.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "64038",
+"nom": "Arcangues",
+"site": "https://www.arcangues.fr",
+"forme": "tribe",
+"n": 8
+},
+{
+"insee": "64140",
+"nom": "Boucau",
+"site": "https://www.boucau.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "64160",
+"nom": "Cambo-les-Bains",
+"site": "https://www.cambolesbains.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "64256",
+"nom": "Hasparren",
+"site": "https://hasparren.fr",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "64260",
+"nom": "Hendaye",
+"site": "https://www.hendaye.fr",
+"forme": "tribe",
+"n": 32
+},
+{
+"insee": "64393",
+"nom": "Monein",
+"site": "https://www.monein.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "64483",
+"nom": "Saint-Jean-de-Luz",
+"site": "https://www.saintjeandeluz.fr",
+"forme": "tribe",
+"n": 82
+},
+{
+"insee": "66002",
+"nom": "Alénya",
+"site": "https://www.alenya.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "66011",
+"nom": "Bages",
+"site": "https://www.bages66.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "66028",
+"nom": "Cabestany",
+"site": "https://www.ville-cabestany.fr",
+"forme": "tribe",
+"n": 17
+},
+{
+"insee": "66053",
+"nom": "Collioure",
+"site": "https://collioure.fr",
+"forme": "tribe",
+"n": 22
+},
+{
+"insee": "66069",
+"nom": "Espira-de-l'Agly",
+"site": "https://www.espira.com",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "66140",
+"nom": "Pézilla-la-Rivière",
+"site": "https://mairie-pezilla-riviere.fr",
+"forme": "tribe",
+"n": 7
+},
+{
+"insee": "66172",
+"nom": "Saint-Estève",
+"site": "https://www.st-esteve.com",
+"forme": "tribe",
+"n": 10
+},
+{
+"insee": "66178",
+"nom": "Saint-Jean-Pla-de-Corts",
+"site": "https://stjeanpladecorts.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "66195",
+"nom": "Le Soler",
+"site": "https://www.lesoler.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "66213",
+"nom": "Toulouges",
+"site": "https://www.toulouges.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "66224",
+"nom": "Villelongue-de-la-Salanque",
+"site": "https://www.villelongue-de-la-salanque.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "67052",
+"nom": "Bœrsch",
+"site": "https://www.boersch.net",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "67061",
+"nom": "Bouxwiller",
+"site": "https://bouxwiller.eu",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "67151",
+"nom": "Gambsheim",
+"site": "https://mairie-gambsheim.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "67445",
+"nom": "Scherwiller",
+"site": "https://scherwiller.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "68091",
+"nom": "Fessenheim",
+"site": "https://fessenheim.fr",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "68126",
+"nom": "Hégenheim",
+"site": "https://www.ville-hegenheim.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "68258",
+"nom": "Pulversheim",
+"site": "https://pulversheim.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "68374",
+"nom": "Wintzenheim",
+"site": "https://www.ville-wintzenheim.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "68375",
+"nom": "Wittelsheim",
+"site": "https://mairie-wittelsheim.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "69064",
+"nom": "Condrieu",
+"site": "https://www.condrieu.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "69096",
+"nom": "Grigny-sur-Rhône",
+"site": "https://www.grignysurrhone.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "69163",
+"nom": "Quincieux",
+"site": "https://www.quincieux.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "69284",
+"nom": "Montanay",
+"site": "https://www.commune-montanay.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "69291",
+"nom": "Saint-Symphorien-d'Ozon",
+"site": "https://www.saintsymphoriendozon.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "69298",
+"nom": "Toussieu",
+"site": "https://mairie-toussieu.fr",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "71306",
+"nom": "Montceau-les-Mines",
+"site": "https://www.montceaulesmines.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "71475",
+"nom": "Saint-Rémy",
+"site": "https://www.saint-remy71.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "72132",
+"nom": "La Ferté-Bernard",
+"site": "https://www.la-ferte-bernard.fr",
+"forme": "tribe",
+"n": 8
+},
+{
+"insee": "72269",
+"nom": "Saint-Calais",
+"site": "https://www.saint-calais.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "72328",
+"nom": "Sargé-lès-le-Mans",
+"site": "https://www.sargeleslemans.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "72334",
+"nom": "Sillé-le-Guillaume",
+"site": "https://www.sille-le-guillaume.fr",
+"forme": "creasit"
+},
+{
+"insee": "73011",
+"nom": "Albertville",
+"site": "https://www.albertville.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "73051",
+"nom": "Le Bourget-du-Lac",
+"site": "https://www.lebourgetdulac.fr",
+"forme": "creasit"
+},
+{
+"insee": "73103",
+"nom": "Drumettaz-Clarafond",
+"site": "https://www.drumettaz-clarafond.com",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "74008",
+"nom": "Ambilly",
+"site": "https://ambilly.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "74123",
+"nom": "Faverges-Seythenex",
+"site": "https://www.faverges-seythenex.fr",
+"forme": "tribe",
+"n": 17
+},
+{
+"insee": "74288",
+"nom": "Valleiry",
+"site": "https://www.valleiry.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "76192",
+"nom": "Criel-sur-Mer",
+"site": "https://www.criel-sur-mer.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "76231",
+"nom": "Elbeuf",
+"site": "https://www.mairie-elbeuf.fr",
+"forme": "tribe",
+"n": 8
+},
+{
+"insee": "76329",
+"nom": "Gruchet-le-Valasse",
+"site": "https://www.gruchet-le-valasse.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "77142",
+"nom": "Crécy-la-Chapelle",
+"site": "https://www.crecylachapelle.eu",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "77330",
+"nom": "Nanteuil-lès-Meaux",
+"site": "https://www.nanteuil-les-meaux.fr",
+"forme": "creasit"
+},
+{
+"insee": "77352",
+"nom": "Ozouer-le-Voulgis",
+"site": "https://www.village-ozouer-le-voulgis.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "77409",
+"nom": "Saint-Germain-Laval",
+"site": "https://www.saint-germain-laval.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "77450",
+"nom": "Servon",
+"site": "https://www.servon.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "77479",
+"nom": "Vaires-sur-Marne",
+"site": "https://www.vairessurmarne.com",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "77533",
+"nom": "Vulaines-sur-Seine",
+"site": "https://www.vulaines-sur-seine.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "78220",
+"nom": "Les Essarts-le-Roi",
+"site": "https://www.essarts-le-roi.org",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "78354",
+"nom": "Magnanville",
+"site": "https://www.magnanville.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "78683",
+"nom": "Villiers-Saint-Frédéric",
+"site": "https://www.mairie-villiers-saint-frederic.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "79079",
+"nom": "Mauléon",
+"site": "https://www.mauleon.fr",
+"forme": "tribe",
+"n": 27
+},
+{
+"insee": "79100",
+"nom": "Coulon",
+"site": "https://www.ville-coulon.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "79162",
+"nom": "Magné",
+"site": "https://www.ville-magne.fr",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "79185",
+"nom": "Aigondigné",
+"site": "https://www.aigondigne.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "79195",
+"nom": "Nueil-les-Aubiers",
+"site": "https://www.ville-nueil-les-aubiers.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "80164",
+"nom": "Camon",
+"site": "https://www.camon.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "80212",
+"nom": "Corbie",
+"site": "https://www.mairie-corbie.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "80533",
+"nom": "Mers-les-Bains",
+"site": "https://www.merslesbains.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "82112",
+"nom": "Moissac",
+"site": "https://www.moissac.fr",
+"forme": "tribe",
+"n": 13
+},
+{
+"insee": "83001",
+"nom": "Les Adrets-de-l'Estérel",
+"site": "https://www.lesadretsdelesterel.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "83027",
+"nom": "La Cadière-d'Azur",
+"site": "https://lacadieredazur.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "83070",
+"nom": "Le Lavandou",
+"site": "https://le-lavandou.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "83088",
+"nom": "Néoules",
+"site": "https://www.neoules.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "83097",
+"nom": "Pourrières",
+"site": "https://pourrieres.net",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "83144",
+"nom": "La Valette-du-Var",
+"site": "https://www.lavalette83.fr",
+"forme": "tribe",
+"n": 14
+},
+{
+"insee": "84047",
+"nom": "Gargas",
+"site": "https://www.gargas.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "84065",
+"nom": "Lauris",
+"site": "https://www.lauris.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "84131",
+"nom": "Taillades",
+"site": "https://www.lestaillades.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "85001",
+"nom": "L'Aiguillon-la-Presqu'île",
+"site": "https://www.laiguillonlapresquile.fr",
+"forme": "tribe",
+"n": 7
+},
+{
+"insee": "85008",
+"nom": "Aubigny-Les Clouzeaux",
+"site": "https://www.aubigny-les-clouzeaux.fr",
+"forme": "creasit"
+},
+{
+"insee": "85031",
+"nom": "Le Boupère",
+"site": "https://www.boupere.fr",
+"forme": "creasit"
+},
+{
+"insee": "85051",
+"nom": "Chantonnay",
+"site": "https://www.ville-chantonnay.fr",
+"forme": "creasit"
+},
+{
+"insee": "85070",
+"nom": "Coëx",
+"site": "https://ville-coex.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "85084",
+"nom": "Essarts-en-Bocage",
+"site": "https://www.essartsenbocage.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "85090",
+"nom": "Sèvremont",
+"site": "https://www.sevremont.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "85114",
+"nom": "Jard-sur-Mer",
+"site": "https://www.ville-jardsurmer.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "85152",
+"nom": "Les Achards",
+"site": "https://www.lesachards.com",
+"forme": "tribe",
+"n": 9
+},
+{
+"insee": "85162",
+"nom": "Rives-d'Autise",
+"site": "https://www.rives-autise.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "85213",
+"nom": "Rives de l'Yon",
+"site": "https://www.rivesdelyon.fr",
+"forme": "creasit"
+},
+{
+"insee": "85222",
+"nom": "Saint-Gilles-Croix-de-Vie",
+"site": "https://www.saintgillescroixdevie.fr",
+"forme": "creasit"
+},
+{
+"insee": "85236",
+"nom": "Saint-Julien-des-Landes",
+"site": "https://www.stjuliendeslandes.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "85294",
+"nom": "La Tranche-sur-Mer",
+"site": "https://www.latranchesurmer.fr",
+"forme": "creasit"
+},
+{
+"insee": "86163",
+"nom": "Montamisé",
+"site": "https://www.montamise.fr",
+"forme": "creasit"
+},
+{
+"insee": "87114",
+"nom": "Panazol",
+"site": "https://www.mairie-panazol.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "90008",
+"nom": "Bavilliers",
+"site": "https://bavilliers.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "91216",
+"nom": "Épinay-sur-Orge",
+"site": "https://www.ville-epinay-sur-orge.fr",
+"forme": "tribe",
+"n": 19
+},
+{
+"insee": "91315",
+"nom": "Itteville",
+"site": "https://www.itteville.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "91330",
+"nom": "Lardy",
+"site": "https://www.ville-lardy.fr",
+"forme": "tribe",
+"n": 7
+},
+{
+"insee": "91552",
+"nom": "Saint-Germain-lès-Arpajon",
+"site": "https://ville-sgla.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "94074",
+"nom": "Valenton",
+"site": "https://www.valenton.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "95652",
+"nom": "Viarmes",
+"site": "https://www.viarmes.fr",
+"forme": "tribe",
+"n": 2
+}
+]
