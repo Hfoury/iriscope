@@ -1,0 +1,20 @@
+name: diag-voisins-geo
+on:
+  push:
+    branches: [diag-marches-mairies]
+    paths: [outils/voisins-geo-entree.json]
+permissions:
+  contents: write
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 outils/voisins-geo.py
+      - continue-on-error: true
+        run: |
+          git config user.name robot; git config user.email robot@users.noreply.github.com
+          cp voisins-geo-sortie.json /tmp/ && git fetch origin diag-marches-mairies-sortie
+          git checkout -q -B s origin/diag-marches-mairies-sortie && cp /tmp/voisins-geo-sortie.json . && git add voisins-geo-sortie.json
+          git commit -qm "geo voisins" && git push -q origin s:diag-marches-mairies-sortie

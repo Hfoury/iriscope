@@ -1,0 +1,345 @@
+[
+{
+"i": "iri-v-ch-q52274-1",
+"q": "Cully, Bourg-en-Lavaux",
+"pays": "ch",
+"lat": 46.5,
+"lon": 6.716666666
+},
+{
+"i": "iri-v-ch-q52261-1",
+"q": "Place du Marché, Bex",
+"pays": "ch",
+"lat": 46.25,
+"lon": 7.016666666
+},
+{
+"i": "iri-v-be-q455969-1",
+"q": "Rue Joseph Wauters, Amay",
+"pays": "be",
+"lat": 50.5478,
+"lon": 5.3192
+},
+{
+"i": "iri-v-be-q667790-1",
+"q": "Parking du jeu de balle, Deux-Acren, Lessines",
+"pays": "be",
+"lat": 50.7117,
+"lon": 3.83
+},
+{
+"i": "iri-v-be-q665761-3",
+"q": "Place de la Rabecque, Ploegsteert, Comines-Warneton",
+"pays": "be",
+"lat": 50.766666666,
+"lon": 3.0
+},
+{
+"i": "iri-v-ch-q69525-1",
+"q": "Place du Marché, Payerne",
+"pays": "ch",
+"lat": 46.816666666,
+"lon": 6.933333333
+},
+{
+"i": "iri-v-ch-q69845-1",
+"q": "Esplanade de la salle communale, Meinier",
+"pays": "ch",
+"lat": 46.243,
+"lon": 6.23511
+},
+{
+"i": "iri-v-be-q667987-1",
+"q": "Place de La Hestre, Manage",
+"pays": "be",
+"lat": 50.5,
+"lon": 4.233333333
+},
+{
+"i": "iri-v-be-q696104-1",
+"q": "Place Communale, Noville-les-Bois, Fernelmont",
+"pays": "be",
+"lat": 50.5536,
+"lon": 4.9856
+},
+{
+"i": "iri-v-be-q682105-1",
+"q": "Esplanade de la Libération, Dison",
+"pays": "be",
+"lat": 50.616666666,
+"lon": 5.85
+},
+{
+"i": "iri-v-be-q713615-1",
+"q": "Parking du cabinet rural, Rendeux",
+"pays": "be",
+"lat": 50.234166666,
+"lon": 5.503888888
+},
+{
+"i": "iri-v-be-q668187-1",
+"q": "Grand-Place, Momignies",
+"pays": "be",
+"lat": 50.029444,
+"lon": 4.166667
+},
+{
+"i": "iri-v-ch-q65643-1",
+"q": "Place de l'école primaire, Corsier",
+"pays": "ch",
+"lat": 46.26213,
+"lon": 6.2283
+},
+{
+"i": "iri-v-be-q675960-1",
+"q": "Centre-ville, Arlon",
+"pays": "be",
+"lat": 49.683611111,
+"lon": 5.816666666
+},
+{
+"i": "iri-v-ch-q64027-1",
+"q": "Place Saint-Martin, Nyon",
+"pays": "ch",
+"lat": 46.381961666,
+"lon": 6.23888
+},
+{
+"i": "iri-v-be-q12887-1",
+"q": "Square Riga, Schaerbeek",
+"pays": "be",
+"lat": 50.8675,
+"lon": 4.373611111
+},
+{
+"i": "iri-v-be-q12887-3",
+"q": "Place Saint-Servais, Schaerbeek",
+"pays": "be",
+"lat": 50.8675,
+"lon": 4.373611111
+},
+{
+"i": "iri-v-be-q12887-4",
+"q": "Place des Chasseurs Ardennais, Schaerbeek",
+"pays": "be",
+"lat": 50.8675,
+"lon": 4.373611111
+},
+{
+"i": "iri-v-be-q181314-1",
+"q": "Rue Haute, Wavre",
+"pays": "be",
+"lat": 50.716666666,
+"lon": 4.6
+},
+{
+"i": "iri-v-ch-q68308-1",
+"q": "Place du Marché, Bulle",
+"pays": "ch",
+"lat": 46.616666666,
+"lon": 7.05
+},
+{
+"i": "iri-v-be-q134121-1",
+"q": "Boulevard Frère Orban, Namur",
+"pays": "be",
+"lat": 50.466666666,
+"lon": 4.866666666
+},
+{
+"i": "iri-v-be-q374861-1",
+"q": "Grand Place, Rebecq",
+"pays": "be",
+"lat": 50.65,
+"lon": 4.133333333
+},
+{
+"i": "iri-v-be-q666813-1",
+"q": "Place de l'Hôtel de Ville, Frasnes-lez-Buissenal, Frasnes-lez-Anvaing",
+"pays": "be",
+"lat": 50.666666666,
+"lon": 3.616666666
+},
+{
+"i": "iri-v-be-q666813-2",
+"q": "Maison de Village, Anvaing, Frasnes-lez-Anvaing",
+"pays": "be",
+"lat": 50.666666666,
+"lon": 3.616666666
+},
+{
+"i": "iri-v-be-q95096-1",
+"q": "Grand-Place, Ath",
+"pays": "be",
+"lat": 50.631139,
+"lon": 3.776941
+},
+{
+"i": "iri-v-ch-q64065-1",
+"q": "Pont-Rouge, Lancy",
+"pays": "ch",
+"lat": 46.18969,
+"lon": 6.11578
+},
+{
+"i": "iri-v-ch-q64065-2",
+"q": "Place des Ormeaux, Lancy",
+"pays": "ch",
+"lat": 46.18969,
+"lon": 6.11578
+},
+{
+"i": "iri-v-ch-q64065-3",
+"q": "Place du Premier-Août, Lancy",
+"pays": "ch",
+"lat": 46.18969,
+"lon": 6.11578
+},
+{
+"i": "iri-v-be-q194037-1",
+"q": "Seraing centre, Seraing",
+"pays": "be",
+"lat": 50.5986,
+"lon": 5.5122
+},
+{
+"i": "iri-v-be-q194037-2",
+"q": "Merlot, Seraing",
+"pays": "be",
+"lat": 50.5986,
+"lon": 5.5122
+},
+{
+"i": "iri-v-be-q272243-1",
+"q": "Place Saint-Josse, Saint-Josse-ten-Noode",
+"pays": "be",
+"lat": 50.850833333,
+"lon": 4.369166666
+},
+{
+"i": "iri-v-be-q272243-2",
+"q": "Esplanade Saint-Lazare, Saint-Josse-ten-Noode",
+"pays": "be",
+"lat": 50.850833333,
+"lon": 4.369166666
+},
+{
+"i": "iri-v-ch-q70254-1",
+"q": "Chemin du Village 12, Romanel-sur-Lausanne",
+"pays": "ch",
+"lat": 46.566666666,
+"lon": 6.6
+},
+{
+"i": "iri-v-be-q713300-1",
+"q": "Place Albert Ier, Florenville",
+"pays": "be",
+"lat": 49.698333333,
+"lon": 5.31
+},
+{
+"i": "iri-v-be-q95112-1",
+"q": "Place de Blaton, Bernissart",
+"pays": "be",
+"lat": 50.483333333,
+"lon": 3.65
+},
+{
+"i": "iri-v-be-q207095-1",
+"q": "Avenue Delchambre, Huy",
+"pays": "be",
+"lat": 50.516666666,
+"lon": 5.233333333
+},
+{
+"i": "iri-v-be-q39865-1",
+"q": "Place Royale, Spa",
+"pays": "be",
+"lat": 50.492277196,
+"lon": 5.862210536
+},
+{
+"i": "iri-v-be-q669088-1",
+"q": "Place communale, Silly",
+"pays": "be",
+"lat": 50.65,
+"lon": 3.916666666
+},
+{
+"i": "iri-v-ch-q52743-1",
+"q": "Grand-Rue, Le Sentier, Le Chenit",
+"pays": "ch",
+"lat": 46.6,
+"lon": 6.233333333
+},
+{
+"i": "iri-v-be-q274522-1",
+"q": "Rue de la Gare, Éghezée",
+"pays": "be",
+"lat": 50.583333333,
+"lon": 4.916666666
+},
+{
+"i": "iri-v-ch-q65277-1",
+"q": "Place du Village, Confignon",
+"pays": "ch",
+"lat": 46.183354,
+"lon": 6.083323
+},
+{
+"i": "iri-v-ch-q70202-1",
+"q": "Place du Forum, Moudon",
+"pays": "ch",
+"lat": 46.66871,
+"lon": 6.79743
+},
+{
+"i": "iri-v-ch-q71-1",
+"q": "Place du Pré-l'Évêque, Genève",
+"pays": "ch",
+"lat": 46.2,
+"lon": 6.15
+},
+{
+"i": "iri-v-ch-q71-5",
+"q": "Plaine de Plainpalais, Genève",
+"pays": "ch",
+"lat": 46.2,
+"lon": 6.15
+},
+{
+"i": "iri-v-ch-q71-6",
+"q": "Place de la Fusterie, Genève",
+"pays": "ch",
+"lat": 46.2,
+"lon": 6.15
+},
+{
+"i": "iri-v-ch-q71-7",
+"q": "Boulevard Helvétique, Genève",
+"pays": "ch",
+"lat": 46.2,
+"lon": 6.15
+},
+{
+"i": "iri-v-ch-q71-9",
+"q": "Place des Grottes, Genève",
+"pays": "ch",
+"lat": 46.2,
+"lon": 6.15
+},
+{
+"i": "iri-v-ch-q71-10",
+"q": "Rue de Coutance, Genève",
+"pays": "ch",
+"lat": 46.2,
+"lon": 6.15
+},
+{
+"i": "iri-v-ch-q71-11",
+"q": "Rue du Léman, Genève",
+"pays": "ch",
+"lat": 46.2,
+"lon": 6.15
+}
+]
