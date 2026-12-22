@@ -6,6 +6,12 @@ on:
       pop_min:
         description: Population minimale des communes
         default: '2000'
+      ref:
+        description: Branche à essayer
+        default: main
+      essai:
+        description: '1 = essai du lecteur des mairies au lieu du relevé'
+        default: '0'
 permissions:
   contents: read
 jobs:
@@ -14,9 +20,11 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - env:
           POP_MIN: ${{ inputs.pop_min }}
-        run: node outils/diag-agendas-mairies.mjs
+        run: if [ "${{ inputs.essai }}" = "1" ]; then node outils/essai-mairies.mjs; else node outils/diag-agendas-mairies.mjs; fi
