@@ -16772,6 +16772,26 @@
   }
  },
  {
+  "i": "iri-mc-condamine",
+  "lat": 43.7353,
+  "lon": 7.4204,
+  "t": {
+   "name": "Marché de la Condamine",
+   "addr:street": "Place d'Armes",
+   "addr:city": "Monaco",
+   "opening_hours": "Tous les matins, de 7 h à 13 h",
+   "iri:oh": "Mo-Su 07:00-13:00",
+   "description": "Halle gourmande tous les jours jusqu'à 15 h 30 ; pendant les travaux de la halle (depuis janvier 2026), les commerçants sont sur la place d'Armes",
+   "website": "https://www.visitmonaco.com/fr/lieu/shopping/321/marche-de-la-condamine",
+   "iri:src": "Direction du Tourisme de Monaco",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node4416171690",
+   "way201286353"
+  ]
+ },
+ {
   "i": "iri-dt-000587b1",
   "lat": 47.90873,
   "lon": 6.97433,
