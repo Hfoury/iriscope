@@ -1,0 +1,21 @@
+name: diag-marches-mairies
+on:
+  push:
+    branches: [diag-marches-mairies]
+    paths: [outils/marches-mairies.py, outils/marches-mairies-liste.json]
+permissions:
+  contents: write
+jobs:
+  lire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 outils/marches-mairies.py
+      - run: |
+          git config user.name "robot"; git config user.email "robot@users.noreply.github.com"
+          git checkout --orphan diag-marches-mairies-sortie
+          git rm -rfq --cached .
+          git add -f marches-mairies-sortie.json
+          git commit -qm "sortie"
+          git push -f origin diag-marches-mairies-sortie
