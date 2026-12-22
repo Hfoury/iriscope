@@ -1,0 +1,34 @@
+name: Diag marches DATAtourisme
+
+# Relevé ponctuel (22 déc 2026) des marchés publiés par les offices de tourisme dans DATAtourisme.
+# Se lance à chaque envoi sur la branche diag-marches-dt ; le résultat va sur la branche diag-marches-dt-sortie.
+on:
+  push:
+    branches: [diag-marches-dt]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collecte
+        env:
+          DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
+        run: node outils/marches-dt.mjs sortie
+      - name: Publication
+        run: |
+          cd sortie
+          git init -q -b diag-marches-dt-sortie
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Marchés DATAtourisme du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" diag-marches-dt-sortie
