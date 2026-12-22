@@ -1,1818 +1,6422 @@
 {
- "10003": {
-  "commune": "Aix-en-Othe",
-  "site": "https://www.aix-villemaur-palis.fr"
- },
- "10018": {
-  "commune": "Auxon",
-  "site": "https://auxon.fr/"
- },
- "10033": {
-  "commune": "Bar-sur-Aube",
-  "site": "https://www.barsuraube.fr/"
- },
- "10034": {
-  "commune": "Bar-sur-Seine",
-  "site": "http://www.bar-sur-seine.fr"
- },
- "10064": {
-  "commune": "Brienne-le-Château",
-  "site": "https://ville-brienne-le-chateau.fr/"
- },
- "10080": {
-  "commune": "Chaource",
-  "site": "http://www.chaource.fr"
- },
- "10123": {
-  "commune": "Dienville",
-  "site": "http://www.commune-de-dienville.com"
- },
- "10224": {
-  "commune": "Marigny-le-Châtel",
-  "site": "http://www.marignylechatel.fr"
- },
- "10233": {
-  "commune": "Méry-sur-Seine",
-  "site": "http://www.mery-sur-seine.fr"
- },
- "10238": {
-  "commune": "Mesnil-Saint-Père",
-  "site": "https://mesnil-saint-pere.com/"
- },
- "10268": {
-  "commune": "Nogent-sur-Seine",
-  "site": "https://www.nogentsurseine.fr/"
- },
- "10323": {
-  "commune": "Romilly-sur-Seine",
-  "site": "http://www.ville-romilly-sur-seine.fr"
- },
- "10387": {
-  "commune": "Troyes",
-  "site": "https://www.ville-troyes.fr"
- },
- "13001": {
-  "commune": "Aix-en-Provence",
-  "site": "https://www.aixenprovence.fr"
- },
- "13004": {
-  "commune": "Arles",
-  "site": "https://arles.fr/"
- },
- "13005": {
-  "commune": "Aubagne",
-  "site": "https://www.aubagne.fr/"
- },
- "13007": {
-  "commune": "Auriol",
-  "site": "https://mairie-auriol.fr/"
- },
- "13009": {
-  "commune": "La Barben",
-  "site": "http://www.labarben.fr"
- },
- "13019": {
-  "commune": "Cabriès",
-  "site": "https://www.cabries.fr/"
- },
- "13027": {
-  "commune": "Châteaurenard",
-  "site": "https://www.chateaurenard.com/"
- },
- "13028": {
-  "commune": "La Ciotat",
-  "site": "https://www.laciotat.com/"
- },
- "13039": {
-  "commune": "Fos-sur-Mer",
-  "site": "https://www.fossurmer.fr/"
- },
- "13041": {
-  "commune": "Gardanne",
-  "site": "http://www.ville-gardanne.fr"
- },
- "13042": {
-  "commune": "Gémenos",
-  "site": "https://www.mairie-gemenos.fr/"
- },
- "13044": {
-  "commune": "Grans",
-  "site": "http://www.grans.fr"
- },
- "13056": {
-  "commune": "Martigues",
-  "site": "https://www.ville-martigues.fr/"
- },
- "13058": {
-  "commune": "Maussane-les-Alpilles",
-  "site": "https://www.maussanelesalpilles.fr/"
- },
- "13074": {
-  "commune": "Peyrolles-en-Provence",
-  "site": "https://www.peyrolles-en-provence.fr"
- },
- "13081": {
-  "commune": "Rognac",
-  "site": "https://www.ville-rognac.fr/"
- },
- "13083": {
-  "commune": "Rognonas",
-  "site": "https://www.rognonas.fr"
- },
- "13085": {
-  "commune": "Roquefort-la-Bédoule",
-  "site": "http://www.roquefort-labedoule.fr"
- },
- "13094": {
-  "commune": "Saint-Étienne-du-Grès",
-  "site": "https://saintetiennedugres.com/"
- },
- "13097": {
-  "commune": "Saint-Martin-de-Crau",
-  "site": "https://www.saintmartindecrau.fr/"
- },
- "13100": {
-  "commune": "Saint-Rémy-de-Provence",
-  "site": "https://www.mairie-saintremydeprovence.com/"
- },
- "13103": {
-  "commune": "Salon-de-Provence",
-  "site": "https://www.salondeprovence.fr/"
- },
- "13109": {
-  "commune": "Le Tholonet",
-  "site": "https://letholonet.fr/"
- },
- "13110": {
-  "commune": "Trets",
-  "site": "https://www.trets.fr"
- },
- "13112": {
-  "commune": "Velaux",
-  "site": "https://www.velaux.fr/"
- },
- "13113": {
-  "commune": "Venelles",
-  "site": "https://www.venelles.fr/"
- },
- "13117": {
-  "commune": "Vitrolles",
-  "site": "https://www.vitrolles13.fr/"
- },
- "13202": {
-  "commune": "Marseille - 2e et 3e arrondissements",
-  "site": "http://www.mairie-marseille2-3.com"
- },
- "13205": {
-  "commune": "Marseille - 4e et 5e arrondissements",
-  "site": "https://marseille4-5.fr"
- },
- "13208": {
-  "commune": "Marseille - 6e et 8e arrondissements",
-  "site": "https://mairie-marseille6-8.fr/"
- },
- "13212": {
-  "commune": "Marseille - 11e et 12e arrondissements",
-  "site": "https://marseille1112.fr/"
- },
- "13214": {
-  "commune": "Marseille - 13e et 14e arrondissements",
-  "site": "https://mairie13-14.marseille.fr/"
- },
- "13215": {
-  "commune": "Marseille - 15e et 16e arrondissements",
-  "site": "https://mairie-marseille15-16.fr"
- },
- "14020": {
-  "commune": "Argences",
-  "site": "https://www.argences.com/"
- },
- "14027": {
-  "commune": "Les Monts d'Aunay",
-  "site": "https://lesmontsdaunay.fr/"
- },
- "14035": {
-  "commune": "Balleroy-sur-Drôme",
-  "site": "https://balleroy-sur-drome.fr"
- },
- "14047": {
-  "commune": "Bayeux",
-  "site": "http://www.bayeux.fr"
- },
- "14061": {
-  "commune": "Souleuvre-en-Bocage",
-  "site": "http://www.souleuvreenbocage.fr"
- },
- "14079": {
-  "commune": "Blonville-sur-Mer",
-  "site": "https://blonville.fr"
- },
- "14117": {
-  "commune": "Cabourg",
-  "site": "https://www.cabourg.fr/"
- },
- "14118": {
-  "commune": "Caen",
-  "site": "https://caen.fr/"
- },
- "14123": {
-  "commune": "Cairon",
-  "site": "https://www.cairon.fr/fr/"
- },
- "14167": {
-  "commune": "Colombelles",
-  "site": "https://www.colombelles.fr/"
- },
- "14174": {
-  "commune": "Condé-en-Normandie",
-  "site": "https://www.condenormandie.fr/"
- },
- "14225": {
-  "commune": "Dives-sur-Mer",
-  "site": "https://www.dives-sur-mer.fr"
- },
- "14228": {
-  "commune": "Douvres-la-Délivrande",
-  "site": "https://www.douvres-la-delivrande.fr/"
- },
- "14229": {
-  "commune": "Dozulé",
-  "site": "https://dozule.fr/"
- },
- "14257": {
-  "commune": "Évrecy",
-  "site": "https://www.ville-evrecy.fr/"
- },
- "14258": {
-  "commune": "Falaise",
-  "site": "https://www.falaise.fr/"
- },
- "14274": {
-  "commune": "Fontaine-Étoupefour",
-  "site": "https://www.fontaine-etoupefour.fr"
- },
- "14312": {
-  "commune": "Grandcamp-Maisy",
-  "site": "https://www.grandcampmaisy.fr/"
- },
- "14327": {
-  "commune": "Hérouville-Saint-Clair",
-  "site": "https://www.herouville.net/"
- },
- "14333": {
-  "commune": "Honfleur",
-  "site": "https://www.ville-honfleur.com"
- },
- "14338": {
-  "commune": "Houlgate",
-  "site": "https://www.ville-houlgate.fr/"
- },
- "14354": {
-  "commune": "Langrune-sur-Mer",
-  "site": "https://www.mairie-langrune-sur-mer.fr/"
- },
- "14366": {
-  "commune": "Lisieux",
-  "site": "https://www.ville-lisieux.fr/fr/"
- },
- "14370": {
-  "commune": "Le Molay-Littry",
-  "site": "https://www.ville-molay-littry.fr"
- },
- "14384": {
-  "commune": "Luc-sur-Mer",
-  "site": "http://www.luc-sur-mer.fr"
- },
- "14452": {
-  "commune": "Morteaux-Couliboeuf",
-  "site": "https://www.morteaux-couliboeuf.fr"
- },
- "14460": {
-  "commune": "Moyaux",
-  "site": "https://moyaux.fr/"
- },
- "14514": {
-  "commune": "Pont-l'Évêque",
-  "site": "https://www.pontleveque.fr/"
- },
- "14515": {
-  "commune": "Port-en-Bessin-Huppain",
-  "site": "https://www.portenbessin-huppain.fr/"
- },
- "14516": {
-  "commune": "Potigny",
-  "site": "http://www.potigny.fr"
- },
- "14654": {
-  "commune": "Saint-Pierre-en-Auge",
-  "site": "https://www.saint-pierre-en-auge.fr/"
- },
- "14659": {
-  "commune": "Saint-Sylvain",
-  "site": "https://www.saint-sylvain.fr/"
- },
- "14692": {
-  "commune": "Tilly-sur-Seulles",
-  "site": "https://tilly-sur-seulles.fr/"
- },
- "14711": {
-  "commune": "Trévières",
-  "site": "https://www.trevieres.com"
- },
- "14712": {
-  "commune": "Troarn",
-  "site": "https://troarn.fr"
- },
- "14738": {
-  "commune": "Verson",
-  "site": "https://www.ville-verson.fr/"
- },
- "14745": {
-  "commune": "Vierville-sur-Mer",
-  "site": "https://viervillesurmer.wixsite.com/mairie"
- },
- "14754": {
-  "commune": "Villers-sur-Mer",
-  "site": "https://www.villers-sur-mer.fr/"
- },
- "14764": {
-  "commune": "Pont-d'Ouilly",
-  "site": "https://www.pont-douilly.fr/"
- },
- "17019": {
-  "commune": "Ars-en-Ré",
-  "site": "https://www.arsenre.fr"
- },
- "17024": {
-  "commune": "Aulnay-de-Saintonge",
-  "site": "https://www.aulnay-de-saintonge.fr"
- },
- "17051": {
-  "commune": "Le Bois-Plage-en-Ré",
-  "site": "https://www.leboisplage.com/"
- },
- "17058": {
-  "commune": "Bourcefranc-le-Chapus",
-  "site": "http://www.bourcefranc-le-chapus.fr"
- },
- "17093": {
-  "commune": "Le Château-d'Oléron",
-  "site": "https://www.lechateaudoleron.fr/"
- },
- "17121": {
-  "commune": "La Couarde-sur-Mer",
-  "site": "https://www.lacouardesurmer.fr/"
- },
- "17131": {
-  "commune": "Cozes",
-  "site": "http://cozes.fr"
- },
- "17161": {
-  "commune": "La Flotte",
-  "site": "https://www.laflotte.fr/"
- },
- "17163": {
-  "commune": "Fontaines-d'Ozillac",
-  "site": "https://fontainesdozillac.fr/"
- },
- "17168": {
-  "commune": "Fouras",
-  "site": "http://www.fouras-les-bains.fr"
- },
- "17194": {
-  "commune": "La Jarrie",
-  "site": "https://lajarrie.fr/"
- },
- "17207": {
-  "commune": "Loix",
-  "site": "https://www.loix.fr"
- },
- "17222": {
-  "commune": "Marsilly",
-  "site": "https://www.marsilly.fr/"
- },
- "17224": {
-  "commune": "Matha",
-  "site": "https://www.matha17.fr/"
- },
- "17225": {
-  "commune": "Les Mathes",
-  "site": "https://mairie-lesmatheslapalmyre.com/"
- },
- "17230": {
-  "commune": "Meschers-sur-Gironde",
-  "site": "http://www.meschers.com"
- },
- "17278": {
-  "commune": "Pisany",
-  "site": "https://www.mairie-pisany17.com/"
- },
- "17283": {
-  "commune": "Pons",
-  "site": "https://www.pons-ville.fr/"
- },
- "17286": {
-  "commune": "Les Portes-en-Ré",
-  "site": "https://www.lesportesenre.fr"
- },
- "17297": {
-  "commune": "Rivedoux-Plage",
-  "site": "http://www.rivedoux-plage.fr"
- },
- "17299": {
-  "commune": "Rochefort",
-  "site": "https://www.ville-rochefort.fr/"
- },
- "17306": {
-  "commune": "Royan",
-  "site": "https://www.ville-royan.fr/"
- },
- "17331": {
-  "commune": "Saint-Genis-de-Saintonge",
-  "site": "https://saintgenis17.fr/"
- },
- "17333": {
-  "commune": "Saint-Georges-de-Didonne",
-  "site": "https://www.saintgeorgesdedidonne.fr/"
- },
- "17337": {
-  "commune": "Saint-Georges-d'Oléron",
-  "site": "https://www.saintgeorgesdoleron.com"
- },
- "17347": {
-  "commune": "Saint-Jean-d'Angély",
-  "site": "https://www.angely.net/"
- },
- "17353": {
-  "commune": "Saint-Laurent-de-la-Prée",
-  "site": "https://www.saintlaurentdelapree.fr"
- },
- "17360": {
-  "commune": "Sainte-Marie-de-Ré",
-  "site": "https://sainte-marie-de-re.fr"
- },
- "17369": {
-  "commune": "Saint-Martin-de-Ré",
-  "site": "https://www.saint-martin-de-re.fr"
- },
- "17385": {
-  "commune": "Saint-Pierre-d'Oléron",
-  "site": "https://www.saintpierreoleron.com/"
- },
- "17387": {
-  "commune": "Saint-Porchaire",
-  "site": "http://www.st-porchaire.fr"
- },
- "17397": {
-  "commune": "Saint-Savinien",
-  "site": "http://www.saint-savinien.fr"
- },
- "17415": {
-  "commune": "Saintes",
-  "site": "https://www.ville-saintes.fr/"
- },
- "17452": {
-  "commune": "La Tremblade",
-  "site": "https://www.la-tremblade.fr/"
- },
- "17461": {
-  "commune": "Vaux-sur-Mer",
-  "site": "http://www.vaux-sur-mer.fr"
- },
- "17485": {
-  "commune": "Le Grand-Village-Plage",
-  "site": "https://www.legrandvillageplage.fr/"
- },
- "28051": {
-  "commune": "Bonneval",
-  "site": "http://www.ville-bonneval.eu"
- },
- "28088": {
-  "commune": "Châteaudun",
-  "site": "https://www.ville-chateaudun.fr/"
- },
- "28103": {
-  "commune": "Saint-Hilaire-sur-Yerre",
-  "site": "https://www.cloyeslestroisrivieres.fr"
- },
- "28134": {
-  "commune": "Dreux",
-  "site": "https://dreux.com/"
- },
- "28140": {
-  "commune": "Épernon",
-  "site": "https://ville-epernon.fr/"
- },
- "28158": {
-  "commune": "Fontenay-sur-Eure",
-  "site": "https://mairie107.wixsite.com/fontenay-sur-eure"
- },
- "28201": {
-  "commune": "Jouy",
-  "site": "https://jouy28.com/"
- },
- "28214": {
-  "commune": "La Loupe",
-  "site": "http://www.ville-la-loupe.com"
- },
- "28227": {
-  "commune": "Maintenon",
-  "site": "https://www.maintenon.fr/"
- },
- "28229": {
-  "commune": "Mainvilliers",
-  "site": "https://www.ville-mainvilliers.fr"
- },
- "28236": {
-  "commune": "Arcisses",
-  "site": "https://www.arcisses.fr"
- },
- "28279": {
-  "commune": "Nogent-le-Roi",
-  "site": "https://nogentleroi.fr/"
- },
- "28280": {
-  "commune": "Nogent-le-Rotrou",
-  "site": "https://www.ville-nogentlerotrou.fr/"
- },
- "28337": {
-  "commune": "Saint-Georges-sur-Eure",
-  "site": "https://saint-georges-sur-eure.fr/"
- },
- "28417": {
-  "commune": "Villiers-le-Morhier",
-  "site": "https://villiers-le-morhier.com/"
- },
- "2A004": {
-  "commune": "Ajaccio",
-  "site": "https://ajaccio.corsica/"
- },
- "2A041": {
-  "commune": "Bonifacio",
-  "site": "http://www.bonifacio-mairie.fr"
- },
- "2A247": {
-  "commune": "Porto-Vecchio",
-  "site": "https://www.portivechju.corsica/"
- },
- "2A269": {
-  "commune": "Sari-Solenzara",
-  "site": "http://www.sarisolenzara.fr"
- },
- "2A272": {
-  "commune": "Sartène",
-  "site": "https://lapagelocale.fr/20100-sartene"
- },
- "35001": {
-  "commune": "Acigné",
-  "site": "https://www.ville-acigne.fr"
- },
- "35019": {
-  "commune": "Bazouges-la-Pérouse",
-  "site": "https://bazougeslaperouse.fr"
- },
- "35023": {
-  "commune": "Bédée",
-  "site": "https://www.ville-bedee.bzh/"
- },
- "35024": {
-  "commune": "Betton",
-  "site": "https://www.betton.fr"
- },
- "35032": {
-  "commune": "Bourgbarré",
-  "site": "https://www.bourgbarre.fr/"
- },
- "35040": {
-  "commune": "Breteil",
-  "site": "https://www.breteil.bzh"
- },
- "35047": {
-  "commune": "Bruz",
-  "site": "https://www.ville-bruz.fr"
- },
- "35049": {
-  "commune": "Cancale",
-  "site": "http://www.ville-cancale.fr"
- },
- "35051": {
-  "commune": "Cesson-Sévigné",
-  "site": "https://www.ville-cesson-sevigne.fr"
- },
- "35059": {
-  "commune": "La Chapelle-des-Fougeretz",
-  "site": "https://www.lachapelledesfougeretz.bzh/"
- },
- "35066": {
-  "commune": "Chartres-de-Bretagne",
-  "site": "https://www.chartresdebretagne.fr"
- },
- "35076": {
-  "commune": "Chavagne",
-  "site": "https://www.chavagne.fr"
- },
- "35079": {
-  "commune": "Chevaigné",
-  "site": "https://www.ville-chevaigne.fr"
- },
- "35088": {
-  "commune": "Corps-Nuds",
-  "site": "https://ville-de-corps-nuds.fr"
- },
- "35093": {
-  "commune": "Dinard",
-  "site": "https://www.ville-dinard.fr"
- },
- "35115": {
-  "commune": "Fougères",
-  "site": "https://fougeres.fr/"
- },
- "35120": {
-  "commune": "Gévezé",
-  "site": "https://www.ville-geveze.fr"
- },
- "35123": {
-  "commune": "Goven",
-  "site": "https://www.goven.fr"
- },
- "35125": {
-  "commune": "La Guerche-de-Bretagne",
-  "site": "https://www.laguerchedebretagne.fr"
- },
- "35126": {
-  "commune": "Guichen",
-  "site": "https://www.guichenpontrean.fr/"
- },
- "35127": {
-  "commune": "Guignen",
-  "site": "https://www.guignen.fr"
- },
- "35130": {
-  "commune": "Hédé-Bazouges",
-  "site": "https://hede-bazouges.fr"
- },
- "35131": {
-  "commune": "L'Hermitage",
-  "site": "https://www.ville-lhermitage.fr/"
- },
- "35135": {
-  "commune": "Irodouër",
-  "site": "http://www.mairie-irodouer.fr"
- },
- "35136": {
-  "commune": "Janzé",
-  "site": "https://www.janze.fr"
- },
- "35144": {
-  "commune": "Langan",
-  "site": "https://www.langan.fr"
- },
- "35162": {
-  "commune": "Louvigné-du-Désert",
-  "site": "https://www.louvignedudesert.org/"
- },
- "35165": {
-  "commune": "Marcillé-Robert",
-  "site": "https://www.marcille-robert.bzh/"
- },
- "35167": {
-  "commune": "Martigné-Ferchaud",
-  "site": "https://www.martigneferchaud.bzh/"
- },
- "35176": {
-  "commune": "Guipry-Messac",
-  "site": "https://www.guipry-messac.fr"
- },
- "35184": {
-  "commune": "Montauban-de-Bretagne",
-  "site": "https://www.montauban-de-bretagne.fr/"
- },
- "35188": {
-  "commune": "Montfort-sur-Meu",
-  "site": "https://www.montfort-sur-meu.bzh"
- },
- "35189": {
-  "commune": "Montgermont",
-  "site": "https://www.ville-montgermont.fr"
- },
- "35193": {
-  "commune": "Montreuil-le-Gast",
-  "site": "https://montreuil-le-gast.bzh/"
- },
- "35196": {
-  "commune": "Mordelles",
-  "site": "https://www.ville-mordelles.fr"
- },
- "35204": {
-  "commune": "Nouvoitou",
-  "site": "https://www.nouvoitou.fr/"
- },
- "35206": {
-  "commune": "Noyal-Châtillon-sur-Seiche",
-  "site": "https://www.ville-noyal-chatillon.fr"
- },
- "35210": {
-  "commune": "Pacé",
-  "site": "https://www.ville-pace.bzh/"
- },
- "35211": {
-  "commune": "Paimpont",
-  "site": "https://www.paimpont.bzh"
- },
- "35219": {
-  "commune": "Pipriac",
-  "site": "https://www.mairie-pipriac.fr/"
- },
- "35227": {
-  "commune": "Pleumeleuc",
-  "site": "https://www.pleumeleuc.bzh/"
- },
- "35228": {
-  "commune": "Pleurtuit",
-  "site": "https://www.pleurtuit.com"
- },
- "35236": {
-  "commune": "Redon",
-  "site": "https://www.redon.fr"
- },
- "35238": {
-  "commune": "Rennes",
-  "site": "https://metropole.rennes.fr"
- },
- "35239": {
-  "commune": "Retiers",
-  "site": "https://www.retiers.fr/"
- },
- "35240": {
-  "commune": "Le Rheu",
-  "site": "https://www.lerheu.fr"
- },
- "35245": {
-  "commune": "Romillé",
-  "site": "https://romille.fr/"
- },
- "35253": {
-  "commune": "Saint-Aubin-du-Cormier",
-  "site": "https://www.saint-aubin-du-cormier.bzh"
- },
- "35256": {
-  "commune": "Saint-Briac-sur-Mer",
-  "site": "https://www.saintbriac.fr"
- },
- "35257": {
-  "commune": "Maen-Roch",
-  "site": "https://www.maenroch.fr"
- },
- "35275": {
+ "01034": {
+  "commune": "Belley",
+  "site": "https://www.belley.fr/"
+ },
+ "01093": {
+  "commune": "Châtillon-sur-Chalaronne",
+  "site": "http://www.chatillon-sur-chalaronne.fr"
+ },
+ "01138": {
+  "commune": "Culoz-Béon",
+  "site": "http://www.culoz-beon.fr"
+ },
+ "01143": {
+  "commune": "Divonne-les-Bains",
+  "site": "https://www.divonnelesbains.fr/index.php"
+ },
+ "01153": {
+  "commune": "Échenevex",
+  "site": "https://www.echenevex.fr/"
+ },
+ "01160": {
+  "commune": "Ferney-Voltaire",
+  "site": "http://www.ferney-voltaire.fr"
+ },
+ "01173": {
+  "commune": "Gex",
+  "site": "https://www.gex.fr/"
+ },
+ "01185": {
+  "commune": "Plateau d'Hauteville",
+  "site": "https://www.plateauhauteville.fr"
+ },
+ "01187": {
+  "commune": "Haut-Valromey",
+  "site": "https://www.hautvalromey.fr/"
+ },
+ "01238": {
+  "commune": "Massieux",
+  "site": "https://www.mairie-de-massieux.com/"
+ },
+ "01244": {
+  "commune": "Meximieux",
+  "site": "https://ville-meximieux.fr/"
+ },
+ "01283": {
+  "commune": "Oyonnax",
+  "site": "https://www.oyonnax.fr/"
+ },
+ "01303": {
+  "commune": "Poncin",
+  "site": "https://www.poncin.fr"
+ },
+ "01304": {
+  "commune": "Pont-d'Ain",
+  "site": "http://www.pontdain.fr"
+ },
+ "01306": {
+  "commune": "Pont-de-Veyle",
+  "site": "https://pont-de-veyle.fr/"
+ },
+ "01333": {
+  "commune": "Saint-André-de-Corcy",
+  "site": "https://saintandredecorcy.fr/"
+ },
+ "01444": {
+  "commune": "Villebois",
+  "site": "https://mairievillebois.fr/"
+ },
+ "01452": {
+  "commune": "Virieu-le-Grand",
+  "site": "https://virieulegrand.fr/"
+ },
+ "01454": {
+  "commune": "Virignin",
+  "site": "https://www.virignin.fr/"
+ },
+ "02010": {
+  "commune": "Allemant",
+  "site": "http://www.allemant.fr"
+ },
+ "02168": {
+  "commune": "Château-Thierry",
+  "site": "https://www.chateau-thierry.fr/"
+ },
+ "02173": {
+  "commune": "Chauny",
+  "site": "https://ville-chauny.fr"
+ },
+ "02237": {
+  "commune": "Crécy-sur-Serre",
+  "site": "https://www.crecysurserre.fr/"
+ },
+ "02360": {
+  "commune": "Villeneuve-sur-Aisne",
+  "site": "http://www.villeneuve-sur-aisne.fr"
+ },
+ "02361": {
+  "commune": "Guise",
+  "site": "http://www.ville-guise.fr"
+ },
+ "02680": {
+  "commune": "Saint-Gobain",
+  "site": "https://ville-saint-gobain.fr/"
+ },
+ "02691": {
+  "commune": "Saint-Quentin",
+  "site": "https://www.saint-quentin.fr/"
+ },
+ "02722": {
+  "commune": "Soissons",
+  "site": "https://www.soissons.fr"
+ },
+ "02738": {
+  "commune": "Tergnier",
+  "site": "https://www.ville-tergnier.fr"
+ },
+ "02794": {
+  "commune": "Vézilly",
+  "site": "https://www.vezillyvillage.fr"
+ },
+ "03019": {
+  "commune": "Beaulon",
+  "site": "https://www.beaulon.com"
+ },
+ "03023": {
+  "commune": "Bellerive-sur-Allier",
+  "site": "https://www.ville-bellerive-sur-allier.fr/"
+ },
+ "03036": {
+  "commune": "Bourbon-l'Archambault",
+  "site": "https://www.bourbonlarchambault.com/"
+ },
+ "03082": {
+  "commune": "Commentry",
+  "site": "https://www.commentry.fr/"
+ },
+ "03100": {
+  "commune": "Diou",
+  "site": "https://www.diou03.fr/"
+ },
+ "03103": {
+  "commune": "Le Donjon",
+  "site": "https://www.mairie-le-donjon.fr/"
+ },
+ "03118": {
+  "commune": "Gannat",
+  "site": "https://www.ville-gannat.fr/"
+ },
+ "03132": {
+  "commune": "Jaligny-sur-Besbre",
+  "site": "https://www.jaligny-sur-besbre.fr/"
+ },
+ "03190": {
+  "commune": "Moulins",
+  "site": "https://www.ville-moulins.fr/"
+ },
+ "03195": {
+  "commune": "Néris-les-Bains",
+  "site": "https://www.ville-neris-les-bains.fr"
+ },
+ "03298": {
+  "commune": "Varennes-sur-Allier",
+  "site": "http://www.varennes-sur-allier.fr"
+ },
+ "03310": {
+  "commune": "Vichy",
+  "site": "https://www.ville-vichy.fr/"
+ },
+ "04005": {
+  "commune": "Allons",
+  "site": "https://www.allons-alpes-haute-provence.fr"
+ },
+ "04034": {
+  "commune": "La Brillanne",
+  "site": "https://la-brillanne.dlva.fr/"
+ },
+ "04045": {
+  "commune": "Céreste-en-Luberon",
+  "site": "https://www.cereste.fr/"
+ },
+ "04047": {
+  "commune": "Champtercier",
+  "site": "http://www.champtercier.fr"
+ },
+ "04088": {
+  "commune": "Forcalquier",
+  "site": "https://www.ville-forcalquier.fr/"
+ },
+ "04136": {
+  "commune": "La Mure-Argens",
+  "site": "https://www.la-mure-argens.com/"
+ },
+ "04173": {
+  "commune": "Saint-André-les-Alpes",
+  "site": "https://www.saint-andre-les-alpes.fr/"
+ },
+ "05003": {
+  "commune": "Aiguilles",
+  "site": "https://www.mairie-aiguilles.com"
+ },
+ "05036": {
+  "commune": "Châteauroux-les-Alpes",
+  "site": "https://www.chateauroux-les-alpes.com/"
+ },
+ "05082": {
+  "commune": "Mont-Dauphin",
+  "site": "https://www.montdauphin-vauban.fr/fr"
+ },
+ "06004": {
+  "commune": "Antibes-Juan-les-Pins",
+  "site": "https://www.antibes-juanlespins.com/"
+ },
+ "06012": {
+  "commune": "Beausoleil",
+  "site": "http://www.villedebeausoleil.fr"
+ },
+ "06029": {
+  "commune": "Cannes",
+  "site": "https://www.cannes.com"
+ },
+ "06049": {
+  "commune": "Courmes",
+  "site": "https://www.courmes.fr"
+ },
+ "06070": {
+  "commune": "Gréolières",
+  "site": "https://www.greolieres.fr/"
+ },
+ "06074": {
+  "commune": "Lantosque",
+  "site": "http://www.mairiedelantosque.fr"
+ },
+ "06083": {
+  "commune": "Menton",
+  "site": "https://www.menton.fr/"
+ },
+ "06088": {
+  "commune": "Nice",
+  "site": "https://www.nice.fr/fr/"
+ },
+ "06093": {
+  "commune": "La Penne",
+  "site": "https://la-penne06.fr/"
+ },
+ "06106": {
+  "commune": "Roquestéron",
+  "site": "https://www.roquesteron.fr"
+ },
+ "06112": {
+  "commune": "Le Rouret",
+  "site": "https://lerouret.fr/"
+ },
+ "06118": {
+  "commune": "Saint-Cézaire-sur-Siagne",
+  "site": "https://www.saintcezairesursiagne.fr"
+ },
+ "06122": {
+  "commune": "Saint-Jeannet",
+  "site": "https://www.saintjeannet.org/"
+ },
+ "06130": {
+  "commune": "Saint-Vallier-de-Thiey",
+  "site": "https://saintvallierdethiey.com/"
+ },
+ "06135": {
+  "commune": "Sigale",
+  "site": "https://www.sigale.fr"
+ },
+ "06162": {
+  "commune": "La Brigue",
+  "site": "http://www.labrigue.fr"
+ },
+ "07008": {
+  "commune": "Alissas",
+  "site": "http://www.alissas.fr"
+ },
+ "07019": {
+  "commune": "Aubenas",
+  "site": "https://www.ville-aubenas.fr/"
+ },
+ "07027": {
+  "commune": "Beauchastel",
+  "site": "https://www.beauchastel.fr/"
+ },
+ "07028": {
+  "commune": "Beaulieu",
+  "site": "https://www.mairie-beaulieu.fr"
+ },
+ "07041": {
+  "commune": "Boulieu-lès-Annonay",
+  "site": "https://www.boulieu.fr/"
+ },
+ "07042": {
+  "commune": "Bourg-Saint-Andéol",
+  "site": "https://www.bsa-ville.fr/"
+ },
+ "07069": {
+  "commune": "Colombier-le-Vieux",
+  "site": "http://www.colombierlevieux.fr"
+ },
+ "07076": {
+  "commune": "Cruas",
+  "site": "https://www.cruas.com/"
+ },
+ "07117": {
+  "commune": "Lablachère",
+  "site": "https://www.lablachere.fr/"
+ },
+ "07133": {
+  "commune": "Larnas",
+  "site": "https://www.larnas.fr/"
+ },
+ "07145": {
+  "commune": "Lussas",
+  "site": "https://www.lussas.fr/"
+ },
+ "07167": {
+  "commune": "Les Ollières-sur-Eyrieux",
+  "site": "http://www.lesollieressureyrieux.fr"
+ },
+ "07172": {
+  "commune": "Peaugres",
+  "site": "https://www.peaugres.fr/site/index.php"
+ },
+ "07186": {
+  "commune": "Privas",
+  "site": "https://www.privas.fr/"
+ },
+ "07207": {
+  "commune": "Saint-Alban-Auriolles",
+  "site": "https://www.saintalbanauriolles.com"
+ },
+ "07210": {
+  "commune": "Saint-Andéol-de-Vals",
+  "site": "https://www.saint-andeol-de-vals.fr/"
+ },
+ "07268": {
+  "commune": "Saint-Martin-d'Ardèche",
+  "site": "http://www.saintmartindardeche.fr"
+ },
+ "07275": {
+  "commune": "Saint-Mélany",
+  "site": "https://www.saint-melany.fr/"
+ },
+ "07280": {
+  "commune": "Saint-Paul-le-Jeune",
+  "site": "https://www.mairiedesaintpaullejeune.fr/"
+ },
+ "07281": {
+  "commune": "Saint-Péray",
+  "site": "https://www.st-peray.com/"
+ },
+ "07286": {
+  "commune": "Saint-Pierreville",
+  "site": "https://saint-pierreville.fr/"
+ },
+ "07304": {
+  "commune": "Salavas",
+  "site": "https://www.salavas.fr/"
+ },
+ "07319": {
+  "commune": "Le Teil",
+  "site": "https://www.mairie-le-teil.fr/"
+ },
+ "07334": {
+  "commune": "Les Vans",
+  "site": "http://www.les-vans.fr"
+ },
+ "07341": {
+  "commune": "Villeneuve-de-Berg",
+  "site": "https://www.villeneuvedeberg.fr/"
+ },
+ "07349": {
+  "commune": "La Voulte-sur-Rhône",
+  "site": "https://lavoultesurrhone.fr/fr/"
+ },
+ "08105": {
+  "commune": "Charleville-Mézières",
+  "site": "https://www.charleville-mezieres.fr/"
+ },
+ "08175": {
+  "commune": "Foisches",
+  "site": "https://foisches.fr"
+ },
+ "08362": {
+  "commune": "Rethel",
+  "site": "https://villederethel.fr"
+ },
+ "09042": {
+  "commune": "La Bastide-de-Sérou",
+  "site": "https://www.mairielabastidedeserou.fr/"
+ },
+ "09043": {
+  "commune": "La Bastide-sur-l Hers",
+  "site": "https://labastidesurlhers.fr/"
+ },
+ "09061": {
+  "commune": "Les Bordes-sur-Arize",
+  "site": "https://les-bordes-sur-arize.com/"
+ },
+ "09066": {
+  "commune": "Brassac",
+  "site": "https://www.brassac09.fr"
+ },
+ "09107": {
+  "commune": "Dun",
+  "site": "https://www.dun.fr"
+ },
+ "09125": {
+  "commune": "Fougax-et-Barrineuf",
+  "site": "https://fougaxetbarrineuf.fr/"
+ },
+ "09224": {
+  "commune": "Pailhès",
+  "site": "https://pailhes.fr/"
+ },
+ "09235": {
+  "commune": "Prat-Bonrepaux",
+  "site": "https://prat-bonrepaux.fr/mairie/"
+ },
+ "09257": {
+  "commune": "Sainte-Croix-Volvestre",
+  "site": "http://www.mairiesaintecroixvolvestre.fr"
+ },
+ "09261": {
+  "commune": "Saint-Girons",
+  "site": "https://www.ville-st-girons.fr/"
+ },
+ "09299": {
+  "commune": "Soueix-Rogalle",
+  "site": "https://www.soueix-rogalle.fr/"
+ },
+ "09306": {
+  "commune": "Tarascon-sur-Ariège",
+  "site": "https://mairie-tarasconsurariege.fr/"
+ },
+ "09312": {
+  "commune": "La Tour-du-Crieu",
+  "site": "http://www.la-tour-du-crieu.fr"
+ },
+ "09334": {
+  "commune": "Val-de-Sos",
+  "site": "https://val-de-sos.fr/"
+ },
+ "11041": {
+  "commune": "Bize-Minervois",
+  "site": "http://www.bizeminervois.fr"
+ },
+ "11049": {
+  "commune": "Bram",
+  "site": "http://www.villedebram.fr"
+ },
+ "11069": {
+  "commune": "Carcassonne",
+  "site": "https://www.carcassonne.org/"
+ },
+ "11076": {
+  "commune": "Castelnaudary",
+  "site": "https://www.ville-castelnaudary.fr"
+ },
+ "11081": {
+  "commune": "Caunes-Minervois",
+  "site": "https://www.caunesminervois.fr/"
+ },
+ "11116": {
+  "commune": "Cuxac-d'Aude",
+  "site": "https://www.cuxacdaude.fr"
+ },
+ "11129": {
+  "commune": "Espéraza",
+  "site": "https://www.esperaza.fr"
+ },
+ "11145": {
+  "commune": "Fleury-d Aude",
+  "site": "http://uk.communefleury.fr/"
+ },
+ "11170": {
+  "commune": "Gruissan",
+  "site": "https://ville-gruissan.fr"
+ },
+ "11178": {
+  "commune": "Labastide-d Anjou",
+  "site": "https://www.labastidedanjou.fr/"
+ },
+ "11185": {
+  "commune": "Lagrasse",
+  "site": "http://www.lagrasse.fr"
+ },
+ "11202": {
+  "commune": "Leucate",
+  "site": "https://www.leucate.fr/"
+ },
+ "11206": {
+  "commune": "Limoux",
+  "site": "https://www.limoux.fr/"
+ },
+ "11262": {
+  "commune": "Narbonne",
+  "site": "https://www.narbonne.fr/"
+ },
+ "11269": {
+  "commune": "Ouveillan",
+  "site": "https://www.ouveillan.fr"
+ },
+ "11304": {
+  "commune": "Quillan",
+  "site": "https://www.quillan.fr/"
+ },
+ "12052": {
+  "commune": "Capdenac-Gare",
+  "site": "https://www.capdenacgare.fr/"
+ },
+ "12119": {
+  "commune": "Laguiole",
+  "site": "https://www.laguiole12.fr"
+ },
+ "12120": {
+  "commune": "Laissac-Sévérac l'Église",
+  "site": "https://www.laissac-severacleglise.fr/"
+ },
+ "12145": {
+  "commune": "Millau",
+  "site": "https://www.millau.fr/"
+ },
+ "12197": {
+  "commune": "Réquista",
+  "site": "https://www.requista.fr/"
+ },
+ "12204": {
+  "commune": "La Roque-Sainte-Marguerite",
+  "site": "https://laroquesaintemarguerite.fr/"
+ },
+ "12209": {
+  "commune": "Saint-Amans-des-Cots",
+  "site": "https://saintamansdescots.fr/"
+ },
+ "15001": {
+  "commune": "Allanche",
+  "site": "https://allanche.fr/"
+ },
+ "15014": {
+  "commune": "Aurillac",
+  "site": "https://www.aurillac.fr/"
+ },
+ "15120": {
+  "commune": "Mauriac",
+  "site": "http://www.mauriac.fr"
+ },
+ "15162": {
+  "commune": "Riom-ès-Montagnes",
+  "site": "https://www.ville-riom-es-montagnes.fr/"
+ },
+ "16015": {
+  "commune": "Angoulême",
+  "site": "https://www.angouleme.fr/"
+ },
+ "16025": {
+  "commune": "Baignes-Sainte-Radegonde",
+  "site": "http://www.baignes-sainte-radegonde.fr"
+ },
+ "16028": {
+  "commune": "Barbezieux-Saint-Hilaire",
+  "site": "https://mairie-barbezieux.fr/"
+ },
+ "16061": {
+  "commune": "Brie",
+  "site": "http://www.brie.fr"
+ },
+ "16102": {
+  "commune": "Cognac",
+  "site": "https://www.ville-cognac.fr/"
+ },
+ "16106": {
+  "commune": "Confolens",
+  "site": "https://www.mairie-confolens.fr/"
+ },
+ "16134": {
+  "commune": "Exideuil-sur-Vienne",
+  "site": "https://www.exideuilsurvienne.com/"
+ },
+ "16163": {
+  "commune": "Hiersac",
+  "site": "http://www.mairie-hiersac.fr"
+ },
+ "16166": {
+  "commune": "L'Isle-d'Espagnac",
+  "site": "https://lisledespagnac.fr/"
+ },
+ "16223": {
+  "commune": "Montbron",
+  "site": "http://www.montbron.fr"
+ },
+ "16271": {
+  "commune": "Puymoyen",
+  "site": "https://www.puymoyen.fr"
+ },
+ "16281": {
+  "commune": "La Rochefoucauld-en-Angoumois",
+  "site": "https://www.larochefoucauldenangoumois.fr/"
+ },
+ "16286": {
+  "commune": "Rouillac",
+  "site": "http://www.ville-rouillac.fr"
+ },
+ "16337": {
+  "commune": "Saint-Maurice-des-Lions",
+  "site": "https://saint-maurice-des-lions.fr/"
+ },
+ "16366": {
+  "commune": "Segonzac",
+  "site": "http://www.segonzac.fr"
+ },
+ "18003": {
+  "commune": "Les Aix-d'Angillon",
+  "site": "https://www.lesaixdangillon.fr/"
+ },
+ "18011": {
+  "commune": "Argent-sur-Sauldre",
+  "site": "https://www.argentsursauldre.fr/"
+ },
+ "18023": {
+  "commune": "Baugy",
+  "site": "https://www.commune-baugy18.fr/"
+ },
+ "18033": {
+  "commune": "Bourges",
+  "site": "https://www.ville-bourges.fr/"
+ },
+ "18050": {
+  "commune": "La Chapelle-Saint-Ursin",
+  "site": "https://www.lachapelle-saint-ursin.fr/"
+ },
+ "18057": {
+  "commune": "Châteaumeillant",
+  "site": "https://www.chateaumeillant.fr/"
+ },
+ "18058": {
+  "commune": "Châteauneuf-sur-Cher",
+  "site": "https://www.chateauneufsurcher.fr/"
+ },
+ "18096": {
+  "commune": "Foëcy",
+  "site": "https://foecy.fr/"
+ },
+ "18108": {
+  "commune": "La Guerche-sur-l'Aubois",
+  "site": "https://www.mairielaguercheaubois.fr/"
+ },
+ "18109": {
+  "commune": "Henrichemont",
+  "site": "https://henrichemont.fr/infos-pratiques/mairie/"
+ },
+ "18118": {
+  "commune": "Jouet-sur-l'Aubois",
+  "site": "https://www.mairie-jouetsurlaubois.fr/"
+ },
+ "18141": {
+  "commune": "Mehun-sur-Yèvre",
+  "site": "https://www.ville-mehun-sur-yevre.fr/"
+ },
+ "18160": {
+  "commune": "Nérondes",
+  "site": "https://www.nerondes.com"
+ },
+ "18172": {
+  "commune": "Orval",
+  "site": "https://www.ville-orval.fr/"
+ },
+ "18197": {
+  "commune": "Saint-Amand-Montrond",
+  "site": "http://www.ville-saint-amand-montrond.fr/fr/index.html"
+ },
+ "18223": {
+  "commune": "Saint-Martin-d'Auxigny",
+  "site": "https://www.stmartin-auxigny.fr/"
+ },
+ "18228": {
+  "commune": "Saint-Outrille",
+  "site": "https://www.communesaintoutrille.fr/"
+ },
+ "18233": {
+  "commune": "Saint-Satur",
+  "site": "https://www.saint-satur.fr/"
+ },
+ "18242": {
+  "commune": "Sancoins",
+  "site": "https://www.sancoins.fr"
+ },
+ "18254": {
+  "commune": "Soye-en-Septaine",
+  "site": "https://www.soye-en-septaine.fr/fr/"
+ },
+ "18269": {
+  "commune": "Vailly-sur-Sauldre",
+  "site": "https://vailly-sur-sauldre.com/"
+ },
+ "18279": {
+  "commune": "Vierzon",
+  "site": "https://www.ville-vierzon.fr"
+ },
+ "19028": {
+  "commune": "Bort-les-Orgues",
+  "site": "http://www.bort-les-orgues.com"
+ },
+ "19031": {
+  "commune": "Brive-la-Gaillarde",
+  "site": "https://www.brive.fr/"
+ },
+ "19057": {
+  "commune": "Collonges-la-Rouge",
+  "site": "https://www.collonges-la-rouge.fr/"
+ },
+ "19073": {
+  "commune": "Égletons",
+  "site": "https://www.egletons.fr/"
+ },
+ "19129": {
+  "commune": "Masseret",
+  "site": "https://www.masseret.fr"
+ },
+ "19136": {
+  "commune": "Meymac",
+  "site": "https://www.meymac.fr/"
+ },
+ "19272": {
+  "commune": "Tulle",
+  "site": "https://www.ville-tulle.fr/"
+ },
+ "19275": {
+  "commune": "Ussel",
+  "site": "https://www.ussel19.fr/"
+ },
+ "21054": {
+  "commune": "Beaune",
+  "site": "https://www.beaune.fr/"
+ },
+ "21231": {
+  "commune": "Dijon",
+  "site": "https://www.dijon.fr"
+ },
+ "21304": {
+  "commune": "Grancey-le-Château-Neuvelle",
+  "site": "https://granceylechateauneuvelle.fr/"
+ },
+ "21317": {
+  "commune": "Is-sur-Tille",
+  "site": "https://is-sur-tille.fr"
+ },
+ "21355": {
+  "commune": "Longvic",
+  "site": "https://ville-longvic.fr"
+ },
+ "21408": {
+  "commune": "Messigny-et-Vantoux",
+  "site": "http://www.messigny-et-vantoux.fr"
+ },
+ "21425": {
+  "commune": "Montbard",
+  "site": "https://www.montbard.fr/"
+ },
+ "21442": {
+  "commune": "Morey-Saint-Denis",
+  "site": "https://lapagelocale.fr/21220-morey-saint-denis"
+ },
+ "21540": {
+  "commune": "Saint-Apollinaire",
+  "site": "http://www.ville-st-apollinaire.fr"
+ },
+ "21580": {
+  "commune": "Salmaise",
+  "site": "http://www.salmaise.fr"
+ },
+ "21582": {
+  "commune": "Santenay",
+  "site": "https://www.ville-de-santenay.fr"
+ },
+ "21584": {
+  "commune": "Saulieu",
+  "site": "https://saulieu.fr/"
+ },
+ "21617": {
+  "commune": "Talant",
+  "site": "https://talant.fr/"
+ },
+ "21666": {
+  "commune": "Vernot",
+  "site": "https://app.panneaupocket.com/ville/949321898-vernot-21120?panneau=1682727340"
+ },
+ "21698": {
+  "commune": "Villers-la-Faye",
+  "site": "http://www.villerslafaye.fr"
+ },
+ "21699": {
+  "commune": "Villers-les-Pots",
+  "site": "http://www.villerslespots.fr"
+ },
+ "22005": {
+  "commune": "Belle-Isle-en-Terre",
+  "site": "https://www.belle-isle-en-terre.net/"
+ },
+ "22016": {
+  "commune": "Île-de-Bréhat",
+  "site": "https://www.iledebrehat.fr"
+ },
+ "22046": {
+  "commune": "Le Mené",
+  "site": "https://www.mene.fr"
+ },
+ "22050": {
+  "commune": "Dinan",
+  "site": "https://www.dinan.fr/"
+ },
+ "22062": {
+  "commune": "Gomené",
+  "site": "https://gomene.fr/"
+ },
+ "22070": {
+  "commune": "Guingamp",
+  "site": "https://www.villeguingamp.bzh/"
+ },
+ "22093": {
+  "commune": "Lamballe-Armor",
+  "site": "https://www.lamballe-armor.bzh"
+ },
+ "22094": {
+  "commune": "Lancieux",
+  "site": "https://www.mairie-lancieux.fr"
+ },
+ "22107": {
+  "commune": "Bon-Repos-sur-Blavet",
+  "site": "https://www.bonrepossurblavet.bzh/"
+ },
+ "22113": {
+  "commune": "Lannion",
+  "site": "https://www.lannion.bzh/"
+ },
+ "22118": {
+  "commune": "Lanvallay",
+  "site": "https://www.lanvallay.fr/"
+ },
+ "22124": {
+  "commune": "Lescouët-Gouarec",
+  "site": "https://www.lescouet-gouarec.fr/"
+ },
+ "22135": {
+  "commune": "Louargat",
+  "site": "https://www.louargat.com"
+ },
+ "22143": {
+  "commune": "Matignon",
+  "site": "https://www.mairie-matignon.fr"
+ },
+ "22162": {
+  "commune": "Paimpol",
+  "site": "https://www.ville-paimpol.fr"
+ },
+ "22166": {
+  "commune": "Penvénan",
+  "site": "https://ville-penvenan.com"
+ },
+ "22168": {
+  "commune": "Perros-Guirec",
+  "site": "https://www.perros-guirec.com/ville/"
+ },
+ "22179": {
+  "commune": "Fréhel",
+  "site": "https://frehel.info/fr/"
+ },
+ "22187": {
+  "commune": "Plérin",
+  "site": "https://www.ville-plerin.fr/"
+ },
+ "22194": {
+  "commune": "Plestin-les-Grèves",
+  "site": "https://www.plestinlesgreves.bzh/"
+ },
+ "22198": {
+  "commune": "Pleumeur-Bodou",
+  "site": "https://www.pleumeurbodou.com"
+ },
+ "22204": {
+  "commune": "Ploëzal",
+  "site": "https://ploezal.fr/"
+ },
+ "22209": {
+  "commune": "Mairie déléguée - Ploubalay",
+  "site": "https://www.beaussais-sur-mer.bzh"
+ },
+ "22210": {
+  "commune": "Ploubazlanec",
+  "site": "https://www.ploubazlanec.bzh"
+ },
+ "22222": {
+  "commune": "Plouha",
+  "site": "https://www.plouha.fr/"
+ },
+ "22250": {
+  "commune": "Pontrieux",
+  "site": "https://www.pontrieux.bzh/"
+ },
+ "22282": {
+  "commune": "Saint-Cast-le-Guildo",
+  "site": "https://villedesaintcastleguildo.fr/"
+ },
+ "22287": {
+  "commune": "Saint-Donan",
+  "site": "https://www.saintdonan.fr/"
+ },
+ "22319": {
+  "commune": "Saint-Michel-en-Grève",
+  "site": "https://saintmichelengreve.com"
+ },
+ "22324": {
+  "commune": "Saint-Quay-Perros",
+  "site": "https://mairie-saintquayperros.fr"
+ },
+ "22343": {
+  "commune": "Trébeurden",
+  "site": "https://www.trebeurden.bzh/"
+ },
+ "22353": {
+  "commune": "Trégastel",
+  "site": "https://www.tregastel.fr"
+ },
+ "22362": {
+  "commune": "Tréguier",
+  "site": "https://www.ville-treguier.fr/"
+ },
+ "23008": {
+  "commune": "Aubusson",
+  "site": "https://www.aubusson.fr/"
+ },
+ "23045": {
+  "commune": "Chambon-sur-Voueize",
+  "site": "http://www.ville-chambonsurvoueize.fr"
+ },
+ "23057": {
+  "commune": "Châtelus-Malvaleix",
+  "site": "https://www.chatelus-malvaleix.fr"
+ },
+ "23069": {
+  "commune": "Crocq",
+  "site": "https://www.crocq23.fr/"
+ },
+ "23079": {
+  "commune": "Felletin",
+  "site": "https://www.felletin.fr/"
+ },
+ "23090": {
+  "commune": "Gentioux-Pigerolles",
+  "site": "https://gentioux-pigerolles.fr/"
+ },
+ "23095": {
+  "commune": "Le Grand-Bourg",
+  "site": "https://www.legrandbourg.fr"
+ },
+ "23096": {
+  "commune": "Guéret",
+  "site": "https://www.ville-gueret.fr/"
+ },
+ "23100": {
+  "commune": "Jarnages",
+  "site": "http://www.jarnages.fr"
+ },
+ "23151": {
+  "commune": "Peyrat-la-Nonière",
+  "site": "https://www.peyrat-la-noniere.com/"
+ },
+ "23176": {
+  "commune": "La Souterraine",
+  "site": "https://www.ville-lasouterraine.fr/"
+ },
+ "23246": {
+  "commune": "Saint-Sulpice-les-Champs",
+  "site": "https://mairiestsulpiceleschamps.com/"
+ },
+ "24043": {
+  "commune": "Biron",
+  "site": "http://www.biron24.fr"
+ },
+ "24055": {
+  "commune": "Bourdeilles",
+  "site": "https://www.bourdeilles.fr/"
+ },
+ "24063": {
+  "commune": "Bouzic",
+  "site": "https://www.bouzic.fr/"
+ },
+ "24098": {
+  "commune": "Champcevinel",
+  "site": "http://www.champcevinel.fr"
+ },
+ "24156": {
+  "commune": "La Douze",
+  "site": "https://ladouze-perigord.fr/"
+ },
+ "24210": {
+  "commune": "Hautefort",
+  "site": "https://www.hautefort.fr/"
+ },
+ "24229": {
+  "commune": "Le Lardin-Saint-Lazare",
+  "site": "https://www.le-lardin.fr/"
+ },
+ "24299": {
+  "commune": "Mussidan",
+  "site": "https://www.mussidan.fr/"
+ },
+ "24309": {
+  "commune": "Neuvic",
+  "site": "https://www.mairieneuvic.fr/"
+ },
+ "24356": {
+  "commune": "Rouffignac-Saint-Cernin-de-Reilhac",
+  "site": "http://www.rouffignac-perigordnoir.fr"
+ },
+ "24372": {
+  "commune": "Saint-Astier",
+  "site": "https://mairie-saint-astier.fr/"
+ },
+ "24486": {
+  "commune": "Saint-Pierre-de-Frugie",
+  "site": "https://saintpierredefrugie.fr/"
+ },
+ "24487": {
+  "commune": "Saint-Pierre-d Eyraud",
+  "site": "https://stpierredeyraud.jimdofree.com"
+ },
+ "24520": {
+  "commune": "Sarlat-la-Canéda",
+  "site": "https://www.sarlat.fr/"
+ },
+ "24581": {
+  "commune": "Villamblard",
+  "site": "https://www.villamblard.fr/"
+ },
+ "25015": {
+  "commune": "Amancey",
+  "site": "https://www.amancey.fr"
+ },
+ "25031": {
+  "commune": "Audincourt",
+  "site": "https://www.audincourt.fr/"
+ },
+ "25036": {
+  "commune": "Avanne-Aveney",
+  "site": "https://www.avanne-aveney.com"
+ },
+ "25056": {
+  "commune": "Besançon",
+  "site": "https://www.besancon.fr/"
+ },
+ "25204": {
+  "commune": "Doubs",
+  "site": "https://commune-de-doubs.fr/"
+ },
+ "25259": {
+  "commune": "Frasne",
+  "site": "http://www.frasne.fr"
+ },
+ "25284": {
+  "commune": "Grand-Charmont",
+  "site": "https://www.grand-charmont.com/"
+ },
+ "25336": {
+  "commune": "Liesle",
+  "site": "https://www.liesle.net/"
+ },
+ "25356": {
+  "commune": "Maîche",
+  "site": "https://www.mairie-maiche.fr"
+ },
+ "25388": {
+  "commune": "Montbéliard",
+  "site": "https://www.montbeliard.fr/"
+ },
+ "25394": {
+  "commune": "Montenois",
+  "site": "https://www.montenois.fr/"
+ },
+ "25411": {
+  "commune": "Morteau",
+  "site": "https://www.morteau.org/"
+ },
+ "25429": {
+  "commune": "Novillars",
+  "site": "https://www.mairie-novillars.fr"
+ },
+ "25462": {
+  "commune": "Pontarlier",
+  "site": "https://www.ville-pontarlier.fr/"
+ },
+ "25463": {
+  "commune": "Pont-de-Roide-Vermondans",
+  "site": "https://www.mairiepontderoide.fr"
+ },
+ "25473": {
+  "commune": "Pugey",
+  "site": "https://www.pugey.fr"
+ },
+ "25532": {
+  "commune": "Saône",
+  "site": "http://www.saone.fr"
+ },
+ "25560": {
+  "commune": "Thise",
+  "site": "https://www.ville-thise.fr/"
+ },
+ "26035": {
+  "commune": "Beaufort-sur-Gervanne",
+  "site": "https://www.gervanne-sye.com/"
+ },
+ "26042": {
+  "commune": "Beauvallon",
+  "site": "http://www.beauvallon.fr"
+ },
+ "26057": {
+  "commune": "Bourg-de-Péage",
+  "site": "http://www.bourgdepeage.com"
+ },
+ "26064": {
+  "commune": "Chabeuil",
+  "site": "https://www.mairie-chabeuil.com/"
+ },
+ "26124": {
+  "commune": "Étoile-sur-Rhône",
+  "site": "https://www.etoilesurrhone.fr/"
+ },
+ "26154": {
+  "commune": "Lachau",
+  "site": "https://lachau.fr"
+ },
+ "26165": {
+  "commune": "Livron-sur-Drôme",
+  "site": "https://www.livron-sur-drome.fr/"
+ },
+ "26168": {
+  "commune": "Lus-la-Croix-Haute",
+  "site": "https://www.lus-la-croix-haute.fr"
+ },
+ "26193": {
+  "commune": "Montbrun-les-Bains",
+  "site": "https://www.montbrun-les-bains.fr/"
+ },
+ "26220": {
+  "commune": "Nyons",
+  "site": "https://www.nyons.com/"
+ },
+ "26240": {
+  "commune": "Plan-de-Baix",
+  "site": "https://www.gervanne-sye.com/plan-de-baix/"
+ },
+ "26250": {
+  "commune": "Pont-de-l'Isère",
+  "site": "http://www.mairiedepontdelisere.fr"
+ },
+ "26271": {
+  "commune": "La Roche-de-Glun",
+  "site": "https://www.larochedeglun.fr/"
+ },
+ "26289": {
+  "commune": "Saillans",
+  "site": "https://mairiedesaillans26.fr/"
+ },
+ "26313": {
+  "commune": "Saint-Marcel-lès-Valence",
+  "site": "https://saint-marcel-les-valence.fr"
+ },
+ "26333": {
+  "commune": "Saint-Vallier",
+  "site": "https://www.saintvallier.fr/"
+ },
+ "26336": {
+  "commune": "Saoû",
+  "site": "https://www.saou.fr"
+ },
+ "27016": {
+  "commune": "Les Andelys",
+  "site": "https://www.ville-andelys.fr"
+ },
+ "27022": {
+  "commune": "Le Val-d'Hazey",
+  "site": "https://levaldhazey.fr/"
+ },
+ "27056": {
+  "commune": "Bernay",
+  "site": "https://www.bernaylaville.fr"
+ },
+ "27105": {
+  "commune": "Grand-Bourgtheroulde",
+  "site": "https://www.grand-bourgtheroulde.fr/"
+ },
+ "27218": {
+  "commune": "Épaignes",
+  "site": "https://www.mairie-epaignes.fr/"
+ },
+ "27230": {
+  "commune": "Ézy-sur-Eure",
+  "site": "http://www.ezysureure.fr"
+ },
+ "27367": {
+  "commune": "Lieurey",
+  "site": "http://www.mairiedelieurey.com"
+ },
+ "27375": {
+  "commune": "Louviers",
+  "site": "http://www.ville-louviers.fr"
+ },
+ "27377": {
+  "commune": "Lyons-la-Forêt",
+  "site": "http://www.lyons-la-foret.fr"
+ },
+ "27431": {
+  "commune": "La Neuve-Lyre",
+  "site": "http://laneuvelyre.e-monsite.com"
+ },
+ "27502": {
+  "commune": "Rugles",
+  "site": "http://www.rugles.fr"
+ },
+ "27638": {
+  "commune": "Le Thuit-de-l'Oison",
+  "site": "https://www.thuitdeloison.fr"
+ },
+ "27681": {
+  "commune": "Vernon",
+  "site": "https://www.vernon27.fr/"
+ },
+ "29018": {
+  "commune": "Brennilis",
+  "site": "http://www.mairie-brennilis.com"
+ },
+ "29080": {
+  "commune": "L'Hôpital-Camfrout",
+  "site": "https://www.lhopital-camfrout.fr"
+ },
+ "29101": {
+  "commune": "Landéda",
+  "site": "https://www.landeda.fr/"
+ },
+ "29176": {
+  "commune": "Plonévez-Porzay",
+  "site": "https://www.plonevez-porzay.bzh"
+ },
+ "29186": {
+  "commune": "Plouezoc'h",
+  "site": "https://www.plouezoch.fr/"
+ },
+ "29257": {
+  "commune": "Saint-Pabu",
+  "site": "https://www.saint-pabu.bzh/"
+ },
+ "29298": {
+  "commune": "Tréogat",
+  "site": "https://www.treogat.fr/"
+ },
+ "2B033": {
+  "commune": "Bastia",
+  "site": "https://www.bastia.corsica/"
+ },
+ "2B050": {
+  "commune": "Calvi",
+  "site": "https://ville-calvi.corsica/"
+ },
+ "2B087": {
+  "commune": "Cervione",
+  "site": "https://www.cervione.com/"
+ },
+ "2B093": {
+  "commune": "Corbara",
+  "site": "https://www.corbara.fr/"
+ },
+ "2B123": {
+  "commune": "Ghisonaccia",
+  "site": "https://ghisonaccia.fr/"
+ },
+ "2B134": {
+  "commune": "L'Île-Rousse",
+  "site": "https://mairie-ilerousse.fr/"
+ },
+ "2B242": {
+  "commune": "Poggio-Mezzana",
+  "site": "https://poggio-mezzana.fr/"
+ },
+ "2B251": {
+  "commune": "Prunelli-di-Fiumorbo",
+  "site": "https://prunellidifiumorbu.fr/"
+ },
+ "2B298": {
+  "commune": "Saint-Florent",
+  "site": "https://www.mairiedesaintflorent.fr"
+ },
+ "30011": {
+  "commune": "Les Angles",
+  "site": "https://www.ville-les-angles.fr/"
+ },
+ "30019": {
+  "commune": "Aubais",
+  "site": "https://www.aubais.fr/"
+ },
+ "30029": {
+  "commune": "Barjac",
+  "site": "https://barjac.fr/"
+ },
+ "30032": {
+  "commune": "Beaucaire",
+  "site": "https://www.beaucaire.fr/"
+ },
+ "30034": {
+  "commune": "Bellegarde",
+  "site": "https://www.bellegarde.fr"
+ },
+ "30037": {
+  "commune": "Bessèges",
+  "site": "https://besseges.fr/"
+ },
+ "30052": {
+  "commune": "Bréau-Mars",
+  "site": "https://www.breau-mars.fr/"
+ },
+ "30107": {
+  "commune": "Estézargues",
+  "site": "https://estezargues.fr/"
+ },
+ "30120": {
+  "commune": "Gagnières",
+  "site": "https://mairie-gagnieres.fr/"
+ },
+ "30123": {
+  "commune": "Gallargues-le-Montueux",
+  "site": "https://mairie-gallargues.fr/"
+ },
+ "30128": {
+  "commune": "Générac",
+  "site": "http://www.generac.fr"
+ },
+ "30133": {
+  "commune": "Le Grau-du-Roi",
+  "site": "https://ville-legrauduroi.fr/"
+ },
+ "30164": {
+  "commune": "Méjannes-le-Clap",
+  "site": "http://www.mejannesleclap.fr"
+ },
+ "30171": {
+  "commune": "Molières-sur-Cèze",
+  "site": "https://molieres-sur-ceze.fr/"
+ },
+ "30184": {
+  "commune": "Moussac",
+  "site": "https://www.moussac.fr/"
+ },
+ "30189": {
+  "commune": "Nîmes",
+  "site": "https://www.nimes.fr/"
+ },
+ "30227": {
+  "commune": "Saint-Ambroix",
+  "site": "http://www.saint-ambroix.fr"
+ },
+ "30241": {
+  "commune": "Saint-Chaptes",
+  "site": "https://www.saintchaptes.com/"
+ },
+ "30252": {
+  "commune": "Saint-Félix-de-Pallières",
+  "site": "https://www.saintfelixdepallieres.fr/"
+ },
+ "30258": {
   "commune": "Saint-Gilles",
-  "site": "https://www.saint-gilles35.fr"
+  "site": "https://saint-gilles.fr/"
  },
- "35278": {
-  "commune": "Saint-Grégoire",
-  "site": "https://www.saint-gregoire.fr"
- },
- "35281": {
-  "commune": "Saint-Jacques-de-la-Lande",
-  "site": "https://www.st-jacques.fr/"
- },
- "35287": {
-  "commune": "Saint-Lunaire",
-  "site": "https://www.saint-lunaire.fr"
- },
- "35288": {
-  "commune": "Saint-Malo",
-  "site": "https://saint-malo.fr"
- },
- "35297": {
-  "commune": "Saint-Méen-le-Grand",
-  "site": "https://www.stmeen.fr/"
- },
- "35300": {
-  "commune": "Saint-M'Hervé",
-  "site": "https://saintmherve.fr/fr/"
- },
- "35307": {
-  "commune": "Saint-Pern",
-  "site": "https://saint-pern.fr"
- },
- "35315": {
-  "commune": "Saint-Sulpice-la-Forêt",
-  "site": "https://saint-sulpice-la-foret.fr/"
- },
- "35327": {
-  "commune": "Servon-sur-Vilaine",
-  "site": "https://www.ville-servonsurvilaine.fr/"
- },
- "35334": {
-  "commune": "Thorigné-Fouillard",
-  "site": "https://www.ville-thorigne-fouillard.fr/"
- },
- "35335": {
-  "commune": "Thourie",
-  "site": "https://thourie.fr"
- },
- "35337": {
-  "commune": "Tinténiac",
-  "site": "http://www.tinteniac.fr"
- },
- "35351": {
-  "commune": "Le Verger",
-  "site": "https://www.mairie-le-verger.fr/"
- },
- "35352": {
-  "commune": "Vern-sur-Seiche",
-  "site": "https://www.vernsurseiche.fr"
- },
- "35353": {
-  "commune": "Vezin-le-Coquet",
-  "site": "https://www.ville-vezinlecoquet.fr"
- },
- "35360": {
-  "commune": "Vitré",
-  "site": "https://www.vitre.bzh/"
- },
- "44001": {
-  "commune": "Abbaretz",
-  "site": "http://www.abbaretz.fr"
- },
- "44002": {
-  "commune": "Aigrefeuille-sur-Maine",
-  "site": "https://www.aigrefeuillesurmaine.fr/"
- },
- "44003": {
-  "commune": "Ancenis-Saint-Géréon",
-  "site": "https://www.ancenis-saint-gereon.fr"
- },
- "44005": {
-  "commune": "Chaumes-en-Retz",
-  "site": "https://www.chaumesenretz.fr"
- },
- "44006": {
-  "commune": "Assérac",
-  "site": "https://www.asserac.fr/"
- },
- "44007": {
-  "commune": "Avessac",
-  "site": "https://www.mairie-avessac.fr/"
- },
- "44009": {
-  "commune": "Basse-Goulaine",
-  "site": "http://www.basse-goulaine.fr"
- },
- "44012": {
-  "commune": "La Bernerie-en-Retz",
-  "site": "https://mairie-labernerie.fr/"
- },
- "44014": {
-  "commune": "Le Bignon",
-  "site": "https://www.mairielebignon.fr"
- },
- "44015": {
-  "commune": "Blain",
-  "site": "https://www.ville-blain.fr/"
- },
- "44018": {
-  "commune": "Bouaye",
-  "site": "https://www.bouaye.fr"
- },
- "44020": {
-  "commune": "Bouguenais",
-  "site": "https://www.bouguenais.fr"
- },
- "44023": {
-  "commune": "Bouvron",
-  "site": "https://www.bouvron.eu/"
- },
- "44024": {
-  "commune": "Brains",
-  "site": "https://www.mairie-brains.fr"
- },
- "44026": {
-  "commune": "Carquefou",
-  "site": "https://www.carquefou.fr/"
- },
- "44027": {
-  "commune": "Casson",
-  "site": "https://www.casson.fr"
- },
- "44030": {
-  "commune": "La Chapelle-des-Marais",
-  "site": "http://www.lachapelledesmarais.fr"
- },
- "44035": {
-  "commune": "La Chapelle-sur-Erdre",
-  "site": "https://www.lachapellesurerdre.fr"
- },
- "44036": {
-  "commune": "Châteaubriant",
-  "site": "https://www.mairie-chateaubriant.fr"
- },
- "44041": {
-  "commune": "La Chevrolière",
-  "site": "http://www.mairie-lachevroliere.com"
- },
- "44043": {
-  "commune": "Clisson",
-  "site": "https://www.mairie-clisson.fr/"
- },
- "44047": {
-  "commune": "Couëron",
-  "site": "https://www.ville-coueron.fr"
- },
- "44049": {
-  "commune": "Le Croisic",
-  "site": "https://www.lecroisic.fr"
- },
- "44051": {
-  "commune": "Derval",
-  "site": "https://www.derval.fr"
- },
- "44052": {
-  "commune": "Donges",
-  "site": "https://ville-donges.fr/"
- },
- "44055": {
-  "commune": "La Baule-Escoublac",
-  "site": "http://www.labaule.fr"
- },
- "44063": {
-  "commune": "Gétigné",
-  "site": "https://www.getigne.fr"
- },
- "44064": {
-  "commune": "Gorges",
-  "site": "https://www.gorges44.fr/"
- },
- "44066": {
-  "commune": "Grandchamp-des-Fontaines",
-  "site": "https://www.grandchampdesfontaines.fr/"
- },
- "44067": {
-  "commune": "Guémené-Penfao",
-  "site": "https://www.mairie-guemene-penfao.fr"
- },
- "44069": {
-  "commune": "Guérande",
-  "site": "https://www.ville-guerande.fr"
- },
- "44070": {
-  "commune": "La Haie-Fouassière",
-  "site": "https://www.la-haye-fouassiere.fr"
- },
- "44071": {
-  "commune": "Haute-Goulaine",
-  "site": "https://www.hautegoulaine.fr/"
- },
- "44072": {
-  "commune": "Herbignac",
-  "site": "https://www.herbignac.com"
- },
- "44073": {
-  "commune": "Héric",
-  "site": "https://www.heric.fr/"
- },
- "44074": {
-  "commune": "Indre",
-  "site": "https://www.indre44.fr/"
- },
- "44081": {
-  "commune": "Legé",
-  "site": "https://www.ville-lege44.fr"
- },
- "44084": {
-  "commune": "Le Loroux-Bottereau",
-  "site": "https://www.loroux-bottereau.fr/"
- },
- "44087": {
-  "commune": "Machecoul-Saint-Même",
-  "site": "https://www.machecoul-saint-meme.fr/"
- },
- "44097": {
-  "commune": "Mesquer",
-  "site": "https://www.mesquer-quimiac.fr/"
- },
- "44098": {
-  "commune": "Missillac",
-  "site": "https://www.missillac.fr"
- },
- "44101": {
-  "commune": "La Montagne",
-  "site": "https://www.ville-lamontagne.fr/"
- },
- "44103": {
-  "commune": "Montoir-de-Bretagne",
-  "site": "https://www.montoirdebretagne.fr"
- },
- "44106": {
-  "commune": "Les Moutiers-en-Retz",
-  "site": "https://www.mairie-lesmoutiersenretz.fr"
- },
- "44109": {
-  "commune": "Nantes",
-  "site": "https://metropole.nantes.fr/"
- },
- "44110": {
-  "commune": "Nort-sur-Erdre",
-  "site": "https://www.nort-sur-erdre.fr/"
- },
- "44113": {
-  "commune": "Nozay",
-  "site": "https://www.nozay44.fr/"
- },
- "44114": {
-  "commune": "Orvault",
-  "site": "https://www.orvault.fr/"
- },
- "44115": {
-  "commune": "Oudon",
-  "site": "https://www.oudon.fr"
- },
- "44120": {
-  "commune": "Le Pellerin",
-  "site": "https://ville-lepellerin.fr/"
- },
- "44128": {
-  "commune": "Plessé",
-  "site": "https://www.commune-de-plesse.com"
- },
- "44129": {
-  "commune": "Pontchâteau",
-  "site": "https://www.pontchateau.fr"
- },
- "44130": {
-  "commune": "Pont-Saint-Martin",
-  "site": "http://www.mairie-pontsaintmartin.fr"
- },
- "44131": {
-  "commune": "Pornic",
-  "site": "https://www.pornic.fr"
- },
- "44132": {
-  "commune": "Pornichet",
-  "site": "https://www.ville-pornichet.fr"
- },
- "44134": {
-  "commune": "Pouillé-les-Côteaux",
-  "site": "https://pouillelescoteaux.fr/"
- },
- "44135": {
-  "commune": "Le Pouliguen",
-  "site": "https://www.lepouliguen.fr/"
- },
- "44143": {
-  "commune": "Rezé",
-  "site": "https://www.reze.fr/"
- },
- "44144": {
-  "commune": "Riaillé",
-  "site": "https://www.riaille.fr/"
- },
- "44149": {
-  "commune": "Saffré",
-  "site": "https://www.saffre.fr/"
- },
- "44151": {
-  "commune": "Saint-André-des-Eaux",
-  "site": "https://www.saint-andre-des-eaux.fr/"
- },
- "44154": {
-  "commune": "Saint-Brevin-les-Pins",
-  "site": "https://www.saint-brevin.fr"
- },
- "44161": {
-  "commune": "Saint-Gildas-des-Bois",
-  "site": "http://www.saintgildasdesbois.fr"
- },
- "44162": {
-  "commune": "Saint-Herblain",
-  "site": "https://www.saint-herblain.fr"
- },
- "44166": {
-  "commune": "Saint-Jean-de-Boiseau",
-  "site": "https://www.saint-jean-de-boiseau.fr"
- },
- "44168": {
-  "commune": "Saint-Joachim",
-  "site": "https://www.saint-joachim.fr"
- },
- "44171": {
-  "commune": "Saint-Léger-les-Vignes",
-  "site": "https://www.mairie-saintlegerlesvignes.fr"
- },
- "44172": {
-  "commune": "Sainte-Luce-sur-Loire",
-  "site": "https://www.sainte-luce-loire.com"
- },
- "44175": {
-  "commune": "Saint-Lyphard",
-  "site": "https://www.mairie-saintlyphard.fr"
- },
- "44178": {
-  "commune": "Saint-Mars-de-Coutais",
-  "site": "https://www.saintmarsdecoutais.fr"
- },
- "44179": {
-  "commune": "Saint-Mars-du-Désert",
-  "site": "https://www.saint-mars-du-desert.fr/"
- },
- "44180": {
-  "commune": "Mairie déléguée - Saint-Mars-la-Jaille",
-  "site": "https://www.vallonsdelerdre.fr"
- },
- "44182": {
-  "commune": "Saint-Michel-Chef-Chef",
-  "site": "https://www.stmichelchefchef.fr"
- },
- "44183": {
-  "commune": "Saint-Molf",
-  "site": "http://www.mairie-saint-molf.fr"
- },
- "44184": {
+ "30288": {
   "commune": "Saint-Nazaire",
-  "site": "https://www.saintnazaire.fr/"
- },
- "44186": {
-  "commune": "Sainte-Pazanne",
-  "site": "http://www.sainte-pazanne.fr"
- },
- "44188": {
-  "commune": "Saint-Philbert-de-Grand-Lieu",
-  "site": "https://www.stphilbert.fr/"
- },
- "44194": {
-  "commune": "Sautron",
-  "site": "https://www.sautron.fr/"
- },
- "44196": {
-  "commune": "Sévérac",
-  "site": "https://www.mairie-severac.fr"
- },
- "44198": {
-  "commune": "Les Sorinières",
-  "site": "http://www.ville-sorinieres.fr"
- },
- "44202": {
-  "commune": "Teillé",
-  "site": "https://www.teille44.fr/"
- },
- "44203": {
-  "commune": "Le Temple-de-Bretagne",
-  "site": "https://www.letempledebretagne.fr/vie-municipale-6327.html"
- },
- "44204": {
-  "commune": "Thouaré-sur-Loire",
-  "site": "http://www.thouare.fr"
- },
- "44209": {
-  "commune": "Treillières",
-  "site": "https://www.treillieres.fr/"
- },
- "44213": {
-  "commune": "Loireauxence",
-  "site": "https://www.loireauxence.fr/"
- },
- "44215": {
-  "commune": "Vertou",
-  "site": "https://vertou.fr/"
- },
- "44217": {
-  "commune": "Vigneux-de-Bretagne",
-  "site": "https://www.vigneux-de-bretagne.fr/"
- },
- "44223": {
-  "commune": "Geneston",
-  "site": "https://www.geneston.fr"
- },
- "54025": {
-  "commune": "Art-sur-Meurthe",
-  "site": "https://artsurmeurthe.fr/"
- },
- "54039": {
-  "commune": "Baccarat",
-  "site": "https://www.ville-baccarat.fr"
- },
- "54040": {
-  "commune": "Badonviller",
-  "site": "https://ville-badonviller.fr/"
- },
- "54054": {
-  "commune": "Bayon",
-  "site": "https://www.bayon.mairie54.fr/"
- },
- "54060": {
-  "commune": "Belleville",
-  "site": "https://belleville54.fr/fr/"
- },
- "54090": {
-  "commune": "Bouxières-aux-Dames",
-  "site": "http://www.mairie-bouxieres-aux-dames.fr/"
- },
- "54113": {
-  "commune": "Champenoux",
-  "site": "https://www.champenoux.fr/"
- },
- "54159": {
-  "commune": "Dombasle-sur-Meurthe",
-  "site": "https://www.ville-dombasle.fr/"
- },
- "54186": {
-  "commune": "Eulmont",
-  "site": "http://www.eulmont.fr"
- },
- "54265": {
-  "commune": "Houdemont",
-  "site": "https://www.houdemont.fr/"
- },
- "54276": {
-  "commune": "Jeandelaincourt",
-  "site": "http://www.jeandelaincourt.fr"
- },
- "54280": {
-  "commune": "Joeuf",
-  "site": "https://www.ville-joeuf.fr"
- },
- "54304": {
-  "commune": "Laxou",
-  "site": "https://www.laxou.fr/fr/"
- },
- "54328": {
-  "commune": "Ludres",
-  "site": "https://www.ludres.com/"
- },
- "54357": {
-  "commune": "Maxéville",
-  "site": "https://maxeville.fr/"
- },
- "54374": {
-  "commune": "Moncel-sur-Seille",
-  "site": "https://mairiedemoncelsurseille.com"
- },
- "54395": {
-  "commune": "Nancy",
-  "site": "https://www.nancy.fr/accueil"
- },
- "54397": {
-  "commune": "Neuves-Maisons",
-  "site": "https://www.neuves-maisons.fr/"
- },
- "54400": {
-  "commune": "Nomeny",
-  "site": "https://nomeny.wordpress.com/"
- },
- "54425": {
-  "commune": "Piennes",
-  "site": "https://www.ville-piennes.com"
- },
- "54431": {
-  "commune": "Pont-à-Mousson",
-  "site": "https://ville-pont-a-mousson.fr/fr/"
- },
- "54439": {
-  "commune": "Pulnoy",
-  "site": "https://www.pulnoy.fr/"
- },
- "54490": {
-  "commune": "Saizerais",
-  "site": "http://www.saizerais.fr"
- },
- "54495": {
-  "commune": "Saulxures-lès-Nancy",
-  "site": "https://www.mairie-saulxures-les-nancy.fr/"
- },
- "54498": {
-  "commune": "Seichamps",
-  "site": "https://www.mairie-seichamps.fr/"
- },
- "54534": {
-  "commune": "Trondes",
-  "site": "https://www.trondes.fr/"
- },
- "54547": {
-  "commune": "Vandoeuvre-lès-Nancy",
-  "site": "https://www.vandoeuvre.fr/"
- },
- "54557": {
-  "commune": "Bois-de-Haye",
-  "site": "https://www.bois-de-haye.fr"
- },
- "54563": {
-  "commune": "Vézelise",
-  "site": "https://vezelise.com/"
- },
- "54578": {
-  "commune": "Villers-lès-Nancy",
-  "site": "https://www.villerslesnancy.fr"
- },
- "71007": {
-  "commune": "Ameugny",
-  "site": "http://www.ameugny.fr"
- },
- "71073": {
-  "commune": "Chagny",
-  "site": "https://www.chagny.fr/"
- },
- "71076": {
-  "commune": "Chalon-sur-Saône",
-  "site": "https://www.chalon.fr"
- },
- "71105": {
-  "commune": "Charnay-lès-Mâcon",
-  "site": "https://www.charnay-les-macon.fr/"
- },
- "71106": {
-  "commune": "Charolles",
-  "site": "https://www.ville-charolles.fr/"
- },
- "71133": {
-  "commune": "La Clayette",
-  "site": "https://www.mairie-laclayette.fr/"
- },
- "71137": {
-  "commune": "Cluny",
-  "site": "https://cluny.fr/"
- },
- "71153": {
-  "commune": "Le Creusot",
-  "site": "https://www.le-creusot.fr/"
- },
- "71158": {
-  "commune": "Cuisery",
-  "site": "https://www.cuisery.fr/"
- },
- "71212": {
-  "commune": "Génelard",
-  "site": "https://www.genelard.fr/"
- },
- "71221": {
-  "commune": "Givry",
-  "site": "https://www.givry-bourgogne.fr/"
- },
- "71270": {
-  "commune": "Mâcon",
-  "site": "https://www.macon.fr"
- },
- "71342": {
-  "commune": "Paray-le-Monial",
-  "site": "https://www.paraylemonial.fr/"
- },
- "71417": {
-  "commune": "Saint-Gengoux-le-National",
-  "site": "https://www.saint-gengoux.fr"
- },
- "71433": {
-  "commune": "Saint-Julien-de-Civry",
-  "site": "https://www.st-julien-de-civry.fr"
- },
- "71456": {
-  "commune": "Saint-Martin-en-Bresse",
-  "site": "https://www.saintmartinenbresse.fr/"
- },
- "71528": {
-  "commune": "Sornay",
-  "site": "http://www.sornay71.fr"
- },
- "71588": {
-  "commune": "Vitry-en-Charollais",
-  "site": "https://www.vitry-en-charollais.fr/"
- },
- "78003": {
-  "commune": "Ablis",
-  "site": "http://www.ablis.fr"
- },
- "78015": {
-  "commune": "Andrésy",
-  "site": "http://www.andresy.com"
- },
- "78029": {
-  "commune": "Aubergenville",
-  "site": "http://www.aubergenville.fr"
- },
- "78062": {
-  "commune": "Beynes",
-  "site": "https://beynes.fr/"
- },
- "78073": {
-  "commune": "Bois-d'Arcy",
-  "site": "https://www.boisdarcy.fr/"
- },
- "78089": {
-  "commune": "Bonnières-sur-Seine",
-  "site": "https://www.bonnieres-sur-seine.fr/"
- },
- "78092": {
-  "commune": "Bougival",
-  "site": "https://www.ville-bougival.fr/"
- },
- "78117": {
-  "commune": "Buc",
-  "site": "https://www.villedebuc.fr"
- },
- "78123": {
-  "commune": "Carrières-sous-Poissy",
-  "site": "https://www.carrieres-sous-poissy.fr/"
- },
- "78124": {
-  "commune": "Carrières-sur-Seine",
-  "site": "http://www.carrieres-sur-seine.fr"
- },
- "78126": {
-  "commune": "La Celle-Saint-Cloud",
-  "site": "http://www.lacellesaintcloud.fr"
- },
- "78146": {
-  "commune": "Chatou",
-  "site": "https://www.chatou.fr/"
- },
- "78158": {
-  "commune": "Le Chesnay-Rocquencourt",
-  "site": "https://www.lechesnay-rocquencourt.fr/"
- },
- "78164": {
-  "commune": "Clairefontaine-en-Yvelines",
-  "site": "http://www.clairefontaine-en-yvelines.fr"
- },
- "78165": {
-  "commune": "Les Clayes-sous-Bois",
-  "site": "https://www.lesclayessousbois.fr/"
- },
- "78172": {
-  "commune": "Conflans-Sainte-Honorine",
-  "site": "https://www.conflans-sainte-honorine.fr/"
- },
- "78220": {
-  "commune": "Les Essarts-le-Roi",
-  "site": "http://www.essarts-le-roi.org"
- },
- "78242": {
-  "commune": "Fontenay-le-Fleury",
-  "site": "http://www.fontenay-le-fleury.fr"
- },
- "78267": {
-  "commune": "Gargenville",
-  "site": "https://gargenville.fr/"
- },
- "78297": {
-  "commune": "Guyancourt",
-  "site": "https://www.ville-guyancourt.fr/"
- },
- "78310": {
-  "commune": "Houdan",
-  "site": "https://www.villehoudan.fr/"
- },
- "78311": {
-  "commune": "Houilles",
-  "site": "https://www.ville-houilles.fr"
- },
- "78327": {
-  "commune": "Juziers",
-  "site": "https://www.juziers.fr/"
- },
- "78350": {
-  "commune": "Louveciennes",
-  "site": "http://www.mairie-louveciennes.fr"
- },
- "78358": {
-  "commune": "Maisons-Laffitte",
-  "site": "http://www.maisonslaffitte.fr"
- },
- "78372": {
-  "commune": "Marly-le-Roi",
-  "site": "https://www.marlyleroi.fr/"
- },
- "78380": {
-  "commune": "Maule",
-  "site": "http://www.maule.fr"
- },
- "78401": {
-  "commune": "Meulan-en-Yvelines",
-  "site": "https://www.ville-meulan.fr/"
- },
- "78420": {
-  "commune": "Montfort-l'Amaury",
-  "site": "https://www.montfortlamaury.fr"
- },
- "78423": {
-  "commune": "Montigny-le-Bretonneux",
-  "site": "http://www.montigny78.fr"
- },
- "78465": {
-  "commune": "Orgerus",
-  "site": "http://www.orgerus.fr"
- },
- "78466": {
-  "commune": "Orgeval",
-  "site": "http://www.ville-orgeval.fr"
- },
- "78486": {
-  "commune": "Le Perray-en-Yvelines",
-  "site": "https://leperray.fr/"
- },
- "78490": {
-  "commune": "Plaisir",
-  "site": "http://www.ville-plaisir.fr"
- },
- "78498": {
-  "commune": "Poissy",
-  "site": "https://www.ville-poissy.fr/"
- },
- "78513": {
-  "commune": "La Queue-lez-Yvelines",
-  "site": "http://www.la-queue-lez-yvelines.fr"
- },
- "78517": {
-  "commune": "Rambouillet",
-  "site": "https://rambouillet.fr"
- },
- "78545": {
-  "commune": "Saint-Cyr-l'École",
-  "site": "https://www.saintcyr78.fr/"
- },
- "78551": {
-  "commune": "Saint-Germain-en-Laye",
-  "site": "https://www.saintgermainenlaye.fr/"
- },
- "78575": {
-  "commune": "Saint-Rémy-lès-Chevreuse",
-  "site": "http://www.ville-st-remy-chevreuse.fr"
- },
- "78586": {
-  "commune": "Sartrouville",
-  "site": "https://www.sartrouville.fr/"
- },
- "78621": {
-  "commune": "Trappes",
-  "site": "https://www.trappes.fr"
- },
- "78624": {
-  "commune": "Triel-sur-Seine",
-  "site": "http://www.triel-sur-seine.fr"
- },
- "78640": {
-  "commune": "Vélizy-Villacoublay",
-  "site": "https://www.velizy-villacoublay.fr"
- },
- "78642": {
-  "commune": "Verneuil-sur-Seine",
-  "site": "https://www.verneuil78.fr/"
- },
- "78646": {
-  "commune": "Versailles",
-  "site": "https://www.versailles.fr/"
- },
- "78650": {
-  "commune": "Le Vésinet",
-  "site": "https://villeduvesinet.fr/"
- },
- "78686": {
-  "commune": "Viroflay",
-  "site": "https://www.ville-viroflay.fr/"
- },
- "91027": {
-  "commune": "Athis-Mons",
-  "site": "https://www.mairie-athis-mons.fr/"
- },
- "91045": {
-  "commune": "Ballancourt-sur-Essonne",
-  "site": "https://www.ville-ballancourt.fr/"
- },
- "91086": {
-  "commune": "Bondoufle",
-  "site": "https://www.ville-bondoufle.fr/"
- },
- "91111": {
-  "commune": "Briis-sous-Forges",
-  "site": "https://www.briis.fr/"
- },
- "91114": {
-  "commune": "Brunoy",
-  "site": "https://www.brunoy.fr/"
- },
- "91122": {
-  "commune": "Bures-sur-Yvette",
-  "site": "http://www.bsy.fr"
- },
- "91159": {
-  "commune": "Chevannes",
-  "site": "https://www.chevannes.fr/fr/"
- },
- "91161": {
-  "commune": "Chilly-Mazarin",
-  "site": "https://www.ville-chilly-mazarin.fr/"
- },
- "91174": {
-  "commune": "Corbeil-Essonnes",
-  "site": "https://www.corbeil-essonnes.fr/"
- },
- "91200": {
-  "commune": "Dourdan",
-  "site": "https://www.dourdan.fr"
- },
- "91201": {
-  "commune": "Draveil",
-  "site": "http://www.draveil.fr"
- },
- "91215": {
-  "commune": "Épinay-sous-Sénart",
-  "site": "https://www.ville-epinay-senart.fr/"
- },
- "91216": {
-  "commune": "Épinay-sur-Orge",
-  "site": "https://www.ville-epinay-sur-orge.fr/"
- },
- "91223": {
-  "commune": "Étampes",
-  "site": "https://www.mairie-etampes.fr/"
- },
- "91228": {
-  "commune": "Évry-Courcouronnes",
-  "site": "https://www.evrycourcouronnes.fr"
- },
- "91243": {
-  "commune": "Fontenay-lès-Briis",
-  "site": "https://www.fontenay-les-briis.fr/"
- },
- "91249": {
-  "commune": "Forges-les-Bains",
-  "site": "https://www.forges-les-bains.fr/"
- },
- "91312": {
-  "commune": "Igny",
-  "site": "https://www.igny.fr"
- },
- "91319": {
-  "commune": "Janvry",
-  "site": "http://www.janvry.fr"
- },
- "91326": {
-  "commune": "Juvisy-sur-Orge",
-  "site": "https://www.juvisy.fr/"
- },
- "91338": {
-  "commune": "Limours",
-  "site": "https://www.mairie-limours.fr/"
- },
- "91345": {
-  "commune": "Longjumeau",
-  "site": "https://www.longjumeau.fr/"
- },
- "91377": {
-  "commune": "Massy",
-  "site": "https://www.ville-massy.fr/"
- },
- "91386": {
-  "commune": "Mennecy",
-  "site": "https://www.mennecy.fr/"
- },
- "91390": {
-  "commune": "Le Mérévillois",
-  "site": "https://lemerevillois.fr"
- },
- "91405": {
-  "commune": "Milly-la-Forêt",
-  "site": "https://www.milly-la-foret.fr/"
- },
- "91421": {
-  "commune": "Montgeron",
-  "site": "https://www.montgeron.fr/"
- },
- "91425": {
-  "commune": "Montlhéry",
-  "site": "https://www.montlhery.fr/"
- },
- "91458": {
-  "commune": "Nozay",
-  "site": "https://nozay91.fr"
- },
- "91471": {
-  "commune": "Orsay",
-  "site": "https://www.mairie-orsay.fr/"
- },
- "91477": {
-  "commune": "Palaiseau",
-  "site": "https://www.ville-palaiseau.fr/"
- },
- "91479": {
-  "commune": "Paray-Vieille-Poste",
-  "site": "https://www.paray-vieille-poste.fr/"
- },
- "91521": {
-  "commune": "Ris-Orangis",
-  "site": "https://www.mairie-ris-orangis.fr/"
- },
- "91570": {
-  "commune": "Saint-Michel-sur-Orge",
-  "site": "https://www.saintmichelsurorge.fr/"
- },
- "91589": {
-  "commune": "Savigny-sur-Orge",
-  "site": "https://www.savigny.org/"
- },
- "91645": {
-  "commune": "Verrières-le-Buisson",
-  "site": "https://www.verrieres-le-buisson.fr/"
- },
- "91657": {
-  "commune": "Vigneux-sur-Seine",
-  "site": "https://www.vigneux91.fr"
- },
- "91667": {
-  "commune": "Villemoisson-sur-Orge",
-  "site": "https://www.villemoisson.fr/"
- },
- "91687": {
-  "commune": "Viry-Châtillon",
-  "site": "http://www.viry-chatillon.fr"
- },
- "91691": {
-  "commune": "Yerres",
-  "site": "https://www.yerres.fr/"
- },
- "91692": {
-  "commune": "Les Ulis",
-  "site": "https://www.lesulis.fr/"
- },
- "93001": {
-  "commune": "Aubervilliers",
-  "site": "https://www.aubervilliers.fr/"
- },
- "93007": {
-  "commune": "Le Blanc-Mesnil",
-  "site": "https://www.blancmesnil.fr/"
- },
- "93010": {
-  "commune": "Bondy",
-  "site": "https://www.ville-bondy.fr/"
- },
- "93013": {
-  "commune": "Le Bourget",
-  "site": "http://www.le-bourget.fr"
- },
- "93029": {
-  "commune": "Drancy",
-  "site": "https://www.drancy.fr"
- },
- "93030": {
-  "commune": "Dugny",
-  "site": "https://ville-dugny.fr/"
- },
- "93031": {
-  "commune": "Épinay-sur-Seine",
-  "site": "https://www.epinay-sur-seine.fr/"
- },
- "93032": {
-  "commune": "Gagny",
-  "site": "https://www.gagny.fr/"
- },
- "93045": {
-  "commune": "Les Lilas",
-  "site": "https://www.ville-leslilas.fr/"
- },
- "93048": {
-  "commune": "Montreuil",
-  "site": "https://www.montreuil.fr/"
- },
- "93050": {
-  "commune": "Neuilly-sur-Marne",
-  "site": "https://www.neuillysurmarne.fr"
- },
- "93051": {
-  "commune": "Noisy-le-Grand",
-  "site": "https://www.noisylegrand.fr/"
- },
- "93055": {
-  "commune": "Pantin",
-  "site": "https://www.pantin.fr"
- },
- "93057": {
-  "commune": "Les Pavillons-sous-Bois",
-  "site": "https://www.les-pavillons-sous-bois.fr"
- },
- "93061": {
-  "commune": "Le Pré-Saint-Gervais",
-  "site": "https://www.villedupre.fr/"
- },
- "93062": {
-  "commune": "Le Raincy",
-  "site": "https://villeduraincy.fr/"
- },
- "93063": {
-  "commune": "Romainville",
-  "site": "http://www.ville-romainville.fr"
- },
- "93066": {
-  "commune": "Saint-Denis",
-  "site": "https://ville-saint-denis.fr/"
- },
- "93070": {
-  "commune": "Saint-Ouen-sur-Seine",
-  "site": "https://www.saint-ouen.fr/"
- },
- "93072": {
-  "commune": "Stains",
-  "site": "https://stains.fr/"
- },
- "93077": {
-  "commune": "Villemomble",
-  "site": "https://www.villemomble.fr/"
+  "site": "https://www.saintnazaire30.fr/"
+ },
+ "30312": {
+  "commune": "Sauveterre",
+  "site": "https://mairiesauveterre.fr/fr"
+ },
+ "30317": {
+  "commune": "Sernhac",
+  "site": "http://www.mairie-sernhac.com"
+ },
+ "30334": {
+  "commune": "Uzès",
+  "site": "https://www.uzes.fr"
+ },
+ "30341": {
+  "commune": "Vauvert",
+  "site": "http://www.vauvert.com"
+ },
+ "30344": {
+  "commune": "Vergèze",
+  "site": "https://vergeze.fr/"
+ },
+ "31011": {
+  "commune": "Arbas",
+  "site": "http://www.arbas.fr"
+ },
+ "31020": {
+  "commune": "Aspet",
+  "site": "https://mairie-aspet31.fr/"
+ },
+ "31026": {
+  "commune": "Auriac-sur-Vendinelle",
+  "site": "http://www.auriac-sur-vendinelle.com"
+ },
+ "31028": {
+  "commune": "Aurignac",
+  "site": "http://www.aurignac.fr"
+ },
+ "31032": {
+  "commune": "Aussonne",
+  "site": "https://www.aussonne.fr/"
+ },
+ "31033": {
+  "commune": "Auterive",
+  "site": "https://www.auterive31.fr/"
+ },
+ "31042": {
+  "commune": "Bagnères-de-Luchon",
+  "site": "http://www.mairie-luchon.fr"
+ },
+ "31044": {
+  "commune": "Balma",
+  "site": "http://www.mairie-balma.fr"
+ },
+ "31048": {
+  "commune": "Baziège",
+  "site": "https://www.baziege.fr"
+ },
+ "31052": {
+  "commune": "Beaumont-sur-Lèze",
+  "site": "https://beaumont-sur-leze.net/"
+ },
+ "31065": {
+  "commune": "Bérat",
+  "site": "http://www.berat.fr"
+ },
+ "31069": {
+  "commune": "Blagnac",
+  "site": "https://www.mairie-blagnac.fr/"
+ },
+ "31088": {
+  "commune": "Brax",
+  "site": "https://www.mairie-brax31.fr/fr/index.html"
+ },
+ "31100": {
+  "commune": "Calmont",
+  "site": "https://www.calmont31.fr"
+ },
+ "31106": {
+  "commune": "Caraman",
+  "site": "https://mairie-caraman.fr/"
+ },
+ "31107": {
+  "commune": "Carbonne",
+  "site": "http://www.ville-carbonne.fr"
+ },
+ "31113": {
+  "commune": "Castanet-Tolosan",
+  "site": "https://www.castanet-tolosan.fr/accueil-3.html"
+ },
+ "31116": {
+  "commune": "Castelginest",
+  "site": "http://www.mairie-castelginest.fr"
+ },
+ "31135": {
+  "commune": "Cazères",
+  "site": "http://www.mairie-cazeres.fr"
+ },
+ "31149": {
+  "commune": "Colomiers",
+  "site": "https://www.ville-colomiers.fr/1"
+ },
+ "31150": {
+  "commune": "Cornebarrieu",
+  "site": "https://www.cornebarrieu.fr/"
+ },
+ "31151": {
+  "commune": "Corronsac",
+  "site": "https://www.corronsac.fr/fr/index.html"
+ },
+ "31156": {
+  "commune": "Cox",
+  "site": "https://www.mairie-cox.fr"
+ },
+ "31157": {
+  "commune": "Cugnaux",
+  "site": "http://www.ville-cugnaux.fr"
+ },
+ "31160": {
+  "commune": "Daux",
+  "site": "https://daux.fr/fr/"
+ },
+ "31165": {
+  "commune": "Eaunes",
+  "site": "http://mairie-eaunes.fr"
+ },
+ "31169": {
+  "commune": "Escalquens",
+  "site": "https://www.escalquens.fr"
+ },
+ "31187": {
+  "commune": "Fonsorbes",
+  "site": "https://www.fonsorbes.fr/"
+ },
+ "31193": {
+  "commune": "Le Fousseret",
+  "site": "https://www.mairie-lefousseret.fr"
+ },
+ "31203": {
+  "commune": "Frouzins",
+  "site": "http://www.mairie-frouzins.fr"
+ },
+ "31228": {
+  "commune": "Gragnague",
+  "site": "http://www.gragnague.fr"
+ },
+ "31232": {
+  "commune": "Grenade",
+  "site": "https://www.mairie-grenade.fr/"
+ },
+ "31233": {
+  "commune": "Grépiac",
+  "site": "https://grepiac.fr/"
+ },
+ "31239": {
+  "commune": "L'Isle-en-Dodon",
+  "site": "https://www.lisleendodon.com"
+ },
+ "31248": {
+  "commune": "Labarthe-sur-Lèze",
+  "site": "https://labarthesurleze.com/"
+ },
+ "31253": {
+  "commune": "Labastidette",
+  "site": "https://www.labastidette.fr/"
+ },
+ "31254": {
+  "commune": "Labège",
+  "site": "http://www.labege.fr/"
+ },
+ "31263": {
+  "commune": "Lagardelle-sur-Lèze",
+  "site": "https://www.lagardellesurleze.fr/"
+ },
+ "31271": {
+  "commune": "Lanta",
+  "site": "https://www.lanta.fr/"
+ },
+ "31281": {
+  "commune": "Launac",
+  "site": "http://www.mairie-launac.fr"
+ },
+ "31284": {
+  "commune": "Lauzerville",
+  "site": "https://mairie-lauzerville.fr/"
+ },
+ "31297": {
+  "commune": "Lévignac",
+  "site": "http://www.mairie-levignac.com"
+ },
+ "31299": {
+  "commune": "Lherm",
+  "site": "https://www.mairie-lherm.fr"
+ },
+ "31303": {
+  "commune": "Longages",
+  "site": "https://www.longages.fr/"
+ },
+ "31324": {
+  "commune": "Martres-Tolosane",
+  "site": "https://mairie-martres-tolosane.fr/"
+ },
+ "31341": {
+  "commune": "Merville",
+  "site": "https://www.merville31.fr/"
+ },
+ "31355": {
+  "commune": "Mons",
+  "site": "https://mairie-mons.com/"
+ },
+ "31358": {
+  "commune": "Montastruc-la-Conseillère",
+  "site": "https://www.mairie-montastruc.fr/fr/index.html"
+ },
+ "31365": {
+  "commune": "Montbrun-Bocage",
+  "site": "https://mairie-montbrun-bocage.fr/"
+ },
+ "31366": {
+  "commune": "Montbrun-Lauragais",
+  "site": "http://www.montbrun-lauragais.fr"
+ },
+ "31375": {
+  "commune": "Montesquieu-Volvestre",
+  "site": "https://www.montesquieu-volvestre.com/"
+ },
+ "31381": {
+  "commune": "Montgiscard",
+  "site": "http://www.ville-montgiscard.fr"
+ },
+ "31390": {
+  "commune": "Montréjeau",
+  "site": "https://www.mairie-montrejeau.com/"
+ },
+ "31395": {
+  "commune": "Muret",
+  "site": "https://www.mairie-muret.fr/"
+ },
+ "31396": {
+  "commune": "Nailloux",
+  "site": "http://www.nailloux.org"
+ },
+ "31407": {
+  "commune": "Paulhac",
+  "site": "https://paulhac.fr/"
+ },
+ "31410": {
+  "commune": "Pechbonnieu",
+  "site": "http://www.ville-pechbonnieu.fr"
+ },
+ "31420": {
+  "commune": "Pinsaguel",
+  "site": "https://www.mairie-pinsaguel.com/fr/index.html"
+ },
+ "31421": {
+  "commune": "Pins-Justaret",
+  "site": "https://www.mairie-pinsjustaret.fr"
+ },
+ "31424": {
+  "commune": "Plaisance-du-Touch",
+  "site": "http://www.plaisancedutouch.fr"
+ },
+ "31433": {
+  "commune": "Portet-sur-Garonne",
+  "site": "http://www.portetgaronne.fr"
+ },
+ "31445": {
+  "commune": "Quint-Fonsegrives",
+  "site": "https://www.quint-fonsegrives.fr"
+ },
+ "31446": {
+  "commune": "Ramonville-Saint-Agne",
+  "site": "https://www.ramonville.fr"
+ },
+ "31451": {
+  "commune": "Revel",
+  "site": "https://www.mairie-revel.fr/"
+ },
+ "31454": {
+  "commune": "Rieumes",
+  "site": "https://www.ville-rieumes.fr/"
+ },
+ "31455": {
+  "commune": "Rieux-Volvestre",
+  "site": "https://www.mairie-rieux-volvestre.fr"
+ },
+ "31467": {
+  "commune": "Saint-Alban",
+  "site": "https://saint-alban31.fr/"
+ },
+ "31473": {
+  "commune": "Saint-Cézert",
+  "site": "https://www.mairie-saintcezert.fr/fr/index.html"
+ },
+ "31475": {
+  "commune": "Saint-Clar-de-Rivière",
+  "site": "https://saintclarderiviere.fr/"
+ },
+ "31478": {
+  "commune": "Saint-Félix-Lauragais",
+  "site": "https://mairiestfelix.fr"
+ },
+ "31481": {
+  "commune": "Sainte-Foy-de-Peyrolières",
+  "site": "http://www.sainte-foy-de-peyrolieres.fr"
+ },
+ "31483": {
+  "commune": "Saint-Gaudens",
+  "site": "https://www.stgo.fr/"
+ },
+ "31488": {
+  "commune": "Saint-Jean",
+  "site": "https://www.mairie-saintjean.fr/"
+ },
+ "31490": {
+  "commune": "Saint-Jory",
+  "site": "https://saint-jory.fr/"
+ },
+ "31495": {
+  "commune": "Saint-Léon",
+  "site": "https://www.saintleon31.fr/fr/index.html"
+ },
+ "31499": {
+  "commune": "Saint-Lys",
+  "site": "https://www.saint-lys.fr/"
+ },
+ "31503": {
+  "commune": "Saint-Martory",
+  "site": "https://www.commune-saintmartory.fr/"
+ },
+ "31506": {
+  "commune": "Saint-Orens-de-Gameville",
+  "site": "https://www.ville-saint-orens.fr/"
+ },
+ "31517": {
+  "commune": "Saint-Sulpice-sur-Lèze",
+  "site": "https://www.stsulpicesurleze.fr/"
+ },
+ "31523": {
+  "commune": "Salies-du-Salat",
+  "site": "https://www.mairie-salies-salat.fr/"
+ },
+ "31526": {
+  "commune": "La Salvetat-Saint-Gilles",
+  "site": "http://www.lasalvetat31.com"
+ },
+ "31533": {
+  "commune": "Saubens",
+  "site": "http://www.mairie-saubens.com"
+ },
+ "31535": {
+  "commune": "Sauveterre-de-Comminges",
+  "site": "https://www.sauveterre-de-comminges.fr/"
+ },
+ "31553": {
+  "commune": "Thil",
+  "site": "https://www.mairie-thil31.fr/fr/index.html"
+ },
+ "31555": {
+  "commune": "Toulouse",
+  "site": "https://metropole.toulouse.fr/"
+ },
+ "31561": {
+  "commune": "L'Union",
+  "site": "https://www.ville-lunion.fr/"
+ },
+ "31573": {
+  "commune": "Verfeil",
+  "site": "https://www.mairie-verfeil31.fr/"
+ },
+ "31582": {
+  "commune": "Villefranche-de-Lauragais",
+  "site": "http://www.mairie-villefranchedelauragais.fr"
+ },
+ "31584": {
+  "commune": "Villemur-sur-Tarn",
+  "site": "http://www.mairie-villemur-sur-tarn.fr"
+ },
+ "31589": {
+  "commune": "Villenouvelle",
+  "site": "https://www.mairie-villenouvelle.fr/"
+ },
+ "32013": {
+  "commune": "Auch",
+  "site": "https://www.mairie-auch.fr/"
+ },
+ "32029": {
+  "commune": "Barran",
+  "site": "https://www.barran.fr/"
+ },
+ "32032": {
+  "commune": "Bassoues",
+  "site": "http://www.bassoues.net"
+ },
+ "32096": {
+  "commune": "Cazaubon",
+  "site": "https://mairie-cazaubon.fr/"
+ },
+ "32132": {
+  "commune": "Fleurance",
+  "site": "https://www.villefleurance.fr/"
+ },
+ "32253": {
+  "commune": "Miradoux",
+  "site": "http://www.miradoux.org"
+ },
+ "32269": {
+  "commune": "Monfort",
+  "site": "http://www.monfort.fr"
+ },
+ "32279": {
+  "commune": "Montaut-les-Créneaux",
+  "site": "http://www.montautlescreneaux.com"
+ },
+ "32335": {
+  "commune": "Puycasquier",
+  "site": "https://www.puycasquier.fr/"
+ },
+ "32436": {
+  "commune": "Solomiac",
+  "site": "https://www.solomiac.fr"
+ },
+ "32448": {
+  "commune": "Touget",
+  "site": "https://www.mairie-touget.fr"
+ },
+ "32462": {
+  "commune": "Vic-Fezensac",
+  "site": "https://ville-vicfezensac.fr/"
+ },
+ "33005": {
+  "commune": "Andernos-les-Bains",
+  "site": "https://www.andernoslesbains.fr/"
+ },
+ "33011": {
+  "commune": "Arès",
+  "site": "http://www.ville-ares.fr"
+ },
+ "33019": {
+  "commune": "Audenge",
+  "site": "https://www.ville-audenge.fr/"
+ },
+ "33029": {
+  "commune": "Le Barp",
+  "site": "https://www.ville-le-barp.fr/"
+ },
+ "33032": {
+  "commune": "Bassens",
+  "site": "https://www.ville-bassens.fr/"
+ },
+ "33036": {
+  "commune": "Bazas",
+  "site": "https://www.ville-bazas.fr"
+ },
+ "33039": {
+  "commune": "Bègles",
+  "site": "https://www.mairie-begles.fr"
+ },
+ "33051": {
+  "commune": "Biganos",
+  "site": "https://villedebiganos.fr/"
+ },
+ "33056": {
+  "commune": "Blanquefort",
+  "site": "https://www.ville-blanquefort.fr/"
+ },
+ "33058": {
+  "commune": "Blaye",
+  "site": "https://www.blaye.fr"
+ },
+ "33063": {
+  "commune": "Bordeaux",
+  "site": "https://www.bordeaux.fr"
+ },
+ "33067": {
+  "commune": "Bourg-sur-Gironde",
+  "site": "https://www.bourg-gironde.fr"
+ },
+ "33069": {
+  "commune": "Le Bouscat",
+  "site": "https://www.bouscat.fr/"
+ },
+ "33081": {
+  "commune": "Cadillac-sur-Garonne",
+  "site": "https://cadillacsurgaronne.fr/"
+ },
+ "33085": {
+  "commune": "Camblanes-et-Meynac",
+  "site": "https://www.camblanes-et-meynac.fr/"
+ },
+ "33111": {
+  "commune": "Caudrot",
+  "site": "http://www.caudrot.fr"
+ },
+ "33119": {
+  "commune": "Cenon",
+  "site": "https://www.cenon.fr"
+ },
+ "33120": {
+  "commune": "Cérons",
+  "site": "https://www.cerons.fr/"
+ },
+ "33122": {
+  "commune": "Cestas",
+  "site": "https://www.mairie-cestas.fr/"
+ },
+ "33138": {
+  "commune": "Coutras",
+  "site": "http://www.coutras.fr"
+ },
+ "33140": {
+  "commune": "Créon",
+  "site": "https://www.mairie-creon.fr/"
+ },
+ "33162": {
+  "commune": "Eysines",
+  "site": "https://www.eysines.fr/"
+ },
+ "33167": {
+  "commune": "Floirac",
+  "site": "https://www.ville-floirac33.fr"
+ },
+ "33203": {
+  "commune": "Hourtin",
+  "site": "http://www.mairie-hourtin.fr"
+ },
+ "33214": {
+  "commune": "Lacanau",
+  "site": "http://www.lacanau.fr"
+ },
+ "33225": {
+  "commune": "Landiras",
+  "site": "https://www.landiras.fr/"
+ },
+ "33234": {
+  "commune": "Latresne",
+  "site": "https://www.mairie-latresne.fr/"
+ },
+ "33236": {
+  "commune": "Lège-Cap-Ferret",
+  "site": "https://www.ville-lege-capferret.fr/"
+ },
+ "33243": {
+  "commune": "Libourne",
+  "site": "https://www.libourne.fr/"
+ },
+ "33248": {
+  "commune": "Listrac-Médoc",
+  "site": "https://mairie-listrac-medoc.com/"
+ },
+ "33249": {
+  "commune": "Lormont",
+  "site": "https://www.lormont.fr"
+ },
+ "33261": {
+  "commune": "Lussac",
+  "site": "https://lussac-gironde.fr"
+ },
+ "33281": {
+  "commune": "Mérignac",
+  "site": "https://www.merignac.com/"
+ },
+ "33289": {
+  "commune": "Monségur",
+  "site": "https://www.mairie.monsegur.eu/"
+ },
+ "33298": {
+  "commune": "Moulon",
+  "site": "https://mairie-moulon.fr/"
+ },
+ "33341": {
+  "commune": "Pugnac",
+  "site": "https://pugnac.fr/"
+ },
+ "33352": {
+  "commune": "La Réole",
+  "site": "https://www.lareole.fr/mairie/"
+ },
+ "33393": {
+  "commune": "Saint-Denis-de-Pile",
+  "site": "http://www.mairie-saintdenisdepile.fr"
+ },
+ "33422": {
+  "commune": "Saint-Jean-d Illac",
+  "site": "http://www.mairie-stjeandillac.fr"
+ },
+ "33463": {
+  "commune": "Saint-Pierre-d Aurillac",
+  "site": "https://www.intramuros.org/saint-pierre-daurillac"
+ },
+ "33494": {
+  "commune": "Salaunes",
+  "site": "http://www.mairie-salaunes.fr"
+ },
+ "33498": {
+  "commune": "Salles",
+  "site": "http://www.ville-de-salles.com"
+ },
+ "33514": {
+  "commune": "Soulac-sur-Mer",
+  "site": "https://www.mairie-soulac.fr"
+ },
+ "33522": {
+  "commune": "Talence",
+  "site": "http://www.talence.fr"
+ },
+ "33528": {
+  "commune": "Le Temple",
+  "site": "https://www.mairie-le-temple.fr/"
+ },
+ "33529": {
+  "commune": "La Teste-de-Buch",
+  "site": "http://www.latestedebuch.fr"
+ },
+ "33540": {
+  "commune": "Vendays-Montalivet",
+  "site": "https://www.vendays-montalivet.fr/"
+ },
+ "34010": {
+  "commune": "Aniane",
+  "site": "https://www.ville-aniane.com/"
+ },
+ "34027": {
+  "commune": "Beaulieu",
+  "site": "http://www.mairiedebeaulieu.fr"
+ },
+ "34028": {
+  "commune": "Bédarieux",
+  "site": "http://www.bedarieux.fr"
+ },
+ "34032": {
+  "commune": "Béziers",
+  "site": "https://www.ville-beziers.fr/"
+ },
+ "34038": {
+  "commune": "Le Bousquet-d'Orb",
+  "site": "https://lebousquetdorb.fr/"
+ },
+ "34057": {
+  "commune": "Castelnau-le-Lez",
+  "site": "http://www.castelnau-le-lez.fr"
+ },
+ "34058": {
+  "commune": "Castries",
+  "site": "https://www.castries.fr/"
+ },
+ "34063": {
+  "commune": "Caux",
+  "site": "https://www.caux.fr/"
+ },
+ "34069": {
+  "commune": "Cazouls-lès-Béziers",
+  "site": "https://www.cazoulslesbeziers.com/"
+ },
+ "34077": {
+  "commune": "Clapiers",
+  "site": "https://www.ville-clapiers.fr/"
+ },
+ "34088": {
+  "commune": "Cournonterral",
+  "site": "https://www.ville-cournonterral.fr"
+ },
+ "34090": {
+  "commune": "Le Crès",
+  "site": "https://www.lecres.fr"
+ },
+ "34092": {
+  "commune": "Cruzy",
+  "site": "https://commune-cruzy.fr/"
+ },
+ "34095": {
+  "commune": "Fabrègues",
+  "site": "https://www.fabregues.fr/"
+ },
+ "34101": {
+  "commune": "Florensac",
+  "site": "https://www.ville-florensac.fr/fr/index.html"
+ },
+ "34108": {
+  "commune": "Frontignan",
+  "site": "http://www.frontignan.fr"
+ },
+ "34111": {
+  "commune": "Ganges",
+  "site": "http://www.ganges.fr"
+ },
+ "34116": {
+  "commune": "Grabels",
+  "site": "https://www.ville-grabels.fr/index.php"
+ },
+ "34123": {
+  "commune": "Juvignac",
+  "site": "http://www.juvignac.fr"
+ },
+ "34126": {
+  "commune": "Lamalou-les-Bains",
+  "site": "https://lamalou-les-bains.fr/"
+ },
+ "34129": {
+  "commune": "Lattes",
+  "site": "http://www.ville-lattes.fr"
+ },
+ "34130": {
+  "commune": "Laurens",
+  "site": "https://www.mairie-laurens.fr/"
+ },
+ "34134": {
+  "commune": "Lavérune",
+  "site": "https://www.laverune.fr/"
+ },
+ "34145": {
+  "commune": "Lunel",
+  "site": "https://www.lunel.com"
+ },
+ "34150": {
+  "commune": "Marseillan",
+  "site": "https://www.ville-marseillan.fr/"
+ },
+ "34154": {
+  "commune": "carnon",
+  "site": "https://mauguio-carnon.com/"
+ },
+ "34157": {
+  "commune": "Mèze",
+  "site": "https://www.ville-meze.fr/"
+ },
+ "34162": {
+  "commune": "Montagnac",
+  "site": "http://www.ville-montagnac.fr"
+ },
+ "34169": {
+  "commune": "Montferrier-sur-Lez",
+  "site": "https://www.montferriersurlez.fr/"
+ },
+ "34172": {
+  "commune": "Montpellier",
+  "site": "https://www.montpellier.fr"
+ },
+ "34178": {
+  "commune": "Murviel-lès-Béziers",
+  "site": "http://www.murviel-les-beziers.fr"
+ },
+ "34189": {
+  "commune": "Olonzac",
+  "site": "https://www.olonzac.fr/"
+ },
+ "34192": {
+  "commune": "Palavas-les-Flots",
+  "site": "http://www.palavaslesflots.com"
+ },
+ "34194": {
+  "commune": "Paulhan",
+  "site": "https://www.paulhan.fr/"
+ },
+ "34198": {
+  "commune": "Pérols",
+  "site": "https://www.ville-perols.fr"
+ },
+ "34199": {
+  "commune": "Pézenas",
+  "site": "https://www.ville-pezenas.fr/"
+ },
+ "34202": {
+  "commune": "Pignan",
+  "site": "http://www.pignan.fr"
+ },
+ "34213": {
+  "commune": "Poussan",
+  "site": "https://www.ville-poussan.fr/"
+ },
+ "34217": {
+  "commune": "Prades-le-Lez",
+  "site": "http://www.prades-le-lez.fr"
+ },
+ "34223": {
+  "commune": "Puimisson",
+  "site": "https://www.ville-puimisson.fr"
+ },
+ "34243": {
+  "commune": "Saint-Bauzille-de-Putois",
+  "site": "https://www.saintbauzilledeputois.fr/"
+ },
+ "34259": {
+  "commune": "Saint-Georges-d'Orques",
+  "site": "https://www.ville-st-georges-dorques.fr/"
+ },
+ "34270": {
+  "commune": "Saint-Jean-de-Védas",
+  "site": "https://www.saintjeandevedas.fr"
+ },
+ "34274": {
+  "commune": "Saint-Martin-de-Londres",
+  "site": "http://www.saint-martin-de-londres.fr"
+ },
+ "34290": {
+  "commune": "Saint-Vincent-de-Barbeyrargues",
+  "site": "https://saintvincentdebarbeyrargues.fr/"
+ },
+ "34292": {
+  "commune": "Salasc",
+  "site": "http://www.salasc.fr"
+ },
+ "34301": {
+  "commune": "Sète",
+  "site": "https://www.sete.fr/"
+ },
+ "34307": {
+  "commune": "Sussargues",
+  "site": "http://www.ville-sussargues.fr"
+ },
+ "34312": {
+  "commune": "La Tour-sur-Orb",
+  "site": "http://www.latoursurorb.fr"
+ },
+ "34324": {
+  "commune": "Valras-Plage",
+  "site": "http://www.ville-valrasplage.fr"
+ },
+ "34327": {
+  "commune": "Vendargues",
+  "site": "https://www.vendargues.fr"
+ },
+ "34328": {
+  "commune": "Vendémian",
+  "site": "https://www.vendemian.fr/"
+ },
+ "34337": {
+  "commune": "Villeneuve-lès-Maguelone",
+  "site": "https://www.villeneuvelesmaguelone.fr/"
+ },
+ "34338": {
+  "commune": "Villeneuvette",
+  "site": "https://villeneuvette.fr"
+ },
+ "34344": {
+  "commune": "La Grande-Motte",
+  "site": "http://www.lagrandemotte.fr"
+ },
+ "36001": {
+  "commune": "Aigurande",
+  "site": "https://www.aigurande.fr/"
+ },
+ "36006": {
+  "commune": "Argenton-sur-Creuse",
+  "site": "https://www.argentonsurcreuse.fr/"
+ },
+ "36016": {
+  "commune": "Bélâbre",
+  "site": "http://www.ville-belabre.fr"
+ },
+ "36018": {
+  "commune": "Le Blanc",
+  "site": "https://www.ville-leblanc.fr/"
+ },
+ "36044": {
+  "commune": "Châteauroux",
+  "site": "https://www.chateauroux-metropole.fr/"
+ },
+ "36046": {
+  "commune": "La Châtre",
+  "site": "https://www.lachatre.fr/"
+ },
+ "36056": {
+  "commune": "Cluis",
+  "site": "https://www.cluis.fr"
+ },
+ "36088": {
+  "commune": "Issoudun",
+  "site": "https://www.issoudun.fr/"
+ },
+ "36171": {
+  "commune": "Reuilly",
+  "site": "https://www.reuilly.fr"
+ },
+ "36180": {
+  "commune": "Saint-Août",
+  "site": "https://www.saint-aout.fr"
+ },
+ "37003": {
+  "commune": "Amboise",
+  "site": "https://www.ville-amboise.fr/"
+ },
+ "37014": {
+  "commune": "Azay-le-Rideau",
+  "site": "https://www.azaylerideau.fr/"
+ },
+ "37016": {
+  "commune": "Azay-sur-Indre",
+  "site": "https://azaysurindre.fr/la-commune/"
+ },
+ "37020": {
+  "commune": "Beaulieu-lès-Loches",
+  "site": "https://www.beaulieulesloches.eu"
+ },
+ "37026": {
+  "commune": "Betz-le-Château",
+  "site": "https://www.mairiedebetzlechateau.fr/"
+ },
+ "37027": {
+  "commune": "Bléré",
+  "site": "https://www.ville-blere.fr/"
+ },
+ "37063": {
+  "commune": "Château-Renault",
+  "site": "https://www.ville-chateau-renault.fr/"
+ },
+ "37072": {
+  "commune": "Chinon",
+  "site": "https://www.ville-chinon.com"
+ },
+ "37083": {
+  "commune": "Cormery",
+  "site": "https://www.cormery.fr/"
+ },
+ "37099": {
+  "commune": "Druye",
+  "site": "https://www.druye.fr/"
+ },
+ "37104": {
+  "commune": "Esvres",
+  "site": "https://www.ville-esvres.fr/"
+ },
+ "37119": {
+  "commune": "L'Île-Bouchard",
+  "site": "https://www.mairie-ilebouchard.fr/"
+ },
+ "37122": {
+  "commune": "Joué-lès-Tours",
+  "site": "https://www.jouelestours.fr/"
+ },
+ "37130": {
+  "commune": "Ligueil",
+  "site": "https://www.ville-ligueil.fr/"
+ },
+ "37132": {
+  "commune": "Loches",
+  "site": "https://www.ville-loches.fr/"
+ },
+ "37148": {
+  "commune": "Marigny-Marmande",
+  "site": "https://www.marigny-marmande.fr/"
+ },
+ "37154": {
+  "commune": "Montbazon",
+  "site": "https://ville-montbazon.fr/"
+ },
+ "37156": {
+  "commune": "Montlouis-sur-Loire",
+  "site": "https://www.ville-montlouis-loire.fr/"
+ },
+ "37159": {
+  "commune": "Monts",
+  "site": "https://www.monts.fr/fr/"
+ },
+ "37174": {
+  "commune": "Nouâtre",
+  "site": "https://www.mairie-nouatre.fr/"
+ },
+ "37189": {
+  "commune": "Preuilly-sur-Claise",
+  "site": "https://www.preuillysurclaise.fr/"
+ },
+ "37208": {
+  "commune": "Saint-Avertin",
+  "site": "https://www.ville-saint-avertin.fr/"
+ },
+ "37226": {
+  "commune": "Sainte-Maure-de-Touraine",
+  "site": "http://www.sainte-maure-de-touraine.fr"
+ },
+ "37231": {
+  "commune": "Saint-Paterne-Racan",
+  "site": "https://www.stpaterneracan.fr"
+ },
+ "37233": {
+  "commune": "Saint-Pierre-des-Corps",
+  "site": "https://www.saintpierredescorps.fr"
+ },
+ "37261": {
+  "commune": "Tours",
+  "site": "https://www.tours.fr/"
+ },
+ "37266": {
+  "commune": "Veigné",
+  "site": "https://www.veigne.fr/"
+ },
+ "38050": {
+  "commune": "Le Bouchage",
+  "site": "http://www.lebouchage.fr"
+ },
+ "38087": {
+  "commune": "Chasse-sur-Rhône",
+  "site": "https://www.chasse-sur-rhone.fr"
+ },
+ "38103": {
+  "commune": "Chichilianne",
+  "site": "https://chichilianne.fr/"
+ },
+ "38111": {
+  "commune": "Claix",
+  "site": "https://www.ville-claix.fr/"
+ },
+ "38113": {
+  "commune": "Clelles",
+  "site": "https://www.clelles-en-trieves.fr/"
+ },
+ "38126": {
+  "commune": "Corenc",
+  "site": "http://www.ville-corenc.fr"
+ },
+ "38140": {
+  "commune": "Crolles",
+  "site": "https://www.ville-crolles.fr"
+ },
+ "38151": {
+  "commune": "Échirolles",
+  "site": "https://www.echirolles.fr/"
+ },
+ "38175": {
+  "commune": "Froges",
+  "site": "https://www.villedefroges.fr"
+ },
+ "38180": {
+  "commune": "Gillonnay",
+  "site": "https://gillonnay.fr/fr/"
+ },
+ "38185": {
+  "commune": "Grenoble",
+  "site": "https://www.grenoble.fr/"
+ },
+ "38186": {
+  "commune": "Gresse-en-Vercors",
+  "site": "https://www.gresse-en-vercors.fr"
+ },
+ "38187": {
+  "commune": "Le Gua",
+  "site": "https://www.legua-mairie.fr/"
+ },
+ "38188": {
+  "commune": "Herbeys",
+  "site": "https://www.herbeys.fr/"
+ },
+ "38199": {
+  "commune": "Jardin",
+  "site": "https://www.mairie-jardin.fr"
+ },
+ "38205": {
+  "commune": "Lans-en-Vercors",
+  "site": "https://www.mairie-lansenvercors.fr/fr/"
+ },
+ "38229": {
+  "commune": "Meylan",
+  "site": "https://www.meylan.fr/"
+ },
+ "38290": {
+  "commune": "Pact",
+  "site": "https://mairie-pact.fr/"
+ },
+ "38314": {
+  "commune": "Pontcharra",
+  "site": "https://pontcharra.fr/"
+ },
+ "38317": {
+  "commune": "Le Pont-de-Claix",
+  "site": "https://www.pontdeclaix.fr/"
+ },
+ "38328": {
+  "commune": "Quaix-en-Chartreuse",
+  "site": "http://www.quaix-en-chartreuse.fr"
+ },
+ "38340": {
+  "commune": "Les Roches-de-Condrieu",
+  "site": "http://www.lesrochesdecondrieu.com"
+ },
+ "38382": {
+  "commune": "Saint-Égrève",
+  "site": "https://www.saint-egreve.fr/"
+ },
+ "38388": {
+  "commune": "Saint-Georges-de-Commiers",
+  "site": "https://www.st-georges-de-commiers.fr/"
+ },
+ "38395": {
+  "commune": "Plateau-des-Petites-Roches",
+  "site": "https://www.petites-roches.org"
+ },
+ "38412": {
+  "commune": "Saint-Laurent-du-Pont",
+  "site": "https://saintlaurentdupont.fr/"
+ },
+ "38421": {
+  "commune": "Saint-Martin-d'Hères",
+  "site": "https://www.saintmartindheres.fr/smh_sitep/"
+ },
+ "38436": {
+  "commune": "Saint-Paul-de-Varces",
+  "site": "https://www.saintpauldevarces.fr/"
+ },
+ "38446": {
+  "commune": "Saint-Pierre-d'Entremont",
+  "site": "https://saintpierredentremontisere.fr/"
+ },
+ "38474": {
+  "commune": "Sassenage",
+  "site": "https://www.sassenage.fr"
+ },
+ "38480": {
+  "commune": "Septème",
+  "site": "http://www.septeme.fr"
+ },
+ "38485": {
+  "commune": "Seyssinet-Pariset",
+  "site": "https://www.ville-seyssinet-pariset.fr/"
+ },
+ "38486": {
+  "commune": "Seyssins",
+  "site": "https://www.seyssins.fr"
+ },
+ "38517": {
+  "commune": "Tullins",
+  "site": "https://www.ville-tullins.fr"
+ },
+ "38524": {
+  "commune": "Varces-Allières-et-Risset",
+  "site": "https://www.varces.fr/"
+ },
+ "38544": {
+  "commune": "Vienne",
+  "site": "https://vienne.fr/"
+ },
+ "38547": {
+  "commune": "Villard-Bonnot",
+  "site": "http://www.villard-bonnot.fr"
+ },
+ "39013": {
+  "commune": "Arbois",
+  "site": "https://arbois.fr"
+ },
+ "39056": {
+  "commune": "Bletterans",
+  "site": "https://www.bletterans.fr"
+ },
+ "39160": {
+  "commune": "Commenailles",
+  "site": "https://www.commenailles.fr"
+ },
+ "39198": {
+  "commune": "Dole",
+  "site": "https://www.doledujura.fr"
+ },
+ "39286": {
+  "commune": "Lavans-lès-Saint-Claude",
+  "site": "http://www.lavans-les-saint-claude.fr"
+ },
+ "39300": {
+  "commune": "Lons-le-Saunier",
+  "site": "https://lonslesaunier.fr"
+ },
+ "39320": {
+  "commune": "Maynal",
+  "site": "https://www.maynal.fr"
+ },
+ "39470": {
+  "commune": "Les Rousses",
+  "site": "https://www.mairielesrousses.fr"
+ },
+ "39582": {
+  "commune": "Voiteur",
+  "site": "https://www.voiteur.fr"
+ },
+ "40001": {
+  "commune": "Aire-sur-l'Adour",
+  "site": "https://www.aire-sur-adour.fr/"
+ },
+ "40002": {
+  "commune": "Amou",
+  "site": "https://www.amou.fr/"
+ },
+ "40006": {
+  "commune": "Arengosse",
+  "site": "https://www.arengosse.fr/"
+ },
+ "40018": {
+  "commune": "Audon",
+  "site": "https://www.mairie-audon.fr/"
+ },
+ "40019": {
+  "commune": "Aureilhan",
+  "site": "https://www.aureilhan40.fr/"
+ },
+ "40021": {
+  "commune": "Azur",
+  "site": "https://www.mairie-azur.fr/"
+ },
+ "40043": {
+  "commune": "Bias",
+  "site": "https://www.bias40.fr/"
+ },
+ "40044": {
+  "commune": "Biaudos",
+  "site": "https://www.biaudos.fr"
+ },
+ "40046": {
+  "commune": "Biscarrosse",
+  "site": "https://www.ville-biscarrosse.fr/"
+ },
+ "40056": {
+  "commune": "Brocas",
+  "site": "https://www.brocas.fr/"
+ },
+ "40065": {
+  "commune": "Capbreton",
+  "site": "https://www.capbreton.fr"
+ },
+ "40075": {
+  "commune": "Castets",
+  "site": "https://www.castets.fr/"
+ },
+ "40088": {
+  "commune": "Dax",
+  "site": "https://www.dax.fr/"
+ },
+ "40104": {
+  "commune": "Gamarde-les-Bains",
+  "site": "http://www.gamarde-les-bains.com/"
+ },
+ "40105": {
+  "commune": "Garein",
+  "site": "http://garein.fr"
+ },
+ "40108": {
+  "commune": "Gastes",
+  "site": "https://www.gastes.fr/"
+ },
+ "40110": {
+  "commune": "Geaune",
+  "site": "https://geaune.fr/fr/"
+ },
+ "40117": {
+  "commune": "Grenade-sur-l'Adour",
+  "site": "https://www.grenadesuradour.fr/"
+ },
+ "40118": {
+  "commune": "Habas",
+  "site": "https://www.habas.fr/"
+ },
+ "40119": {
+  "commune": "Hagetmau",
+  "site": "https://www.hagetmau.fr"
+ },
+ "40126": {
+  "commune": "Hinx",
+  "site": "https://www.hinx.fr/"
+ },
+ "40133": {
+  "commune": "Labenne",
+  "site": "https://www.ville-labenne.fr"
+ },
+ "40134": {
+  "commune": "Labouheyre",
+  "site": "https://www.labouheyre.fr/"
+ },
+ "40142": {
+  "commune": "Laluque",
+  "site": "https://www.laluque.fr/"
+ },
+ "40150": {
+  "commune": "Léon",
+  "site": "https://www.leon.fr/"
+ },
+ "40152": {
+  "commune": "Lesperon",
+  "site": "https://www.lesperon.fr"
+ },
+ "40155": {
+  "commune": "Linxe",
+  "site": "https://www.mairie-linxe.fr"
+ },
+ "40157": {
+  "commune": "Lit-et-Mixe",
+  "site": "https://www.lit-et-mixe.com/"
+ },
+ "40167": {
+  "commune": "Luxey",
+  "site": "https://www.luxey.fr/"
+ },
+ "40168": {
+  "commune": "Magescq",
+  "site": "https://www.mairie-magescq.fr"
+ },
+ "40175": {
+  "commune": "Maurrin",
+  "site": "https://www.maurrin.fr/"
+ },
+ "40181": {
+  "commune": "Messanges",
+  "site": "https://www.messanges40.fr/"
+ },
+ "40182": {
+  "commune": "Mézos",
+  "site": "https://www.mezos.fr"
+ },
+ "40184": {
+  "commune": "Mimizan",
+  "site": "https://www.mimizan.fr/"
+ },
+ "40187": {
+  "commune": "Moliets-et-Maa",
+  "site": "https://www.mairiedemoliets.fr/"
+ },
+ "40192": {
+  "commune": "Mont-de-Marsan",
+  "site": "http://www.montdemarsan.fr"
+ },
+ "40194": {
+  "commune": "Montfort-en-Chalosse",
+  "site": "https://www.montfort-en-chalosse.fr/"
+ },
+ "40197": {
+  "commune": "Morcenx-la-Nouvelle",
+  "site": "https://www.morcenxlanouvelle.fr/"
+ },
+ "40201": {
+  "commune": "Mugron",
+  "site": "https://www.mugron.fr"
+ },
+ "40209": {
+  "commune": "Ondres",
+  "site": "https://www.ondres.fr/"
+ },
+ "40217": {
+  "commune": "Parentis-en-Born",
+  "site": "https://www.parentis.fr"
+ },
+ "40224": {
+  "commune": "Peyrehorade",
+  "site": "https://www.peyrehorade.fr/"
+ },
+ "40228": {
+  "commune": "Pomarez",
+  "site": "https://www.pomarez.fr/"
+ },
+ "40229": {
+  "commune": "Pontenx-les-Forges",
+  "site": "https://www.pontenx-les-forges.fr"
+ },
+ "40230": {
+  "commune": "Pontonx-sur-l'Adour",
+  "site": "https://www.pontonx.fr/"
+ },
+ "40243": {
+  "commune": "Rion-des-Landes",
+  "site": "https://www.riondeslandes.fr/"
+ },
+ "40246": {
+  "commune": "Sabres",
+  "site": "https://www.mairie-sabres.fr/"
+ },
+ "40261": {
+  "commune": "Saint-Geours-de-Maremne",
+  "site": "https://stgm.fr/"
+ },
+ "40266": {
+  "commune": "Saint-Julien-en-Born",
+  "site": "https://www.saint-julien-en-born.fr/"
+ },
+ "40272": {
+  "commune": "Saint-Martin-de-Hinx",
+  "site": "http://www.saintmartindehinx.fr"
+ },
+ "40279": {
+  "commune": "Saint-Paul-lès-Dax",
+  "site": "http://www.st-paul-les-dax.fr"
+ },
+ "40280": {
+  "commune": "Saint-Perdon",
+  "site": "https://saint-perdon.com/"
+ },
+ "40282": {
+  "commune": "Saint-Sever",
+  "site": "https://www.saint-sever.fr/"
+ },
+ "40283": {
+  "commune": "Saint-Vincent-de-Paul",
+  "site": "https://www.saintvincentdepaul.fr/"
+ },
+ "40284": {
+  "commune": "Saint-Vincent-de-Tyrosse",
+  "site": "https://www.ville-tyrosse.fr"
+ },
+ "40287": {
+  "commune": "Sanguinet",
+  "site": "https://www.ville-sanguinet.fr/"
+ },
+ "40296": {
+  "commune": "Seignosse",
+  "site": "https://www.seignosse.fr"
+ },
+ "40304": {
+  "commune": "Soorts-Hossegor",
+  "site": "https://www.soorts-hossegor.fr"
+ },
+ "40307": {
+  "commune": "Sore",
+  "site": "https://www.sore.fr/"
+ },
+ "40310": {
+  "commune": "Soustons",
+  "site": "https://www.mairie-soustons.fr/"
+ },
+ "40311": {
+  "commune": "Taller",
+  "site": "https://www.mairie-taller.fr"
+ },
+ "40313": {
+  "commune": "Tartas",
+  "site": "https://www.tartas.fr/"
+ },
+ "40317": {
+  "commune": "Tosse",
+  "site": "https://www.tosse.fr"
+ },
+ "40328": {
+  "commune": "Vieux-Boucau-les-Bains",
+  "site": "https://www.vieuxboucau.fr/"
+ },
+ "40332": {
+  "commune": "Ychoux",
+  "site": "https://www.ychoux.fr/"
+ },
+ "40333": {
+  "commune": "Ygos-Saint-Saturnin",
+  "site": "https://ygos.fr"
+ },
+ "41018": {
+  "commune": "Blois",
+  "site": "https://www.blois.fr/"
+ },
+ "41034": {
+  "commune": "Chambord",
+  "site": "https://mairie-chambord.fr/"
+ },
+ "41045": {
+  "commune": "Chaumont-sur-Loire",
+  "site": "https://chaumontsurloire.fr/"
+ },
+ "41136": {
+  "commune": "Mer",
+  "site": "https://www.mer41.fr/"
+ },
+ "41147": {
+  "commune": "Les Montils",
+  "site": "https://lesmontils.com/"
+ },
+ "41161": {
+  "commune": "Nouan-le-Fuzelier",
+  "site": "http://www.nouan-le-fuzelier.fr"
+ },
+ "41167": {
+  "commune": "Veuzain-sur-Loire",
+  "site": "https://www.veuzainsurloire.fr/"
+ },
+ "41194": {
+  "commune": "Romorantin-Lanthenay",
+  "site": "https://www.romorantin.fr"
+ },
+ "41211": {
+  "commune": "Saint-Georges-sur-Cher",
+  "site": "https://saintgeorgessurcher.com/"
+ },
+ "41232": {
+  "commune": "Salbris",
+  "site": "https://salbris.fr/"
+ },
+ "41249": {
+  "commune": "Souesmes",
+  "site": "https://www.souesmes.fr"
+ },
+ "42005": {
+  "commune": "Andrézieux-Bouthéon",
+  "site": "https://www.andrezieux-boutheon.com/"
+ },
+ "42019": {
+  "commune": "Boën-sur-Lignon",
+  "site": "http://commune-boen.fr/"
+ },
+ "42182": {
+  "commune": "Renaison",
+  "site": "https://www.renaison.fr"
+ },
+ "42199": {
+  "commune": "Saint-André-d'Apchon",
+  "site": "http://www.saint-andre-d-apchon.fr"
+ },
+ "42218": {
+  "commune": "Saint-Étienne",
+  "site": "https://www.saint-etienne.fr/"
+ },
+ "42224": {
+  "commune": "Saint-Genest-Malifaux",
+  "site": "http://www.st-genest-malifaux.fr"
+ },
+ "42271": {
+  "commune": "Saint-Paul-en-Jarez",
+  "site": "https://saint-paul-en-jarez.fr/"
+ },
+ "42275": {
+  "commune": "Saint-Priest-en-Jarez",
+  "site": "http://www.saint-priest-en-jarez.fr"
+ },
+ "42279": {
+  "commune": "Saint-Just-Saint-Rambert",
+  "site": "https://www.stjust-strambert.fr/"
+ },
+ "43112": {
+  "commune": "Langeac",
+  "site": "https://www.langeac.fr/"
+ },
+ "43162": {
+  "commune": "Retournac",
+  "site": "http://www.ville-retournac.fr"
+ },
+ "43177": {
+  "commune": "Saint-Didier-en-Velay",
+  "site": "https://st-didier-en-velay.fr/"
+ },
+ "43234": {
+  "commune": "Saugues",
+  "site": "https://www.saugues.fr"
+ },
+ "45004": {
+  "commune": "Amilly",
+  "site": "https://www.amilly.com/"
+ },
+ "45009": {
+  "commune": "Aschères-le-Marché",
+  "site": "https://www.ascheres.fr/"
+ },
+ "45040": {
+  "commune": "Bonny-sur-Loire",
+  "site": "https://www.bonny-sur-loire.fr/"
+ },
+ "45067": {
+  "commune": "Chaingy",
+  "site": "https://www.chaingy.fr"
+ },
+ "45072": {
+  "commune": "Chanteau",
+  "site": "https://www.ville-chanteau.fr/"
+ },
+ "45082": {
+  "commune": "Châteauneuf-sur-Loire",
+  "site": "https://www.chateauneuf-sur-loire.com/"
+ },
+ "45095": {
+  "commune": "Chilleurs-aux-Bois",
+  "site": "https://www.chilleurs-aux-bois.fr"
+ },
+ "45104": {
+  "commune": "Corquilleroy",
+  "site": "https://www.corquilleroy.fr"
+ },
+ "45127": {
+  "commune": "Dordives",
+  "site": "https://www.dordives.com/"
+ },
+ "45142": {
+  "commune": "Fay-aux-Loges",
+  "site": "https://www.mairie-fayauxloges.fr/"
+ },
+ "45147": {
+  "commune": "Fleury-les-Aubrais",
+  "site": "https://www.fleurylesaubrais.fr/"
+ },
+ "45173": {
+  "commune": "Jargeau",
+  "site": "https://www.jargeau.fr/"
+ },
+ "45187": {
+  "commune": "Lorris",
+  "site": "https://www.lorris.fr"
+ },
+ "45188": {
+  "commune": "Loury",
+  "site": "http://www.ville-loury.fr"
+ },
+ "45193": {
+  "commune": "Marcilly-en-Villette",
+  "site": "https://marcilly-en-villette.fr/"
+ },
+ "45197": {
+  "commune": "Marigny-les-Usages",
+  "site": "https://www.marignylesusages.fr"
+ },
+ "45227": {
+  "commune": "Nevoy",
+  "site": "https://www.nevoy.fr/"
+ },
+ "45234": {
+  "commune": "Orléans",
+  "site": "https://www.orleans.fr/"
+ },
+ "45235": {
+  "commune": "Ormes",
+  "site": "http://www.ville-ormes.fr"
+ },
+ "45258": {
+  "commune": "Puiseaux",
+  "site": "https://www.intramuros.org/puiseaux"
+ },
+ "45284": {
+  "commune": "Saint-Jean-de-Braye",
+  "site": "https://www.saintjeandebraye.fr/"
+ },
+ "45300": {
+  "commune": "Sandillon",
+  "site": "https://www.sandillon.fr"
+ },
+ "45302": {
+  "commune": "Saran",
+  "site": "https://www.ville-saran.fr/"
+ },
+ "45306": {
+  "commune": "La Selle-en-Hermoy",
+  "site": "https://www.laselleenhermoy.fr/"
+ },
+ "45307": {
+  "commune": "La Selle-sur-le-Bied",
+  "site": "https://www.lasellesurlebied.fr/"
+ },
+ "45309": {
+  "commune": "Sennely",
+  "site": "https://www.sennely.fr/"
+ },
+ "45327": {
+  "commune": "Traînou",
+  "site": "https://www.mairie-trainou.fr/"
+ },
+ "46009": {
+  "commune": "Assier",
+  "site": "https://www.assier-villagedulot.fr/"
+ },
+ "46030": {
+  "commune": "Bio",
+  "site": "https://www.mairie-bio.fr/"
+ },
+ "46042": {
+  "commune": "Cahors",
+  "site": "https://cahorsagglo.fr/"
+ },
+ "46128": {
+  "commune": "Gramat",
+  "site": "http://www.gramat.fr"
+ },
+ "46173": {
+  "commune": "Limogne-en-Quercy",
+  "site": "http://www.mairie-limogne.fr"
+ },
+ "46185": {
+  "commune": "Martel",
+  "site": "http://www.martel.fr"
+ },
+ "46251": {
+  "commune": "Saint-Céré",
+  "site": "https://www.saint-cere.fr"
+ },
+ "46309": {
+  "commune": "Souillac",
+  "site": "https://www.souillac.fr"
+ },
+ "47001": {
+  "commune": "Agen",
+  "site": "https://www.agen.fr/"
+ },
+ "47031": {
+  "commune": "Boé",
+  "site": "https://www.ville-boe.fr"
+ },
+ "47032": {
+  "commune": "Bon-Encontre",
+  "site": "https://www.ville-bon-encontre.fr"
+ },
+ "47069": {
+  "commune": "Colayrac-Saint-Cirq",
+  "site": "https://www.colayrac-saint-cirq.fr/"
+ },
+ "47078": {
+  "commune": "Damazan",
+  "site": "https://damazan.fr/"
+ },
+ "47103": {
+  "commune": "Le Fréchou",
+  "site": "https://www.intramuros.org/lefrechou"
+ },
+ "47135": {
+  "commune": "Laparade",
+  "site": "https://mairie-laparade.fr/"
+ },
+ "47138": {
+  "commune": "Laroque-Timbaut",
+  "site": "https://laroque-timbaut.fr/"
+ },
+ "47143": {
+  "commune": "Lavardac",
+  "site": "https://www.ville-lavardac.fr/"
+ },
+ "47159": {
+  "commune": "Le Mas-d'Agenais",
+  "site": "http://www.lemasdagenais.fr"
+ },
+ "47174": {
+  "commune": "Moncrabeau",
+  "site": "https://www.mairie-moncrabeau.fr/"
+ },
+ "47179": {
+  "commune": "Monsempron-Libos",
+  "site": "https://www.monsempronlibos.fr/"
+ },
+ "47201": {
+  "commune": "Le Passage",
+  "site": "https://www.ville-lepassage.fr/"
+ },
+ "47203": {
+  "commune": "Penne-d'Agenais",
+  "site": "https://www.ville-pennedagenais.fr"
+ },
+ "47214": {
+  "commune": "Puch-d'Agenais",
+  "site": "https://www.puchdagenais.fr/"
+ },
+ "47260": {
+  "commune": "Saint-Maurin",
+  "site": "https://www.saint-maurin.fr/"
+ },
+ "47310": {
+  "commune": "Tonneins",
+  "site": "https://www.mairie-tonneins.fr/"
+ },
+ "47323": {
+  "commune": "Villeneuve-sur-Lot",
+  "site": "https://www.ville-villeneuve-sur-lot.fr/"
+ },
+ "48009": {
+  "commune": "Peyre-en-Aubrac",
+  "site": "https://peyreenaubrac.fr/"
+ },
+ "48027": {
+  "commune": "Mont Lozère et Goulet",
+  "site": "https://www.mont-lozère-et-goulet.fr/"
+ },
+ "48056": {
+  "commune": "Esclanèdes",
+  "site": "http://www.esclanedes.fr"
+ },
+ "48061": {
+  "commune": "Florac-Trois-Rivières",
+  "site": "https://www.floractroisrivieres.fr/"
+ },
+ "48080": {
+  "commune": "Langogne",
+  "site": "https://langogne.com/"
+ },
+ "48095": {
+  "commune": "Mende",
+  "site": "https://mende.fr/"
+ },
+ "48185": {
+  "commune": "Les Salelles",
+  "site": "https://www.les-salelles-lozere.fr/"
+ },
+ "49002": {
+  "commune": "Allonnes",
+  "site": "https://www.allonnes-49.fr"
+ },
+ "49007": {
+  "commune": "Angers",
+  "site": "https://www.angers.fr/"
+ },
+ "49021": {
+  "commune": "Beaufort-en-Anjou",
+  "site": "https://beaufortenanjou.fr/"
+ },
+ "49026": {
+  "commune": "Bécon-les-Granits",
+  "site": "https://beconlesgranits.fr/fr/"
+ },
+ "49050": {
+  "commune": "Brissac Loire Aubance",
+  "site": "https://www.brissacloireaubance.fr"
+ },
+ "49092": {
+  "commune": "Chemillé-en-Anjou",
+  "site": "http://www.chemille-en-anjou.fr"
+ },
+ "49099": {
+  "commune": "Cholet",
+  "site": "https://www.cholet.fr/welcome/"
+ },
+ "49167": {
+  "commune": "Les Garennes sur Loire",
+  "site": "https://www.les-garennes-sur-loire.fr/"
+ },
+ "49176": {
+  "commune": "Le Lion-d'Angers",
+  "site": "https://www.leliondangers.fr/"
+ },
+ "49192": {
+  "commune": "Maulévrier",
+  "site": "http://www.maulevrier.fr"
+ },
+ "49194": {
+  "commune": "Mazé-Milon",
+  "site": "https://www.maze-milon.fr"
+ },
+ "49201": {
+  "commune": "La Ménitré",
+  "site": "http://www.lamenitre.fr"
+ },
+ "49218": {
+  "commune": "Montrevault-sur-Èvre",
+  "site": "https://www.montrevaultsurevre.fr"
+ },
+ "49219": {
+  "commune": "Montsoreau",
+  "site": "https://ville-montsoreau.fr/"
+ },
+ "49241": {
+  "commune": "Le Plessis-Grammoire",
+  "site": "https://www.leplessisgrammoire.fr"
+ },
+ "49246": {
+  "commune": "Les Ponts-de-Cé",
+  "site": "https://www.lespontsdece.fr/"
+ },
+ "49248": {
+  "commune": "Ombrée d'Anjou",
+  "site": "https://www.ombreedanjou.fr"
+ },
+ "49267": {
+  "commune": "Saint-Barthélemy-d'Anjou",
+  "site": "https://www.ville-stbarth.fr/"
+ },
+ "49301": {
+  "commune": "Sèvremoine",
+  "site": "https://www.sevremoine.fr/"
+ },
+ "49307": {
+  "commune": "Mairie déléguée - Saint-Mathurin-sur-Loire",
+  "site": "https://www.loire-authion.fr/"
+ },
+ "49323": {
+  "commune": "Verrières-en-Anjou",
+  "site": "https://www.verrieresenanjou.fr/"
+ },
+ "49329": {
+  "commune": "Savennières",
+  "site": "http://www.savennieres.fr"
+ },
+ "49333": {
+  "commune": "Seiches-sur-le-Loir",
+  "site": "https://www.seiches.fr/"
+ },
+ "49355": {
+  "commune": "Trémentines",
+  "site": "https://trementines.com/"
+ },
+ "49367": {
+  "commune": "Erdre-en-Anjou",
+  "site": "https://www.erdre-en-anjou.fr/"
+ },
+ "50003": {
+  "commune": "Agon-Coutainville",
+  "site": "https://www.agoncoutainville.fr/"
+ },
+ "50074": {
+  "commune": "Brécey",
+  "site": "https://www.brecey.fr/"
+ },
+ "50076": {
+  "commune": "Bréhal",
+  "site": "https://www.ville-brehal.fr"
+ },
+ "50082": {
+  "commune": "Bricquebec-en-Cotentin",
+  "site": "https://bricquebec.fr/"
+ },
+ "50099": {
+  "commune": "Les Veys",
+  "site": "https://carentanlesmarais.fr"
+ },
+ "50110": {
+  "commune": "Cerisy-la-Forêt",
+  "site": "http://www.cerisy-la-foret.fr"
+ },
+ "50129": {
+  "commune": "Cherbourg-en-Cotentin",
+  "site": "http://www.cherbourg.fr"
+ },
+ "50197": {
+  "commune": "Gavray-sur-Sienne",
+  "site": "https://gavraysursienne.fr/"
+ },
+ "50218": {
+  "commune": "Granville",
+  "site": "https://www.ville-granville.fr/"
+ },
+ "50231": {
+  "commune": "Hauteville-sur-Mer",
+  "site": "https://www.hauteville-sur-mer.fr/"
+ },
+ "50236": {
+  "commune": "La Haye",
+  "site": "https://www.la-haye.fr/"
+ },
+ "50237": {
+  "commune": "La Haye-Pesnel",
+  "site": "https://lahayepesnel.fr/"
+ },
+ "50267": {
+  "commune": "Lessay",
+  "site": "https://lessay.fr/fr/"
+ },
+ "50342": {
+  "commune": "Montfarville",
+  "site": "https://www.montfarville.fr/"
+ },
+ "50363": {
+  "commune": "Moyon-Villages",
+  "site": "https://www.moyonvillages.fr/"
+ },
+ "50394": {
+  "commune": "Périers",
+  "site": "https://www.ville-periers.fr/"
+ },
+ "50403": {
+  "commune": "Pirou",
+  "site": "http://www.ville-pirou.fr/"
+ },
+ "50481": {
+  "commune": "Saint-Germain-sur-Ay",
+  "site": "https://saintgermainsuray.eu/"
+ },
+ "50484": {
+  "commune": "Saint-Hilaire-du-Harcouët",
+  "site": "https://www.st-hilaire-du-harcouet.fr/"
+ },
+ "50539": {
+  "commune": "Saint-Pierre-Église",
+  "site": "https://saint-pierre-eglise.fr/"
+ },
+ "50582": {
+  "commune": "Sourdeval",
+  "site": "https://sourdeval.fr/"
+ },
+ "50603": {
+  "commune": "Tourville-sur-Sienne",
+  "site": "https://www.tourville-sur-sienne.fr/"
+ },
+ "51108": {
+  "commune": "Châlons-en-Champagne",
+  "site": "https://www.chalonsenchampagne.fr/ville"
+ },
+ "51217": {
+  "commune": "Dormans",
+  "site": "https://www.dormans.fr/"
+ },
+ "51230": {
+  "commune": "Épernay",
+  "site": "https://epernay.fr/"
+ },
+ "51282": {
+  "commune": "Gueux",
+  "site": "https://gueux.fr/"
+ },
+ "51391": {
+  "commune": "Muizon",
+  "site": "https://www.communedemuizon.fr/"
+ },
+ "51449": {
+  "commune": "Prunay",
+  "site": "https://www.prunay-en-champagne.fr/"
+ },
+ "51454": {
+  "commune": "Reims",
+  "site": "https://www.reims.fr/"
+ },
+ "51472": {
+  "commune": "Saint-Amand-sur-Fion",
+  "site": "https://www.saint-amand-sur-fion.fr/fr/"
+ },
+ "51504": {
+  "commune": "Saint-Martin-sur-le-Pré",
+  "site": "https://www.mairie-saintmartinsurlepre.fr/"
+ },
+ "51531": {
+  "commune": "Sermaize-les-Bains",
+  "site": "https://www.ville-sermaize-les-bains.fr"
+ },
+ "51613": {
+  "commune": "Verzenay",
+  "site": "https://www.verzenay.fr"
+ },
+ "51649": {
+  "commune": "Vitry-le-François",
+  "site": "https://www.vitry-le-francois.net/"
+ },
+ "52114": {
+  "commune": "Châteauvillain",
+  "site": "https://mairiechateauvillain-hautemarne.fr/"
+ },
+ "52121": {
+  "commune": "Chaumont",
+  "site": "https://www.ville-chaumont.fr/"
+ },
+ "52269": {
+  "commune": "Langres",
+  "site": "https://www.langres.fr"
+ },
+ "52448": {
+  "commune": "Saint-Dizier",
+  "site": "https://www.saint-dizier.fr"
+ },
+ "53034": {
+  "commune": "Bonchamp-lès-Laval",
+  "site": "https://www.bonchamp.fr/"
+ },
+ "53121": {
+  "commune": "Javron-les-Chapelles",
+  "site": "https://www.javronleschapelles.fr/"
+ },
+ "53130": {
+  "commune": "Laval",
+  "site": "https://www.laval.fr/accueil"
+ },
+ "53246": {
+  "commune": "Saint-Pierre-des-Nids",
+  "site": "https://www.stpierredesnids53.com/"
+ },
+ "53255": {
+  "commune": "Sainte-Suzanne-et-Chammes",
+  "site": "https://www.ste-suzanne.com/"
+ },
+ "55029": {
+  "commune": "Bar-le-Duc",
+  "site": "https://www.barleduc.fr"
+ },
+ "55122": {
+  "commune": "Commercy",
+  "site": "http://www.commercy.fr"
+ },
+ "55463": {
+  "commune": "Saint-Mihiel",
+  "site": "https://saint-mihiel.fr/"
+ },
+ "55545": {
+  "commune": "Verdun",
+  "site": "https://www.verdun.fr/"
+ },
+ "56007": {
+  "commune": "Auray",
+  "site": "https://www.auray.fr/"
+ },
+ "56026": {
+  "commune": "Bubry",
+  "site": "https://www.bubry.fr/"
+ },
+ "56034": {
+  "commune": "Carnac",
+  "site": "https://www.carnac.fr/"
+ },
+ "56093": {
+  "commune": "Kergrist",
+  "site": "http://www.kergrist.fr"
+ },
+ "56094": {
+  "commune": "Kervignac",
+  "site": "https://www.kervignac.bzh"
+ },
+ "56132": {
+  "commune": "Meucon",
+  "site": "http://www.meucon.fr"
+ },
+ "56137": {
+  "commune": "Monterblanc",
+  "site": "http://www.monterblanc.fr"
+ },
+ "56154": {
+  "commune": "Peillac",
+  "site": "https://www.peillac.fr"
+ },
+ "56170": {
+  "commune": "Plouray",
+  "site": "https://www.plouray.bzh/"
+ },
+ "56193": {
+  "commune": "Riantec",
+  "site": "https://www.riantec.bzh/"
+ },
+ "56199": {
+  "commune": "Roudouallec",
+  "site": "http://www.roudouallec.fr"
+ },
+ "56247": {
+  "commune": "Sulniac",
+  "site": "https://www.sulniac.fr"
+ },
+ "57019": {
+  "commune": "Amnéville",
+  "site": "https://www.amneville-les-thermes.com"
+ },
+ "57038": {
+  "commune": "Audun-le-Tiche",
+  "site": "https://www.audun-le-tiche.fr/"
+ },
+ "57058": {
+  "commune": "Behren-lès-Forbach",
+  "site": "http://www.ville-behren.fr"
+ },
+ "57089": {
+  "commune": "Bitche",
+  "site": "http://www.ville-bitche.fr"
+ },
+ "57096": {
+  "commune": "Boulange",
+  "site": "http://www.boulange.fr/default/"
+ },
+ "57132": {
+  "commune": "Château-Salins",
+  "site": "https://www.chateau-salins.fr/"
+ },
+ "57283": {
+  "commune": "Hagondange",
+  "site": "https://www.hagondange.fr/"
+ },
+ "57433": {
+  "commune": "Maizières-lès-Metz",
+  "site": "https://www.ville-maizieres-les-metz.fr/"
+ },
+ "57463": {
+  "commune": "Metz",
+  "site": "https://metz.fr/"
+ },
+ "57579": {
+  "commune": "Rhodes",
+  "site": "http://www.rhodes57.fr"
+ },
+ "57591": {
+  "commune": "Rombas",
+  "site": "https://rombas.com/fr/"
+ },
+ "57628": {
+  "commune": "Sarralbe",
+  "site": "https://www.sarralbe.fr/"
+ },
+ "57672": {
+  "commune": "Thionville",
+  "site": "https://www.thionville.fr"
+ },
+ "57701": {
+  "commune": "Vaux",
+  "site": "https://www.mairievaux57.fr"
+ },
+ "57708": {
+  "commune": "Verny",
+  "site": "https://www.verny.fr/"
+ },
+ "58064": {
+  "commune": "Châteauneuf-Val-de-Bargis",
+  "site": "https://www.chateauneufvaldebargis.fr"
+ },
+ "58086": {
+  "commune": "Cosne-Cours-sur-Loire",
+  "site": "https://mairiecosnesurloire.fr/"
+ },
+ "58117": {
+  "commune": "Fourchambault",
+  "site": "https://www.ville-fourchambault.fr/"
+ },
+ "58152": {
+  "commune": "Magny-Cours",
+  "site": "https://www.magnycoursvillage.fr/"
+ },
+ "58194": {
+  "commune": "Nevers",
+  "site": "https://www.nevers.fr"
+ },
+ "58215": {
+  "commune": "Pouilly-sur-Loire",
+  "site": "https://www.mairie-pouillysurloire.fr/"
+ },
+ "58218": {
+  "commune": "Prémery",
+  "site": "https://www.mairie-premery.fr"
+ },
+ "58227": {
+  "commune": "Saint-Amand-en-Puisaye",
+  "site": "https://www.saint-amand-en-puisaye.fr"
+ },
+ "59006": {
+  "commune": "L'Orée-de-Mormal",
+  "site": "https://loreedemormal.fr/"
+ },
+ "59009": {
+  "commune": "Villeneuve-d'Ascq",
+  "site": "https://www.villeneuvedascq.fr"
+ },
+ "59011": {
+  "commune": "Annoeullin",
+  "site": "https://www.annoeullin.fr/"
+ },
+ "59037": {
+  "commune": "Avesnes-les-Aubert",
+  "site": "https://www.avesnes-les-aubert.fr/"
+ },
+ "59042": {
+  "commune": "Bachy",
+  "site": "https://www.mairie-bachy.fr"
+ },
+ "59058": {
+  "commune": "Beaufort",
+  "site": "http://www.mairie-beaufort.fr"
+ },
+ "59080": {
+  "commune": "Beuvry-la-Forêt",
+  "site": "https://www.beuvry-la-foret.fr"
+ },
+ "59107": {
+  "commune": "Bray-Dunes",
+  "site": "https://www.bray-dunes.fr/"
+ },
+ "59122": {
+  "commune": "Cambrai",
+  "site": "https://www.villedecambrai.com"
+ },
+ "59131": {
+  "commune": "Cappelle-la-Grande",
+  "site": "https://www.cappellelagrande.fr"
+ },
+ "59136": {
+  "commune": "Le Cateau-Cambrésis",
+  "site": "http://www.lecateau.fr"
+ },
+ "59139": {
+  "commune": "Caudry",
+  "site": "https://www.caudry.fr"
+ },
+ "59155": {
+  "commune": "Coudekerque-Branche",
+  "site": "https://www.ville-coudekerque-branche.fr"
+ },
+ "59158": {
+  "commune": "Coutiches",
+  "site": "https://www.coutiches.fr/"
+ },
+ "59168": {
+  "commune": "Cysoing",
+  "site": "https://www.cysoing.fr"
+ },
+ "59172": {
+  "commune": "Denain",
+  "site": "https://www.ville-denain.fr"
+ },
+ "59178": {
+  "commune": "Douai",
+  "site": "https://www.douai.fr/"
+ },
+ "59183": {
+  "commune": "Dunkerque",
+  "site": "https://www.ville-dunkerque.fr/"
+ },
+ "59220": {
+  "commune": "Faches-Thumesnil",
+  "site": "https://www.ville-fachesthumesnil.fr/"
+ },
+ "59237": {
+  "commune": "Flêtre",
+  "site": "http://www.fletre.fr"
+ },
+ "59249": {
+  "commune": "Fourmies",
+  "site": "https://www.fourmies.fr"
+ },
+ "59265": {
+  "commune": "Gommegnies",
+  "site": "https://www.gommegnies.fr/"
+ },
+ "59271": {
+  "commune": "Grande-Synthe",
+  "site": "https://www.ville-grande-synthe.fr"
+ },
+ "59279": {
+  "commune": "Halluin",
+  "site": "https://www.halluin.fr/"
+ },
+ "59286": {
+  "commune": "Haubourdin",
+  "site": "https://www.haubourdin.fr"
+ },
+ "59295": {
+  "commune": "Hazebrouck",
+  "site": "https://www.ville-hazebrouck.fr"
+ },
+ "59299": {
+  "commune": "Hem",
+  "site": "https://www.ville-hem.fr"
+ },
+ "59322": {
+  "commune": "Iwuy",
+  "site": "https://www.iwuy.fr/page.php?id=1"
+ },
+ "59335": {
+  "commune": "Lecelles",
+  "site": "https://www.lecelles.fr"
+ },
+ "59346": {
+  "commune": "Lezennes",
+  "site": "http://www.lezennes.fr"
+ },
+ "59350": {
+  "commune": "Lille",
+  "site": "https://www.lille.fr/"
+ },
+ "59360": {
+  "commune": "Loos",
+  "site": "https://www.loos.fr/fr"
+ },
+ "59375": {
+  "commune": "Marchiennes",
+  "site": "https://marchiennes.fr/fr/"
+ },
+ "59386": {
+  "commune": "Marquette-lez-Lille",
+  "site": "https://www.marquettelezlille.fr/"
+ },
+ "59400": {
+  "commune": "Merville",
+  "site": "https://www.ville-merville.fr/"
+ },
+ "59449": {
+  "commune": "Orchies",
+  "site": "https://www.ville-orchies.fr/"
+ },
+ "59462": {
+  "commune": "Phalempin",
+  "site": "https://www.phalempin.fr"
+ },
+ "59476": {
+  "commune": "Proville",
+  "site": "https://www.proville.fr"
+ },
+ "59509": {
+  "commune": "Roost-Warendin",
+  "site": "https://www.ville-roostwarendin.fr"
+ },
+ "59511": {
+  "commune": "Rosult",
+  "site": "http://www.rosult.fr"
+ },
+ "59525": {
+  "commune": "Sains-du-Nord",
+  "site": "https://www.ville-sainsdunord.fr/"
+ },
+ "59526": {
+  "commune": "Saint-Amand-les-Eaux",
+  "site": "https://www.saint-amand-les-eaux.fr/"
+ },
+ "59544": {
+  "commune": "Saint-Saulve",
+  "site": "http://www.ville-saint-saulve.fr"
+ },
+ "59553": {
+  "commune": "Santes",
+  "site": "https://www.santes.fr/"
+ },
+ "59571": {
+  "commune": "Solesmes",
+  "site": "https://www.solesmes.fr/fr/"
+ },
+ "59580": {
+  "commune": "Steenvoorde",
+  "site": "https://www.mairie-steenvoorde.fr/"
+ },
+ "59648": {
+  "commune": "Wattignies",
+  "site": "https://www.mairie-wattignies.com/"
+ },
+ "59653": {
+  "commune": "Wavrin",
+  "site": "https://www.wavrin.fr/"
+ },
+ "59660": {
+  "commune": "Willems",
+  "site": "https://www.willems.fr/"
+ },
+ "60057": {
+  "commune": "Beauvais",
+  "site": "https://www.beauvais.fr/"
+ },
+ "60159": {
+  "commune": "Compiègne",
+  "site": "https://www.agglo-compiegne.fr"
+ },
+ "60172": {
+  "commune": "Coye-la-Forêt",
+  "site": "https://coyelaforet.com/"
+ },
+ "60223": {
+  "commune": "Estrées-Saint-Denis",
+  "site": "https://www.estreessaintdenis.fr/"
+ },
+ "60463": {
+  "commune": "Nogent-sur-Oise",
+  "site": "https://www.nogentsuroise.fr/"
+ },
+ "60591": {
+  "commune": "Saint-Paul",
+  "site": "https://www.stpaul60.fr/"
+ },
+ "60627": {
+  "commune": "Tartigny",
+  "site": "https://www.tartigny.fr/"
+ },
+ "61029": {
+  "commune": "Bazoches-sur-Hoëne",
+  "site": "http://www.bazochessurhoene.fr"
+ },
+ "61038": {
+  "commune": "Bellême",
+  "site": "http://www.villedebelleme.fr"
+ },
+ "61061": {
+  "commune": "Bretoncelles",
+  "site": "https://www.bretoncelles.fr"
+ },
+ "61096": {
+  "commune": "Rives-d'Andaine",
+  "site": "https://www.rivesdandaine.fr"
+ },
+ "61169": {
+  "commune": "Flers",
+  "site": "https://www.flers-agglo.fr/"
+ },
+ "61181": {
+  "commune": "Gacé",
+  "site": "https://www.gace.fr"
+ },
+ "61211": {
+  "commune": "Juvigny Val d'Andaine",
+  "site": "https://juvignyvaldandaine.fr/"
+ },
+ "61214": {
+  "commune": "L'Aigle",
+  "site": "https://www.ville-laigle.fr/"
+ },
+ "61293": {
+  "commune": "Mortagne-au-Perche",
+  "site": "https://mortagne-au-perche.fr/"
+ },
+ "61345": {
+  "commune": "Rémalard-en-Perche",
+  "site": "https://remalardenperche.fr"
+ },
+ "61483": {
+  "commune": "Bagnoles de l'Orne Normandie",
+  "site": "https://www.ville-bagnolesdelorne.com/"
+ },
+ "62019": {
+  "commune": "Aix-Noulette",
+  "site": "http://www.aix-noulette.fr"
+ },
+ "62040": {
+  "commune": "Arques",
+  "site": "https://www.ville-arques.fr/"
+ },
+ "62041": {
+  "commune": "Arras",
+  "site": "https://www.arras.fr/"
+ },
+ "62108": {
+  "commune": "Berck-sur-Mer",
+  "site": "http://www.berck.fr"
+ },
+ "62160": {
+  "commune": "Boulogne-sur-Mer",
+  "site": "https://www.ville-boulogne-sur-mer.fr/"
+ },
+ "62178": {
+  "commune": "Bruay-la-Buissière",
+  "site": "http://www.bruaylabuissiere.fr"
+ },
+ "62193": {
+  "commune": "Calais",
+  "site": "https://www.calais.fr/fr/"
+ },
+ "62261": {
+  "commune": "Cucq",
+  "site": "https://www.cucq.fr"
+ },
+ "62268": {
+  "commune": "Desvres",
+  "site": "http://www.ville-desvres.fr"
+ },
+ "62318": {
+  "commune": "Étaples",
+  "site": "https://etaples-sur-mer.fr"
+ },
+ "62498": {
+  "commune": "Lens",
+  "site": "https://villedelens.fr/"
+ },
+ "62571": {
+  "commune": "Merlimont",
+  "site": "https://www.merlimont.fr/fr/accueil/"
+ },
+ "62588": {
+  "commune": "Montreuil-sur-Mer",
+  "site": "http://www.ville-montreuil-sur-mer.fr"
+ },
+ "62604": {
+  "commune": "Neufchâtel-Hardelot",
+  "site": "https://www.ville-neufchatel-hardelot.fr"
+ },
+ "62645": {
+  "commune": "Oye-Plage",
+  "site": "https://www.oye-plage.fr/"
+ },
+ "62711": {
+  "commune": "Rinxent",
+  "site": "http://www.ville-rinxent.fr"
+ },
+ "62765": {
+  "commune": "Saint-Omer",
+  "site": "https://www.ville-saint-omer.fr/"
+ },
+ "62767": {
+  "commune": "Saint-Pol-sur-Ternoise",
+  "site": "http://www.saintpolsurternoise.fr"
+ },
+ "62869": {
+  "commune": "Wailly",
+  "site": "https://wailly.fr/fr/"
+ },
+ "62899": {
+  "commune": "Wissant",
+  "site": "https://www.ville-wissant.fr/"
+ },
+ "63003": {
+  "commune": "Ambert",
+  "site": "https://www.ville-ambert.fr/"
+ },
+ "63010": {
+  "commune": "Arlanc",
+  "site": "https://arlanc.fr/"
+ },
+ "63019": {
+  "commune": "Aulnat",
+  "site": "https://www.ville-aulnat.fr/"
+ },
+ "63027": {
+  "commune": "Baffie",
+  "site": "https://baffie.fr/"
+ },
+ "63075": {
+  "commune": "Chamalières",
+  "site": "https://www.ville-chamalieres.fr/"
+ },
+ "63113": {
+  "commune": "Clermont-Ferrand",
+  "site": "https://clermont-ferrand.fr/"
+ },
+ "63206": {
+  "commune": "Manzat",
+  "site": "https://www.manzat.fr/"
+ },
+ "63211": {
+  "commune": "Marsac-en-Livradois",
+  "site": "https://www.marsacenlivradois.fr/"
+ },
+ "63258": {
+  "commune": "Olliergues",
+  "site": "https://www.olliergues.fr/"
+ },
+ "63285": {
+  "commune": "Pontgibaud",
+  "site": "https://ville-pontgibaud.fr/"
+ },
+ "63393": {
+  "commune": "Saint-Rémy-sur-Durolle",
+  "site": "https://www.saintremysurdurolle.fr/"
+ },
+ "63430": {
+  "commune": "Thiers",
+  "site": "https://ville-thiers.fr/"
+ },
+ "64024": {
+  "commune": "Anglet",
+  "site": "https://www.anglet.fr/"
+ },
+ "64054": {
+  "commune": "Arros-de-Nay",
+  "site": "http://www.arrosdenay.fr"
+ },
+ "64062": {
+  "commune": "Arudy",
+  "site": "https://arudy.fr/"
+ },
+ "64063": {
+  "commune": "Arzacq-Arraziguet",
+  "site": "https://www.arzacq-arraziguet.fr/"
+ },
+ "64065": {
+  "commune": "Ascain",
+  "site": "http://www.mairie-ascain.fr"
+ },
+ "64080": {
+  "commune": "Aussevielle",
+  "site": "https://www.aussevielle.fr/"
+ },
+ "64102": {
+  "commune": "Bayonne",
+  "site": "https://www.bayonne.fr/"
+ },
+ "64122": {
+  "commune": "Biarritz",
+  "site": "https://www.biarritz.fr/"
+ },
+ "64129": {
+  "commune": "Billère",
+  "site": "https://www.billere.fr/"
+ },
+ "64140": {
+  "commune": "Boucau",
+  "site": "http://www.boucau.fr"
+ },
+ "64189": {
+  "commune": "Ciboure",
+  "site": "https://www.mairie-ciboure.fr"
+ },
+ "64224": {
+  "commune": "Eysus",
+  "site": "https://eysus.fr/"
+ },
+ "64230": {
+  "commune": "Gan",
+  "site": "https://www.mairie-gan.fr/"
+ },
+ "64260": {
+  "commune": "Hendaye",
+  "site": "https://www.hendaye.fr/"
+ },
+ "64269": {
+  "commune": "Idron",
+  "site": "https://www.idron.fr/"
+ },
+ "64371": {
+  "commune": "Mauléon-Licharre",
+  "site": "http://www.mauleon-licharre.fr"
+ },
+ "64416": {
+  "commune": "Navarrenx",
+  "site": "http://www.ville-navarrenx.fr"
+ },
+ "64422": {
+  "commune": "Oloron-Sainte-Marie",
+  "site": "https://www.oloron-ste-marie.fr/"
+ },
+ "64430": {
+  "commune": "Orthez",
+  "site": "http://www.mairie-orthez.fr"
+ },
+ "64445": {
+  "commune": "Pau",
+  "site": "https://www.pau.fr/demarches-et-inscriptions-0"
+ },
+ "64483": {
+  "commune": "Saint-Jean-de-Luz",
+  "site": "https://www.saintjeandeluz.fr/fr/"
+ },
+ "64485": {
+  "commune": "Saint-Jean-Pied-de-Port",
+  "site": "http://www.st-jean-pied-de-port.fr"
+ },
+ "64493": {
+  "commune": "Saint-Palais",
+  "site": "https://www.saint-palais.fr/"
+ },
+ "64499": {
+  "commune": "Salies-de-Béarn",
+  "site": "https://www.salies-de-bearn.fr/fr/"
+ },
+ "64513": {
+  "commune": "Sauveterre-de-Béarn",
+  "site": "https://www.sauveterre-de-bearn.fr/"
+ },
+ "64545": {
+  "commune": "Urrugne",
+  "site": "https://www.urrugne.fr/"
+ },
+ "65045": {
+  "commune": "Aucun",
+  "site": "https://www.aucun-pyrenees.fr/"
+ },
+ "65059": {
+  "commune": "Bagnères-de-Bigorre",
+  "site": "https://www.ville-bagneresdebigorre.fr/"
+ },
+ "65069": {
+  "commune": "La Barthe-de-Neste",
+  "site": "https://mairiedelabarthe.fr/"
+ },
+ "65099": {
+  "commune": "Bordères-Louron",
+  "site": "http://www.borderes-louron-ilhan.fr"
+ },
+ "65123": {
+  "commune": "Campan",
+  "site": "https://www.campan.fr"
+ },
+ "65130": {
+  "commune": "Castelnau-Rivière-Basse",
+  "site": "https://www.castelnau-riviere-basse.com/"
+ },
+ "65138": {
+  "commune": "Cauterets",
+  "site": "http://www.ville-cauterets.fr"
+ },
+ "65258": {
+  "commune": "Lannemezan",
+  "site": "https://lannemezan.fr/fr/"
+ },
+ "65286": {
+  "commune": "Lourdes",
+  "site": "https://www.lourdes.fr"
+ },
+ "65295": {
+  "commune": "Luz-Saint-Sauveur",
+  "site": "https://www.mairie-luz.org/"
+ },
+ "65388": {
+  "commune": "Saint-Lary-Soulan",
+  "site": "https://www.mairie-saint-lary.fr/"
+ },
+ "65407": {
+  "commune": "Sarp",
+  "site": "https://www.sarp-nature.fr/"
+ },
+ "65408": {
+  "commune": "Sarrancolin",
+  "site": "https://sarrancolin.fr/"
+ },
+ "65417": {
+  "commune": "Séméac",
+  "site": "https://www.semeac.fr/"
+ },
+ "65440": {
+  "commune": "Tarbes",
+  "site": "https://www.tarbes.fr/"
+ },
+ "65447": {
+  "commune": "Tournay",
+  "site": "http://www.ville-tournay.fr"
+ },
+ "65481": {
+  "commune": "Barèges",
+  "site": "https://www.mairie-bareges.fr/"
+ },
+ "66002": {
+  "commune": "Alénya",
+  "site": "https://www.alenya.fr/"
+ },
+ "66003": {
+  "commune": "Amélie-les-Bains-Palalda",
+  "site": "https://www.mairie-amelie.com/"
+ },
+ "66008": {
+  "commune": "Argelès-sur-Mer",
+  "site": "https://www.ville-argelessurmer.fr"
+ },
+ "66015": {
+  "commune": "Banyuls-dels-Aspres",
+  "site": "https://banyulsdelsaspres.fr"
+ },
+ "66017": {
+  "commune": "Le Barcarès",
+  "site": "http://www.portbarcares.com"
+ },
+ "66028": {
+  "commune": "Cabestany",
+  "site": "https://www.ville-cabestany.fr"
+ },
+ "66034": {
+  "commune": "Campome",
+  "site": "https://campome.com/"
+ },
+ "66037": {
+  "commune": "Canet-en-Roussillon",
+  "site": "https://www.canetenroussillon.fr/#"
+ },
+ "66042": {
+  "commune": "Cassagnes",
+  "site": "https://www.mairie-cassagnes66.com"
+ },
+ "66044": {
+  "commune": "Castelnou",
+  "site": "https://www.castelnou.fr/"
+ },
+ "66048": {
+  "commune": "Cerbère",
+  "site": "https://www.mairie-cerbere.fr/"
+ },
+ "66049": {
+  "commune": "Céret",
+  "site": "https://www.ceret.fr/"
+ },
+ "66050": {
+  "commune": "Claira",
+  "site": "https://claira.fr/"
+ },
+ "66053": {
+  "commune": "Collioure",
+  "site": "https://collioure.fr"
+ },
+ "66069": {
+  "commune": "Espira-de-l'Agly",
+  "site": "https://www.espira.com/fr/"
+ },
+ "66096": {
+  "commune": "Latour-de-France",
+  "site": "https://www.latourdefrance.fr"
+ },
+ "66104": {
+  "commune": "Los Masos",
+  "site": "https://mairiedelosmasos.fr"
+ },
+ "66107": {
+  "commune": "Maury",
+  "site": "http://www.maury-village.com"
+ },
+ "66115": {
+  "commune": "Montesquieu-des-Albères",
+  "site": "https://www.montesquieu-des-alberes.fr/"
+ },
+ "66136": {
+  "commune": "Perpignan",
+  "site": "https://www.mairie-perpignan.fr/"
+ },
+ "66149": {
+  "commune": "Prades",
+  "site": "https://www.prades.com/"
+ },
+ "66167": {
+  "commune": "Saillagouse",
+  "site": "https://www.saillagouse.fr/fr"
+ },
+ "66168": {
+  "commune": "Saint-André",
+  "site": "https://www.saint-andre66.fr/"
+ },
+ "66171": {
+  "commune": "Saint-Cyprien",
+  "site": "https://www.saint-cyprien.com/"
+ },
+ "66180": {
+  "commune": "Saint-Laurent-de-la-Salanque",
+  "site": "https://www.saintlaurentdelasalanque.fr"
+ },
+ "66187": {
+  "commune": "Saint-Paul-de-Fenouillet",
+  "site": "http://www.st-paul66.com"
+ },
+ "66188": {
+  "commune": "Saint-Pierre-dels-Forcats",
+  "site": "https://www.stpierreforcats.fr"
+ },
+ "66189": {
+  "commune": "Saleilles",
+  "site": "https://www.saleilles.fr"
+ },
+ "66190": {
+  "commune": "Salses-le-Château",
+  "site": "https://www.salses-le-chateau.fr/"
+ },
+ "66210": {
+  "commune": "Thuir",
+  "site": "https://thuir.fr/"
+ },
+ "66214": {
+  "commune": "Tresserre",
+  "site": "https://www.tresserre.fr/"
+ },
+ "66217": {
+  "commune": "Trouillas",
+  "site": "https://www.trouillas.fr/"
+ },
+ "66227": {
+  "commune": "Villeneuve-de-la-Raho",
+  "site": "https://www.villeneuvedelaraho.fr/"
+ },
+ "67061": {
+  "commune": "Bouxwiller",
+  "site": "https://bouxwiller.eu/"
+ },
+ "67131": {
+  "commune": "Eschau",
+  "site": "https://www.eschau.fr/"
+ },
+ "67180": {
+  "commune": "Haguenau",
+  "site": "https://www.haguenau.fr/fr"
+ },
+ "67311": {
+  "commune": "Muttersholtz",
+  "site": "https://www.muttersholtz.fr/"
+ },
+ "67348": {
+  "commune": "Obernai",
+  "site": "https://www.obernai.fr"
+ },
+ "67350": {
+  "commune": "Oberschaeffolsheim",
+  "site": "https://www.oberschaeffolsheim.fr"
+ },
+ "67447": {
+  "commune": "Schiltigheim",
+  "site": "https://www.ville-schiltigheim.fr/"
+ },
+ "67482": {
+  "commune": "Strasbourg",
+  "site": "https://www.strasbourg.eu/"
+ },
+ "67506": {
+  "commune": "Vendenheim",
+  "site": "https://vendenheim.fr/"
+ },
+ "68044": {
+  "commune": "Le Bonhomme",
+  "site": "https://lebonhomme.fr/"
+ },
+ "68058": {
+  "commune": "Buhl",
+  "site": "https://www.ville-buhl.fr/"
+ },
+ "68075": {
+  "commune": "Durmenach",
+  "site": "https://www.durmenach.fr/"
+ },
+ "68154": {
+  "commune": "Illzach",
+  "site": "https://ville-illzach.fr/"
+ },
+ "68155": {
+  "commune": "Ingersheim",
+  "site": "http://www.ville-ingersheim.fr/"
+ },
+ "68278": {
+  "commune": "Rixheim",
+  "site": "https://rixheim.fr/"
+ },
+ "68297": {
+  "commune": "Saint-Louis",
+  "site": "https://www.saint-louis.fr/"
+ },
+ "68298": {
+  "commune": "Sainte-Marie-aux-Mines",
+  "site": "https://www.saintemarieauxmines.fr"
+ },
+ "69030": {
+  "commune": "Brullioles",
+  "site": "http://www.brullioles.fr"
+ },
+ "69043": {
+  "commune": "Chaponost",
+  "site": "https://www.mairie-chaponost.fr/"
+ },
+ "69052": {
+  "commune": "Chazay-d'Azergues",
+  "site": "https://www.mairiechazaydazergues.fr/"
+ },
+ "69064": {
+  "commune": "Condrieu",
+  "site": "https://www.condrieu.fr/"
+ },
+ "69103": {
+  "commune": "Juliénas",
+  "site": "http://www.julienas.fr"
+ },
+ "69107": {
+  "commune": "Lamure-sur-Azergues",
+  "site": "http://www.lamuresurazergues.com"
+ },
+ "69121": {
+  "commune": "Lozanne",
+  "site": "http://www.lozanne.fr"
+ },
+ "69141": {
+  "commune": "Mornant",
+  "site": "http://www.ville-mornant.fr"
+ },
+ "69148": {
+  "commune": "Orliénas",
+  "site": "https://www.orlienas.fr/"
+ },
+ "69177": {
+  "commune": "Sourcieux-les-Mines",
+  "site": "https://www.sourcieuxlesmines.fr/"
+ },
+ "69202": {
+  "commune": "Sainte-Foy-lès-Lyon",
+  "site": "https://www.saintefoyleslyon.fr/"
+ },
+ "69204": {
+  "commune": "Saint-Genis-Laval",
+  "site": "https://www.saintgenislaval.fr"
+ },
+ "69228": {
+  "commune": "Chabanière",
+  "site": "http://www.chabaniere.fr"
+ },
+ "69243": {
+  "commune": "Tarare",
+  "site": "http://www.ville-tarare.fr"
+ },
+ "69248": {
+  "commune": "Thizy-les-Bourgs",
+  "site": "https://thizylesbourgs.fr/fr/"
+ },
+ "69256": {
+  "commune": "Vaulx-en-Velin",
+  "site": "http://vaulx-en-velin.net"
+ },
+ "69264": {
+  "commune": "Villefranche-sur-Saône",
+  "site": "https://www.villefranche.net/"
+ },
+ "69266": {
+  "commune": "Villeurbanne",
+  "site": "https://www.villeurbanne.fr/"
+ },
+ "69270": {
+  "commune": "Chaponnay",
+  "site": "http://www.mairie-chaponnay.fr"
+ },
+ "69277": {
+  "commune": "Genas",
+  "site": "https://genas.fr/"
+ },
+ "69282": {
+  "commune": "Meyzieu",
+  "site": "https://www.meyzieu.fr/"
+ },
+ "69290": {
+  "commune": "Saint-Priest",
+  "site": "https://www.ville-saint-priest.fr/accueil"
+ },
+ "69381": {
+  "commune": "Lyon - 1er arrondissement",
+  "site": "https://mairie1.lyon.fr/"
+ },
+ "70167": {
+  "commune": "Conflandey",
+  "site": "https://mairieconflandey.fr/"
+ },
+ "70228": {
+  "commune": "Faverney",
+  "site": "https://www.ville-faverney.com/"
+ },
+ "70279": {
+  "commune": "Gray",
+  "site": "https://gray.fr/"
+ },
+ "70310": {
+  "commune": "Lure",
+  "site": "https://www.lure.fr/"
+ },
+ "70311": {
+  "commune": "Luxeuil-les-Bains",
+  "site": "https://www.ville-luxeuil-les-bains.fr/"
+ },
+ "70408": {
+  "commune": "Pesmes",
+  "site": "http://www.pesmes.fr"
+ },
+ "70435": {
+  "commune": "Raddon-et-Chapendu",
+  "site": "https://www.raddonetchapendu.fr/"
+ },
+ "70526": {
+  "commune": "Vauvillers",
+  "site": "https://vauvillers.fr/mairie/?cn-reloaded=1"
+ },
+ "70550": {
+  "commune": "Vesoul",
+  "site": "https://www.vesoul.fr/"
+ },
+ "72003": {
+  "commune": "Allonnes",
+  "site": "https://www.allonnes.fr/"
+ },
+ "72008": {
+  "commune": "Arnage",
+  "site": "http://www.arnage.fr"
+ },
+ "72029": {
+  "commune": "Beaumont-sur-Sarthe",
+  "site": "https://www.beaumont-sur-sarthe.fr/"
+ },
+ "72053": {
+  "commune": "Challes",
+  "site": "https://www.challes72.fr"
+ },
+ "72058": {
+  "commune": "Changé",
+  "site": "https://www.ville-change.fr/"
+ },
+ "72065": {
+  "commune": "La Chapelle-Saint-Aubin",
+  "site": "http://www.lachapellesaintaubin.fr"
+ },
+ "72068": {
+  "commune": "La Chartre-sur-le-Loir",
+  "site": "http://www.lachartresurleloir.fr"
+ },
+ "72071": {
+  "commune": "Montval-sur-Loir",
+  "site": "https://www.montvalsurloir.fr/"
+ },
+ "72095": {
+  "commune": "Coulaines",
+  "site": "https://www.coulaines.fr/"
+ },
+ "72138": {
+  "commune": "Fresnay-sur-Sarthe",
+  "site": "https://www.fresnaysursarthe.fr"
+ },
+ "72150": {
+  "commune": "Joué-l'Abbé",
+  "site": "https://www.joue-labbe-72.fr/"
+ },
+ "72153": {
+  "commune": "Jupilles",
+  "site": "https://www.jupilles.fr/"
+ },
+ "72154": {
+  "commune": "La Flèche",
+  "site": "https://www.ville-lafleche.fr/"
+ },
+ "72176": {
+  "commune": "Le Lude",
+  "site": "https://ville-lelude.fr/"
+ },
+ "72179": {
+  "commune": "Malicorne-sur-Sarthe",
+  "site": "https://www.ville-malicorne.fr/"
+ },
+ "72181": {
+  "commune": "Le Mans",
+  "site": "https://www.lemans.fr/"
+ },
+ "72272": {
+  "commune": "Sainte-Cérotte",
+  "site": "https://www.intramuros.org/sainte-cerotte"
+ },
+ "72310": {
+  "commune": "Saint-Pavace",
+  "site": "https://www.saint-pavace.fr"
+ },
+ "72329": {
+  "commune": "Savigné-l'Évêque",
+  "site": "https://www.savigneleveque.fr/"
+ },
+ "72334": {
+  "commune": "Sillé-le-Guillaume",
+  "site": "https://www.sille-le-guillaume.fr/"
+ },
+ "73011": {
+  "commune": "Albertville",
+  "site": "https://www.albertville.fr/"
+ },
+ "73034": {
+  "commune": "Beaufort",
+  "site": "https://www.ville-beaufort.fr/"
+ },
+ "73065": {
+  "commune": "Chambéry",
+  "site": "https://www.chambery.fr/"
+ },
+ "73116": {
+  "commune": "Fontcouverte-la-Toussuire",
+  "site": "https://www.fontcouverte-latoussuire.com/"
+ },
+ "73121": {
+  "commune": "Frontenex",
+  "site": "https://www.frontenex.fr/"
+ },
+ "73157": {
+  "commune": "Modane",
+  "site": "http://www.modane.fr"
+ },
+ "73248": {
+  "commune": "Saint-Jean-de-Maurienne",
+  "site": "https://www.saintjeandemaurienne.fr/"
+ },
+ "73257": {
+  "commune": "Les Belleville",
+  "site": "https://www.lesbelleville.fr/"
+ },
+ "73290": {
+  "commune": "Val-Cenis",
+  "site": "https://www.commune-valcenis.fr"
+ },
+ "74001": {
+  "commune": "Abondance",
+  "site": "https://www.mairie-abondance.fr"
+ },
+ "74010": {
+  "commune": "Annecy",
+  "site": "https://www.annecy.fr/"
+ },
+ "74016": {
+  "commune": "Archamps",
+  "site": "https://www.mairie-archamps.fr/"
+ },
+ "74026": {
+  "commune": "La Balme-de-Sillingy",
+  "site": "http://www.labalmedesillingy.fr"
+ },
+ "74037": {
+  "commune": "Boëge",
+  "site": "https://boege.fr/"
+ },
+ "74043": {
+  "commune": "Bons-en-Chablais",
+  "site": "https://www.bons-en-chablais.fr"
+ },
+ "74056": {
+  "commune": "Chamonix-Mont-Blanc",
+  "site": "https://www.chamonix.fr/"
+ },
+ "74081": {
+  "commune": "Cluses",
+  "site": "https://www.cluses.fr"
+ },
+ "74082": {
+  "commune": "Collonges-sous-Salève",
+  "site": "https://www.collonges-sous-saleve.fr/"
+ },
+ "74097": {
+  "commune": "Cusy",
+  "site": "https://cusy.fr/fr/"
+ },
+ "74134": {
+  "commune": "Les Gets",
+  "site": "https://www.lesgets-mairie.fr/"
+ },
+ "74143": {
+  "commune": "Les Houches",
+  "site": "http://www.leshouches.fr"
+ },
+ "74191": {
+  "commune": "Morzine",
+  "site": "https://www.mairie-morzine-avoriaz.com/"
+ },
+ "74218": {
+  "commune": "Publier",
+  "site": "https://www.ville-publier.fr/"
+ },
+ "74220": {
+  "commune": "Reignier-Ésery",
+  "site": "https://www.reignier-esery.com/"
+ },
+ "74236": {
+  "commune": "Saint-Gervais-les-Bains",
+  "site": "https://www.saintgervais.com"
+ },
+ "74242": {
+  "commune": "Saint-Jorioz",
+  "site": "http://www.saint-jorioz.fr"
+ },
+ "74250": {
+  "commune": "Saint-Pierre-en-Faucigny",
+  "site": "https://www.saintpierreenfaucigny.fr/"
+ },
+ "74256": {
+  "commune": "Sallanches",
+  "site": "https://sallanchesmontblanc.com/"
+ },
+ "74264": {
+  "commune": "Scionzier",
+  "site": "http://www.scionzier.fr"
+ },
+ "74273": {
+  "commune": "Sixt-Fer-à-Cheval",
+  "site": "https://www.mairie-sixtferacheval.fr/"
+ },
+ "74276": {
+  "commune": "Taninges",
+  "site": "https://taninges.fr/"
+ },
+ "74290": {
+  "commune": "Vallorcine",
+  "site": "https://www.vallorcine.fr"
+ },
+ "74311": {
+  "commune": "Viuz-en-Sallaz",
+  "site": "https://www.viuz-en-sallaz.fr"
+ },
+ "75106": {
+  "commune": "Paris - 6e arrondissement",
+  "site": "https://www.mairie06.paris.fr/"
+ },
+ "75110": {
+  "commune": "Paris - 10e arrondissement",
+  "site": "https://mairie10.paris.fr/"
+ },
+ "75116": {
+  "commune": "Paris - 16e arrondissement",
+  "site": "https://mairie16.paris.fr/"
+ },
+ "75117": {
+  "commune": "Paris - 17e arrondissement",
+  "site": "https://mairie17.paris.fr/"
+ },
+ "75118": {
+  "commune": "Paris - 18e arrondissement",
+  "site": "https://mairie18.paris.fr/"
+ },
+ "75119": {
+  "commune": "Paris - 19e arrondissement",
+  "site": "https://mairie19.paris.fr/"
+ },
+ "76057": {
+  "commune": "Barentin",
+  "site": "https://ville-barentin.fr/"
+ },
+ "76103": {
+  "commune": "Bonsecours",
+  "site": "https://www.mairie-bonsecours.fr/"
+ },
+ "76108": {
+  "commune": "Bois-Guillaume",
+  "site": "http://www.ville-bois-guillaume.fr"
+ },
+ "76146": {
+  "commune": "Buchy",
+  "site": "https://www.buchy.fr/"
+ },
+ "76212": {
+  "commune": "Darnétal",
+  "site": "https://www.mairie-darnetal.fr/"
+ },
+ "76217": {
+  "commune": "Dieppe",
+  "site": "https://www.dieppe.fr/"
+ },
+ "76222": {
+  "commune": "Duclair",
+  "site": "https://www.duclair.fr/"
+ },
+ "76254": {
+  "commune": "Étretat",
+  "site": "https://www.etretat.fr/"
+ },
+ "76259": {
+  "commune": "Fécamp",
+  "site": "http://www.ville-fecamp.fr"
+ },
+ "76276": {
+  "commune": "Forges-les-Eaux",
+  "site": "https://www.forgesleseaux.fr/"
+ },
+ "76312": {
+  "commune": "Gournay-en-Bray",
+  "site": "https://www.gournay-en-bray.fr"
+ },
+ "76351": {
+  "commune": "Le Havre",
+  "site": "https://www.lehavre.fr/"
+ },
+ "76366": {
+  "commune": "Le Houlme",
+  "site": "https://www.le-houlme.fr/"
+ },
+ "76377": {
+  "commune": "Isneauville",
+  "site": "https://www.isneauville.fr/"
+ },
+ "76378": {
+  "commune": "Jumièges",
+  "site": "https://www.jumieges.fr/"
+ },
+ "76397": {
+  "commune": "Longueville-sur-Scie",
+  "site": "http://www.longueville-sur-scie.fr/"
+ },
+ "76410": {
+  "commune": "Maromme",
+  "site": "https://maromme.fr"
+ },
+ "76447": {
+  "commune": "Montivilliers",
+  "site": "https://www.ville-montivilliers.fr/"
+ },
+ "76451": {
+  "commune": "Mont-Saint-Aignan",
+  "site": "https://www.montsaintaignan.fr/"
+ },
+ "76462": {
+  "commune": "Neufchâtel-en-Bray",
+  "site": "https://www.neufchatelenbray.fr/"
+ },
+ "76482": {
+  "commune": "Offranville",
+  "site": "http://www.offranville.fr"
+ },
+ "76498": {
+  "commune": "Le Petit-Quevilly",
+  "site": "https://www.petit-quevilly.fr/"
+ },
+ "76509": {
+  "commune": "Préaux",
+  "site": "https://www.preaux76.fr/"
+ },
+ "76540": {
+  "commune": "Rouen",
+  "site": "https://rouen.fr/"
+ },
+ "76550": {
+  "commune": "Sahurs",
+  "site": "https://www.sahurs.fr/"
+ },
+ "76552": {
+  "commune": "Sainte-Adresse",
+  "site": "http://www.ville-sainte-adresse.fr"
+ },
+ "76575": {
+  "commune": "Saint-Étienne-du-Rouvray",
+  "site": "http://www.saintetiennedurouvray.fr"
+ },
+ "76636": {
+  "commune": "Saint-Pierre-de-Varengeville",
+  "site": "https://www.saintpierredevarengeville.fr"
+ },
+ "76647": {
+  "commune": "Saint-Romain-de-Colbosc",
+  "site": "http://www.stromain76.fr"
+ },
+ "76681": {
+  "commune": "Sotteville-lès-Rouen",
+  "site": "https://www.mairie-sotteville-les-rouen.fr"
+ },
+ "76752": {
+  "commune": "Yerville",
+  "site": "https://www.yerville.fr/"
+ },
+ "76754": {
+  "commune": "Yport",
+  "site": "https://ville-yport.fr/"
+ },
+ "76758": {
+  "commune": "Yvetot",
+  "site": "https://www.yvetot.fr"
+ },
+ "77055": {
+  "commune": "Brou-sur-Chantereine",
+  "site": "http://www.brousurchantereine.info"
+ },
+ "77079": {
+  "commune": "Champagne-sur-Seine",
+  "site": "https://www.champagne-sur-seine.fr"
+ },
+ "77100": {
+  "commune": "Le Châtelet-en-Brie",
+  "site": "http://www.chatelet-en-brie.fr"
+ },
+ "77108": {
+  "commune": "Chelles",
+  "site": "https://www.chelles.fr/"
+ },
+ "77122": {
+  "commune": "Combs-la-Ville",
+  "site": "https://www.combs-la-ville.fr/11/accueil.htm"
+ },
+ "77131": {
+  "commune": "Coulommiers",
+  "site": "https://www.coulommiers.fr/"
+ },
+ "77152": {
+  "commune": "Dammarie-les-Lys",
+  "site": "https://mairie-dammarie-les-lys.fr/fr"
+ },
+ "77168": {
+  "commune": "Égreville",
+  "site": "http://www.egreville.fr"
+ },
+ "77171": {
+  "commune": "Esbly",
+  "site": "https://www.esbly.fr/"
+ },
+ "77284": {
+  "commune": "Meaux",
+  "site": "https://www.ville-meaux.fr/"
+ },
+ "77294": {
+  "commune": "Mitry-Mory",
+  "site": "https://www.mitry-mory.fr/"
+ },
+ "77296": {
+  "commune": "Moissy-Cramayel",
+  "site": "https://www.moissy-cramayel.fr/"
+ },
+ "77311": {
+  "commune": "Montigny-Lencoup",
+  "site": "https://www.montigny-lencoup.fr/"
+ },
+ "77333": {
+  "commune": "Nemours",
+  "site": "https://www.nemours.fr/"
+ },
+ "77337": {
+  "commune": "Noisiel",
+  "site": "http://www.ville-noisiel.fr"
+ },
+ "77350": {
+  "commune": "Ozoir-la-Ferrière",
+  "site": "https://www.mairie-ozoir-la-ferriere.fr/"
+ },
+ "77373": {
+  "commune": "Pontault-Combault",
+  "site": "https://www.pontault-combault.fr"
+ },
+ "77390": {
+  "commune": "Roissy-en-Brie",
+  "site": "https://www.roissyenbrie77.fr/"
+ },
+ "77405": {
+  "commune": "Saint-Cyr-sur-Morin",
+  "site": "https://saint-cyr-sur-morin.fr/"
+ },
+ "77413": {
+  "commune": "Saint-Germain-sur-Morin",
+  "site": "http://www.saint-germain-sur-morin.org"
+ },
+ "77468": {
+  "commune": "Torcy",
+  "site": "http://www.ville-torcy.fr"
+ },
+ "77470": {
+  "commune": "Tournan-en-Brie",
+  "site": "http://www.tournan-en-brie.fr"
+ },
+ "77479": {
+  "commune": "Vaires-sur-Marne",
+  "site": "http://www.vairessurmarne.com"
+ },
+ "77487": {
+  "commune": "Vaux-le-Pénil",
+  "site": "https://www.mairie-vaux-le-penil.fr/"
+ },
+ "79003": {
+  "commune": "Aiffres",
+  "site": "https://www.ville-aiffres.fr/"
+ },
+ "79048": {
+  "commune": "La Crèche",
+  "site": "https://www.intramuros.org/la-creche"
+ },
+ "79079": {
+  "commune": "Mauléon",
+  "site": "https://www.mauleon.fr"
+ },
+ "79080": {
+  "commune": "Châtillon-sur-Thouet",
+  "site": "https://chatillonsurthouet.fr"
+ },
+ "79081": {
+  "commune": "Chauray",
+  "site": "https://ville-de-chauray.fr/"
+ },
+ "79083": {
+  "commune": "Chef-Boutonne",
+  "site": "https://www.chef-boutonne.fr/"
+ },
+ "79148": {
+  "commune": "Lezay",
+  "site": "https://www.mairie-lezay.fr"
+ },
+ "79170": {
+  "commune": "Mauzé-sur-le-Mignon",
+  "site": "http://www.ville-mauze-mignon.fr"
+ },
+ "79174": {
+  "commune": "Melle",
+  "site": "https://www.mairie-melle.fr/"
+ },
+ "79184": {
+  "commune": "La Mothe-Saint-Héray",
+  "site": "https://www.la-mothe-saint-heray.fr"
+ },
+ "79191": {
+  "commune": "Niort",
+  "site": "https://www.vivre-a-niort.com"
+ },
+ "79201": {
+  "commune": "Pamproux",
+  "site": "http://www.pamproux.fr/"
+ },
+ "79202": {
+  "commune": "Parthenay",
+  "site": "https://www.parthenay.fr"
+ },
+ "79213": {
+  "commune": "Pompaire",
+  "site": "https://pompaire.fr"
+ },
+ "79257": {
+  "commune": "Saint-Hilaire-la-Palud",
+  "site": "https://www.st-hilaire-la-palud.fr/"
+ },
+ "79281": {
+  "commune": "Saint-Maxire",
+  "site": "https://www.mairiesaintmaxire.fr/"
+ },
+ "79285": {
+  "commune": "Saint-Pardoux-Soutiers",
+  "site": "https://stpardouxsoutiers.fr/"
+ },
+ "79329": {
+  "commune": "Thouars",
+  "site": "http://www.thouars.fr"
+ },
+ "80001": {
+  "commune": "Abbeville",
+  "site": "https://www.abbeville.fr/"
+ },
+ "80016": {
+  "commune": "Albert",
+  "site": "http://www.ville-albert.fr"
+ },
+ "80021": {
+  "commune": "Amiens",
+  "site": "https://www.amiens.fr/"
+ },
+ "80086": {
+  "commune": "Bernaville",
+  "site": "https://www.bernaville.fr/"
+ },
+ "80182": {
+  "commune": "Cayeux-sur-Mer",
+  "site": "https://www.cayeux-sur-mer.fr/"
+ },
+ "80212": {
+  "commune": "Corbie",
+  "site": "http://www.mairie-corbie.fr"
+ },
+ "80222": {
+  "commune": "Crécy-en-Ponthieu",
+  "site": "https://www.commune-crecyenponthieu.com/"
+ },
+ "80333": {
+  "commune": "Fort-Mahon-Plage",
+  "site": "https://www.fort-mahon-plage.com/"
+ },
+ "80674": {
+  "commune": "Rivery",
+  "site": "https://www.ville-rivery.fr"
+ },
+ "80721": {
+  "commune": "Saint-Valery-sur-Somme",
+  "site": "http://www.saint-valery-sur-somme.fr"
+ },
+ "81004": {
+  "commune": "Albi",
+  "site": "https://albi.fr/"
+ },
+ "81106": {
+  "commune": "Grazac",
+  "site": "https://www.grazac-tarn.fr/"
+ },
+ "81115": {
+  "commune": "Labastide-Rouairoux",
+  "site": "https://www.labastide-rouairoux.fr/"
+ },
+ "81163": {
+  "commune": "Mazamet",
+  "site": "https://www.ville-mazamet.com/"
+ },
+ "81222": {
+  "commune": "Réalmont",
+  "site": "https://www.realmont.fr/"
+ },
+ "81316": {
+  "commune": "Vieux",
+  "site": "https://www.vieux-81140.fr/"
+ },
+ "82008": {
+  "commune": "Auvillar",
+  "site": "https://www.auvillar.fr/"
+ },
+ "82013": {
+  "commune": "Beaumont-de-Lomagne",
+  "site": "https://www.beaumontdelomagne.fr/"
+ },
+ "82033": {
+  "commune": "Castelsarrasin",
+  "site": "https://www.ville-castelsarrasin.fr/"
+ },
+ "82038": {
+  "commune": "Caylus",
+  "site": "https://www.caylus.com/"
+ },
+ "82075": {
+  "commune": "Grisolles",
+  "site": "https://grisolles.fr/"
+ },
+ "82094": {
+  "commune": "Lauzerte",
+  "site": "http://www.lauzerte.fr"
+ },
+ "82097": {
+  "commune": "Lavit-de-Lomagne",
+  "site": "http://www.lavit-de-lomagne.fr"
+ },
+ "82112": {
+  "commune": "Moissac",
+  "site": "https://www.moissac.fr/"
+ },
+ "82121": {
+  "commune": "Montauban",
+  "site": "https://www.montauban.com/"
+ },
+ "82125": {
+  "commune": "Montech",
+  "site": "https://www.ville-montech.fr"
+ },
+ "82137": {
+  "commune": "Parisot",
+  "site": "http://www.parisot82commune.com"
+ },
+ "82155": {
+  "commune": "Saint-Antonin-Noble-Val",
+  "site": "http://www.st-antoninnv.com"
+ },
+ "82169": {
+  "commune": "Saint-Nicolas-de-la-Grave",
+  "site": "https://www.ville-stnicolas82.fr/"
+ },
+ "82189": {
+  "commune": "Vazerac",
+  "site": "http://www.vazerac.fr"
+ },
+ "82190": {
+  "commune": "Verdun-sur-Garonne",
+  "site": "https://www.verdun-sur-garonne.fr"
+ },
+ "83001": {
+  "commune": "Les Adrets-de-l'Estérel",
+  "site": "https://www.lesadretsdelesterel.fr/"
+ },
+ "83003": {
+  "commune": "Ampus",
+  "site": "https://www.mairie-ampus.com/"
+ },
+ "83004": {
+  "commune": "Les Arcs",
+  "site": "https://www.mairie-les-arcs-sur-argens.fr"
+ },
+ "83007": {
+  "commune": "Aups",
+  "site": "https://aups.fr/"
+ },
+ "83009": {
+  "commune": "Bandol",
+  "site": "https://www.bandol.fr/"
+ },
+ "83011": {
+  "commune": "Bargemon",
+  "site": "https://mairie-bargemon.fr/"
+ },
+ "83015": {
+  "commune": "Bauduen",
+  "site": "https://www.bauduen.fr/"
+ },
+ "83019": {
+  "commune": "Bormes-les-Mimosas",
+  "site": "https://www.ville-bormes.fr/fr"
+ },
+ "83023": {
+  "commune": "Brignoles",
+  "site": "https://www.brignoles.fr/"
+ },
+ "83028": {
+  "commune": "Callas",
+  "site": "https://callas.fr/"
+ },
+ "83036": {
+  "commune": "Cavalaire-sur-Mer",
+  "site": "https://www.cavalaire.fr/"
+ },
+ "83041": {
+  "commune": "Claviers",
+  "site": "https://mairie-claviers.fr/"
+ },
+ "83050": {
+  "commune": "Draguignan",
+  "site": "https://www.ville-draguignan.fr/"
+ },
+ "83054": {
+  "commune": "La Farlède",
+  "site": "https://www.lafarlede.fr/"
+ },
+ "83056": {
+  "commune": "Figanières",
+  "site": "https://figanieres.com/"
+ },
+ "83058": {
+  "commune": "Flayosc",
+  "site": "https://www.flayosc.fr/"
+ },
+ "83061": {
+  "commune": "Fréjus",
+  "site": "https://www.ville-frejus.fr/"
+ },
+ "83068": {
+  "commune": "Grimaud",
+  "site": "https://www.mairie-grimaud.com/#gsc.tab=0"
+ },
+ "83069": {
+  "commune": "Hyères",
+  "site": "https://hyeres.fr/"
+ },
+ "83070": {
+  "commune": "Le Lavandou",
+  "site": "https://le-lavandou.fr/"
+ },
+ "83072": {
+  "commune": "Lorgues",
+  "site": "https://www.mairiedelorgues.fr/"
+ },
+ "83080": {
+  "commune": "Mons",
+  "site": "https://mairie-mons83.fr/"
+ },
+ "83091": {
+  "commune": "Pierrefeu-du-Var",
+  "site": "https://www.pierrefeu-du-var.fr/"
+ },
+ "83092": {
+  "commune": "Pignans",
+  "site": "https://www.pignans.fr/"
+ },
+ "83102": {
+  "commune": "Régusse",
+  "site": "https://mairie-regusse83.fr/fr/"
+ },
+ "83106": {
+  "commune": "Rocbaron",
+  "site": "https://www.mairie-rocbaron.fr"
+ },
+ "83115": {
+  "commune": "Sainte-Maxime",
+  "site": "https://www.sainte-maxime.fr/"
+ },
+ "83116": {
+  "commune": "Saint-Maximin-la-Sainte-Baume",
+  "site": "https://www.st-maximin.fr"
+ },
+ "83118": {
+  "commune": "Saint-Raphaël",
+  "site": "https://www.ville-saintraphael.fr/"
+ },
+ "83121": {
+  "commune": "Salernes",
+  "site": "https://www.ville-salernes.fr/"
+ },
+ "83123": {
+  "commune": "Sanary-sur-Mer",
+  "site": "https://www.sanarysurmer.com/"
+ },
+ "83124": {
+  "commune": "Seillans",
+  "site": "https://www.seillans.fr/"
+ },
+ "83134": {
+  "commune": "Taradeau",
+  "site": "https://mairie-taradeau.fr"
+ },
+ "83137": {
+  "commune": "Toulon",
+  "site": "https://www.toulon.fr/"
+ },
+ "83149": {
+  "commune": "Villecroze",
+  "site": "http://mairie-villecroze.fr"
+ },
+ "83152": {
+  "commune": "Rayol-Canadel-sur-Mer",
+  "site": "https://www.rayol-canadel.fr/"
+ },
+ "84003": {
+  "commune": "Apt",
+  "site": "https://www.apt.fr/"
+ },
+ "84004": {
+  "commune": "Aubignan",
+  "site": "https://www.aubignan.fr"
+ },
+ "84007": {
+  "commune": "Avignon",
+  "site": "https://www.avignon.fr/"
+ },
+ "84030": {
+  "commune": "Caromb",
+  "site": "https://www.ville-caromb.fr/accueil.html"
+ },
+ "84031": {
+  "commune": "Carpentras",
+  "site": "https://www.carpentras.fr/accueil.html"
+ },
+ "84035": {
+  "commune": "Cavaillon",
+  "site": "https://www.cavaillon.com"
+ },
+ "84040": {
+  "commune": "Crestet",
+  "site": "http://www.crestet.fr"
+ },
+ "84042": {
+  "commune": "Cucuron",
+  "site": "http://www.cucuron.fr"
+ },
+ "84045": {
+  "commune": "Faucon",
+  "site": "https://www.mairiedefaucon.fr/"
+ },
+ "84070": {
+  "commune": "Malemort-du-Comtat",
+  "site": "http://www.malemortducomtat.fr"
+ },
+ "84080": {
+  "commune": "Monteux",
+  "site": "https://www.monteux.fr/"
+ },
+ "84087": {
+  "commune": "Orange",
+  "site": "https://www.ville-orange.fr/"
+ },
+ "84089": {
+  "commune": "Pertuis",
+  "site": "https://www.ville-pertuis.fr/"
+ },
+ "84106": {
+  "commune": "Sainte-Cécile-les-Vignes",
+  "site": "https://www.sainte-cecile.org"
+ },
+ "84122": {
+  "commune": "Sarrians",
+  "site": "https://www.ville-sarrians.fr/accueil.html"
+ },
+ "84126": {
+  "commune": "Séguret",
+  "site": "https://village-seguret.fr/"
+ },
+ "84142": {
+  "commune": "Velleron",
+  "site": "https://www.velleron.fr"
+ },
+ "84144": {
+  "commune": "Viens",
+  "site": "https://www.mairie-viens.fr"
+ },
+ "85034": {
+  "commune": "Bournezeau",
+  "site": "https://www.bournezeau.fr"
+ },
+ "85051": {
+  "commune": "Chantonnay",
+  "site": "http://www.ville-chantonnay.fr"
+ },
+ "85088": {
+  "commune": "Le Fenouiller",
+  "site": "http://www.lefenouiller.fr"
+ },
+ "85090": {
+  "commune": "Sèvremont",
+  "site": "https://www.sevremont.fr"
+ },
+ "85097": {
+  "commune": "La Gaubretière",
+  "site": "https://www.lagaubretiere.fr/"
+ },
+ "85109": {
+  "commune": "Les Herbiers",
+  "site": "http://www.lesherbiers.fr"
+ },
+ "85114": {
+  "commune": "Jard-sur-Mer",
+  "site": "https://www.ville-jardsurmer.fr/"
+ },
+ "85135": {
+  "commune": "Mareuil-sur-Lay-Dissais",
+  "site": "http://www.mareuilsurlay.fr"
+ },
+ "85146": {
+  "commune": "Mairie déléguée - Saint-Hilaire-de-Loulay",
+  "site": "https://www.montaigu-vendee.com/"
+ },
+ "85151": {
+  "commune": "Mortagne-sur-Sèvre",
+  "site": "http://www.mortagnesursevre.fr"
+ },
+ "85162": {
+  "commune": "Rives-d'Autise",
+  "site": "https://www.rives-autise.fr/"
+ },
+ "85178": {
+  "commune": "Le Poiré-sur-Vie",
+  "site": "https://www.ville-lepoiresurvie.fr/"
+ },
+ "85182": {
+  "commune": "Pouzauges",
+  "site": "https://www.pouzauges.fr/"
+ },
+ "85194": {
+  "commune": "Mairie déléguée - Château-d'Olonne",
+  "site": "https://www.lessablesdolonne.fr/"
+ },
+ "85214": {
+  "commune": "Sainte-Foy",
+  "site": "https://www.saintefoy85.fr/"
+ },
+ "85216": {
+  "commune": "Sainte-Gemme-la-Plaine",
+  "site": "https://www.saintegemmelaplaine.fr"
+ },
+ "85254": {
+  "commune": "Saint-Mesmin",
+  "site": "https://www.saintmesmin.fr/"
+ },
+ "85278": {
+  "commune": "Saint-Vincent-sur-Jard",
+  "site": "http://www.mairiesaintvincentsurjard.fr"
+ },
+ "85294": {
+  "commune": "La Tranche-sur-Mer",
+  "site": "http://www.latranchesurmer.fr"
+ },
+ "86018": {
+  "commune": "Basses",
+  "site": "https://www.basses86.fr/"
+ },
+ "86061": {
+  "commune": "Charroux",
+  "site": "https://www.charroux86.fr"
+ },
+ "86066": {
+  "commune": "Châtellerault",
+  "site": "https://www.ville-chatellerault.fr/"
+ },
+ "86070": {
+  "commune": "Chauvigny",
+  "site": "https://www.chauvigny.fr/"
+ },
+ "86078": {
+  "commune": "Civray",
+  "site": "https://www.civray.fr/"
+ },
+ "86082": {
+  "commune": "Mairie déléguée - Couhé",
+  "site": "https://www.valenceenpoitou.fr"
+ },
+ "86095": {
+  "commune": "Dissay",
+  "site": "https://www.dissay.fr"
+ },
+ "86100": {
+  "commune": "Fontaine-le-Comte",
+  "site": "https://fontaine-le-comte.fr/"
+ },
+ "86119": {
+  "commune": "Joussé",
+  "site": "https://www.jousse86.fr/"
+ },
+ "86137": {
+  "commune": "Loudun",
+  "site": "https://ville-loudun.fr/"
+ },
+ "86158": {
+  "commune": "Migné-Auxances",
+  "site": "https://www.migne-auxances.fr"
+ },
+ "86174": {
+  "commune": "Naintré",
+  "site": "https://www.naintre.fr/"
+ },
+ "86183": {
+  "commune": "Les Ormes",
+  "site": "https://www.lesormes.fr"
+ },
+ "86194": {
+  "commune": "Poitiers",
+  "site": "https://www.poitiers.fr/"
+ },
+ "86213": {
+  "commune": "Rouillé",
+  "site": "https://www.rouille.fr"
+ },
+ "87001": {
+  "commune": "Aixe-sur-Vienne",
+  "site": "https://www.mairie-aixesurvienne.fr/"
+ },
+ "87032": {
+  "commune": "Châlus",
+  "site": "https://www.chalus87.fr/"
+ },
+ "87041": {
+  "commune": "Châteauponsac",
+  "site": "https://chateauponsac.fr/fr/"
+ },
+ "87085": {
+  "commune": "Limoges",
+  "site": "https://www.limoges.fr/"
+ },
+ "87097": {
+  "commune": "Val-d'Issoire",
+  "site": "https://www.valdissoire.fr/"
+ },
+ "87117": {
+  "commune": "Peyrat-le-Château",
+  "site": "https://www.peyrat-le-chateau.fr/"
+ },
+ "87128": {
+  "commune": "Saint-Pardoux-le-Lac",
+  "site": "https://www.saint-pardoux-le-lac.fr/"
+ },
+ "87154": {
+  "commune": "Saint-Junien",
+  "site": "https://www.saint-junien.fr/"
+ },
+ "87156": {
+  "commune": "Saint-Just-le-Martel",
+  "site": "https://saintjustlemartel.fr/"
+ },
+ "88009": {
+  "commune": "Anould",
+  "site": "http://www.anould.fr"
+ },
+ "88024": {
+  "commune": "Avrainville",
+  "site": "https://avrainville-88.fr/"
+ },
+ "88029": {
+  "commune": "La Vôge-les-Bains",
+  "site": "https://www.lavogelesbains.fr/mairies/"
+ },
+ "88032": {
+  "commune": "Ban-de-Laveline",
+  "site": "http://www.mairie-bandelaveline.fr/"
+ },
+ "88070": {
+  "commune": "Bouxurulles",
+  "site": "http://www.bouxurulles.mairie.com"
+ },
+ "88079": {
+  "commune": "Bulgnéville",
+  "site": "https://www.mairie-bulgneville.fr/"
+ },
+ "88081": {
+  "commune": "Bussang",
+  "site": "https://www.bussang.fr/"
+ },
+ "88090": {
+  "commune": "Charmes",
+  "site": "https://ville-charmes.fr/fr/"
+ },
+ "88106": {
+  "commune": "Ban-sur-Meurthe-Clefcy",
+  "site": "https://www.ban-sur-meurthe-clefcy.com"
+ },
+ "88114": {
+  "commune": "Contrexéville",
+  "site": "https://www.ville-contrexeville.fr"
+ },
+ "88115": {
+  "commune": "Corcieux",
+  "site": "https://mairie-corcieux.fr/"
+ },
+ "88124": {
+  "commune": "Darney",
+  "site": "http://www.darney.fr"
+ },
+ "88158": {
+  "commune": "Éloyes",
+  "site": "https://www.eloyes.fr/"
+ },
+ "88160": {
+  "commune": "Épinal",
+  "site": "https://www.epinal.fr/"
+ },
+ "88165": {
+  "commune": "Étival-Clairefontaine",
+  "site": "https://etival.fr/"
+ },
+ "88176": {
+  "commune": "Fontenoy-le-Château",
+  "site": "https://www.fontenoy-le-chateau.com/"
+ },
+ "88181": {
+  "commune": "Fraize",
+  "site": "http://www.fraize.eu"
+ },
+ "88196": {
+  "commune": "Gérardmer",
+  "site": "https://www.mairie-gerardmer.fr/"
+ },
+ "88205": {
+  "commune": "Girmont-Val-d'Ajol",
+  "site": "https://girmontvaldajol.fr/"
+ },
+ "88209": {
+  "commune": "Golbey",
+  "site": "https://golbey.fr/"
+ },
+ "88218": {
+  "commune": "Granges-Aumontzey",
+  "site": "https://granges-aumontzey.fr/"
+ },
+ "88258": {
+  "commune": "Lamarche",
+  "site": "https://www.lamarche88.com/"
+ },
+ "88267": {
+  "commune": "Lerrain",
+  "site": "https://mairiedelerrain.fr"
+ },
+ "88270": {
+  "commune": "Liffol-le-Grand",
+  "site": "https://liffol-le-grand.fr/"
+ },
+ "88289": {
+  "commune": "Martigny-les-Bains",
+  "site": "http://martignylesbains.free.fr/"
+ },
+ "88292": {
+  "commune": "Mattaincourt",
+  "site": "https://www.mairie-mattaincourt.fr"
+ },
+ "88304": {
+  "commune": "Mirecourt",
+  "site": "https://www.mirecourt.fr/"
+ },
+ "88315": {
+  "commune": "Mortagne",
+  "site": "https://mortagne88.fr/"
+ },
+ "88319": {
+  "commune": "Moyenmoutier",
+  "site": "https://www.ville-moyenmoutier.fr/"
+ },
+ "88327": {
+  "commune": "Nomexy",
+  "site": "https://www.nomexy.fr/"
+ },
+ "88349": {
+  "commune": "Plainfaing",
+  "site": "https://www.plainfaing.com/"
+ },
+ "88351": {
+  "commune": "Plombières-les-Bains",
+  "site": "https://www.plombieres-les-bains.fr/fr/accueil.html"
+ },
+ "88367": {
+  "commune": "Rambervillers",
+  "site": "https://www.ville-rambervillers.fr/"
+ },
+ "88372": {
+  "commune": "Raon-l'Étape",
+  "site": "https://www.raonletape.fr/"
+ },
+ "88383": {
+  "commune": "Remiremont",
+  "site": "https://www.remiremont.fr/"
+ },
+ "88413": {
+  "commune": "Saint-Dié-des-Vosges",
+  "site": "https://www.saint-die-des-vosges.fr/"
+ },
+ "88424": {
+  "commune": "Sainte-Marguerite",
+  "site": "https://www.ville-saintemarguerite.fr/"
+ },
+ "88428": {
+  "commune": "Saint-Michel-sur-Meurthe",
+  "site": "https://www.mairie-stmichelsurmeurthe.fr/"
+ },
+ "88429": {
+  "commune": "Saint-Nabord",
+  "site": "https://www.saint-nabord.fr"
+ },
+ "88451": {
+  "commune": "Senones",
+  "site": "https://www.senones.fr"
+ },
+ "88464": {
+  "commune": "Tendon",
+  "site": "https://www.tendon.fr/"
+ },
+ "88465": {
+  "commune": "Thaon-les-Vosges",
+  "site": "https://thaonlesvosges.fr/"
+ },
+ "88468": {
+  "commune": "Le Thillot",
+  "site": "http://www.le-thillot.fr"
+ },
+ "88470": {
+  "commune": "Le Tholy",
+  "site": "https://mairie-letholy.fr/"
+ },
+ "88483": {
+  "commune": "Uxegney",
+  "site": "https://www.uxegney.com/"
+ },
+ "88487": {
+  "commune": "Le Val-d'Ajol",
+  "site": "https://www.valdajol.fr/"
+ },
+ "88513": {
+  "commune": "Vincey",
+  "site": "https://www.vincey.fr/"
+ },
+ "88516": {
+  "commune": "Vittel",
+  "site": "https://www.ville-vittel.fr/fr/"
+ },
+ "88524": {
+  "commune": "Vrécourt",
+  "site": "https://vrecourt.fr/"
+ },
+ "88530": {
+  "commune": "Xertigny",
+  "site": "https://www.mairie-xertigny.fr/"
+ },
+ "88531": {
+  "commune": "Xonrupt-Longemer",
+  "site": "https://www.xonrupt.fr"
+ },
+ "89003": {
+  "commune": "Montholon",
+  "site": "https://www.montholon89.fr/"
+ },
+ "89005": {
+  "commune": "Ancy-le-Franc",
+  "site": "http://www.ancylefranc.fr"
+ },
+ "89021": {
+  "commune": "Asquins",
+  "site": "http://www.asquins.fr"
+ },
+ "89024": {
+  "commune": "Auxerre",
+  "site": "https://www.auxerre.fr/"
+ },
+ "89025": {
+  "commune": "Avallon",
+  "site": "https://ville-avallon.fr/"
+ },
+ "89055": {
+  "commune": "Brienon-sur-Armançon",
+  "site": "https://www.ville-brienon.fr/"
+ },
+ "89068": {
+  "commune": "Chablis",
+  "site": "https://www.ville-chablis.fr/"
+ },
+ "89169": {
+  "commune": "Flogny-la-Chapelle",
+  "site": "https://www.flogny-la-chapelle.fr/"
+ },
+ "89206": {
+  "commune": "Joigny",
+  "site": "https://www.ville-joigny.fr/"
+ },
+ "89257": {
+  "commune": "Migennes",
+  "site": "https://www.ville-migennes.fr/"
+ },
+ "89318": {
+  "commune": "Quarré-les-Tombes",
+  "site": "http://quarrelestombes.fr"
+ },
+ "89348": {
+  "commune": "Saint-Julien-du-Sault",
+  "site": "http://www.saintjuliendusault.fr/"
+ },
+ "89368": {
+  "commune": "Saint-Sauveur-en-Puisaye",
+  "site": "https://www.saintsauveurenpuisaye.fr/"
+ },
+ "89382": {
+  "commune": "Seignelay",
+  "site": "https://seignelay.fr"
+ },
+ "89387": {
+  "commune": "Sens",
+  "site": "https://www.ville-sens.fr/"
+ },
+ "89418": {
+  "commune": "Tonnerre",
+  "site": "http://www.ville-tonnerre.com"
+ },
+ "89419": {
+  "commune": "Toucy",
+  "site": "https://www.ville-toucy.fr/"
+ },
+ "89441": {
+  "commune": "Vermenton",
+  "site": "https://vermenton.fr"
+ },
+ "89464": {
+  "commune": "Villeneuve-sur-Yonne",
+  "site": "https://www.villeneuve-yonne.fr/"
+ },
+ "90010": {
+  "commune": "Belfort",
+  "site": "https://www.belfort.fr"
+ },
+ "90076": {
+  "commune": "Pérouse",
+  "site": "https://station.illiwap.com/fr/public/90076"
+ },
+ "92002": {
+  "commune": "Antony",
+  "site": "https://www.ville-antony.fr/"
+ },
+ "92004": {
+  "commune": "Asnières-sur-Seine",
+  "site": "https://asnieres-sur-seine.fr/"
+ },
+ "92007": {
+  "commune": "Bagneux",
+  "site": "https://www.bagneux92.fr/"
+ },
+ "92009": {
+  "commune": "Bois-Colombes",
+  "site": "https://www.bois-colombes.fr"
+ },
+ "92012": {
+  "commune": "Boulogne-Billancourt",
+  "site": "https://www.boulognebillancourt.com/accueil"
+ },
+ "92014": {
+  "commune": "Bourg-la-Reine",
+  "site": "http://www.bourg-la-reine.fr"
+ },
+ "92019": {
+  "commune": "Châtenay-Malabry",
+  "site": "https://www.chatenay-malabry.fr/"
+ },
+ "92020": {
+  "commune": "Châtillon",
+  "site": "https://ville-chatillon.fr"
+ },
+ "92022": {
+  "commune": "Chaville",
+  "site": "https://www.ville-chaville.fr/accueil-3.html"
+ },
+ "92023": {
+  "commune": "Clamart",
+  "site": "https://www.clamart.fr/fr"
+ },
+ "92024": {
+  "commune": "Clichy-la-Garenne",
+  "site": "https://www.ville-clichy.fr/"
+ },
+ "92025": {
+  "commune": "Colombes",
+  "site": "https://www.colombes.fr"
+ },
+ "92026": {
+  "commune": "Courbevoie",
+  "site": "https://www.ville-courbevoie.fr/"
+ },
+ "92032": {
+  "commune": "Fontenay-aux-Roses",
+  "site": "http://www.fontenay-aux-roses.fr"
+ },
+ "92033": {
+  "commune": "Garches",
+  "site": "https://garches.fr/"
+ },
+ "92035": {
+  "commune": "La Garenne-Colombes",
+  "site": "https://www.lagarennecolombes.fr/"
+ },
+ "92036": {
+  "commune": "Gennevilliers",
+  "site": "https://www.ville-gennevilliers.fr/"
+ },
+ "92040": {
+  "commune": "Issy-les-Moulineaux",
+  "site": "https://www.issy.com/"
+ },
+ "92044": {
+  "commune": "Levallois-Perret",
+  "site": "https://www.ville-levallois.fr/"
+ },
+ "92046": {
+  "commune": "Malakoff",
+  "site": "https://www.malakoff.fr/"
+ },
+ "92048": {
+  "commune": "Meudon",
+  "site": "https://www.meudon.fr"
+ },
+ "92049": {
+  "commune": "Montrouge",
+  "site": "http://www.ville-montrouge.fr"
+ },
+ "92050": {
+  "commune": "Nanterre",
+  "site": "https://www.nanterre.fr/"
+ },
+ "92051": {
+  "commune": "Neuilly-sur-Seine",
+  "site": "https://www.neuillysurseine.fr/"
+ },
+ "92060": {
+  "commune": "Le Plessis-Robinson",
+  "site": "https://www.plessis-robinson.com"
+ },
+ "92062": {
+  "commune": "Puteaux",
+  "site": "https://www.puteaux.fr/"
+ },
+ "92063": {
+  "commune": "Rueil-Malmaison",
+  "site": "https://www.villederueil.fr/fr"
+ },
+ "92064": {
+  "commune": "Saint-Cloud",
+  "site": "https://www.saintcloud.fr/"
+ },
+ "92071": {
+  "commune": "Sceaux",
+  "site": "http://www.sceaux.fr"
+ },
+ "92072": {
+  "commune": "Sèvres",
+  "site": "https://www.sevres.fr/"
+ },
+ "92073": {
+  "commune": "Suresnes",
+  "site": "https://www.suresnes.fr"
+ },
+ "92075": {
+  "commune": "Vanves",
+  "site": "http://www.vanves.fr"
+ },
+ "92077": {
+  "commune": "Ville-d'Avray",
+  "site": "https://www.mairie-villedavray.fr"
+ },
+ "92078": {
+  "commune": "Villeneuve-la-Garenne",
+  "site": "https://www.villeneuve92.com/accueil/"
+ },
+ "94002": {
+  "commune": "Alfortville",
+  "site": "https://www.alfortville.fr/"
+ },
+ "94004": {
+  "commune": "Boissy-Saint-Léger",
+  "site": "http://www.ville-boissy.fr"
+ },
+ "94016": {
+  "commune": "Cachan",
+  "site": "http://www.ville-cachan.fr"
+ },
+ "94017": {
+  "commune": "Champigny-sur-Marne",
+  "site": "https://www.champignysurmarne.fr/"
+ },
+ "94022": {
+  "commune": "Choisy-le-Roi",
+  "site": "https://www.choisyleroi.fr/"
+ },
+ "94028": {
+  "commune": "Créteil",
+  "site": "https://www.ville-creteil.fr/"
+ },
+ "94033": {
+  "commune": "Fontenay-sous-Bois",
+  "site": "https://www.fontenay.fr/"
+ },
+ "94034": {
+  "commune": "Fresnes",
+  "site": "https://www.fresnes94.fr/"
+ },
+ "94037": {
+  "commune": "Gentilly",
+  "site": "https://www.ville-gentilly.fr/"
+ },
+ "94038": {
+  "commune": "L'Haÿ-les-Roses",
+  "site": "https://www.lhaylesroses.fr/"
+ },
+ "94046": {
+  "commune": "Maisons-Alfort",
+  "site": "https://maisons-alfort.fr/"
+ },
+ "94059": {
+  "commune": "Le Plessis-Trévise",
+  "site": "https://www.leplessistrevise.fr/"
+ },
+ "94065": {
+  "commune": "Rungis",
+  "site": "https://www.rungis.fr/"
+ },
+ "94068": {
+  "commune": "Saint-Maur-des-Fossés",
+  "site": "https://www.saint-maur.com/"
+ },
+ "94071": {
+  "commune": "Sucy-en-Brie",
+  "site": "http://www.ville-sucy.fr"
+ },
+ "94075": {
+  "commune": "Villecresnes",
+  "site": "https://www.villecresnes.fr/fr/"
+ },
+ "94076": {
+  "commune": "Villejuif",
+  "site": "https://www.villejuif.fr/"
+ },
+ "95018": {
+  "commune": "Argenteuil",
+  "site": "https://www.argenteuil.fr/fr"
+ },
+ "95019": {
+  "commune": "Arnouville",
+  "site": "https://arnouville95.fr/"
+ },
+ "95039": {
+  "commune": "Auvers-sur-Oise",
+  "site": "http://www.ville-auverssuroise.fr"
+ },
+ "95051": {
+  "commune": "Beauchamp",
+  "site": "https://www.ville-beauchamp.fr/"
+ },
+ "95063": {
+  "commune": "Bezons",
+  "site": "https://www.ville-bezons.fr/a-la-une/"
+ },
+ "95091": {
+  "commune": "Bouffémont",
+  "site": "https://ville-bouffemont.fr/"
+ },
+ "95127": {
+  "commune": "Cergy",
+  "site": "https://www.cergy.fr/accueil/"
+ },
+ "95176": {
+  "commune": "Cormeilles-en-Parisis",
+  "site": "http://www.ville-cormeilles95.fr"
+ },
+ "95197": {
+  "commune": "Deuil-la-Barre",
+  "site": "http://www.mairie-deuillabarre.fr"
+ },
+ "95199": {
+  "commune": "Domont",
+  "site": "https://www.ville-domont.fr/"
+ },
+ "95203": {
+  "commune": "Eaubonne",
+  "site": "https://www.eaubonne.fr/"
+ },
+ "95219": {
+  "commune": "Ermont",
+  "site": "https://www.ermont.fr/"
+ },
+ "95250": {
+  "commune": "Fosses",
+  "site": "https://ville-fosses95.fr/"
+ },
+ "95252": {
+  "commune": "Franconville",
+  "site": "https://www.ville-franconville.fr/"
+ },
+ "95257": {
+  "commune": "La Frette-sur-Seine",
+  "site": "https://lafrettesurseine.fr/"
+ },
+ "95268": {
+  "commune": "Garges-lès-Gonesse",
+  "site": "https://www.villedegarges.fr/"
+ },
+ "95280": {
+  "commune": "Goussainville",
+  "site": "https://www.ville-goussainville.fr/index.php"
+ },
+ "95306": {
+  "commune": "Herblay",
+  "site": "https://herblaysurseine.fr"
+ },
+ "95430": {
+  "commune": "Montsoult",
+  "site": "http://www.montsoult.fr"
+ },
+ "95488": {
+  "commune": "Pierrelaye",
+  "site": "http://www.villepierrelaye.fr"
+ },
+ "95491": {
+  "commune": "Le Plessis-Bouchard",
+  "site": "https://ville-le-plessis-bouchard.fr/"
+ },
+ "95555": {
+  "commune": "Saint-Gratien",
+  "site": "https://www.ville-saintgratien.fr/"
+ },
+ "95563": {
+  "commune": "Saint-Leu-la-Forêt",
+  "site": "http://www.saint-leu-la-foret.fr"
+ },
+ "95582": {
+  "commune": "Sannois",
+  "site": "https://www.ville-sannois.fr"
+ },
+ "95585": {
+  "commune": "Sarcelles",
+  "site": "https://www.sarcelles.fr/"
+ },
+ "95598": {
+  "commune": "Soisy-sous-Montmorency",
+  "site": "http://www.soisy-sous-montmorency.fr"
+ },
+ "95607": {
+  "commune": "Taverny",
+  "site": "http://www.ville-taverny.fr"
+ },
+ "97101": {
+  "commune": "Les Abymes",
+  "site": "https://www.abymes.fr/"
+ },
+ "97102": {
+  "commune": "Anse-Bertrand",
+  "site": "https://www.ansebertrand.fr/"
+ },
+ "97103": {
+  "commune": "Baie-Mahault",
+  "site": "https://www.baiemahault.fr/"
+ },
+ "97104": {
+  "commune": "Baillif",
+  "site": "https://ville-baillif.fr/"
+ },
+ "97105": {
+  "commune": "Basse-Terre",
+  "site": "https://www.ville-basseterre.fr/"
+ },
+ "97107": {
+  "commune": "Capesterre-Belle-Eau",
+  "site": "https://capesterrebelleeau.fr"
+ },
+ "97108": {
+  "commune": "Capesterre-de-Marie-Galante",
+  "site": "https://www.capesterredemariegalante.fr/"
+ },
+ "97109": {
+  "commune": "Gourbeyre",
+  "site": "https://www.ville-gourbeyre.fr/"
+ },
+ "97111": {
+  "commune": "Deshaies",
+  "site": "https://www.villededeshaies.fr"
+ },
+ "97112": {
+  "commune": "Grand-Bourg",
+  "site": "https://grand-bourg.fr"
+ },
+ "97113": {
+  "commune": "Le Gosier",
+  "site": "https://www.villedugosier.fr/"
+ },
+ "97116": {
+  "commune": "Morne-à-L'Eau",
+  "site": "https://www.ville-mornealeau.com"
+ },
+ "97117": {
+  "commune": "Le Moule",
+  "site": "https://www.lemoule.fr"
+ },
+ "97118": {
+  "commune": "Petit-Bourg",
+  "site": "https://www.ville-petitbourg.fr"
+ },
+ "97120": {
+  "commune": "Pointe-à-Pitre",
+  "site": "https://www.pointeapitre.fr"
+ },
+ "97124": {
+  "commune": "Saint-Claude",
+  "site": "https://www.ville-saintclaude.fr/"
+ },
+ "97125": {
+  "commune": "Saint-François",
+  "site": "https://www.villesaintfrancois.fr/"
+ },
+ "97128": {
+  "commune": "Sainte-Anne",
+  "site": "https://www.ville-sainteanne.fr/"
+ },
+ "97129": {
+  "commune": "Sainte-Rose",
+  "site": "https://www.villesainterose.fr/"
+ },
+ "97131": {
+  "commune": "Terre-de-Haut",
+  "site": "https://mairiedeterredehaut.fr"
+ },
+ "97132": {
+  "commune": "Trois-Rivières",
+  "site": "https://villetroisrivieres.fr/"
+ },
+ "97134": {
+  "commune": "Vieux-Habitants",
+  "site": "https://www.villedevieuxhabitants.fr"
+ },
+ "97202": {
+  "commune": "Les Anses-d'Arlet",
+  "site": "https://ville-ansesdarlet.fr"
+ },
+ "97203": {
+  "commune": "Basse-Pointe",
+  "site": "https://villedebassepointe.fr"
+ },
+ "97205": {
+  "commune": "Case-Pilote",
+  "site": "https://mairiecasepilote.fr/"
+ },
+ "97209": {
+  "commune": "Fort-de-France",
+  "site": "https://www.fortdefrance.fr/"
+ },
+ "97210": {
+  "commune": "Le François",
+  "site": "https://www.ville-francois.fr/"
+ },
+ "97211": {
+  "commune": "Grand'Rivière",
+  "site": "http://www.grand-riviere.com/"
+ },
+ "97213": {
+  "commune": "Le Lamentin",
+  "site": "https://www.mairie-lelamentin.fr/"
+ },
+ "97214": {
+  "commune": "Le Lorrain",
+  "site": "https://villedulorrain.com/v2/"
+ },
+ "97217": {
+  "commune": "Le Marin",
+  "site": "https://www.villedumarin.org/"
+ },
+ "97221": {
+  "commune": "Rivière-Salée",
+  "site": "https://riviere-salee.fr/"
+ },
+ "97222": {
+  "commune": "Le Robert",
+  "site": "https://www.ville-robert.fr/"
+ },
+ "97223": {
+  "commune": "Saint-Esprit",
+  "site": "https://www.villedusaintesprit.fr/"
+ },
+ "97225": {
+  "commune": "Saint-Pierre",
+  "site": "https://www.saintpierre-mq.fr"
+ },
+ "97226": {
+  "commune": "Sainte-Anne",
+  "site": "http://www.sainte-anne972.fr"
+ },
+ "97231": {
+  "commune": "Les Trois-Îlets",
+  "site": "https://villedestroisilets.com/"
+ },
+ "97232": {
+  "commune": "Le Vauclin",
+  "site": "https://ville-vauclin.fr/"
+ },
+ "97302": {
+  "commune": "Cayenne",
+  "site": "https://ville-cayenne.com/"
+ },
+ "97304": {
+  "commune": "Kourou",
+  "site": "https://www.ville-kourou.fr/"
+ },
+ "97305": {
+  "commune": "Macouria",
+  "site": "https://macouria.fr/"
+ },
+ "97306": {
+  "commune": "Mana",
+  "site": "http://www.mairie-mana.fr"
+ },
+ "97309": {
+  "commune": "Remire-Montjoly",
+  "site": "https://remire-montjoly.fr/"
+ },
+ "97310": {
+  "commune": "Roura",
+  "site": "https://www.intramuros.org/roura"
+ },
+ "97311": {
+  "commune": "Saint-Laurent-du-Maroni",
+  "site": "https://www.saintlaurentdumaroni.fr/"
+ },
+ "97312": {
+  "commune": "Sinnamary",
+  "site": "https://www.ville-sinnamary.fr/"
+ },
+ "97357": {
+  "commune": "Grand-Santi",
+  "site": "http://www.grandsanti.fr"
+ },
+ "97405": {
+  "commune": "Petite-Île",
+  "site": "https://www.petite-ile.re/"
+ },
+ "97406": {
+  "commune": "La Plaine-des-Palmistes",
+  "site": "https://www.ville-plainedespalmistes.fr/"
+ },
+ "97407": {
+  "commune": "Le Port (La Réunion)",
+  "site": "https://www.ville-port.re/"
+ },
+ "97409": {
+  "commune": "Saint-André",
+  "site": "https://www.saint-andre.re/"
+ },
+ "97410": {
+  "commune": "Saint-Benoît",
+  "site": "https://www.saint-benoit.re/"
+ },
+ "97411": {
+  "commune": "Saint-Denis-de-La-Réunion",
+  "site": "https://www.saintdenis.re/"
+ },
+ "97413": {
+  "commune": "Saint-Leu",
+  "site": "https://www.saintleu.re/"
+ },
+ "97414": {
+  "commune": "Saint-Louis (La Réunion)",
+  "site": "https://saintlouis.re/"
+ },
+ "97415": {
+  "commune": "Saint-Paul",
+  "site": "https://www.mairie-saintpaul.re/"
+ },
+ "97416": {
+  "commune": "Saint-Pierre (La Réunion)",
+  "site": "https://www.saintpierre.re/"
+ },
+ "97418": {
+  "commune": "Sainte-Marie",
+  "site": "https://www.ville-saintemarie.re/"
+ },
+ "97420": {
+  "commune": "Sainte-Suzanne",
+  "site": "https://ville-saintesuzanne.re/"
+ },
+ "97422": {
+  "commune": "Le Tampon",
+  "site": "https://www.letampon.fr"
+ },
+ "97424": {
+  "commune": "Cilaos",
+  "site": "https://ville-cilaos.fr/"
+ },
+ "97601": {
+  "commune": "Acoua",
+  "site": "https://mairie-acoua.yt"
+ },
+ "97602": {
+  "commune": "Bandraboua",
+  "site": "https://mairie-bandraboua.fr/"
+ },
+ "97603": {
+  "commune": "Bandrélé (Mayotte)",
+  "site": "https://bandrele.yt/"
+ },
+ "97605": {
+  "commune": "Chiconi",
+  "site": "https://www.chiconi.fr/"
+ },
+ "97607": {
+  "commune": "Dembeni",
+  "site": "https://ville-dembeni.fr/"
+ },
+ "97611": {
+  "commune": "Mamoudzou",
+  "site": "https://www.mamoudzou.yt/"
+ },
+ "97613": {
+  "commune": "M'Tsangamouji",
+  "site": "https://www.mairiedemtsangamouji.fr/"
+ },
+ "97614": {
+  "commune": "Ouangani",
+  "site": "https://ville-ouangani.yt/"
+ },
+ "97617": {
+  "commune": "Tsingoni",
+  "site": "https://www.espace-citoyens.net/ville-tsingoni/espace-citoyens/Home/AccueilPublic"
+ },
+ "98735": {
+  "commune": "Papeete",
+  "site": "https://www.papeete.pf/"
+ },
+ "98736": {
+  "commune": "Pirae",
+  "site": "https://www.pirae.pf"
+ },
+ "98805": {
+  "commune": "Dumbéa",
+  "site": "https://www.ville-dumbea.nc/"
+ },
+ "98811": {
+  "commune": "Koné",
+  "site": "https://www.koohne.nc/"
+ },
+ "98818": {
+  "commune": "Nouméa",
+  "site": "https://www.noumea.nc/"
+ },
+ "98821": {
+  "commune": "Païta",
+  "site": "https://paita.nc/"
  }
 }
