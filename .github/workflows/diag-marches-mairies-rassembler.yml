@@ -14,12 +14,14 @@ jobs:
       - id: run
         run: echo "id=$(head -1 outils/marches-mairies-run.txt | tr -d " ")" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
           run-id: ${{ steps.run.outputs.id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: sorties
           merge-multiple: true
-      - run: |
+      - continue-on-error: true
+        run: |
           git config user.name "robot"; git config user.email "robot@users.noreply.github.com"
           mkdir -p /tmp/o && cp sorties/*.json /tmp/o/; cp sorties/outils/*.json /tmp/o/ 2>/dev/null || true
           git fetch origin diag-marches-mairies-sortie || true
