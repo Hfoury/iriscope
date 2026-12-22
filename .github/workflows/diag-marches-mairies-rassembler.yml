@@ -21,7 +21,7 @@ jobs:
           merge-multiple: true
       - run: |
           git config user.name "robot"; git config user.email "robot@users.noreply.github.com"
-          mkdir -p /tmp/o && cp sorties/*.json /tmp/o/
+          mkdir -p /tmp/o && cp sorties/*.json /tmp/o/; cp sorties/outils/*.json /tmp/o/ 2>/dev/null || true
           git fetch origin diag-marches-mairies-sortie || true
           git checkout --orphan tmp && git rm -rfq --cached . && git clean -fdq -e sorties
           git checkout origin/diag-marches-mairies-sortie -- . 2>/dev/null || true
