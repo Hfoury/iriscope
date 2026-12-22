@@ -10187,6 +10187,4002 @@
   ]
  },
  {
+  "i": "iri-m-01283-mo-07-00-13-00",
+  "lat": 46.25919,
+  "lon": 5.65473,
+  "t": {
+   "name": "Marché d'Oyonnax",
+   "addr:city": "Oyonnax",
+   "opening_hours": "Le lundi, de 7 h à 13 h",
+   "iri:oh": "Mo 07:00-13:00",
+   "website": "https://www.oyonnax.fr/tissu-economique/foires-et-marches/",
+   "iri:src": "Mairie d'Oyonnax",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11647435319"
+  ]
+ },
+ {
+  "i": "iri-m-01283-th-07-00-13-00",
+  "lat": 46.25919,
+  "lon": 5.65473,
+  "t": {
+   "name": "Marché d'Oyonnax",
+   "addr:city": "Oyonnax",
+   "opening_hours": "Le jeudi, de 7 h à 13 h",
+   "iri:oh": "Th 07:00-13:00",
+   "website": "https://www.oyonnax.fr/tissu-economique/foires-et-marches/",
+   "iri:src": "Mairie d'Oyonnax",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11647435319"
+  ]
+ },
+ {
+  "i": "iri-m-01283-sa-07-00-13-00",
+  "lat": 46.25919,
+  "lon": 5.65473,
+  "t": {
+   "name": "Marché d'Oyonnax",
+   "addr:city": "Oyonnax",
+   "opening_hours": "Le samedi, de 7 h à 13 h",
+   "iri:oh": "Sa 07:00-13:00",
+   "website": "https://www.oyonnax.fr/tissu-economique/foires-et-marches/",
+   "iri:src": "Mairie d'Oyonnax",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11647435319"
+  ]
+ },
+ {
+  "i": "iri-m-24299-sa-08-00-13-00",
+  "lat": 45.03717,
+  "lon": 0.36937,
+  "t": {
+   "name": "Marché de Mussidan",
+   "addr:city": "Mussidan",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.mussidan.fr/marche-de-mussidan/",
+   "iri:src": "Mairie de Mussidan",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way68945741"
+  ]
+ },
+ {
+  "i": "iri-m-33140-we",
+  "lat": 44.77435,
+  "lon": -0.34837,
+  "t": {
+   "name": "Marché de Créon",
+   "addr:city": "Créon",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.mairie-creon.fr/page/marches",
+   "iri:src": "Mairie de Créon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1314652912"
+  ]
+ },
+ {
+  "i": "iri-m-34095-su-08-00-13-00",
+  "lat": 43.54988,
+  "lon": 3.77928,
+  "t": {
+   "name": "Marché de Fabrègues",
+   "addr:city": "Fabrègues",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.fabregues.fr/marche-de-plein-air/",
+   "iri:src": "Mairie de Fabrègues",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node4021624972",
+   "way1057532585"
+  ]
+ },
+ {
+  "i": "iri-m-38087-th",
+  "lat": 45.57977,
+  "lon": 4.80504,
+  "t": {
+   "name": "Marché de Chasse-sur-Rhône",
+   "addr:city": "Chasse-sur-Rhône",
+   "addr:street": "Place Jules Ferry",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.chasse-sur-rhone.fr/marche-hebdo/",
+   "iri:src": "Mairie de Chasse-sur-Rhône",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1314568858"
+  ]
+ },
+ {
+  "i": "iri-m-39286-we-07-30-12-30",
+  "lat": 46.38473,
+  "lon": 5.78152,
+  "t": {
+   "name": "Marché de Lavans-lès-Saint-Claude",
+   "addr:city": "Lavans-lès-Saint-Claude",
+   "opening_hours": "Le mercredi, de 7 h 30 à 12 h 30",
+   "iri:oh": "We 07:30-12:30",
+   "website": "https://www.lavans-les-saint-claude.fr/marche-hebdomadaire.htm",
+   "iri:src": "Mairie de Lavans-lès-Saint-Claude",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12725070064"
+  ]
+ },
+ {
+  "i": "iri-m-40192-tu-sa",
+  "lat": 43.88888,
+  "lon": -0.49868,
+  "t": {
+   "name": "Marché Saint-Roch",
+   "addr:city": "Mont-de-Marsan",
+   "addr:street": "Passage du Marché",
+   "opening_hours": "Les mardis et samedis matin",
+   "iri:oh": "Tu,Sa",
+   "website": "https://www.montdemarsan.fr/sortir-bouger/temps-forts/marches-a-mont-de-marsan/",
+   "iri:src": "Mairie de Mont-de-Marsan",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way125156506"
+  ]
+ },
+ {
+  "i": "iri-m-59220-we-th",
+  "lat": 50.58777,
+  "lon": 3.07634,
+  "t": {
+   "name": "Marché de Sainte-Marguerite",
+   "addr:city": "Faches-Thumesnil",
+   "addr:street": "Rue Édouard Vaillant",
+   "opening_hours": "Les mercredis et jeudis",
+   "iri:oh": "We,Th",
+   "website": "https://www.ville-fachesthumesnil.fr/mon-quotidien/vie-economique/les-marches-de-plein-air/",
+   "iri:src": "Mairie de Faches-Thumesnil",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12365053555"
+  ]
+ },
+ {
+  "i": "iri-m-62571-mo",
+  "lat": 50.46186,
+  "lon": 1.57813,
+  "t": {
+   "name": "Marché de Merlimont",
+   "addr:city": "Merlimont",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.merlimont.fr/fr/pratique/jours-de-marches/marches/",
+   "iri:src": "Mairie de Merlimont",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way158780575"
+  ]
+ },
+ {
+  "i": "iri-m-62571-we",
+  "lat": 50.46186,
+  "lon": 1.57813,
+  "t": {
+   "name": "Marché de Merlimont",
+   "addr:city": "Merlimont",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.merlimont.fr/fr/pratique/jours-de-marches/",
+   "iri:src": "Mairie de Merlimont",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way158780575"
+  ]
+ },
+ {
+  "i": "iri-m-62571-th",
+  "lat": 50.46186,
+  "lon": 1.57813,
+  "t": {
+   "name": "Marché de Merlimont",
+   "addr:city": "Merlimont",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.merlimont.fr/fr/pratique/jours-de-marches/",
+   "iri:src": "Mairie de Merlimont",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way158780575"
+  ]
+ },
+ {
+  "i": "iri-m-62571-fr",
+  "lat": 50.46186,
+  "lon": 1.57813,
+  "t": {
+   "name": "Marché de Merlimont",
+   "addr:city": "Merlimont",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.merlimont.fr/fr/pratique/jours-de-marches/",
+   "iri:src": "Mairie de Merlimont",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way158780575"
+  ]
+ },
+ {
+  "i": "iri-m-62571-sa",
+  "lat": 50.46186,
+  "lon": 1.57813,
+  "t": {
+   "name": "Marché de Merlimont",
+   "addr:city": "Merlimont",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.merlimont.fr/fr/pratique/jours-de-marches/marches/",
+   "iri:src": "Mairie de Merlimont",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way158780575"
+  ]
+ },
+ {
+  "i": "iri-m-62571-su",
+  "lat": 50.46186,
+  "lon": 1.57813,
+  "t": {
+   "name": "Marché de Merlimont",
+   "addr:city": "Merlimont",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.merlimont.fr/fr/pratique/jours-de-marches/",
+   "iri:src": "Mairie de Merlimont",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way158780575"
+  ]
+ },
+ {
+  "i": "iri-m-80001-th",
+  "lat": 50.10394,
+  "lon": 1.83369,
+  "t": {
+   "name": "Marché d'Abbeville",
+   "addr:city": "Abbeville",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.abbeville.fr/quotidien/marche-municipal/",
+   "iri:src": "Mairie d'Abbeville",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way139352086"
+  ]
+ },
+ {
+  "i": "iri-m-83028-sa-10-30-13-30",
+  "lat": 43.5939,
+  "lon": 6.53898,
+  "t": {
+   "name": "Marché de Callas",
+   "addr:city": "Callas",
+   "opening_hours": "Le samedi, de 10 h 30 à 13 h 30",
+   "iri:oh": "Sa 10:30-13:30",
+   "website": "https://callas.fr/animations-musicale-sur-le-marche",
+   "iri:src": "Mairie de Callas",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1323515918"
+  ]
+ },
+ {
+  "i": "iri-m-16106-we-sa-08-00-13-00",
+  "lat": 46.01542,
+  "lon": 0.67326,
+  "t": {
+   "name": "Marché",
+   "addr:city": "Confolens",
+   "opening_hours": "Les mercredis et samedis, de 8 h à 13 h",
+   "iri:oh": "We,Sa 08:00-13:00",
+   "website": "https://www.mairie-confolens.fr/le-marche-couvert/",
+   "iri:src": "Mairie de Confolens",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node1488748674"
+  ]
+ },
+ {
+  "i": "iri-m-18118-mo",
+  "lat": 47.04505,
+  "lon": 2.98819,
+  "t": {
+   "name": "Marché de Jouet-sur-l'Aubois",
+   "addr:city": "Jouet-sur-l'Aubois",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.mairie-jouetsurlaubois.fr/marches-jouet-sur-aubois",
+   "iri:src": "Mairie de Jouet-sur-l'Aubois",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12858977454"
+  ]
+ },
+ {
+  "i": "iri-m-23246-th-08-00-13-00",
+  "lat": 45.99533,
+  "lon": 2.02168,
+  "t": {
+   "name": "Marché de Saint-Sulpice-les-Champs",
+   "addr:city": "Saint-Sulpice-les-Champs",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://mairiestsulpiceleschamps.com/le-marche/",
+   "iri:src": "Mairie de Saint-Sulpice-les-Champs",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7355063503"
+  ]
+ },
+ {
+  "i": "iri-m-31248-we-08-30-12-30",
+  "lat": 43.45306,
+  "lon": 1.39603,
+  "t": {
+   "name": "Marché de Labarthe-sur-Lèze",
+   "addr:city": "Labarthe-sur-Lèze",
+   "opening_hours": "Le mercredi, de 8 h 30 à 12 h 30",
+   "iri:oh": "We 08:30-12:30",
+   "website": "https://labarthesurleze.com/mes-sorties-loisirs/activites/marche-de-plein-vent/",
+   "iri:src": "Mairie de Labarthe-sur-Lèze",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444480168"
+  ]
+ },
+ {
+  "i": "iri-m-31495-mo-14-00-19-00",
+  "lat": 43.4009,
+  "lon": 1.56074,
+  "t": {
+   "name": "Marché de Saint-Léon",
+   "addr:city": "Saint-Léon",
+   "opening_hours": "Le lundi, de 14 h à 19 h",
+   "iri:oh": "Mo 14:00-19:00",
+   "website": "https://saintleon31.fr/fr/repertoire-actualites-accueil/marche-de-saint-leon.html",
+   "iri:src": "Mairie de Saint-Léon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7447429190"
+  ]
+ },
+ {
+  "i": "iri-m-32132-tu-sa",
+  "lat": 43.84951,
+  "lon": 0.66335,
+  "t": {
+   "name": "Marché de Fleurance",
+   "addr:city": "Fleurance",
+   "opening_hours": "Les mardis et samedis",
+   "iri:oh": "Tu,Sa",
+   "website": "https://www.villefleurance.fr/demarches",
+   "iri:src": "Mairie de Fleurance",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12300339978",
+   "node9988724106",
+   "way65842396"
+  ]
+ },
+ {
+  "i": "iri-m-34154-tu-th-08-00-13-00",
+  "lat": 43.61652,
+  "lon": 4.00924,
+  "t": {
+   "name": "Marché de Mauguio",
+   "addr:city": "carnon",
+   "opening_hours": "Les mardis et jeudis, de 8 h à 13 h",
+   "iri:oh": "Tu,Th 08:00-13:00",
+   "website": "https://mauguio-carnon.com/mon-quotidien/vie-des-quartiers/les-marches/",
+   "iri:src": "Mairie de carnon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way363475941"
+  ]
+ },
+ {
+  "i": "iri-m-34154-su-08-00-13-00",
+  "lat": 43.61652,
+  "lon": 4.00924,
+  "t": {
+   "name": "Marché de Mauguio",
+   "addr:city": "carnon",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://mauguio-carnon.com/mon-quotidien/vie-des-quartiers/les-marches/",
+   "iri:src": "Mairie de carnon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way363475941"
+  ]
+ },
+ {
+  "i": "iri-m-38188-su",
+  "lat": 45.13901,
+  "lon": 5.79315,
+  "t": {
+   "name": "Marché d'Herbeys",
+   "addr:city": "Herbeys",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.herbeys.fr/marche-hebdomadaire",
+   "iri:src": "Mairie de Herbeys",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5713129476"
+  ]
+ },
+ {
+  "i": "iri-m-50267-tu",
+  "lat": 49.21866,
+  "lon": -1.5319,
+  "t": {
+   "name": "Marché de Lessay",
+   "addr:city": "Lessay",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://lessay.fr/fr/rb/1454754/marche-25",
+   "iri:src": "Mairie de Lessay",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1032049769"
+  ]
+ },
+ {
+  "i": "iri-m-64224-th",
+  "lat": 43.13894,
+  "lon": -0.58816,
+  "t": {
+   "name": "Marché d'Eysus",
+   "addr:city": "Eysus",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://eysus.fr/",
+   "iri:src": "Mairie d'Eysus",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9630976142"
+  ]
+ },
+ {
+  "i": "iri-m-83003-su-07-30-13-00",
+  "lat": 43.60706,
+  "lon": 6.38305,
+  "t": {
+   "name": "Marché d'Ampus",
+   "addr:city": "Ampus",
+   "opening_hours": "Le dimanche, de 7 h 30 à 13 h",
+   "iri:oh": "Su 07:30-13:00",
+   "website": "https://www.mairie-ampus.com/marches",
+   "iri:src": "Mairie d'Ampus",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12247241176"
+  ]
+ },
+ {
+  "i": "iri-m-84035-mo",
+  "lat": 43.82314,
+  "lon": 5.0444,
+  "t": {
+   "name": "Marché d'Intérêt National de Cavaillon",
+   "addr:city": "Cavaillon",
+   "opening_hours": "Le lundi matin",
+   "iri:oh": "Mo",
+   "website": "https://cavaillon.fr/marche-du-lundi.html",
+   "iri:src": "Mairie de Cavaillon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way661461648"
+  ]
+ },
+ {
+  "i": "iri-m-92077-tu-fr-su-08-00-13-00",
+  "lat": 48.82643,
+  "lon": 2.18908,
+  "t": {
+   "name": "Marché de Ville-d'Avray",
+   "addr:city": "Ville-d'Avray",
+   "opening_hours": "Les mardis, vendredis et dimanches, de 8 h à 13 h",
+   "iri:oh": "Tu,Fr,Su 08:00-13:00",
+   "website": "https://www.mairie-villedavray.fr/Le-Marche/85/",
+   "iri:src": "Mairie de Ville-d'Avray",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node1930565938"
+  ]
+ },
+ {
+  "i": "iri-m-03082-fr",
+  "lat": 46.28874,
+  "lon": 2.74239,
+  "t": {
+   "name": "Marché de Commentry",
+   "addr:city": "Commentry",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://commentry.fr/mon-quotidien/mes-commerces/le-marche-hebdomadaire/",
+   "iri:src": "Mairie de Commentry",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9758402349"
+  ]
+ },
+ {
+  "i": "iri-m-21582-th",
+  "lat": 46.91146,
+  "lon": 4.69959,
+  "t": {
+   "name": "Marché de Santenay",
+   "addr:city": "Santenay",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.ville-de-santenay.fr",
+   "iri:src": "Mairie de Santenay",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way227169254"
+  ]
+ },
+ {
+  "i": "iri-m-26336-sa-08-00-13-00",
+  "lat": 44.6464,
+  "lon": 5.06221,
+  "t": {
+   "name": "Marché",
+   "addr:city": "Saoû",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.saou.fr/actu-covid-jours-de-marche/",
+   "iri:src": "Mairie de Saoû",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7524295563",
+   "node7524295564"
+  ]
+ },
+ {
+  "i": "iri-m-31454-th-07-00-13-30",
+  "lat": 43.41226,
+  "lon": 1.11836,
+  "t": {
+   "name": "Marché de Rieumes",
+   "addr:city": "Rieumes",
+   "opening_hours": "Le jeudi, de 7 h à 13 h 30",
+   "iri:oh": "Th 07:00-13:30",
+   "website": "https://www.ville-rieumes.fr/marche-de-plein-vent/",
+   "iri:src": "Mairie de Rieumes",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7447429261"
+  ]
+ },
+ {
+  "i": "iri-m-34199-sa-08-00-13-00",
+  "lat": 43.46022,
+  "lon": 3.42223,
+  "t": {
+   "name": "Marché de Pézenas",
+   "addr:city": "Pézenas",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.ville-pezenas.fr/commerces-et-metiers-dart/marches/",
+   "iri:src": "Mairie de Pézenas",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11860257057",
+   "node11860307482"
+  ]
+ },
+ {
+  "i": "iri-m-65447-tu",
+  "lat": 43.18481,
+  "lon": 0.24387,
+  "t": {
+   "name": "Marché de Tournay",
+   "addr:city": "Tournay",
+   "addr:street": "Place d'Astarac",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "http://www.ville-tournay.fr/le-marche-hebdomadaire",
+   "iri:src": "Mairie de Tournay",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node6632315113"
+  ]
+ },
+ {
+  "i": "iri-m-67350-sa",
+  "lat": 48.58621,
+  "lon": 7.64857,
+  "t": {
+   "name": "Marché d'Oberschaeffolsheim",
+   "addr:city": "Oberschaeffolsheim",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.oberschaeffolsheim.fr/place-du-marche/",
+   "iri:src": "Mairie d'Oberschaeffolsheim",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node6574909541"
+  ]
+ },
+ {
+  "i": "iri-m-82097-fr-08-00-12-00",
+  "lat": 43.95758,
+  "lon": 0.92,
+  "t": {
+   "name": "Marché de Lavit-de-Lomagne",
+   "addr:city": "Lavit-de-Lomagne",
+   "opening_hours": "Le vendredi, de 8 h à 12 h",
+   "iri:oh": "Fr 08:00-12:00",
+   "website": "https://www.lavit-de-lomagne.fr/mon-quotidien/marche-hebdomadaire",
+   "iri:src": "Mairie de Lavit-de-Lomagne",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node3373443532"
+  ]
+ },
+ {
+  "i": "iri-m-83041-sa",
+  "lat": 43.60193,
+  "lon": 6.56176,
+  "t": {
+   "name": "Marché de Claviers",
+   "addr:city": "Claviers",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://mairie-claviers.fr/",
+   "iri:src": "Mairie de Claviers",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12247254484"
+  ]
+ },
+ {
+  "i": "iri-m-84126-th-17-00-20-00",
+  "lat": 44.20507,
+  "lon": 5.02347,
+  "t": {
+   "name": "Marché du jeudi",
+   "addr:city": "Séguret",
+   "addr:street": "Place Jean Moulin",
+   "opening_hours": "Le jeudi, de 17 h à 20 h",
+   "iri:oh": "Th 17:00-20:00",
+   "website": "https://village-seguret.fr/",
+   "iri:src": "Mairie de Séguret",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7830175846"
+  ]
+ },
+ {
+  "i": "iri-m-31169-su-08-00-12-30",
+  "lat": 43.51827,
+  "lon": 1.55896,
+  "t": {
+   "name": "Marché d'Escalquens",
+   "addr:city": "Escalquens",
+   "opening_hours": "Le dimanche, de 8 h à 12 h 30",
+   "iri:oh": "Su 08:00-12:30",
+   "website": "https://www.escalquens.fr/economie-locale/45019-2/",
+   "iri:src": "Mairie d'Escalquens",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444516440"
+  ]
+ },
+ {
+  "i": "iri-m-31355-fr-16-00-19-00",
+  "lat": 43.61141,
+  "lon": 1.57175,
+  "t": {
+   "name": "Marché de Mons",
+   "addr:city": "Mons",
+   "opening_hours": "Le vendredi, de 16 h à 19 h",
+   "iri:oh": "Fr 16:00-19:00",
+   "website": "https://mairie-mons.com/le-village/le-marche/",
+   "iri:src": "Mairie de Mons",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444957673"
+  ]
+ },
+ {
+  "i": "iri-m-38412-th-08-00-13-00",
+  "lat": 45.38825,
+  "lon": 5.73575,
+  "t": {
+   "name": "Marché de Saint-Laurent-du-Pont",
+   "addr:city": "Saint-Laurent-du-Pont",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://saintlaurentdupont.fr/le-marche-hebdo/",
+   "iri:src": "Mairie de Saint-Laurent-du-Pont",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10078577890"
+  ]
+ },
+ {
+  "i": "iri-m-72329-th-09-00-12-00",
+  "lat": 48.07792,
+  "lon": 0.29685,
+  "t": {
+   "name": "Marché de Savigné-l'Évêque",
+   "addr:city": "Savigné-l'Évêque",
+   "opening_hours": "Le jeudi, de 9 h à 12 h",
+   "iri:oh": "Th 09:00-12:00",
+   "website": "https://www.savigneleveque.fr/le-marche/",
+   "iri:src": "Mairie de Savigné-l'Évêque",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11045416713"
+  ]
+ },
+ {
+  "i": "iri-m-76462-sa",
+  "lat": 49.73326,
+  "lon": 1.4439,
+  "t": {
+   "name": "Marché de Neufchâtel-en-Bray",
+   "addr:city": "Neufchâtel-en-Bray",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.neufchatelenbray.fr/decouvrir-et-sortir/marche-locaux/",
+   "iri:src": "Mairie de Neufchâtel-en-Bray",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node6499373247"
+  ]
+ },
+ {
+  "i": "iri-m-84144-we",
+  "lat": 43.89569,
+  "lon": 5.56551,
+  "t": {
+   "name": "Marché de Viens",
+   "addr:city": "Viens",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.mairie-viens.fr/marche",
+   "iri:src": "Mairie de Viens",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9781096218"
+  ]
+ },
+ {
+  "i": "iri-m-88181-fr-06-00-12-00",
+  "lat": 48.18495,
+  "lon": 7.0022,
+  "t": {
+   "name": "Marché Hebdomadaire de Fraize",
+   "addr:city": "Fraize",
+   "addr:street": "Place de la Mairie",
+   "opening_hours": "Le vendredi, de 6 h à 12 h",
+   "iri:oh": "Fr 06:00-12:00",
+   "website": "https://www.fraize.eu/Le-marche-hebdomadaire.IC.htm",
+   "iri:src": "Mairie de Fraize",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11748423771"
+  ]
+ },
+ {
+  "i": "iri-m-15001-tu",
+  "lat": 45.2289,
+  "lon": 2.93416,
+  "t": {
+   "name": "Place du Marché",
+   "addr:city": "Allanche",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://allanche.fr/category/foire-marche/",
+   "iri:src": "Mairie d'Allanche",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way154663027"
+  ]
+ },
+ {
+  "i": "iri-m-18011-tu",
+  "lat": 47.55917,
+  "lon": 2.44666,
+  "t": {
+   "name": "Marché d'Argent-sur-Sauldre",
+   "addr:city": "Argent-sur-Sauldre",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.argentsursauldre.fr/content/le-marche-a-argent-sur-sauldre",
+   "iri:src": "Mairie d'Argent-sur-Sauldre",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node13704226947"
+  ]
+ },
+ {
+  "i": "iri-m-21584-sa",
+  "lat": 47.27973,
+  "lon": 4.23054,
+  "t": {
+   "name": "Marche Couvert",
+   "addr:city": "Saulieu",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://saulieu.fr/marches-et-foires/",
+   "iri:src": "Mairie de Saulieu",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way138020633"
+  ]
+ },
+ {
+  "i": "iri-m-25473-sa-08-00-12-00",
+  "lat": 47.1871,
+  "lon": 5.993,
+  "t": {
+   "name": "Marché de Pugey",
+   "addr:city": "Pugey",
+   "opening_hours": "Le samedi, de 8 h à 12 h",
+   "iri:oh": "Sa 08:00-12:00",
+   "website": "https://www.pugey.fr/2016/03/06/marche-darguel-pugey/",
+   "iri:src": "Mairie de Pugey",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way714035713"
+  ]
+ },
+ {
+  "i": "iri-m-31341-we",
+  "lat": 43.72129,
+  "lon": 1.2979,
+  "t": {
+   "name": "Marché de Merville",
+   "addr:city": "Merville",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.merville31.fr/page/marche-de-plein-vent",
+   "iri:src": "Mairie de Merville",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444749788"
+  ]
+ },
+ {
+  "i": "iri-m-31455-su",
+  "lat": 43.25822,
+  "lon": 1.19577,
+  "t": {
+   "name": "Marché de Rieux",
+   "addr:city": "Rieux-Volvestre",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://mairie-rieux-volvestre.fr/fr/vivre-a-rieux-volvestre/vie-economique/marche-hebdomadaire.html",
+   "iri:src": "Mairie de Rieux-Volvestre",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7447429250"
+  ]
+ },
+ {
+  "i": "iri-m-33029-su-08-30-13-30",
+  "lat": 44.6079,
+  "lon": -0.76996,
+  "t": {
+   "name": "Marché du Barp",
+   "addr:city": "Le Barp",
+   "opening_hours": "Le dimanche, de 8 h 30 à 13 h 30",
+   "iri:oh": "Su 08:30-13:30",
+   "website": "https://www.ville-le-barp.fr/cadre-de-vie-urbanisme/50-le-marche-dominical.html",
+   "iri:src": "Mairie du Barp",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12173690522"
+  ]
+ },
+ {
+  "i": "iri-m-34202-fr",
+  "lat": 43.58277,
+  "lon": 3.75913,
+  "t": {
+   "name": "Marché de Pignan",
+   "addr:city": "Pignan",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://www.pignan.fr/le-marche-de-pignan/",
+   "iri:src": "Mairie de Pignan",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node13188312876"
+  ]
+ },
+ {
+  "i": "iri-m-37119-sa",
+  "lat": 47.11993,
+  "lon": 0.42511,
+  "t": {
+   "name": "Marché place Bouchard",
+   "addr:city": "L'Île-Bouchard",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.mairie-ilebouchard.fr/le-marche-hebdomadaire/",
+   "iri:src": "Mairie de L'Île-Bouchard",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way784761438"
+  ]
+ },
+ {
+  "i": "iri-m-40307-th",
+  "lat": 44.32301,
+  "lon": -0.58092,
+  "t": {
+   "name": "Marché de Sore",
+   "addr:city": "Sore",
+   "addr:street": "Place de la République",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.sore.fr/vie-pratique/commerces-et-artisans/marche-hebdomadaire",
+   "iri:src": "Mairie de Sore",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8651305812"
+  ]
+ },
+ {
+  "i": "iri-m-42019-th-07-30-12-00",
+  "lat": 45.7451,
+  "lon": 4.00441,
+  "t": {
+   "name": "Marché de Boën-sur-Lignon",
+   "addr:city": "Boën-sur-Lignon",
+   "opening_hours": "Le jeudi, de 7 h 30 à 12 h",
+   "iri:oh": "Th 07:30-12:00",
+   "website": "https://commune-boen.fr/marche-hebdomadaire/",
+   "iri:src": "Mairie de Boën-sur-Lignon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5268554105"
+  ]
+ },
+ {
+  "i": "iri-m-49176-fr-08-30-13-00",
+  "lat": 47.62695,
+  "lon": -0.71302,
+  "t": {
+   "name": "Marché du Lion d'angers",
+   "addr:city": "Le Lion-d'Angers",
+   "addr:street": "Place Charles de Gaulle",
+   "opening_hours": "Le vendredi, de 8 h 30 à 13 h",
+   "iri:oh": "Fr 08:30-13:00",
+   "website": "https://www.leliondangers.fr/marche-de-la-ville/",
+   "iri:src": "Mairie du Lion-d'Angers",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node3425079449"
+  ]
+ },
+ {
+  "i": "iri-m-51217-sa",
+  "lat": 49.07671,
+  "lon": 3.64092,
+  "t": {
+   "name": "Marché de Dormans",
+   "addr:city": "Dormans",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.dormans.fr/que-faire-a-dormans/marche-hebdomadaire/",
+   "iri:src": "Mairie de Dormans",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way231167639"
+  ]
+ },
+ {
+  "i": "iri-m-59265-fr",
+  "lat": 50.2712,
+  "lon": 3.70602,
+  "t": {
+   "name": "Marché de Gommegnies",
+   "addr:city": "Gommegnies",
+   "opening_hours": "Le vendredi après-midi ou soir",
+   "iri:oh": "Fr",
+   "website": "https://www.gommegnies.fr/index.php/elearning/le-marche-de-gommegnies",
+   "iri:src": "Mairie de Gommegnies",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11466017689"
+  ]
+ },
+ {
+  "i": "iri-m-72310-th",
+  "lat": 48.03333,
+  "lon": 0.2051,
+  "t": {
+   "name": "Marché de Saint-Pavace",
+   "addr:city": "Saint-Pavace",
+   "addr:street": "Avenue du Bois du Breuil",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.saint-pavace.fr/vie-economique/marche-foodtrucks-vente-a-emporter/",
+   "iri:src": "Mairie de Saint-Pavace",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way62076171"
+  ]
+ },
+ {
+  "i": "iri-m-85294-tu-sa",
+  "lat": 46.34371,
+  "lon": -1.43843,
+  "t": {
+   "name": "Marché de La Tranche-sur-Mer",
+   "addr:city": "La Tranche-sur-Mer",
+   "opening_hours": "Les mardis et samedis matin",
+   "iri:oh": "Tu,Sa",
+   "website": "https://www.latranchesurmer.fr/marches/",
+   "iri:src": "Mairie de La Tranche-sur-Mer",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way299785407"
+  ]
+ },
+ {
+  "i": "iri-m-85294-we",
+  "lat": 46.34371,
+  "lon": -1.43843,
+  "t": {
+   "name": "Marché de La Tranche-sur-Mer",
+   "addr:city": "La Tranche-sur-Mer",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.latranchesurmer.fr/marches/",
+   "iri:src": "Mairie de La Tranche-sur-Mer",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way299785407"
+  ]
+ },
+ {
+  "i": "iri-m-89025-th-sa",
+  "lat": 47.48853,
+  "lon": 3.90696,
+  "t": {
+   "name": "Marché jeudi, samedi",
+   "addr:city": "Avallon",
+   "opening_hours": "Les jeudis et samedis matin",
+   "iri:oh": "Th,Sa",
+   "website": "https://www.ville-avallon.fr/marches-hebdomadaires/",
+   "iri:src": "Mairie d'Avallon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12533658578",
+   "node2963262359",
+   "node3578401899",
+   "way74895383"
+  ]
+ },
+ {
+  "i": "iri-m-30019-tu",
+  "lat": 43.75371,
+  "lon": 4.14957,
+  "t": {
+   "name": "Marché d'Aubais",
+   "addr:city": "Aubais",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.aubais.fr/actualites/deplacement-du-marche-hebdomadaire/",
+   "iri:src": "Mairie d'Aubais",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9502845626"
+  ]
+ },
+ {
+  "i": "iri-m-31253-su",
+  "lat": 43.46022,
+  "lon": 1.24547,
+  "t": {
+   "name": "Marché de Labastidette",
+   "addr:city": "Labastidette",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.labastidette.fr/marche-de-plein-vent/",
+   "iri:src": "Mairie de Labastidette",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444480152",
+   "way411828609"
+  ]
+ },
+ {
+  "i": "iri-m-57708-su",
+  "lat": 49.0071,
+  "lon": 6.20489,
+  "t": {
+   "name": "Marché de Verny",
+   "addr:city": "Verny",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.verny.fr/la-vie-a-verny/vie-economique/marche-hebdomadaire",
+   "iri:src": "Mairie de Verny",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9649487966"
+  ]
+ },
+ {
+  "i": "iri-m-66210-sa",
+  "lat": 42.63245,
+  "lon": 2.75685,
+  "t": {
+   "name": "Marché de Thuir",
+   "addr:city": "Thuir",
+   "addr:street": "Place de la République",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://thuir.fr/dynamique/commerces-et-marches/",
+   "iri:src": "Mairie de Thuir",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10879587746"
+  ]
+ },
+ {
+  "i": "iri-m-72071-we-sa",
+  "lat": 47.69445,
+  "lon": 0.41773,
+  "t": {
+   "name": "Marché de Montval-sur-Loir",
+   "addr:city": "Montval-sur-Loir",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "website": "https://www.montvalsurloir.fr/au-quotidien/cadre-de-vie/les-marches/",
+   "iri:src": "Mairie de Montval-sur-Loir",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5464661189",
+   "node5472580210"
+  ]
+ },
+ {
+  "i": "iri-m-73257-we-fr-09-00-18-30",
+  "lat": 45.32388,
+  "lon": 6.53715,
+  "t": {
+   "name": "Marché des Belleville",
+   "addr:city": "Les Belleville",
+   "opening_hours": "Les mercredis et vendredis, de 9 h à 18 h 30",
+   "iri:oh": "We,Fr 09:00-18:30",
+   "website": "https://www.lesbelleville.fr/mon-quotidien/mes-commerces/les-marches-locaux/",
+   "iri:src": "Mairie des Belleville",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way230032125"
+  ]
+ },
+ {
+  "i": "iri-m-77350-we-sa-08-00-13-00",
+  "lat": 48.7651,
+  "lon": 2.67381,
+  "t": {
+   "name": "Marché d'Ozoir-la-Ferrière",
+   "addr:city": "Ozoir-la-Ferrière",
+   "opening_hours": "Les mercredis et samedis, de 8 h à 13 h",
+   "iri:oh": "We,Sa 08:00-13:00",
+   "website": "https://www.mairie-ozoir-la-ferriere.fr/ma-ville/marche-alimentaire-vestimentaire/",
+   "iri:src": "Mairie d'Ozoir-la-Ferrière",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node2485376900"
+  ]
+ },
+ {
+  "i": "iri-m-02738-su-08-00-13-00",
+  "lat": 49.65648,
+  "lon": 3.30818,
+  "t": {
+   "name": "Marché de Tergnier",
+   "addr:city": "Tergnier",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.ville-tergnier.fr/mon-quotidien/les-marches/",
+   "iri:src": "Mairie de Tergnier",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way39979167"
+  ]
+ },
+ {
+  "i": "iri-m-18223-su-08-00-13-00",
+  "lat": 47.20413,
+  "lon": 2.41767,
+  "t": {
+   "name": "Marché de Saint-Martin-d'Auxigny",
+   "addr:city": "Saint-Martin-d'Auxigny",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.stmartin-auxigny.fr/le-marche-du-dimanche/",
+   "iri:src": "Mairie de Saint-Martin-d'Auxigny",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8498026074"
+  ]
+ },
+ {
+  "i": "iri-m-29080-we-16-00-19-00",
+  "lat": 48.32853,
+  "lon": -4.24283,
+  "t": {
+   "name": "Marché de L'Hôpital-Camfrout",
+   "addr:city": "L'Hôpital-Camfrout",
+   "opening_hours": "Le mercredi, de 16 h à 19 h",
+   "iri:oh": "We 16:00-19:00",
+   "website": "https://www.lhopital-camfrout.fr/actualites/le-marche-hebdomadaire-fait-parler/",
+   "iri:src": "Mairie de L'Hôpital-Camfrout",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node13824621207"
+  ]
+ },
+ {
+  "i": "iri-m-30344-th-sa-08-00-12-00",
+  "lat": 43.7432,
+  "lon": 4.2199,
+  "t": {
+   "name": "Marché de Vergèze",
+   "addr:city": "Vergèze",
+   "opening_hours": "Les jeudis et samedis, de 8 h à 12 h",
+   "iri:oh": "Th,Sa 08:00-12:00",
+   "website": "https://vergeze.fr/vie-economique-emploi/halles-et-marches-du-centre-ville/",
+   "iri:src": "Mairie de Vergèze",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way296161320"
+  ]
+ },
+ {
+  "i": "iri-m-38314-th",
+  "lat": 45.43309,
+  "lon": 6.02419,
+  "t": {
+   "name": "Marché de Pontcharra",
+   "addr:city": "Pontcharra",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://pontcharra.fr/648-marches-et-commerces.htm",
+   "iri:src": "Mairie de Pontcharra",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node4278689294"
+  ]
+ },
+ {
+  "i": "iri-m-38314-sa",
+  "lat": 45.43309,
+  "lon": 6.02419,
+  "t": {
+   "name": "Marché de Pontcharra",
+   "addr:city": "Pontcharra",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://pontcharra.fr/648-marches-et-commerces.htm",
+   "iri:src": "Mairie de Pontcharra",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node4278689294"
+  ]
+ },
+ {
+  "i": "iri-m-40182-su",
+  "lat": 44.07504,
+  "lon": -1.16611,
+  "t": {
+   "name": "Marché de Mézos",
+   "addr:city": "Mézos",
+   "addr:street": "Avenue des Écoles",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.mezos.fr",
+   "iri:src": "Mairie de Mézos",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9732639464"
+  ]
+ },
+ {
+  "i": "iri-m-67061-tu-15-30-19-00",
+  "lat": 48.82625,
+  "lon": 7.48375,
+  "t": {
+   "name": "Marché de Bouxwiller",
+   "addr:city": "Bouxwiller",
+   "opening_hours": "Le mardi, de 15 h 30 à 19 h",
+   "iri:oh": "Tu 15:30-19:00",
+   "website": "https://bouxwiller.eu/marche-hebdomadaire/",
+   "iri:src": "Mairie de Bouxwiller",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way220044473"
+  ]
+ },
+ {
+  "i": "iri-m-74016-th-16-00-20-00",
+  "lat": 46.1349,
+  "lon": 6.13338,
+  "t": {
+   "name": "Marché d'Archamps",
+   "addr:city": "Archamps",
+   "opening_hours": "Le jeudi, de 16 h à 20 h",
+   "iri:oh": "Th 16:00-20:00",
+   "website": "https://www.mairie-archamps.fr/developpement-durable/marche-de-producteurs/",
+   "iri:src": "Mairie d'Archamps",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10651301109",
+   "way65599014"
+  ]
+ },
+ {
+  "i": "iri-m-79281-su",
+  "lat": 46.39923,
+  "lon": -0.47703,
+  "t": {
+   "name": "Marché de Saint-Maxire",
+   "addr:city": "Saint-Maxire",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.mairiesaintmaxire.fr/marche/",
+   "iri:src": "Mairie de Saint-Maxire",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9502512614"
+  ]
+ },
+ {
+  "i": "iri-m-88327-sa-08-00-12-00",
+  "lat": 48.30696,
+  "lon": 6.38316,
+  "t": {
+   "name": "Marché de Nomexy",
+   "addr:city": "Nomexy",
+   "addr:street": "Rue de l'Hôtel de Ville",
+   "opening_hours": "Le samedi, de 8 h à 12 h",
+   "iri:oh": "Sa 08:00-12:00",
+   "website": "https://www.nomexy.fr/foire-et-marches.php",
+   "iri:src": "Mairie de Nomexy",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11748071328"
+  ]
+ },
+ {
+  "i": "iri-m-26042-su-08-00-12-30",
+  "lat": 44.85825,
+  "lon": 4.90186,
+  "t": {
+   "name": "Place du Marché",
+   "addr:city": "Beauvallon",
+   "opening_hours": "Le dimanche, de 8 h à 12 h 30",
+   "iri:oh": "Su 08:00-12:30",
+   "website": "https://www.beauvallon.fr/marches-et-commerces.html",
+   "iri:src": "Mairie de Beauvallon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8365169925"
+  ]
+ },
+ {
+  "i": "iri-m-31589-fr-16-00-19-00",
+  "lat": 43.43565,
+  "lon": 1.66254,
+  "t": {
+   "name": "Marché de Villenouvelle",
+   "addr:city": "Villenouvelle",
+   "opening_hours": "Le vendredi, de 16 h à 19 h",
+   "iri:oh": "Fr 16:00-19:00",
+   "website": "https://www.mairie-villenouvelle.fr/",
+   "iri:src": "Mairie de Villenouvelle",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node2471344475"
+  ]
+ },
+ {
+  "i": "iri-m-34010-th",
+  "lat": 43.68567,
+  "lon": 3.58503,
+  "t": {
+   "name": "Marché d'Aniane",
+   "addr:city": "Aniane",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.ville-aniane.com/vie-pratique/economie/marches/",
+   "iri:src": "Mairie d'Aniane",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node847243598"
+  ]
+ },
+ {
+  "i": "iri-m-34243-sa",
+  "lat": 43.89482,
+  "lon": 3.73595,
+  "t": {
+   "name": "Marchés les samedi matin",
+   "addr:city": "Saint-Bauzille-de-Putois",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://saintbauzilledeputois.fr/tourisme/le-marche-du-samedi/",
+   "iri:src": "Mairie de Saint-Bauzille-de-Putois",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node14504470001"
+  ]
+ },
+ {
+  "i": "iri-m-59295-mo-su-08-00-12-00",
+  "lat": 50.72227,
+  "lon": 2.53642,
+  "t": {
+   "name": "Marché d'Hazebrouck",
+   "addr:city": "Hazebrouck",
+   "addr:street": "Place du Général de Gaulle",
+   "opening_hours": "Les lundis et dimanches, de 8 h à 12 h",
+   "iri:oh": "Mo,Su 08:00-12:00",
+   "website": "https://www.ville-hazebrouck.fr/marches-et-brocantes",
+   "iri:src": "Mairie de Hazebrouck",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11868843532"
+  ]
+ },
+ {
+  "i": "iri-m-62869-su",
+  "lat": 50.24752,
+  "lon": 2.7249,
+  "t": {
+   "name": "Marché de Wailly",
+   "addr:city": "Wailly",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://wailly.fr/fr/rb/75233/marche-dominical",
+   "iri:src": "Mairie de Wailly",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10313056075"
+  ]
+ },
+ {
+  "i": "iri-m-73034-we",
+  "lat": 45.71806,
+  "lon": 6.57374,
+  "t": {
+   "name": "Marché de Beaufort",
+   "addr:city": "Beaufort",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.ville-beaufort.fr/decouvrir-beaufort/agriculture-et-economie/marche-de-beaufort/",
+   "iri:src": "Mairie de Beaufort",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way287720510"
+  ]
+ },
+ {
+  "i": "iri-m-83061-tu-su-08-30-12-30",
+  "lat": 43.44913,
+  "lon": 6.73678,
+  "t": {
+   "name": "Au Marché de la Vallée Rose",
+   "addr:city": "Fréjus",
+   "opening_hours": "Du mardi au dimanche, de 8 h 30 à 12 h 30",
+   "iri:oh": "Tu-Su 08:30-12:30",
+   "website": "https://www.ville-frejus.fr/ma-ville/economie-locale/marches-commerces/",
+   "iri:src": "Mairie de Fréjus",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10074642056"
+  ]
+ },
+ {
+  "i": "iri-m-22198-we",
+  "lat": 48.80028,
+  "lon": -3.5754,
+  "t": {
+   "name": "Marché de Pleumeur-Bodou",
+   "addr:city": "Pleumeur-Bodou",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.pleumeurbodou.com/Les-marches-locaux",
+   "iri:src": "Mairie de Pleumeur-Bodou",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12026618458"
+  ]
+ },
+ {
+  "i": "iri-m-22198-sa",
+  "lat": 48.77209,
+  "lon": -3.51776,
+  "t": {
+   "name": "Marché de Pleumeur-Bodou",
+   "addr:city": "Pleumeur-Bodou",
+   "addr:street": "Rue des Chardons",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.pleumeurbodou.com/Les-marches-locaux",
+   "iri:src": "Mairie de Pleumeur-Bodou",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node13368058127"
+  ]
+ },
+ {
+  "i": "iri-m-34259-sa-08-00-13-00",
+  "lat": 43.61041,
+  "lon": 3.78616,
+  "t": {
+   "name": "Marché de Saint-Georges-d'Orques",
+   "addr:city": "Saint-Georges-d'Orques",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.ville-st-georges-dorques.fr/vivre-a-st-georges/marche/",
+   "iri:src": "Mairie de Saint-Georges-d'Orques",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way401427460"
+  ]
+ },
+ {
+  "i": "iri-m-40229-sa-08-00-13-00",
+  "lat": 44.24087,
+  "lon": -1.1208,
+  "t": {
+   "name": "Marché de Pontenx",
+   "addr:city": "Pontenx-les-Forges",
+   "addr:street": "Place Charles de Gaulle",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.pontenx-les-forges.fr",
+   "iri:src": "Mairie de Pontenx-les-Forges",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9732597098"
+  ]
+ },
+ {
+  "i": "iri-m-40328-tu-sa-08-00-13-00",
+  "lat": 43.78606,
+  "lon": -1.40075,
+  "t": {
+   "name": "Marché de Vieux-Boucau",
+   "addr:city": "Vieux-Boucau",
+   "addr:street": "Place de la Mairie",
+   "opening_hours": "Les mardis et samedis, de 8 h à 13 h",
+   "iri:oh": "Tu,Sa 08:00-13:00",
+   "website": "https://vieuxboucau.fr/index.php?option=com_content&amp;view=article&amp;id=171&amp;Itemid=391",
+   "iri:src": "Mairie de Vieux-Boucau-les-Bains",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9748610475",
+   "node9749037599",
+   "way893008927"
+  ]
+ },
+ {
+  "i": "iri-m-56026-fr-17-30-19-30",
+  "lat": 47.96349,
+  "lon": -3.17315,
+  "t": {
+   "name": "Marché de producteur de Bubry",
+   "addr:city": "Bubry",
+   "opening_hours": "Le vendredi, de 17 h 30 à 19 h 30",
+   "iri:oh": "Fr 17:30-19:30",
+   "website": "https://www.bubry.fr/vie-pratique-demrches-en-ligne/marches/?L=1",
+   "iri:src": "Mairie de Bubry",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9502882400"
+  ]
+ },
+ {
+  "i": "iri-m-59299-su-08-00-13-00",
+  "lat": 50.6514,
+  "lon": 3.1896,
+  "t": {
+   "name": "Marché Grand Place",
+   "addr:city": "Hem",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.ville-hem.fr/votre-ville/economie-emploi/le-marche-du-dimanche/",
+   "iri:src": "Mairie de Hem",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way505800150"
+  ]
+ },
+ {
+  "i": "iri-m-82169-mo",
+  "lat": 44.06432,
+  "lon": 1.02242,
+  "t": {
+   "name": "Marché de Saint-Nicolas-de-la-Grave",
+   "addr:city": "Saint-Nicolas-de-la-Grave",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.ville-stnicolas82.fr/",
+   "iri:src": "Mairie de Saint-Nicolas-de-la-Grave",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way191120535"
+  ]
+ },
+ {
+  "i": "iri-m-89257-th-08-00-13-00",
+  "lat": 47.96283,
+  "lon": 3.51456,
+  "t": {
+   "name": "Marché Couvert",
+   "addr:city": "Migennes",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.ville-migennes.fr/Marche-du-jeudi/65/",
+   "iri:src": "Mairie de Migennes",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way72767502"
+  ]
+ },
+ {
+  "i": "iri-m-97409-fr",
+  "lat": -20.96238,
+  "lon": 55.65215,
+  "t": {
+   "name": "Marché de Saint-André",
+   "addr:city": "Saint-André",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://www.saint-andre.re/marche-forain/",
+   "iri:src": "Mairie de Saint-André",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5482625028",
+   "node7882992246"
+  ]
+ },
+ {
+  "i": "iri-m-02722-we-sa",
+  "lat": 49.38036,
+  "lon": 3.32682,
+  "t": {
+   "name": "Marché de Soissons",
+   "addr:city": "Soissons",
+   "opening_hours": "Les mercredis et samedis matin",
+   "iri:oh": "We,Sa",
+   "website": "https://www.soissons.fr/2025/04/28/le-marche-de-soissons-en-lice-pour-devenir-le-plus-beau-marche-de-france/",
+   "iri:src": "Mairie de Soissons",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node4347095190"
+  ]
+ },
+ {
+  "i": "iri-m-21355-su-08-00-13-00",
+  "lat": 47.28634,
+  "lon": 5.06312,
+  "t": {
+   "name": "Marché de Longvic",
+   "addr:city": "Longvic",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.longvic.fr/ma-ville/marche-dominical/",
+   "iri:src": "Mairie de Longvic",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12191543913"
+  ]
+ },
+ {
+  "i": "iri-m-31271-we",
+  "lat": 43.56105,
+  "lon": 1.65442,
+  "t": {
+   "name": "Marché de Lanta",
+   "addr:city": "Lanta",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.lanta.fr/",
+   "iri:src": "Mairie de Lanta",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444749825"
+  ]
+ },
+ {
+  "i": "iri-m-50403-su-08-00-14-00",
+  "lat": 49.16758,
+  "lon": -1.5959,
+  "t": {
+   "name": "Marché de Pirou",
+   "addr:city": "Pirou",
+   "opening_hours": "Le dimanche, de 8 h à 14 h",
+   "iri:oh": "Su 08:00-14:00",
+   "website": "https://www.ville-pirou.fr/marches.htm",
+   "iri:src": "Mairie de Pirou",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1032049766"
+  ]
+ },
+ {
+  "i": "iri-m-56193-we-08-00-12-00",
+  "lat": 47.7107,
+  "lon": -3.30823,
+  "t": {
+   "name": "Marché de Riantec",
+   "addr:city": "Riantec",
+   "opening_hours": "Le mercredi, de 8 h à 12 h",
+   "iri:oh": "We 08:00-12:00",
+   "website": "https://www.riantec.bzh/marche-hebdomadaire/",
+   "iri:src": "Mairie de Riantec",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12373683970"
+  ]
+ },
+ {
+  "i": "iri-m-58117-su-07-00-13-30",
+  "lat": 47.01861,
+  "lon": 3.08542,
+  "t": {
+   "name": "Halle du marché de Fourchambault",
+   "addr:city": "Fourchambault",
+   "addr:street": "Avenue Jean Jaurès",
+   "opening_hours": "Le dimanche, de 7 h à 13 h 30",
+   "iri:oh": "Su 07:00-13:30",
+   "website": "https://www.ville-fourchambault.fr/votre-quotidien/marche-dominical/",
+   "iri:src": "Mairie de Fourchambault",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way130647251"
+  ]
+ },
+ {
+  "i": "iri-m-59400-we",
+  "lat": 50.64264,
+  "lon": 2.63907,
+  "t": {
+   "name": "Marché de Merville",
+   "addr:city": "Merville",
+   "addr:street": "Place de la Libération",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.ville-merville.fr/les-marches/",
+   "iri:src": "Mairie de Merville",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1572489011"
+  ]
+ },
+ {
+  "i": "iri-m-59400-sa",
+  "lat": 50.64309,
+  "lon": 2.63905,
+  "t": {
+   "name": "Marché du Mieux Vivre",
+   "addr:city": "Merville",
+   "addr:street": "Place Jean-Baptiste Lebas",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.ville-merville.fr/les-marches/",
+   "iri:src": "Mairie de Merville",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1572489012"
+  ]
+ },
+ {
+  "i": "iri-m-60591-su-07-30-13-00",
+  "lat": 49.42248,
+  "lon": 1.99265,
+  "t": {
+   "name": "Marché de Saint-Paul",
+   "addr:city": "Saint-Paul",
+   "opening_hours": "Le dimanche, de 7 h 30 à 13 h",
+   "iri:oh": "Su 07:30-13:00",
+   "website": "https://www.stpaul60.fr/loisirs/loisirs-marche-dominical",
+   "iri:src": "Mairie de Saint-Paul",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node6276982577"
+  ]
+ },
+ {
+  "i": "iri-m-62261-we-su",
+  "lat": 50.47962,
+  "lon": 1.58554,
+  "t": {
+   "name": "Marché de Stella",
+   "addr:city": "Cucq",
+   "opening_hours": "Les mercredis et dimanches",
+   "iri:oh": "We,Su",
+   "website": "https://cucq.fr/le-marche-a-lieu-les-mercredis-et-dimanches-sur-la-place-du-marche-a-stella-plage/",
+   "iri:src": "Mairie de Cucq",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way180983566"
+  ]
+ },
+ {
+  "i": "iri-m-74276-th",
+  "lat": 46.10764,
+  "lon": 6.59095,
+  "t": {
+   "name": "Marché hebdomadaire",
+   "addr:city": "Taninges",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://taninges.fr/le-marche-de-taninges",
+   "iri:src": "Mairie de Taninges",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11240699854"
+  ]
+ },
+ {
+  "i": "iri-m-79257-su",
+  "lat": 46.26306,
+  "lon": -0.71219,
+  "t": {
+   "name": "Marché Couvert",
+   "addr:city": "Saint-Hilaire-la-Palud",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.saint-hilaire-la-palud.fr/vie-locale/marche-communal/",
+   "iri:src": "Mairie de Saint-Hilaire-la-Palud",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way74361737"
+  ]
+ },
+ {
+  "i": "iri-m-94016-we-sa",
+  "lat": 48.79627,
+  "lon": 2.32856,
+  "t": {
+   "name": "Marché Carnot",
+   "addr:city": "Cachan",
+   "opening_hours": "Les mercredis et samedis matin",
+   "iri:oh": "We,Sa",
+   "website": "https://ville-cachan.fr/marche-de-cachan/",
+   "iri:src": "Mairie de Cachan",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way174939617"
+  ]
+ },
+ {
+  "i": "iri-m-95598-we-fr-su-08-00-13-00",
+  "lat": 48.98743,
+  "lon": 2.29746,
+  "t": {
+   "name": "Marché de Soisy-sous-Montmorency",
+   "addr:city": "Soisy-sous-Montmorency",
+   "opening_hours": "Les mercredis, vendredis et dimanches, de 8 h à 13 h",
+   "iri:oh": "We,Fr,Su 08:00-13:00",
+   "website": "https://www.soisy-sous-montmorency.fr/mon-quotidien/commerces-et-entreprises/marche-de-soisy/",
+   "iri:src": "Mairie de Soisy-sous-Montmorency",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way146784767"
+  ]
+ },
+ {
+  "i": "iri-m-18233-th",
+  "lat": 47.33955,
+  "lon": 2.85659,
+  "t": {
+   "name": "Marché de Saint-Satur",
+   "addr:city": "Saint-Satur",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.saint-satur.fr/spip.php?article223",
+   "iri:src": "Mairie de Saint-Satur",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10831702062"
+  ]
+ },
+ {
+  "i": "iri-m-22353-mo",
+  "lat": 48.82577,
+  "lon": -3.51057,
+  "t": {
+   "name": "Marché de Trégastel",
+   "addr:city": "Trégastel",
+   "addr:street": "Place Sainte-Anne",
+   "opening_hours": "Le lundi matin",
+   "iri:oh": "Mo",
+   "website": "https://www.tregastel.fr/Marche-5",
+   "iri:src": "Mairie de Trégastel",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node4375758790"
+  ]
+ },
+ {
+  "i": "iri-m-29176-su",
+  "lat": 48.12542,
+  "lon": -4.21987,
+  "t": {
+   "name": "Marché de Plonévez-Porzay",
+   "addr:city": "Plonévez-Porzay",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.plonevez-porzay.bzh/marche-hebdomadaire/",
+   "iri:src": "Mairie de Plonévez-Porzay",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node14391300476"
+  ]
+ },
+ {
+  "i": "iri-m-31297-fr-07-00-13-00",
+  "lat": 43.66675,
+  "lon": 1.19418,
+  "t": {
+   "name": "Marché de Lévignac",
+   "addr:city": "Lévignac",
+   "opening_hours": "Le vendredi, de 7 h à 13 h",
+   "iri:oh": "Fr 07:00-13:00",
+   "website": "https://www.mairie-levignac.com/le-marche-de-plein-vent/",
+   "iri:src": "Mairie de Lévignac",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444749794"
+  ]
+ },
+ {
+  "i": "iri-m-41211-su",
+  "lat": 47.32595,
+  "lon": 1.12468,
+  "t": {
+   "name": "Marché de Saint-Georges-sur-Cher",
+   "addr:city": "Saint-Georges-sur-Cher",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://saintgeorgessurcher.com/vie-economique/marche/",
+   "iri:src": "Mairie de Saint-Georges-sur-Cher",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1163085214"
+  ]
+ },
+ {
+  "i": "iri-m-49050-th-08-30-13-00",
+  "lat": 47.39769,
+  "lon": -0.31553,
+  "t": {
+   "name": "Marché estival de Saint-Rémy-la-Varenne",
+   "addr:city": "Saint-Rémy-la-Varenne",
+   "addr:street": "Place Édouard Meslier",
+   "opening_hours": "Le jeudi, de 8 h 30 à 13 h",
+   "iri:oh": "Th 08:30-13:00",
+   "website": "https://www.brissacloireaubance.fr/marches-hebdomadaires/",
+   "iri:src": "Mairie de Brissac Loire Aubance",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node14014808449"
+  ]
+ },
+ {
+  "i": "iri-m-49050-sa-08-30-13-00",
+  "lat": 47.39769,
+  "lon": -0.31553,
+  "t": {
+   "name": "Marché estival de Saint-Rémy-la-Varenne",
+   "addr:city": "Saint-Rémy-la-Varenne",
+   "addr:street": "Place Édouard Meslier",
+   "opening_hours": "Le samedi, de 8 h 30 à 13 h",
+   "iri:oh": "Sa 08:30-13:00",
+   "website": "https://www.brissacloireaubance.fr/marches-hebdomadaires/",
+   "iri:src": "Mairie de Brissac Loire Aubance",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node14014808449"
+  ]
+ },
+ {
+  "i": "iri-m-50539-we-08-30-13-00",
+  "lat": 49.66817,
+  "lon": -1.40505,
+  "t": {
+   "name": "Marché de Saint-Pierre-Église",
+   "addr:city": "Saint-Pierre-Église",
+   "opening_hours": "Le mercredi, de 8 h 30 à 13 h",
+   "iri:oh": "We 08:30-13:00",
+   "website": "https://saint-pierre-eglise.fr/vie-pratique/marche-municipal/",
+   "iri:src": "Mairie de Saint-Pierre-Église",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node2376856918"
+  ]
+ },
+ {
+  "i": "iri-m-61038-th-08-00-12-30",
+  "lat": 48.37646,
+  "lon": 0.5605,
+  "t": {
+   "name": "Marché de Bellême",
+   "addr:city": "Bellême",
+   "opening_hours": "Le jeudi, de 8 h à 12 h 30",
+   "iri:oh": "Th 08:00-12:30",
+   "website": "https://www.villedebelleme.fr/vivre-a-belleme/informations-pratiques/marche-hebdomadaire/",
+   "iri:src": "Mairie de Bellême",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10916173932"
+  ]
+ },
+ {
+  "i": "iri-m-64430-tu",
+  "lat": 43.48801,
+  "lon": -0.77685,
+  "t": {
+   "name": "Marché du Mardi",
+   "addr:city": "Orthez",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.mairie-orthez.fr/au-quotidien/marches/",
+   "iri:src": "Mairie d'Orthez",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9008222332"
+  ]
+ },
+ {
+  "i": "iri-m-65408-sa-08-00-13-00",
+  "lat": 42.96661,
+  "lon": 0.37654,
+  "t": {
+   "name": "Marché de Sarrancolin",
+   "addr:city": "Sarrancolin",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://sarrancolin.fr/le-marche-de-sarrancolin/",
+   "iri:src": "Mairie de Sarrancolin",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way179949545"
+  ]
+ },
+ {
+  "i": "iri-m-74037-tu",
+  "lat": 46.20879,
+  "lon": 6.40529,
+  "t": {
+   "name": "Marché",
+   "addr:city": "Boëge",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://boege.fr/marche",
+   "iri:src": "Mairie de Boëge",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11241189630"
+  ]
+ },
+ {
+  "i": "iri-m-76378-sa-14-00-18-00",
+  "lat": 49.43142,
+  "lon": 0.81775,
+  "t": {
+   "name": "Marché de Jumièges",
+   "addr:city": "Jumièges",
+   "addr:street": "Rue Guillaume le Conquérant",
+   "opening_hours": "Le samedi, de 14 h à 18 h",
+   "iri:oh": "Sa 14:00-18:00",
+   "website": "https://www.jumieges.fr/",
+   "iri:src": "Mairie de Jumièges",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9251530047"
+  ]
+ },
+ {
+  "i": "iri-m-07207-mo",
+  "lat": 44.42589,
+  "lon": 4.29978,
+  "t": {
+   "name": "Marché de Saint-Alban-Auriolles",
+   "addr:city": "Saint-Alban-Auriolles",
+   "opening_hours": "Le lundi matin",
+   "iri:oh": "Mo",
+   "website": "https://www.saintalbanauriolles.com/index.php/marche-et-brocante/",
+   "iri:src": "Mairie de Saint-Alban-Auriolles",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way177213327"
+  ]
+ },
+ {
+  "i": "iri-m-31100-su-08-00-13-00",
+  "lat": 43.2871,
+  "lon": 1.6332,
+  "t": {
+   "name": "Marché de Calmont",
+   "addr:city": "Calmont",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://calmont31.fr/fr/vie-culturelle-1/marche-dominical.html",
+   "iri:src": "Mairie de Calmont",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way249047618"
+  ]
+ },
+ {
+  "i": "iri-m-31490-su-08-00-13-00",
+  "lat": 43.74257,
+  "lon": 1.37153,
+  "t": {
+   "name": "Marché de Saint-Jory",
+   "addr:city": "Saint-Jory",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://saint-jory.fr/vie-economique/le-marche-de-plein-vent/",
+   "iri:src": "Mairie de Saint-Jory",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7447429218"
+  ]
+ },
+ {
+  "i": "iri-m-40155-tu",
+  "lat": 43.92026,
+  "lon": -1.24599,
+  "t": {
+   "name": "Marché de Linxe",
+   "addr:city": "Linxe",
+   "addr:street": "Place de l'Église",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.mairie-linxe.fr/decouvrir/les-actualites/marche-linxe",
+   "iri:src": "Mairie de Linxe",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8629402643"
+  ]
+ },
+ {
+  "i": "iri-m-40155-fr-08-00-12-00",
+  "lat": 43.92026,
+  "lon": -1.24599,
+  "t": {
+   "name": "Marché de Linxe",
+   "addr:city": "Linxe",
+   "addr:street": "Place de l'Église",
+   "opening_hours": "Le vendredi, de 8 h à 12 h",
+   "iri:oh": "Fr 08:00-12:00",
+   "website": "https://www.mairie-linxe.fr/vivre-a-linxe/le-marche-traditionnel",
+   "iri:src": "Mairie de Linxe",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8629402643"
+  ]
+ },
+ {
+  "i": "iri-m-48061-th",
+  "lat": 44.32528,
+  "lon": 3.59332,
+  "t": {
+   "name": "Marché de Florac-Trois-Rivières",
+   "addr:city": "Florac-Trois-Rivières",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.floractroisrivieres.fr/marche-hebdomadaire/",
+   "iri:src": "Mairie de Florac-Trois-Rivières",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way158678165"
+  ]
+ },
+ {
+  "i": "iri-m-73157-th",
+  "lat": 45.20196,
+  "lon": 6.67238,
+  "t": {
+   "name": "Marché de Modane",
+   "addr:city": "Modane",
+   "addr:street": "Place de l'Hôtel de Ville",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.modane.fr/vivre-a-modane/marche-hebdomadaire-2/",
+   "iri:src": "Mairie de Modane",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9227036737"
+  ]
+ },
+ {
+  "i": "iri-m-79184-th-08-00-13-00",
+  "lat": 46.36051,
+  "lon": -0.11265,
+  "t": {
+   "name": "Marché de La Mothe-Saint-Héray",
+   "addr:city": "La Mothe-Saint-Héray",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.la-mothe-saint-heray.fr",
+   "iri:src": "Mairie de La Mothe-Saint-Héray",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node6049539589"
+  ]
+ },
+ {
+  "i": "iri-m-01160-sa",
+  "lat": 46.25646,
+  "lon": 6.1099,
+  "t": {
+   "name": "Marché de Ferney-Voltaire",
+   "addr:city": "Ferney-Voltaire",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.ferney-voltaire.fr/vivre-a-ferney-voltaire/economie-locale/marche-hebdomadaire/",
+   "iri:src": "Mairie de Ferney-Voltaire",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10651262782"
+  ]
+ },
+ {
+  "i": "iri-m-07275-su",
+  "lat": 44.53073,
+  "lon": 4.11686,
+  "t": {
+   "name": "Marché de Saint-Mélany",
+   "addr:city": "Saint-Mélany",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.saint-melany.fr/vie-locale/le-marche/",
+   "iri:src": "Mairie de Saint-Mélany",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12073100757"
+  ]
+ },
+ {
+  "i": "iri-m-27638-sa-09-00-12-00",
+  "lat": 49.26531,
+  "lon": 0.93648,
+  "t": {
+   "name": "Marché couvert",
+   "addr:city": "Le Thuit-de-l'Oison",
+   "opening_hours": "Le samedi, de 9 h à 12 h",
+   "iri:oh": "Sa 09:00-12:00",
+   "website": "https://thuitdeloison.fr/vie-locale/le-marche/",
+   "iri:src": "Mairie du Thuit-de-l'Oison",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way235436581"
+  ]
+ },
+ {
+  "i": "iri-m-30317-su-08-00-12-30",
+  "lat": 43.91069,
+  "lon": 4.55946,
+  "t": {
+   "name": "Marché de Sernhac",
+   "addr:city": "Sernhac",
+   "addr:street": "Chemin de la Cave",
+   "opening_hours": "Le dimanche, de 8 h à 12 h 30",
+   "iri:oh": "Su 08:00-12:30",
+   "website": "https://www.mairie-sernhac.com/evenement/marche/",
+   "iri:src": "Mairie de Sernhac",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10968086928"
+  ]
+ },
+ {
+  "i": "iri-m-37226-fr-08-00-12-00",
+  "lat": 47.11303,
+  "lon": 0.62174,
+  "t": {
+   "name": "Marché Couvert/Salle des Fêtes",
+   "addr:city": "Sainte-Maure-de-Touraine",
+   "addr:street": "Place du Maréchal Leclerc",
+   "opening_hours": "Le vendredi, de 8 h à 12 h",
+   "iri:oh": "Fr 08:00-12:00",
+   "website": "https://www.sainte-maure-de-touraine.fr/editorial/85/f-tes-march-s.html",
+   "iri:src": "Mairie de Sainte-Maure-de-Touraine",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way66143976"
+  ]
+ },
+ {
+  "i": "iri-m-40272-fr-16-00-19-30",
+  "lat": 43.58246,
+  "lon": -1.26915,
+  "t": {
+   "name": "Marché de Saint-Martin-de-Hinx",
+   "addr:city": "Saint-Martin-de-Hinx",
+   "addr:street": "Allée du Trinquet",
+   "opening_hours": "Le vendredi, de 16 h à 19 h 30",
+   "iri:oh": "Fr 16:00-19:30",
+   "website": "https://www.saintmartindehinx.fr/marche-hebdomadaire",
+   "iri:src": "Mairie de Saint-Martin-de-Hinx",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9749030997"
+  ]
+ },
+ {
+  "i": "iri-m-41136-mo-th",
+  "lat": 47.70405,
+  "lon": 1.50741,
+  "t": {
+   "name": "Marché de Mer",
+   "addr:city": "Mer",
+   "opening_hours": "Les lundis et jeudis",
+   "iri:oh": "Mo,Th",
+   "website": "https://www.mer41.fr/mer-animee/commerce/les-marches/",
+   "iri:src": "Mairie de Mer",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way258207536"
+  ]
+ },
+ {
+  "i": "iri-m-43234-fr",
+  "lat": 44.95651,
+  "lon": 3.53958,
+  "t": {
+   "name": "Marché couvert",
+   "addr:city": "Saugues",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.saugues.fr",
+   "iri:src": "Mairie de Saugues",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node3759301284"
+  ]
+ },
+ {
+  "i": "iri-m-50363-fr",
+  "lat": 49.00023,
+  "lon": -1.11822,
+  "t": {
+   "name": "Marché de Moyon-Villages",
+   "addr:city": "Moyon-Villages",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://www.moyonvillages.fr/vie-pratique/march%C3%A9/",
+   "iri:src": "Mairie de Moyon-Villages",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node1692203904"
+  ]
+ },
+ {
+  "i": "iri-m-59155-tu-fr",
+  "lat": 51.01796,
+  "lon": 2.38136,
+  "t": {
+   "name": "Marché de Coudekerque-Branche",
+   "addr:city": "Coudekerque-Branche",
+   "opening_hours": "Les mardis et vendredis matin",
+   "iri:oh": "Tu,Fr",
+   "website": "https://www.ville-coudekerque-branche.fr/les-marches-en-ville/",
+   "iri:src": "Mairie de Coudekerque-Branche",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node4551144394"
+  ]
+ },
+ {
+  "i": "iri-m-59375-sa-07-30-13-30",
+  "lat": 50.40739,
+  "lon": 3.27933,
+  "t": {
+   "name": "Marché de Marchiennes",
+   "addr:city": "Marchiennes",
+   "opening_hours": "Le samedi, de 7 h 30 à 13 h 30",
+   "iri:oh": "Sa 07:30-13:30",
+   "website": "https://marchiennes.fr/fr/rb/565476/marche-hebdomadaire-4",
+   "iri:src": "Mairie de Marchiennes",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9741398429"
+  ]
+ },
+ {
+  "i": "iri-m-65258-we",
+  "lat": 43.12663,
+  "lon": 0.38334,
+  "t": {
+   "name": "Marché de Lannemezan",
+   "addr:city": "Lannemezan",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://lannemezan.fr/fr/rb/328733/marche-4",
+   "iri:src": "Mairie de Lannemezan",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12415834829",
+   "way157679650"
+  ]
+ },
+ {
+  "i": "iri-m-76276-th",
+  "lat": 49.61333,
+  "lon": 1.54524,
+  "t": {
+   "name": "Marché de Forges-les-Eaux",
+   "addr:city": "Forges-les-Eaux",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.forgesleseaux.fr/291-marches.htm",
+   "iri:src": "Mairie de Forges-les-Eaux",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5776843574",
+   "node6515373121",
+   "way609937965"
+  ]
+ },
+ {
+  "i": "iri-m-76276-su",
+  "lat": 49.61157,
+  "lon": 1.54769,
+  "t": {
+   "name": "Marché de Forges-les-Eaux",
+   "addr:city": "Forges-les-Eaux",
+   "addr:street": "Rue des Pavillons",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.forgesleseaux.fr/291-marches.htm",
+   "iri:src": "Mairie de Forges-les-Eaux",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way609917318"
+  ]
+ },
+ {
+  "i": "iri-m-85151-tu",
+  "lat": 46.99193,
+  "lon": -0.95444,
+  "t": {
+   "name": "Marché de Mortagne-sur-Sèvre",
+   "addr:city": "Mortagne-sur-Sèvre",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.mortagnesursevre.fr/le-marche/",
+   "iri:src": "Mairie de Mortagne-sur-Sèvre",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7348645068"
+  ]
+ },
+ {
+  "i": "iri-m-94002-we-su",
+  "lat": 48.80938,
+  "lon": 2.41674,
+  "t": {
+   "name": "Marché",
+   "addr:city": "Alfortville",
+   "opening_hours": "Les mercredis et dimanches",
+   "iri:oh": "We,Su",
+   "website": "https://www.alfortville.fr/les-marches",
+   "iri:src": "Mairie d'Alfortville",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way62561821"
+  ]
+ },
+ {
+  "i": "iri-m-18108-tu",
+  "lat": 46.93816,
+  "lon": 2.95425,
+  "t": {
+   "name": "Marché de La Guerche-sur-l'Aubois",
+   "addr:city": "La Guerche-sur-l'Aubois",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.mairielaguercheaubois.fr/articles/le-marche-du-mardi-et-samedi/",
+   "iri:src": "Mairie de La Guerche-sur-l'Aubois",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node2153336201"
+  ]
+ },
+ {
+  "i": "iri-m-22209-fr-08-00-13-00",
+  "lat": 48.58039,
+  "lon": -2.145,
+  "t": {
+   "name": "Marché de Ploubalay",
+   "addr:city": "Ploubalay",
+   "opening_hours": "Le vendredi, de 8 h à 13 h",
+   "iri:oh": "Fr 08:00-13:00",
+   "website": "https://www.beaussais-sur-mer.bzh/Marche.asp",
+   "iri:src": "Mairie de Ploubalay",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5737542735"
+  ]
+ },
+ {
+  "i": "iri-m-2B251-tu-sa",
+  "lat": 41.99986,
+  "lon": 9.39936,
+  "t": {
+   "name": "Marché de Prunelli-di-Fiumorbo",
+   "addr:city": "Prunelli-di-Fiumorbo",
+   "opening_hours": "Les mardis et samedis",
+   "iri:oh": "Tu,Sa",
+   "website": "https://prunellidifiumorbu.fr/les-marches-alimentaires/",
+   "iri:src": "Mairie de Prunelli-di-Fiumorbo",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5905660989"
+  ]
+ },
+ {
+  "i": "iri-m-31390-mo",
+  "lat": 43.08602,
+  "lon": 0.5674,
+  "t": {
+   "name": "Marché de Montréjeau",
+   "addr:city": "Montréjeau",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.mairie-montrejeau.com/fr/economie/notre-marche-et-nos-foires",
+   "iri:src": "Mairie de Montréjeau",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444957659"
+  ]
+ },
+ {
+  "i": "iri-m-31488-sa",
+  "lat": 43.66512,
+  "lon": 1.50614,
+  "t": {
+   "name": "Marché de Saint-Jean",
+   "addr:city": "Saint-Jean",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.mairie-saintjean.fr/mes-sorties-mes-loisirs/le-marche/",
+   "iri:src": "Mairie de Saint-Jean",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7447429191"
+  ]
+ },
+ {
+  "i": "iri-m-40021-tu",
+  "lat": 43.79883,
+  "lon": -1.30262,
+  "t": {
+   "name": "Marché d'Azur",
+   "addr:city": "Azur",
+   "addr:street": "Place de l'Église",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.mairie-azur.fr/vie-locale/vie-economique/marche-hebdomadaire",
+   "iri:src": "Mairie d'Azur",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8479595358"
+  ]
+ },
+ {
+  "i": "iri-m-40152-fr-08-00-13-00",
+  "lat": 43.97022,
+  "lon": -1.0926,
+  "t": {
+   "name": "Marché de Lesperon",
+   "addr:city": "Lesperon",
+   "opening_hours": "Le vendredi, de 8 h à 13 h",
+   "iri:oh": "Fr 08:00-13:00",
+   "website": "https://www.lesperon.fr/decouvrir-lesperon/le-marche-de-lesperon",
+   "iri:src": "Mairie de Lesperon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8718477332"
+  ]
+ },
+ {
+  "i": "iri-m-40333-su",
+  "lat": 43.97533,
+  "lon": -0.73711,
+  "t": {
+   "name": "Marché de Ygos St Saturnin",
+   "addr:city": "Ygos-Saint-Saturnin",
+   "addr:street": "Place du Marché",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.ygos.fr/patrimoine/le-marche-local",
+   "iri:src": "Mairie d'Ygos-Saint-Saturnin",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node1915284292"
+  ]
+ },
+ {
+  "i": "iri-m-42279-sa",
+  "lat": 45.49933,
+  "lon": 4.23958,
+  "t": {
+   "name": "Halle du Marché",
+   "addr:city": "Saint-Just-Saint-Rambert",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.stjust-strambert.fr/infos-pratiques-et-demarches/economie/marches/",
+   "iri:src": "Mairie de Saint-Just-Saint-Rambert",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way158874452"
+  ]
+ },
+ {
+  "i": "iri-m-88029-fr-07-00-12-30",
+  "lat": 47.9997,
+  "lon": 6.26202,
+  "t": {
+   "name": "Marché Hebdomadaire de La Vôge-les-Bains",
+   "addr:city": "La Vôge-les-Bains",
+   "addr:street": "Place de la Fête",
+   "opening_hours": "Le vendredi, de 7 h à 12 h 30",
+   "iri:oh": "Fr 07:00-12:30",
+   "website": "https://www.lavogelesbains.fr/marches/",
+   "iri:src": "Mairie de La Vôge-les-Bains",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11747975717"
+  ]
+ },
+ {
+  "i": "iri-m-22143-we",
+  "lat": 48.59681,
+  "lon": -2.2913,
+  "t": {
+   "name": "Marché de Matignon",
+   "addr:city": "Matignon",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://mairie-matignon.fr/",
+   "iri:src": "Mairie de Matignon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12160053671"
+  ]
+ },
+ {
+  "i": "iri-m-26333-th-07-00-12-00",
+  "lat": 45.17958,
+  "lon": 4.81525,
+  "t": {
+   "name": "Marché de Saint-Vallier",
+   "addr:city": "Saint-Vallier",
+   "opening_hours": "Le jeudi, de 7 h à 12 h",
+   "iri:oh": "Th 07:00-12:00",
+   "website": "https://www.saintvallier.fr/infos-pratiques/marche-hebdomadaire",
+   "iri:src": "Mairie de Saint-Vallier",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way90119321"
+  ]
+ },
+ {
+  "i": "iri-m-31303-tu",
+  "lat": 43.35548,
+  "lon": 1.23994,
+  "t": {
+   "name": "Marché de Longages",
+   "addr:city": "Longages",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.longages.fr/le-marche-de-longages-prend-ses-quartiers-dhiver/",
+   "iri:src": "Mairie de Longages",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7444749792"
+  ]
+ },
+ {
+  "i": "iri-m-33162-su",
+  "lat": 44.86844,
+  "lon": -0.63515,
+  "t": {
+   "name": "Marché de Migron",
+   "addr:city": "Eysines",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.eysines.fr/infos-pratiques/economie-emploi/entreprises-commerces/les-marches-de-plein-air/",
+   "iri:src": "Mairie d'Eysines",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node3283095735"
+  ]
+ },
+ {
+  "i": "iri-m-40110-th",
+  "lat": 43.64042,
+  "lon": -0.37792,
+  "t": {
+   "name": "Marché de Geaune",
+   "addr:city": "Geaune",
+   "addr:street": "Place de l'Hôtel de Ville",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://geaune.fr/fr/rb/242946/marche-3",
+   "iri:src": "Mairie de Geaune",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9341072323"
+  ]
+ },
+ {
+  "i": "iri-m-45327-fr",
+  "lat": 47.97523,
+  "lon": 2.10314,
+  "t": {
+   "name": "Marché de Traînou",
+   "addr:city": "Traînou",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://mairie-trainou.fr/decouvrir-trainou/equipements-et-loisirs/le-marche-de-trainou/",
+   "iri:src": "Mairie de Traînou",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1315388259"
+  ]
+ },
+ {
+  "i": "iri-m-47179-th",
+  "lat": 44.48311,
+  "lon": 0.94347,
+  "t": {
+   "name": "Marché de Monsempron-Libos",
+   "addr:city": "Monsempron-Libos",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.monsempronlibos.fr/",
+   "iri:src": "Mairie de Monsempron-Libos",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way191385427"
+  ]
+ },
+ {
+  "i": "iri-m-50074-fr",
+  "lat": 48.7242,
+  "lon": -1.16792,
+  "t": {
+   "name": "Marché de Brécey",
+   "addr:city": "Brécey",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.brecey.fr/",
+   "iri:src": "Mairie de Brécey",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node1950902933"
+  ]
+ },
+ {
+  "i": "iri-m-62588-sa-09-00-13-00",
+  "lat": 50.46135,
+  "lon": 1.76007,
+  "t": {
+   "name": "Marché de Montreuil-sur-Mer",
+   "addr:city": "Montreuil-sur-Mer",
+   "opening_hours": "Le samedi, de 9 h à 13 h",
+   "iri:oh": "Sa 09:00-13:00",
+   "website": "https://www.ville-montreuil-sur-mer.fr/marche-hebdomadaire/",
+   "iri:src": "Mairie de Montreuil-sur-Mer",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5272437942"
+  ]
+ },
+ {
+  "i": "iri-m-87041-sa",
+  "lat": 46.133,
+  "lon": 1.27588,
+  "t": {
+   "name": "Marché Châteauponsac",
+   "addr:city": "Châteauponsac",
+   "addr:street": "Place des Tilleuls",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://chateauponsac.fr/fr/mk/1644112/3837/marche-du-samedi-matin-2",
+   "iri:src": "Mairie de Châteauponsac",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10781864292"
+  ]
+ },
+ {
+  "i": "iri-m-89021-fr",
+  "lat": 47.48194,
+  "lon": 3.75822,
+  "t": {
+   "name": "Marché d'Asquins",
+   "addr:city": "Asquins",
+   "opening_hours": "Le vendredi après-midi ou soir",
+   "iri:oh": "Fr",
+   "website": "https://www.asquins.fr/",
+   "iri:src": "Mairie d'Asquins",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node14000043766"
+  ]
+ },
+ {
+  "i": "iri-m-03118-we-08-00-12-00",
+  "lat": 46.1017,
+  "lon": 3.19758,
+  "t": {
+   "name": "Marché du mercredi",
+   "addr:city": "Gannat",
+   "opening_hours": "Le mercredi, de 8 h à 12 h",
+   "iri:oh": "We 08:00-12:00",
+   "website": "https://ville-gannat.fr/sortir/les-marches/",
+   "iri:src": "Mairie de Gannat",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1419952556"
+  ]
+ },
+ {
+  "i": "iri-m-03118-sa",
+  "lat": 46.09986,
+  "lon": 3.20124,
+  "t": {
+   "name": "Marché couvert de Gannat",
+   "addr:city": "Gannat",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://ville-gannat.fr/sortir/les-marches/",
+   "iri:src": "Mairie de Gannat",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way387250925"
+  ]
+ },
+ {
+  "i": "iri-m-07117-su",
+  "lat": 44.46479,
+  "lon": 4.21497,
+  "t": {
+   "name": "Marché dimanche matin",
+   "addr:city": "Lablachère",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.lablachere.fr/tourisme-et-loisirs/guide-des-marches/",
+   "iri:src": "Mairie de Lablachère",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11935045238"
+  ]
+ },
+ {
+  "i": "iri-m-11116-tu-fr-sa",
+  "lat": 43.24447,
+  "lon": 2.99977,
+  "t": {
+   "name": "Marché public",
+   "addr:city": "Cuxac-d'Aude",
+   "opening_hours": "Les mardis, vendredis et samedis matin",
+   "iri:oh": "Tu,Fr,Sa",
+   "website": "https://www.cuxacdaude.fr/mes-loisirs/marches",
+   "iri:src": "Mairie de Cuxac-d'Aude",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way237802779"
+  ]
+ },
+ {
+  "i": "iri-m-23079-fr",
+  "lat": 45.88355,
+  "lon": 2.17314,
+  "t": {
+   "name": "Marché de Felletin",
+   "addr:city": "Felletin",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.felletin.fr/marche-confinement-3/",
+   "iri:src": "Mairie de Felletin",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7332339751"
+  ]
+ },
+ {
+  "i": "iri-m-31473-th",
+  "lat": 43.7818,
+  "lon": 1.19506,
+  "t": {
+   "name": "Marché de Saint-Cézert",
+   "addr:city": "Saint-Cézert",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://mairie-saintcezert.fr/fr/dossier-des-actualites/petit-marche.html",
+   "iri:src": "Mairie de Saint-Cézert",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7447429244"
+  ]
+ },
+ {
+  "i": "iri-m-31582-fr-08-00-12-30",
+  "lat": 43.39914,
+  "lon": 1.71816,
+  "t": {
+   "name": "Marché de Villefranche-de-Lauragais",
+   "addr:city": "Villefranche-de-Lauragais",
+   "opening_hours": "Le vendredi, de 8 h à 12 h 30",
+   "iri:oh": "Fr 08:00-12:30",
+   "website": "https://www.mairie-villefranchedelauragais.fr/cadre-de-vie-urbanisme/le-marche/",
+   "iri:src": "Mairie de Villefranche-de-Lauragais",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7447387739"
+  ]
+ },
+ {
+  "i": "iri-m-33036-sa-08-00-13-00",
+  "lat": 44.43147,
+  "lon": -0.21151,
+  "t": {
+   "name": "Marché de Bazas",
+   "addr:city": "Bazas",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.ville-bazas.fr/marche/le-marche/",
+   "iri:src": "Mairie de Bazas",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way603759826"
+  ]
+ },
+ {
+  "i": "iri-m-33225-su",
+  "lat": 44.56703,
+  "lon": -0.41519,
+  "t": {
+   "name": "Marché de Landiras",
+   "addr:city": "Landiras",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.landiras.fr/vie-locale/le-marche-du-dimanche/",
+   "iri:src": "Mairie de Landiras",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way640986217"
+  ]
+ },
+ {
+  "i": "iri-m-34217-su-08-00-13-00",
+  "lat": 43.69794,
+  "lon": 3.86431,
+  "t": {
+   "name": "Marché de Prades",
+   "addr:city": "Prades-le-Lez",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.prades-le-lez.fr/Marche-hebdomadaire/211/",
+   "iri:src": "Mairie de Prades-le-Lez",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node13188323614"
+  ]
+ },
+ {
+  "i": "iri-m-37130-mo-08-00-12-00",
+  "lat": 47.04351,
+  "lon": 0.81756,
+  "t": {
+   "name": "Marché Place de l'Eglise",
+   "addr:city": "Ligueil",
+   "addr:street": "Place de l'Eglise",
+   "opening_hours": "Le lundi, de 8 h à 12 h",
+   "iri:oh": "Mo 08:00-12:00",
+   "website": "https://www.ville-ligueil.fr/vivre-au-quotidien/decouvrir/marche-et-commerces/",
+   "iri:src": "Mairie de Ligueil",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way784760527"
+  ]
+ },
+ {
+  "i": "iri-m-40001-tu-sa-07-30-13-00",
+  "lat": 43.69955,
+  "lon": -0.26264,
+  "t": {
+   "name": "Marché d'Aire-sur-l'Adour",
+   "addr:city": "Aire-sur-l'Adour",
+   "addr:street": "Rue Henri Labeyrie",
+   "opening_hours": "Les mardis et samedis, de 7 h 30 à 13 h",
+   "iri:oh": "Tu,Sa 07:30-13:00",
+   "website": "https://www.aire-sur-adour.fr/commerces-et-voies-vertes/marche-couvert/",
+   "iri:src": "Mairie d'Aire-sur-l'Adour",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way151921931"
+  ]
+ },
+ {
+  "i": "iri-m-40126-sa-08-00-12-00",
+  "lat": 43.70238,
+  "lon": -0.92778,
+  "t": {
+   "name": "Marché de Hinx",
+   "addr:city": "Hinx",
+   "addr:street": "Place des arènes",
+   "opening_hours": "Le samedi, de 8 h à 12 h",
+   "iri:oh": "Sa 08:00-12:00",
+   "website": "https://www.hinx.fr/agenda-et-actualites/les-actus-du-village/le-marche-hebdomadaire",
+   "iri:src": "Mairie de Hinx",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8479316915"
+  ]
+ },
+ {
+  "i": "iri-m-45147-su-08-00-13-00",
+  "lat": 47.93196,
+  "lon": 1.92294,
+  "t": {
+   "name": "Marché stade Jacques Duclos",
+   "addr:city": "Fleury-les-Aubrais",
+   "addr:street": "Rue Pablo Picasso",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.fleurylesaubrais.fr/mon-quotidien/vie-economique/marche/",
+   "iri:src": "Mairie de Fleury-les-Aubrais",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way796364323"
+  ]
+ },
+ {
+  "i": "iri-m-49194-fr-su",
+  "lat": 47.45585,
+  "lon": -0.2724,
+  "t": {
+   "name": "Marché de Mazé-Milon",
+   "addr:city": "Mazé-Milon",
+   "opening_hours": "Les vendredis et dimanches matin",
+   "iri:oh": "Fr,Su",
+   "website": "https://www.maze-milon.fr/marches-hebdomadaires/",
+   "iri:src": "Mairie de Mazé-Milon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node2565102520"
+  ]
+ },
+ {
+  "i": "iri-m-59553-we-15-30-19-00",
+  "lat": 50.59006,
+  "lon": 2.96332,
+  "t": {
+   "name": "Marché de Santes",
+   "addr:city": "Santes",
+   "addr:street": "Avenue Albert Bernard",
+   "opening_hours": "Le mercredi, de 15 h 30 à 19 h",
+   "iri:oh": "We 15:30-19:00",
+   "website": "https://santes.fr/marche",
+   "iri:src": "Mairie de Santes",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1034270367"
+  ]
+ },
+ {
+  "i": "iri-m-64513-sa",
+  "lat": 43.39929,
+  "lon": -0.93885,
+  "t": {
+   "name": "Marché de Sauveterre-de-Béarn",
+   "addr:city": "Sauveterre-de-Béarn",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.sauveterre-de-bearn.fr/vivre-a-sauveterre/marche-hebdomadaire/",
+   "iri:src": "Mairie de Sauveterre-de-Béarn",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11866499362"
+  ]
+ },
+ {
+  "i": "iri-m-70550-th-sa",
+  "lat": 47.62181,
+  "lon": 6.1596,
+  "t": {
+   "name": "Marché de Vesoul",
+   "addr:city": "Vesoul",
+   "opening_hours": "Les jeudis et samedis matin",
+   "iri:oh": "Th,Sa",
+   "website": "https://www.vesoul.fr/au-quotidien/marches-hebdomadaires.html",
+   "iri:src": "Mairie de Vesoul",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way114032890"
+  ]
+ },
+ {
+  "i": "iri-m-76482-fr-13-30-18-00",
+  "lat": 49.87119,
+  "lon": 1.04832,
+  "t": {
+   "name": "Marché d'Offranville",
+   "addr:city": "Offranville",
+   "opening_hours": "Le vendredi, de 13 h 30 à 18 h",
+   "iri:oh": "Fr 13:30-18:00",
+   "website": "https://www.offranville.fr/vivre-a-offranville/le-marche",
+   "iri:src": "Mairie d'Offranville",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7523547142"
+  ]
+ },
+ {
+  "i": "iri-m-82125-su",
+  "lat": 43.95908,
+  "lon": 1.23118,
+  "t": {
+   "name": "Halle du marché",
+   "addr:city": "Montech",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.ville-montech.fr/vie-pratique/marches",
+   "iri:src": "Mairie de Montech",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way206118686"
+  ]
+ },
+ {
+  "i": "iri-m-88428-th",
+  "lat": 48.31731,
+  "lon": 6.88747,
+  "t": {
+   "name": "Marché de Saint-Michel-sur-Meurthe",
+   "addr:city": "Saint-Michel-sur-Meurthe",
+   "addr:street": "Place Georges Phélipeaux",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.mairie-stmichelsurmeurthe.fr/articles/marche-communal/",
+   "iri:src": "Mairie de Saint-Michel-sur-Meurthe",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11822038038"
+  ]
+ },
+ {
+  "i": "iri-m-03132-we",
+  "lat": 46.37938,
+  "lon": 3.59126,
+  "t": {
+   "name": "Marché Jaligny-sur-Besbre",
+   "addr:city": "Jaligny-sur-Besbre",
+   "addr:street": "Rue du Château",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.jaligny-sur-besbre.fr/actualite/acces-au-cabinet-medical-lagence-postale-les-mercredis-de-marche-a-jaligny/",
+   "iri:src": "Mairie de Jaligny-sur-Besbre",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node10917872469",
+   "way536442109"
+  ]
+ },
+ {
+  "i": "iri-m-09042-th",
+  "lat": 43.01278,
+  "lon": 1.42883,
+  "t": {
+   "name": "Champs de Mars : marché le jeudi",
+   "addr:city": "La Bastide-de-Sérou",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://mairielabastidedeserou.fr/",
+   "iri:src": "Mairie de La Bastide-de-Sérou",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node1403099854"
+  ]
+ },
+ {
+  "i": "iri-m-15162-sa",
+  "lat": 45.28389,
+  "lon": 2.65489,
+  "t": {
+   "name": "Marché de Riom-ès-Montagnes",
+   "addr:city": "Riom-ès-Montagnes",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.ville-riom-es-montagnes.fr/les-marches-riom-es-montagnes",
+   "iri:src": "Mairie de Riom-ès-Montagnes",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way299894972"
+  ]
+ },
+ {
+  "i": "iri-m-31365-su",
+  "lat": 43.12821,
+  "lon": 1.26795,
+  "t": {
+   "name": "Marché de Montbrun-Bocage",
+   "addr:city": "Montbrun-Bocage",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://mairie-montbrun-bocage.fr/reglement-du-marche-communal-de-montbrun-bocage-2/",
+   "iri:src": "Mairie de Montbrun-Bocage",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node4780332036"
+  ]
+ },
+ {
+  "i": "iri-m-40002-su-08-00-13-00",
+  "lat": 43.59203,
+  "lon": -0.74742,
+  "t": {
+   "name": "Marché d'Amou",
+   "addr:city": "Amou",
+   "addr:street": "Place de la Técouère",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.amou.fr/Actualites-et-evenements/Sur-vos-agendas/Marche31",
+   "iri:src": "Mairie d'Amou",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8408626900"
+  ]
+ },
+ {
+  "i": "iri-m-45173-we",
+  "lat": 47.86608,
+  "lon": 2.12265,
+  "t": {
+   "name": "Marché de la Halle",
+   "addr:city": "Jargeau",
+   "addr:street": "Rue Gambetta",
+   "opening_hours": "Le mercredi après-midi ou soir",
+   "iri:oh": "We",
+   "website": "https://www.jargeau.fr/",
+   "iri:src": "Mairie de Jargeau",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way91420462"
+  ]
+ },
+ {
+  "i": "iri-m-46173-su",
+  "lat": 44.39762,
+  "lon": 1.77043,
+  "t": {
+   "name": "Marché de Limogne-en-Quercy",
+   "addr:city": "Limogne-en-Quercy",
+   "addr:street": "Place du Marché",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://mairie-limogne.fr/",
+   "iri:src": "Mairie de Limogne-en-Quercy",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node13006522166",
+   "node14299423949"
+  ]
+ },
+ {
+  "i": "iri-m-47310-we-sa",
+  "lat": 44.38983,
+  "lon": 0.30956,
+  "t": {
+   "name": "Marché de Tonneins",
+   "addr:city": "Tonneins",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "website": "https://www.mairie-tonneins.fr/1/vivre-a-tonneins/les-marches",
+   "iri:src": "Mairie de Tonneins",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node14353243856"
+  ]
+ },
+ {
+  "i": "iri-m-49201-sa-08-30-12-30",
+  "lat": 47.40162,
+  "lon": -0.27017,
+  "t": {
+   "name": "Marché de La Ménitré",
+   "addr:city": "La Ménitré",
+   "opening_hours": "Le samedi, de 8 h 30 à 12 h 30",
+   "iri:oh": "Sa 08:30-12:30",
+   "website": "https://www.lamenitre.fr/marche-hebdomadaire/",
+   "iri:src": "Mairie de La Ménitré",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5996565151"
+  ]
+ },
+ {
+  "i": "iri-m-59042-fr-16-00-19-00",
+  "lat": 50.5488,
+  "lon": 3.25618,
+  "t": {
+   "name": "Marché Couvert de Bachy",
+   "addr:city": "Bachy",
+   "opening_hours": "Le vendredi, de 16 h à 19 h",
+   "iri:oh": "Fr 16:00-19:00",
+   "website": "https://mairie-bachy.fr/",
+   "iri:src": "Mairie de Bachy",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9063779948"
+  ]
+ },
+ {
+  "i": "iri-m-09261-sa",
+  "lat": 42.98274,
+  "lon": 1.14602,
+  "t": {
+   "name": "Place du Marché",
+   "addr:city": "Saint-Girons",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.ville-st-girons.fr/./marche-et-commerce/",
+   "iri:src": "Mairie de Saint-Girons",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way48676111"
+  ]
+ },
+ {
+  "i": "iri-m-16166-sa-08-30-13-00",
+  "lat": 45.66402,
+  "lon": 0.19731,
+  "t": {
+   "name": "Marché Couvert",
+   "addr:city": "L'Isle-d'Espagnac",
+   "opening_hours": "Le samedi, de 8 h 30 à 13 h",
+   "iri:oh": "Sa 08:30-13:00",
+   "website": "https://lisledespagnac.fr/votre-quotidien/marche/",
+   "iri:src": "Mairie de L'Isle-d'Espagnac",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way301889199"
+  ]
+ },
+ {
+  "i": "iri-m-31506-sa",
+  "lat": 43.55261,
+  "lon": 1.53407,
+  "t": {
+   "name": "Marché de Saint-Orens",
+   "addr:city": "Saint-Orens-de-Gameville",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.ville-saint-orens.fr/commerces-et-vie-economique/consommer-local/marche-de-plein-vent/",
+   "iri:src": "Mairie de Saint-Orens-de-Gameville",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7447429114"
+  ]
+ },
+ {
+  "i": "iri-m-33111-su",
+  "lat": 44.57729,
+  "lon": -0.1434,
+  "t": {
+   "name": "Marché de Caudrot",
+   "addr:city": "Caudrot",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.caudrot.fr/2025/04/18/marche-de-caudrot/",
+   "iri:src": "Mairie de Caudrot",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9070798857"
+  ]
+ },
+ {
+  "i": "iri-m-45004-su-08-00-12-00",
+  "lat": 47.97518,
+  "lon": 2.76626,
+  "t": {
+   "name": "Marché Amilly",
+   "addr:city": "Amilly",
+   "opening_hours": "Le dimanche, de 8 h à 12 h",
+   "iri:oh": "Su 08:00-12:00",
+   "website": "https://amilly.com/mon-quotidien/cadre-de-vie/marches-foire/",
+   "iri:src": "Mairie d'Amilly",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way95655009"
+  ]
+ },
+ {
+  "i": "iri-m-49323-su-08-00-13-00",
+  "lat": 47.52012,
+  "lon": -0.47139,
+  "t": {
+   "name": "Marché de Verrières-en-Anjou",
+   "addr:city": "Verrières-en-Anjou",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.verrieresenanjou.fr/marches-hebdomadaires/",
+   "iri:src": "Mairie de Verrières-en-Anjou",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way206850158"
+  ]
+ },
+ {
+  "i": "iri-m-56170-fr",
+  "lat": 48.14564,
+  "lon": -3.38892,
+  "t": {
+   "name": "marché de Plouray",
+   "addr:city": "Plouray",
+   "addr:street": "Rue de l'Ellé",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://plouray.bzh/marche",
+   "iri:src": "Mairie de Plouray",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12896570206"
+  ]
+ },
+ {
+  "i": "iri-m-58086-we-su",
+  "lat": 47.40993,
+  "lon": 2.92549,
+  "t": {
+   "name": "Marché de Cosne-Cours-sur-Loire",
+   "addr:city": "Cosne-Cours-sur-Loire",
+   "opening_hours": "Les mercredis et dimanches matin",
+   "iri:oh": "We,Su",
+   "website": "https://mairiecosnesurloire.fr/vie-quotidienne/cadre-de-vie/le-marche/",
+   "iri:src": "Mairie de Cosne-Cours-sur-Loire",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node6764088989"
+  ]
+ },
+ {
+  "i": "iri-m-89419-sa",
+  "lat": 47.73483,
+  "lon": 3.29477,
+  "t": {
+   "name": "Marché de Toucy",
+   "addr:city": "Toucy",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.ville-toucy.fr/",
+   "iri:src": "Mairie de Toucy",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node6468354909"
+  ]
+ },
+ {
+  "i": "iri-m-16028-th",
+  "lat": 45.47298,
+  "lon": -0.15555,
+  "t": {
+   "name": "Marché de Barbezieux-Saint-Hilaire",
+   "addr:city": "Barbezieux-Saint-Hilaire",
+   "addr:street": "Rue Sadi Carnot",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://mairie-barbezieux.fr/agenda/marche/",
+   "iri:src": "Mairie de Barbezieux-Saint-Hilaire",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node7380375983"
+  ]
+ },
+ {
+  "i": "iri-m-79170-we-sa",
+  "lat": 46.19636,
+  "lon": -0.67064,
+  "t": {
+   "name": "Marché",
+   "addr:city": "Mauzé-sur-le-Mignon",
+   "opening_hours": "Les mercredis et samedis matin",
+   "iri:oh": "We,Sa",
+   "website": "https://www.ville-mauze-mignon.fr/les-activites/marche-foire/",
+   "iri:src": "Mairie de Mauzé-sur-le-Mignon",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node2703456944"
+  ]
+ },
+ {
+  "i": "iri-m-82189-su-08-00-13-30",
+  "lat": 44.18992,
+  "lon": 1.28503,
+  "t": {
+   "name": "Marché de plein vent",
+   "addr:city": "Vazerac",
+   "opening_hours": "Le dimanche, de 8 h à 13 h 30",
+   "iri:oh": "Su 08:00-13:30",
+   "website": "https://www.vazerac.fr/vie-pratique/marche-de-plein-vent",
+   "iri:src": "Mairie de Vazerac",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node13380758029"
+  ]
+ },
+ {
+  "i": "iri-m-95430-fr-su-08-00-13-00",
+  "lat": 49.07022,
+  "lon": 2.31375,
+  "t": {
+   "name": "Marché de Montsoult",
+   "addr:city": "Montsoult",
+   "opening_hours": "Les vendredis et dimanches, de 8 h à 13 h",
+   "iri:oh": "Fr,Su 08:00-13:00",
+   "website": "https://montsoult.fr/informer/le-marche/",
+   "iri:src": "Mairie de Montsoult",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way407437497"
+  ]
+ },
+ {
+  "i": "iri-m-01238-su",
+  "lat": 45.90987,
+  "lon": 4.83259,
+  "t": {
+   "name": "Marché de Massieux",
+   "addr:city": "Massieux",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.mairie-de-massieux.com/notre-marche/",
+   "iri:src": "Mairie de Massieux",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node9862856601"
+  ]
+ },
+ {
+  "i": "iri-m-21425-fr-08-00-12-00",
+  "lat": 47.62147,
+  "lon": 4.335,
+  "t": {
+   "name": "Halles du marché",
+   "addr:city": "Montbard",
+   "opening_hours": "Le vendredi, de 8 h à 12 h",
+   "iri:oh": "Fr 08:00-12:00",
+   "website": "https://www.montbard.fr/le-marche/",
+   "iri:src": "Mairie de Montbard",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way1188725105"
+  ]
+ },
+ {
+  "i": "iri-m-34090-su-07-00-13-00",
+  "lat": 43.66669,
+  "lon": 3.92645,
+  "t": {
+   "name": "Le Mas du Pont fait son marché",
+   "addr:city": "Le Crès",
+   "opening_hours": "Le dimanche, de 7 h à 13 h",
+   "iri:oh": "Su 07:00-13:00",
+   "website": "https://www.lecres.fr/Marche-du-Cres-/592/",
+   "iri:src": "Mairie du Crès",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way422719120"
+  ]
+ },
+ {
+  "i": "iri-m-38317-su-08-00-13-00",
+  "lat": 45.12487,
+  "lon": 5.69442,
+  "t": {
+   "name": "Marché de Pont-de-Claix",
+   "addr:city": "Le Pont-de-Claix",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.pontdeclaix.fr/marche",
+   "iri:src": "Mairie du Pont-de-Claix",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node5713163105"
+  ]
+ },
+ {
+  "i": "iri-m-39160-sa",
+  "lat": 46.80206,
+  "lon": 5.45172,
+  "t": {
+   "name": "Petit marché de producteurs",
+   "addr:city": "Commenailles",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.commenailles.fr/actualites/1077632",
+   "iri:src": "Mairie de Commenailles",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node12055030409"
+  ]
+ },
+ {
+  "i": "iri-m-49355-we-07-30-13-00",
+  "lat": 47.12178,
+  "lon": -0.78705,
+  "t": {
+   "name": "Marché Hebdomadaire",
+   "addr:city": "Trémentines",
+   "opening_hours": "Le mercredi, de 7 h 30 à 13 h",
+   "iri:oh": "We 07:30-13:00",
+   "website": "https://trementines.com/vie-economique/le-marche/",
+   "iri:src": "Mairie de Trémentines",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node8094423060"
+  ]
+ },
+ {
+  "i": "iri-m-62318-tu-fr",
+  "lat": 50.51392,
+  "lon": 1.63875,
+  "t": {
+   "name": "Marché d'Étaples",
+   "addr:city": "Étaples",
+   "addr:street": "Place du Général de Gaulle",
+   "opening_hours": "Les mardis et vendredis matin",
+   "iri:oh": "Tu,Fr",
+   "website": "https://etaples-sur-mer.fr/vie-pratique/marches/",
+   "iri:src": "Mairie d'Étaples",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node13161860348"
+  ]
+ },
+ {
+  "i": "iri-m-77468-sa",
+  "lat": 48.84968,
+  "lon": 2.65328,
+  "t": {
+   "name": "Marché de Torcy",
+   "addr:city": "Torcy",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.ville-torcy.fr/2024/06/10/le-marche-de-torcy/",
+   "iri:src": "Mairie de Torcy",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way115324616"
+  ]
+ },
+ {
+  "i": "iri-m-84087-su",
+  "lat": 44.12623,
+  "lon": 4.79643,
+  "t": {
+   "name": "Marché aux primeurs",
+   "addr:city": "Orange",
+   "opening_hours": "Le dimanche matin",
+   "iri:oh": "Su",
+   "website": "https://www.ville-orange.fr/marches/",
+   "iri:src": "Mairie d'Orange",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way78534316"
+  ]
+ },
+ {
+  "i": "iri-m-86213-fr",
+  "lat": 46.4201,
+  "lon": 0.04006,
+  "t": {
+   "name": "Marché de Rouillé",
+   "addr:city": "Rouillé",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://www.rouille.fr/vivre-a-rouille/vie-economique/le-marche/",
+   "iri:src": "Mairie de Rouillé",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way85035184"
+  ]
+ },
+ {
+  "i": "iri-m-88115-mo-07-00-12-00",
+  "lat": 48.17245,
+  "lon": 6.8787,
+  "t": {
+   "name": "Marché Hebdomadaire de Corcieux",
+   "addr:city": "Corcieux",
+   "addr:street": "Place de la Mairie",
+   "opening_hours": "Le lundi, de 7 h à 12 h",
+   "iri:oh": "Mo 07:00-12:00",
+   "website": "https://mairie-corcieux.fr/vivre-a-corcieux/economie/marches/",
+   "iri:src": "Mairie de Corcieux",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "node11748400351"
+  ]
+ },
+ {
+  "i": "iri-m-95176-we-sa",
+  "lat": 48.97476,
+  "lon": 2.19917,
+  "t": {
+   "name": "Marché couvert",
+   "addr:city": "Cormeilles-en-Parisis",
+   "addr:street": "Avenue Maurice Berteaux",
+   "opening_hours": "Les mercredis et samedis",
+   "iri:oh": "We,Sa",
+   "website": "https://www.ville-cormeilles95.fr/mon-marche/",
+   "iri:src": "Mairie de Cormeilles-en-Parisis",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way306581788"
+  ]
+ },
+ {
   "i": "iri-r-14-14754-place-de-la-fontaine",
   "lat": 49.31405,
   "lon": 0.0078,
@@ -10953,20 +14949,6 @@
    "website": "http://www.lucenay-les-aix.fr/",
    "iri:src": "OT Sud Nivernais (DATAtourisme)",
    "iri:vu": "2025-08-20"
-  }
- },
- {
-  "i": "iri-dt-01c59964",
-  "lat": 44.40071,
-  "lon": 1.76353,
-  "t": {
-   "name": "Marché à Limogne-En-Quercy",
-   "addr:city": "Limogne-en-Quercy",
-   "opening_hours": "Le dimanche, de 8 h 30 à 12 h",
-   "iri:oh": "Su 08:30-12:00",
-   "description": "<p>En hiver : environ 30 exposants, En été : environ 40 exposants.</p>",
-   "iri:src": "OT Cahors - Vallée du Lot (DATAtourisme)",
-   "iri:vu": "2026-10-23"
   }
  },
  {
@@ -20119,10 +24101,7 @@
    "description": "<p>Les marchés aux paniers s&#39;inscrivent dans le mythe et la tradition de la truffe",
    "iri:src": "OT CVL Saint-Cirq-Lapopie (DATAtourisme)",
    "iri:vu": "2026-12-11"
-  },
-  "remplace": [
-   "node14299423949"
-  ]
+  }
  },
  {
   "i": "iri-dt-4a53d519",
