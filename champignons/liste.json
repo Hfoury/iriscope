@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "especes": [
+  {
+   "n": "Pied bleu",
+   "e": "🟣",
+   "m": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "mr": {
+    "montagne": [
+     10,
+     11
+    ]
+   },
+   "r": [
+    "ouest",
+    "nord",
+    "sudouest",
+    "montagne",
+    "med"
+   ],
+   "w": "bois de feuillus et de conifères, sur les feuilles et les aiguilles tombées, après les premiers froids",
+   "d": "Cortinaires violets, à rejeter : plus foncés, avec des restes de voile en toile d'araignée sous le chapeau. Laisse les vieux pieds bleus, gelés ou gorgés d'eau, et cuis-le toujours bien.",
+   "photo": "lepista-nuda.jpg",
+   "credit": [
+    "Thomas Pruß",
+    "CC BY-SA",
+    "https://commons.wikimedia.org/wiki/Category:Lepista_nuda"
+   ]
+  }
+ ]
+}
