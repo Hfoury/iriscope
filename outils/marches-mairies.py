@@ -16,7 +16,9 @@ def text(h):
     h=re.sub(r'(?i)<br\s*/?>|</(p|li|div|h\d|tr|td)>','\n',h)
     t=html.unescape(re.sub(r'<[^>]+>',' ',h))
     return [re.sub(r'\s+',' ',l).strip() for l in t.split('\n') if l.strip()]
-JOURS=r'(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)'
+JOURS=r'(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag)'
+MOT=r'(march[eé]|markt|märt|maert)'
+HORS=r'(publics?|kerstmarkt|weihnachts|arbeitsmarkt|immobilienmarkt|woningmarkt|supermarkt|jobmarkt|marktplaats|stellenmarkt|wohnungsmarkt|flohmarkt|rommelmarkt)'
 out={}
 for cc,v in L.items():
     base=v['site']; res={'site':base,'pages':[]}
@@ -25,7 +27,7 @@ for cc,v in L.items():
     links=set()
     for m in re.finditer(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>',h):
         href,lab=m.group(1),re.sub(r'<[^>]+>','',m.group(2))
-        if re.search(r'march[eé]',href+' '+lab,re.I) and not re.search(r'march[eé]s?[-_ ]publics?|marches-publics|appel',href+' '+lab,re.I):
+        if re.search(MOT,href+' '+lab,re.I) and not re.search(r'march[eé]s?[-_ ]publics?|marches-publics|appel|'+HORS[1:-1],href+' '+lab,re.I):
             links.add(urllib.parse.urljoin(u,href))
     # plan du site : pages dont l'adresse parle de marché
     root=urllib.parse.urlsplit(u); root=f"{root.scheme}://{root.netloc}"
@@ -36,9 +38,9 @@ for cc,v in L.items():
         for s2 in subs:
             _,x=get(s2); time.sleep(1.2); locs+=re.findall(r'<loc>\s*([^<\s]+)\s*</loc>',x)
         for l in locs:
-            if re.search(r'march',l,re.I) and not re.search(r'publi|noel|no-l|appel|consult',l,re.I) and not l.endswith('.xml'): links.add(l)
+            if re.search(r'march|markt|m%C3%A4rt|maert',l,re.I) and not re.search(r'publi|noel|no-l|appel|consult|kerst|weihnacht|arbeitsmarkt|supermarkt',l,re.I) and not l.endswith('.xml'): links.add(l)
         if locs: break
-    for p in ('/marches','/marche','/le-marche','/les-marches','/marches/','/le-marche/','/les-marches/'):
+    for p in ('/marches','/marche','/le-marche','/les-marches','/markt','/markten','/weekmarkt','/wochenmarkt','/maerkte'):
         links.add(root+p)
     pages=[(u,h)]
     for l in sorted(links,key=len)[:12]:
@@ -48,8 +50,8 @@ for cc,v in L.items():
         keep=[]
         for line in text(ph):
             if len(line)>400: line=line[:400]
-            if re.search(r'march[eé]',line,re.I) and (re.search(JOURS,line,re.I) or re.search(r'\d{1,2} ?h',line)):
-                if not re.search(r'publics?',line,re.I): keep.append(line)
+            if re.search(MOT,line,re.I) and (re.search(JOURS,line,re.I) or re.search(r'\d{1,2} ?h|\d{1,2}[.:]\d\d ?(uur|uhr)?',line,re.I)):
+                if not re.search(HORS,line,re.I): keep.append(line)
         if keep: res['pages'].append({'url':pu,'lignes':keep[:25]})
     out[cc]=res
     print(v['commune'],len(res['pages']),flush=True)
