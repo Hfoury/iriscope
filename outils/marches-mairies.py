@@ -2,6 +2,9 @@
 # suit les liens qui parlent de marché, et garde les phrases qui donnent jour / lieu / heure du marché.
 import json,re,sys,time,urllib.request,urllib.parse,html
 L=json.load(open('outils/marches-mairies-liste.json'))
+import os
+K=int(os.environ.get('LOT','0')); N=int(os.environ.get('LOTS','1'))
+L={k:v for n,(k,v) in enumerate(sorted(L.items())) if n%N==K}
 UA={'User-Agent':'Mozilla/5.0 (IriScope verification marches; lecture lente)'}
 def get(u):
     try:
@@ -50,4 +53,4 @@ for cc,v in L.items():
         if keep: res['pages'].append({'url':pu,'lignes':keep[:25]})
     out[cc]=res
     print(v['commune'],len(res['pages']),flush=True)
-json.dump(out,open('marches-mairies-sortie.json','w'),ensure_ascii=False,indent=1)
+json.dump(out,open(f'marches-mairies-sortie-{K}.json','w'),ensure_ascii=False,indent=1)
