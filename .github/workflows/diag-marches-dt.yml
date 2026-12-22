@@ -5,6 +5,7 @@ name: Diag marches DATAtourisme
 on:
   push:
     branches: [diag-marches-dt]
+    paths: ['outils/marches-dt.mjs']
   workflow_dispatch:
 
 permissions:

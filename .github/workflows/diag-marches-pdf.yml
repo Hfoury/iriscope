@@ -1,0 +1,40 @@
+name: Diag marches PDF
+
+# Ponctuel (22 déc 2026) : télécharge les listes officielles de marchés publiées en PDF (agences départementales du tourisme)
+# et les met en images pour les relire. Résultat sur la branche diag-marches-pdf-sortie.
+on:
+  push:
+    branches: [diag-marches-dt]
+    paths: ['outils/marches-pdf.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Téléchargement et images
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1 || true
+          mkdir -p sortie
+          while IFS='|' read -r nom url; do
+            [ -z "$nom" ] && continue
+            curl -sL -A "Mozilla/5.0" -o "sortie/$nom.pdf" "$url" || continue
+            ls -la "sortie/$nom.pdf"
+            pdftotext -layout "sortie/$nom.pdf" "sortie/$nom.txt" || true
+            pdftoppm -r 110 -png "sortie/$nom.pdf" "sortie/$nom" || true
+          done < outils/marches-pdf.txt
+          ls -la sortie
+      - name: Publication
+        run: |
+          cd sortie
+          git init -q -b diag-marches-pdf-sortie
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "PDF marchés $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" diag-marches-pdf-sortie
