@@ -4,6 +4,7 @@
 // Écartés : copies d'OpenAgenda (Pays de la Loire Culture, Meudon, Île-de-France Nature, Haute-Garonne), Maisons de la
 // Région (réunions d'entreprise), agendas ministériels, bilans de subventions, bibliothèques de Nantes (sans coordonnées).
 import { AZENDA } from './azenda.mjs';
+import { AGENDAS_MAIRIES } from './mairies.mjs';
 import { TROPIQUES } from './tropiques.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -168,6 +169,8 @@ AGENDAS.push(
 AGENDAS.push(AZENDA);
 // Tropiques Atrium (Fort-de-France), accord écrit du 10 déc 2026, branché le 21 déc 2026 sur l'ordre d'Hervé : faits seuls + nom et lien.
 AGENDAS.push(TROPIQUES);
+// Mairies et offices de tourisme publics (règle d'Hervé du 22 déc 2026) : faits seuls, nom de la source et lien (outils/mairies.mjs).
+AGENDAS.push(...AGENDAS_MAIRIES);
 
 export async function lireAgendas(from, to) {
   const events = [], bilan = {};
