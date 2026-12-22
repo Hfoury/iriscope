@@ -24,9 +24,23 @@ for cc,v in L.items():
         href,lab=m.group(1),re.sub(r'<[^>]+>','',m.group(2))
         if re.search(r'march[eé]',href+' '+lab,re.I) and not re.search(r'march[eé]s?[-_ ]publics?|marches-publics|appel',href+' '+lab,re.I):
             links.add(urllib.parse.urljoin(u,href))
+    # plan du site : pages dont l'adresse parle de marché
+    root=urllib.parse.urlsplit(u); root=f"{root.scheme}://{root.netloc}"
+    for sm in ('/sitemap.xml','/wp-sitemap.xml','/sitemap_index.xml','/page-sitemap.xml'):
+        su,sh=get(root+sm); time.sleep(1.2)
+        locs=re.findall(r'<loc>\s*([^<\s]+)\s*</loc>',sh)
+        subs=[l for l in locs if l.endswith('.xml')][:15]
+        for s2 in subs:
+            _,x=get(s2); time.sleep(1.2); locs+=re.findall(r'<loc>\s*([^<\s]+)\s*</loc>',x)
+        for l in locs:
+            if re.search(r'march',l,re.I) and not re.search(r'publi|noel|no-l|appel|consult',l,re.I) and not l.endswith('.xml'): links.add(l)
+        if locs: break
+    for p in ('/marches','/marche','/le-marche','/les-marches','/marches/','/le-marche/','/les-marches/'):
+        links.add(root+p)
     pages=[(u,h)]
-    for l in list(links)[:6]:
-        pu,ph=get(l); time.sleep(1.7); pages.append((pu,ph))
+    for l in sorted(links,key=len)[:12]:
+        pu,ph=get(l); time.sleep(1.5)
+        if ph: pages.append((pu,ph))
     for pu,ph in pages:
         keep=[]
         for line in text(ph):

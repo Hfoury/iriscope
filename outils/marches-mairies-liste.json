@@ -1,4 +1,180 @@
 {
+ "56152": {
+  "commune": "Le Palais",
+  "site": "https://www.lepalais.fr/"
+ },
+ "56162": {
+  "commune": "Ploemeur",
+  "site": "https://www.ploemeur.com/"
+ },
+ "56166": {
+  "commune": "Plouay",
+  "site": "https://www.plouay.fr"
+ },
+ "56178": {
+  "commune": "Pontivy",
+  "site": "https://ville-pontivy.bzh/"
+ },
+ "56260": {
+  "commune": "Vannes",
+  "site": "https://www.mairie-vannes.fr"
+ },
+ "56003": {
+  "commune": "Arradon",
+  "site": "https://www.arradon.com/"
+ },
+ "56055": {
+  "commune": "Étel",
+  "site": "https://www.mairie-etel.fr/"
+ },
+ "56069": {
+  "commune": "Groix",
+  "site": "https://www.groix.fr/"
+ },
+ "56121": {
+  "commune": "Lorient",
+  "site": "https://www.lorient.bzh/"
+ },
+ "56075": {
+  "commune": "Guer",
+  "site": "https://www.ville-guer.fr/"
+ },
+ "56076": {
+  "commune": "Guern",
+  "site": "https://guern.fr/"
+ },
+ "56080": {
+  "commune": "Guilliers",
+  "site": "https://www.guilliers.fr/"
+ },
+ "56087": {
+  "commune": "Île-aux-Moines",
+  "site": "https://www.mairie-ileauxmoines.fr/"
+ },
+ "56262": {
+  "commune": "Le Bono",
+  "site": "https://www.lebono.fr/"
+ },
+ "56172": {
+  "commune": "Plumelec",
+  "site": "https://www.plumelec.org/"
+ },
+ "56190": {
+  "commune": "Réguiny",
+  "site": "https://www.reguiny.com/"
+ },
+ "56212": {
+  "commune": "Saint-Dolay",
+  "site": "https://www.saintdolay.fr/"
+ },
+ "56241": {
+  "commune": "Sauzon",
+  "site": "https://www.sauzon.fr/"
+ },
+ "56073": {
+  "commune": "Guémené-sur-Scorff",
+  "site": "https://guemene-sur-scorff.com/"
+ },
+ "56083": {
+  "commune": "Hennebont",
+  "site": "https://www.hennebont.bzh"
+ },
+ "56124": {
+  "commune": "Malestroit",
+  "site": "https://www.malestroit.bzh/"
+ },
+ "56001": {
+  "commune": "Allaire",
+  "site": "https://www.allaire.bzh"
+ },
+ "56042": {
+  "commune": "Colpo",
+  "site": "https://www.colpo.fr"
+ },
+ "56078": {
+  "commune": "Guidel",
+  "site": "https://www.guidel.bzh/"
+ },
+ "56081": {
+  "commune": "Guiscriff",
+  "site": "https://www.guiscriff.fr/"
+ },
+ "56101": {
+  "commune": "Languidic",
+  "site": "https://www.languidic.fr/"
+ },
+ "56161": {
+  "commune": "Ploemel",
+  "site": "https://www.ploemel.com/fr/"
+ },
+ "56163": {
+  "commune": "Ploërdut",
+  "site": "https://ploerdut.bzh/"
+ },
+ "56222": {
+  "commune": "Saint-Jean-Brévelay",
+  "site": "http://www.mairie-saint-jean-brevelay.fr"
+ },
+ "56090": {
+  "commune": "Inzinzac-Lochrist",
+  "site": "https://inzinzac-lochrist.fr"
+ },
+ "56091": {
+  "commune": "Josselin",
+  "site": "http://www.josselin.com"
+ },
+ "56061": {
+  "commune": "La Gacilly",
+  "site": "https://www.la-gacilly.fr/"
+ },
+ "56123": {
+  "commune": "Malansac",
+  "site": "https://www.malansac.fr/"
+ },
+ "56009": {
+  "commune": "Bangor",
+  "site": "http://www.bangor.fr/"
+ },
+ "56011": {
+  "commune": "Béganne",
+  "site": "http://www.beganne.fr"
+ },
+ "56040": {
+  "commune": "Cléguer",
+  "site": "https://www.cleguer.fr/"
+ },
+ "56107": {
+  "commune": "Larmor-Plage",
+  "site": "https://www.larmor-plage.bzh"
+ },
+ "56252": {
+  "commune": "Le Tour-du-Parc",
+  "site": "https://www.letourduparc.fr/"
+ },
+ "56197": {
+  "commune": "Le Roc-Saint-André",
+  "site": "http://www.mairie-valdoust.fr"
+ },
+ "56126": {
+  "commune": "Marzan",
+  "site": "https://www.marzan.fr"
+ },
+ "56164": {
+  "commune": "Ploeren",
+  "site": "http://www.ploeren.com"
+ },
+ "56169": {
+  "commune": "Plouhinec",
+  "site": "https://www.plouhinec.com/"
+ },
+ "56214": {
+  "commune": "Saint-Gildas-de-Rhuys",
+  "site": "http://www.saint-gildas-de-rhuys.fr"
+ },
+ "56251": {
+  "commune": "Theix-Noyalo",
+  "site": "https://www.theix-noyalo.fr/"
+ },
  "85100": {
   "commune": "Givrand",
   "site": "https://www.givrand.fr/"
@@ -23,10 +199,6 @@
   "commune": "Beaulieu-sous-la-Roche",
   "site": "https://www.beaulieusouslaroche.fr/fr/"
  },
- "85191": {
-  "commune": "La Roche-sur-Yon",
-  "site": "https://www.larochesuryon.fr/"
- },
  "85092": {
   "commune": "Fontenay-le-Comte",
   "site": "https://www.fontenay-le-comte.fr"
@@ -35,21 +207,9 @@
   "commune": "Saint-Jean-de-Monts",
   "site": "https://www.saintjeandemonts.fr/"
  },
- "85127": {
-  "commune": "Longeville-sur-Mer",
-  "site": "https://www.mairie-longevillesurmer.fr/"
- },
- "85011": {
-  "commune": "Barbâtre",
-  "site": "http://www.barbatre.fr"
- },
  "85106": {
   "commune": "La Guérinière",
   "site": "https://la-gueriniere.fr/"
- },
- "85163": {
-  "commune": "Noirmoutier-en-l'Île",
-  "site": "http://www.ville-noirmoutier.fr"
  },
  "85083": {
   "commune": "L'Épine",
