@@ -26,7 +26,7 @@ jobs:
             curl -sL -A "Mozilla/5.0" -o "sortie/$nom.pdf" "$url" || continue
             ls -la "sortie/$nom.pdf"
             pdftotext -layout "sortie/$nom.pdf" "sortie/$nom.txt" || true
-            pdftoppm -r 110 -png "sortie/$nom.pdf" "sortie/$nom" || true
+            pdftoppm -r 230 -f 1 -l 1 -png "sortie/$nom.pdf" "sortie/$nom" || true
           done < outils/marches-pdf.txt
           ls -la sortie
       - name: Publication
