@@ -8780,6 +8780,171 @@
   }
  },
  {
+  "i": "iri-56-56152-centre",
+  "lat": 47.3404,
+  "lon": -3.16738,
+  "t": {
+   "name": "Marché du Palais",
+   "addr:city": "Le Palais",
+   "opening_hours": "Les mardis, jeudis et samedis",
+   "iri:oh": "Tu,Th,Sa",
+   "description": "Grand marché toute l'année",
+   "website": "https://www.lepalais.fr/marche-quotidien/",
+   "iri:src": "Mairie du Palais",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56166-place-de-la-mairie",
+  "lat": 47.91532,
+  "lon": -3.33462,
+  "t": {
+   "name": "Marché de Plouay (Place de la Mairie)",
+   "addr:city": "Plouay",
+   "addr:street": "Place de la Mairie",
+   "opening_hours": "Le lundi, de 8 h 30 à 14 h",
+   "iri:oh": "Mo 08:30-14:00",
+   "website": "https://www.plouay.fr/vivre-a-plouay/commerce/les-marches-en-plein-air/",
+   "iri:src": "Mairie de Plouay",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56166-place-de-la-mairie-2",
+  "lat": 47.91532,
+  "lon": -3.33462,
+  "t": {
+   "name": "Marché de Plouay (Place de la Mairie)",
+   "addr:city": "Plouay",
+   "addr:street": "Place de la Mairie",
+   "opening_hours": "Le jeudi, de 17 h 30 à 20 h",
+   "iri:oh": "Th 17:30-20:00",
+   "description": "Marché des producteurs locaux",
+   "website": "https://www.plouay.fr/vivre-a-plouay/commerce/les-marches-en-plein-air/",
+   "iri:src": "Mairie de Plouay",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56178-centre",
+  "lat": 48.06562,
+  "lon": -2.97517,
+  "t": {
+   "name": "Marché de Pontivy",
+   "addr:city": "Pontivy",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://ville-pontivy.bzh/",
+   "iri:src": "Mairie de Pontivy",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56003-centre",
+  "lat": 47.63384,
+  "lon": -2.82524,
+  "t": {
+   "name": "Marché d'Arradon",
+   "addr:city": "Arradon",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.arradon.fr/agenda/marche-hebdomadaire/",
+   "iri:src": "Mairie d'Arradon",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56075-centre",
+  "lat": 47.90501,
+  "lon": -2.12833,
+  "t": {
+   "name": "Marché de Guer",
+   "addr:city": "Guer",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "description": "Producteurs locaux",
+   "website": "https://www.ville-guer.fr/marche-hebdomadaire-et-foire/",
+   "iri:src": "Mairie de Guer",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56080-centre",
+  "lat": 48.04737,
+  "lon": -2.41083,
+  "t": {
+   "name": "Marché de Guilliers",
+   "addr:city": "Guilliers",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.guilliers.fr/tag/marche/",
+   "iri:src": "Mairie de Guilliers",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56081-place-de-la-mairie",
+  "lat": 48.04886,
+  "lon": -3.64449,
+  "t": {
+   "name": "Marché de Guiscriff (Place de la Mairie)",
+   "addr:city": "Guiscriff",
+   "addr:street": "Place de la Mairie",
+   "opening_hours": "Le vendredi, de 9 h à 12 h",
+   "iri:oh": "Fr 09:00-12:00",
+   "website": "https://www.guiscriff.fr/page/marche-hebdomadaire",
+   "iri:src": "Mairie de Guiscriff",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56090-place-francois-mitterrand",
+  "lat": 47.82678,
+  "lon": -3.25145,
+  "t": {
+   "name": "Marché d'Inzinzac-Lochrist (Place François Mitterrand)",
+   "addr:city": "Inzinzac-Lochrist",
+   "addr:street": "Place François Mitterrand",
+   "opening_hours": "Le samedi, de 9 h à 12 h 30",
+   "iri:oh": "Sa 09:00-12:30",
+   "description": "À Lochrist, producteurs et artisans locaux",
+   "website": "https://inzinzac-lochrist.fr/ma-ville/les-marches/",
+   "iri:src": "Mairie d'Inzinzac-Lochrist",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56090-penquesten",
+  "lat": 47.86368,
+  "lon": -3.25862,
+  "t": {
+   "name": "Marché d'Inzinzac-Lochrist (Penquesten)",
+   "addr:city": "Inzinzac-Lochrist",
+   "addr:street": "Penquesten",
+   "opening_hours": "Le lundi, de 17 h à 19 h",
+   "iri:oh": "Mo 17:00-19:00",
+   "description": "Place de l'église de Penquesten, producteurs et artisans locaux",
+   "website": "https://inzinzac-lochrist.fr/ma-ville/les-marches/",
+   "iri:src": "Mairie d'Inzinzac-Lochrist",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-56-56091-centre",
+  "lat": 47.95471,
+  "lon": -2.54703,
+  "t": {
+   "name": "Marché de Josselin",
+   "addr:city": "Josselin",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "description": "De 80 à 100 commerçants dans le centre historique",
+   "website": "https://www.josselin.com/marche-hebdomadaire/",
+   "iri:src": "Mairie de Josselin",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
   "i": "iri-85-85191-place-du-marche",
   "lat": 46.6702,
   "lon": -1.42365,
@@ -8884,6 +9049,41 @@
    "node5653613467",
    "node5653639717",
    "way68090010"
+  ]
+ },
+ {
+  "i": "iri-85-85226-la-fradiniere",
+  "lat": 46.77285,
+  "lon": -1.96205,
+  "t": {
+   "name": "Marché de Saint-Hilaire-de-Riez (La Fradinière)",
+   "addr:city": "Saint-Hilaire-de-Riez",
+   "addr:street": "La Fradinière",
+   "opening_hours": "Le vendredi, de 16 h à 19 h",
+   "iri:oh": "Fr 16:00-19:00",
+   "description": "Producteurs locaux, parking de l'école de la Fradinière",
+   "website": "https://www.sainthilairederiez.fr/",
+   "iri:src": "Mairie de Saint-Hilaire-de-Riez",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-85-85035-rue-de-l-eglise",
+  "lat": 46.62772,
+  "lon": -1.85526,
+  "t": {
+   "name": "Marché de Brétignolles-sur-Mer (Rue de l'Église)",
+   "addr:city": "Brétignolles-sur-Mer",
+   "addr:street": "Rue de l'Église",
+   "opening_hours": "Les jeudis et dimanches",
+   "iri:oh": "Th,Su",
+   "description": "Centre-bourg, autour des halles",
+   "website": "https://www.bretignolles-sur-mer.fr/les-marches-et-halles/",
+   "iri:src": "Mairie de Brétignolles-sur-Mer",
+   "iri:vu": "2026-12-22"
+  },
+  "remplace": [
+   "way402743278"
   ]
  },
  {
