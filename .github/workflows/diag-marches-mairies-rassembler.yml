@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: run
-        run: echo "id=$(cat outils/marches-mairies-run.txt)" >> "$GITHUB_OUTPUT"
+        run: echo "id=$(head -1 outils/marches-mairies-run.txt | tr -d " ")" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
           run-id: ${{ steps.run.outputs.id }}
