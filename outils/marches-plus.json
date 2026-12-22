@@ -16792,6 +16792,1743 @@
   ]
  },
  {
+  "i": "iri-v-be-q241069-1",
+  "lat": 49.986706,
+  "lon": 4.848167,
+  "t": {
+   "name": "Marché de Gedinne",
+   "addr:city": "Gedinne",
+   "opening_hours": "Les 1er et 3e vendredis du mois (tous les vendredis en juillet et août)",
+   "iri:oh": "Fr[1,3]; Jul-Aug Fr",
+   "website": "https://actugedinne.be/marche-sur-la-grandplace-de-gedinne-tous-les-1er-et-3eme-vendredi-su-mois-et-tous-les-vendredis-en-juillet-et-en-aout/",
+   "iri:src": "Commune de Gedinne",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand'Place"
+  }
+ },
+ {
+  "i": "iri-v-be-q650152-1",
+  "lat": 50.634684,
+  "lon": 4.610839,
+  "t": {
+   "name": "P'tit marché de Mont-Saint-Guibert",
+   "addr:city": "Mont-Saint-Guibert",
+   "opening_hours": "Le vendredi à partir de 14 h",
+   "iri:oh": "Fr",
+   "website": "https://www.mont-saint-guibert.be/vivre-a-msg/le-ptit-marche",
+   "iri:src": "Commune de Mont-Saint-Guibert",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand'Place"
+  }
+ },
+ {
+  "i": "iri-v-be-q678158-1",
+  "lat": 50.683333,
+  "lon": 4.483333,
+  "t": {
+   "name": "Marché local de Lasne",
+   "addr:city": "Lasne",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.lasne.be/vivre-a-lasne/economie-commerces/marche-local-1",
+   "iri:src": "Commune de Lasne",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q682570-1",
+  "lat": 50.400278,
+  "lon": 5.606944,
+  "t": {
+   "name": "Mini marché de Ferrières",
+   "addr:city": "Ferrières",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.ferrieres.be",
+   "iri:src": "Commune de Ferrières",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q710190-1",
+  "lat": 50.480429,
+  "lon": 5.22521,
+  "t": {
+   "name": "Marché de Belle-Maison",
+   "addr:city": "Marchin",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://marchin.be/le-marche-de-belle-maison-jeudi/",
+   "iri:src": "Commune de Marchin",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de Belle-Maison"
+  }
+ },
+ {
+  "i": "iri-v-ch-q106804643-1",
+  "lat": 46.483573,
+  "lon": 6.914104,
+  "t": {
+   "name": "Marché villageois de Blonay",
+   "addr:city": "Blonay – Saint-Légier",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://www.blonay-saint-legier.ch/marche-villageois-de-blonay",
+   "iri:src": "Commune de Blonay – Saint-Légier",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Blonay"
+  }
+ },
+ {
+  "i": "iri-v-ch-q52274-1",
+  "lat": 46.488325,
+  "lon": 6.72968,
+  "t": {
+   "name": "Marché de Cully",
+   "addr:city": "Bourg-en-Lavaux",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.b-e-l.ch/fr/vivre/vie-locale/march%C3%A9s-villageois",
+   "iri:src": "Commune de Bourg-en-Lavaux",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Cully"
+  }
+ },
+ {
+  "i": "iri-v-ch-q63946-1",
+  "lat": 46.7785,
+  "lon": 6.640833,
+  "t": {
+   "name": "Marché d'Yverdon-les-Bains",
+   "addr:city": "Yverdon-les-Bains",
+   "opening_hours": "Le mardi et le samedi",
+   "iri:oh": "Tu,Sa",
+   "website": "https://www.yverdon-les-bains.ch/vie-quotidienne/pratique/marches-foires",
+   "iri:src": "Ville d'Yverdon-les-Bains",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-ch-q69745-1",
+  "lat": 46.53528,
+  "lon": 6.58971,
+  "t": {
+   "name": "Marché de Renens",
+   "addr:city": "Renens",
+   "opening_hours": "Le mercredi après-midi (marché découverte) et le samedi matin (grand marché alimentaire)",
+   "iri:oh": "We,Sa",
+   "website": "https://www.renens.ch/loisirs/marche-de-renens/",
+   "iri:src": "Ville de Renens",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q118769-1",
+  "lat": 50.320399,
+  "lon": 4.657785,
+  "t": {
+   "name": "Marché du mardi",
+   "addr:city": "Mettet",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.mettet.be/economie/marche-hebdomadaire",
+   "iri:src": "Commune de Mettet",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Joseph Meunier"
+  }
+ },
+ {
+  "i": "iri-v-be-q118769-2",
+  "lat": 50.345624,
+  "lon": 4.741593,
+  "t": {
+   "name": "Marché du mercredi",
+   "addr:city": "Mettet",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.mettet.be/economie/marche-hebdomadaire",
+   "iri:src": "Commune de Mettet",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de Saint-Gérard"
+  }
+ },
+ {
+  "i": "iri-v-be-q668630-1",
+  "lat": 50.506846,
+  "lon": 3.590073,
+  "t": {
+   "name": "Marché de Péruwelz",
+   "addr:city": "Péruwelz",
+   "opening_hours": "Le vendredi, de 8 h à 13 h",
+   "iri:oh": "Fr 08:00-13:00",
+   "website": "https://www.peruwelz.be/vivre-a/economie/marches",
+   "iri:src": "Ville de Péruwelz",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Centre-ville"
+  }
+ },
+ {
+  "i": "iri-v-ch-q63979-1",
+  "lat": 46.27982,
+  "lon": 6.16624,
+  "t": {
+   "name": "Marché de Versoix",
+   "addr:city": "Versoix",
+   "opening_hours": "Le mardi à partir de 10 h (marché réduit) et le samedi de 9 h à 13 h",
+   "iri:oh": "Tu; Sa 09:00-13:00",
+   "website": "https://www.versoix.ch/administration/police-municipale/marches-hebdomadaires-1179",
+   "iri:src": "Ville de Versoix",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de la Gare"
+  }
+ },
+ {
+  "i": "iri-v-ch-q70090-1",
+  "lat": 46.82369,
+  "lon": 6.48894,
+  "t": {
+   "name": "Marché de Sainte-Croix",
+   "addr:city": "Sainte-Croix",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.sainte-croix.ch/prestations/117763",
+   "iri:src": "Commune de Sainte-Croix",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q667158-1",
+  "lat": 50.556981,
+  "lon": 3.900319,
+  "t": {
+   "name": "Marché de Lens",
+   "addr:city": "Lens",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.lens.be/vivre-a/economie/marche-hebdomadaire",
+   "iri:src": "Commune de Lens",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand Place"
+  }
+ },
+ {
+  "i": "iri-v-ch-q52261-1",
+  "lat": 46.250869,
+  "lon": 7.014406,
+  "t": {
+   "name": "Marché de Bex",
+   "addr:city": "Bex",
+   "opening_hours": "Le lundi et le jeudi (à partir de janvier 2027)",
+   "iri:oh": "Mo,Th",
+   "website": "https://www.bex.ch/N24169/marche-hebdomadaire.html",
+   "iri:src": "Commune de Bex",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Marché"
+  }
+ },
+ {
+  "i": "iri-v-lu-q16010-1",
+  "lat": 49.49616,
+  "lon": 5.985285,
+  "t": {
+   "name": "Marché d'Esch-sur-Alzette",
+   "addr:city": "Esch-sur-Alzette",
+   "opening_hours": "Le mardi et le vendredi, de 8 h à 12 h 30",
+   "iri:oh": "Tu,Fr 08:00-12:30",
+   "website": "https://administration.esch.lu/2026/09/18/la-rentree-des-marches-a-esch/",
+   "iri:src": "Ville d'Esch-sur-Alzette",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'Hôtel de Ville"
+  }
+ },
+ {
+  "i": "iri-v-be-q455969-1",
+  "lat": 50.547345,
+  "lon": 5.320004,
+  "t": {
+   "name": "Marché d'Amay",
+   "addr:city": "Amay",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.amay.be/en-un-clic-1/le-marche-hebdomadaire",
+   "iri:src": "Commune d'Amay",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Rue Joseph Wauters"
+  }
+ },
+ {
+  "i": "iri-v-be-q538735-1",
+  "lat": 50.433333,
+  "lon": 3.866667,
+  "t": {
+   "name": "Marché du lundi",
+   "addr:city": "Quaregnon",
+   "opening_hours": "Le lundi matin",
+   "iri:oh": "Mo",
+   "website": "https://www.quaregnon.be/economie/le-marche-du-lundi",
+   "iri:src": "Commune de Quaregnon",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q667790-1",
+  "lat": 50.7117,
+  "lon": 3.83,
+  "t": {
+   "name": "Marché de Deux-Acren",
+   "addr:city": "Lessines",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.lessines.be/economie/commerces/marches",
+   "iri:src": "Ville de Lessines",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Parking du jeu de balle, Deux-Acren"
+  }
+ },
+ {
+  "i": "iri-v-be-q667790-2",
+  "lat": 50.687651,
+  "lon": 3.858245,
+  "t": {
+   "name": "Marché d'Ollignies",
+   "addr:city": "Lessines",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.lessines.be/economie/commerces/marches",
+   "iri:src": "Ville de Lessines",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place d'Ollignies"
+  }
+ },
+ {
+  "i": "iri-v-be-q667790-3",
+  "lat": 50.711813,
+  "lon": 3.829348,
+  "t": {
+   "name": "Marché de Lessines",
+   "addr:city": "Lessines",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.lessines.be/economie/commerces/marches",
+   "iri:src": "Ville de Lessines",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand'Place"
+  }
+ },
+ {
+  "i": "iri-v-be-q695349-1",
+  "lat": 50.25,
+  "lon": 4.833333,
+  "t": {
+   "name": "Marché d'Onhaye",
+   "addr:city": "Onhaye",
+   "opening_hours": "Le dimanche, de 7 h 30 à 13 h",
+   "iri:oh": "Su 07:30-13:00",
+   "website": "https://www.onhaye.be/vivre-a-onhaye/marche",
+   "iri:src": "Commune d'Onhaye",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-ch-q52300-1",
+  "lat": 46.550142,
+  "lon": 6.552111,
+  "t": {
+   "name": "Marché de Bussigny",
+   "addr:city": "Bussigny",
+   "opening_hours": "Le vendredi, de 8 h à 12 h",
+   "iri:oh": "Fr 08:00-12:00",
+   "website": "https://www.bussigny.ch/vivre-a-bussigny/economie-emploi/marches",
+   "iri:src": "Commune de Bussigny",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'Hôtel de Ville"
+  }
+ },
+ {
+  "i": "iri-v-be-q211764-1",
+  "lat": 50.844977,
+  "lon": 4.417184,
+  "t": {
+   "name": "Marché Georges Henri",
+   "addr:city": "Woluwe-Saint-Lambert",
+   "opening_hours": "Le mercredi, de 15 h à 20 h",
+   "iri:oh": "We 15:00-20:00",
+   "website": "https://www.woluwe1200.be/marches/",
+   "iri:src": "Commune de Woluwe-Saint-Lambert",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Avenue Georges Henri, square de Meudon"
+  }
+ },
+ {
+  "i": "iri-v-be-q211764-2",
+  "lat": 50.843056,
+  "lon": 4.425539,
+  "t": {
+   "name": "Marché du Tomberg",
+   "addr:city": "Woluwe-Saint-Lambert",
+   "opening_hours": "Le jeudi, de 15 h à 20 h",
+   "iri:oh": "Th 15:00-20:00",
+   "website": "https://www.woluwe1200.be/marches/",
+   "iri:src": "Commune de Woluwe-Saint-Lambert",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Parc Pechère"
+  }
+ },
+ {
+  "i": "iri-v-be-q211764-3",
+  "lat": 50.847485,
+  "lon": 4.435702,
+  "t": {
+   "name": "Petit marché bio de Roodebeek",
+   "addr:city": "Woluwe-Saint-Lambert",
+   "opening_hours": "Le samedi, de 8 h 30 à 12 h",
+   "iri:oh": "Sa 08:30-12:00",
+   "website": "https://www.woluwe1200.be/marches/",
+   "iri:src": "Commune de Woluwe-Saint-Lambert",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Roodebeek"
+  }
+ },
+ {
+  "i": "iri-v-be-q456490-1",
+  "lat": 50.2964,
+  "lon": 5.1003,
+  "t": {
+   "name": "Marché du lundi",
+   "addr:city": "Ciney",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.ciney.be/economie/economie-locale/marches",
+   "iri:src": "Ville de Ciney",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q545889-1",
+  "lat": 50.30984,
+  "lon": 4.87715,
+  "t": {
+   "name": "Marché d'Anhée",
+   "addr:city": "Anhée",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.anhee.be/loisirs/vie-pratique/marche-danhee",
+   "iri:src": "Commune d'Anhée",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q665761-1",
+  "lat": 50.768467,
+  "lon": 2.999314,
+  "t": {
+   "name": "Marché de Comines",
+   "addr:city": "Comines-Warneton",
+   "opening_hours": "Le lundi, de 7 h 30 à 12 h",
+   "iri:oh": "Mo 07:30-12:00",
+   "website": "https://www.villedecomines-warneton.be/fr/economie/marches-hebdomadaires",
+   "iri:src": "Ville de Comines-Warneton",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Sainte-Anne, Comines"
+  }
+ },
+ {
+  "i": "iri-v-be-q665761-2",
+  "lat": 50.753017,
+  "lon": 2.949256,
+  "t": {
+   "name": "Marché de Warneton",
+   "addr:city": "Comines-Warneton",
+   "opening_hours": "Le jeudi, de 7 h 30 à 12 h",
+   "iri:oh": "Th 07:30-12:00",
+   "website": "https://www.villedecomines-warneton.be/fr/economie/marches-hebdomadaires",
+   "iri:src": "Ville de Comines-Warneton",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'Abbaye, Warneton"
+  }
+ },
+ {
+  "i": "iri-v-be-q665761-3",
+  "lat": 50.72621,
+  "lon": 2.880106,
+  "t": {
+   "name": "Marché de Ploegsteert",
+   "addr:city": "Comines-Warneton",
+   "opening_hours": "Le dimanche, de 7 h à 12 h",
+   "iri:oh": "Su 07:00-12:00",
+   "website": "https://www.villedecomines-warneton.be/fr/economie/marches-hebdomadaires",
+   "iri:src": "Ville de Comines-Warneton",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de la Rabecque, Ploegsteert"
+  }
+ },
+ {
+  "i": "iri-v-be-q711115-1",
+  "lat": 50.659094,
+  "lon": 5.883075,
+  "t": {
+   "name": "P'tit Marché de Thimister",
+   "addr:city": "Thimister-Clermont",
+   "opening_hours": "Le mercredi, de 15 h 30 à 18 h 30",
+   "iri:oh": "We 15:30-18:30",
+   "website": "https://www.thimister-clermont.be/mes-services/vie-economique/le-ptit-marche-de-thimister",
+   "iri:src": "Commune de Thimister-Clermont",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'église, Thimister"
+  }
+ },
+ {
+  "i": "iri-v-ch-q65522-1",
+  "lat": 46.216667,
+  "lon": 6.2,
+  "t": {
+   "name": "Marché de Vandœuvres",
+   "addr:city": "Vandœuvres",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.vandoeuvres.ch/informations-pratiques/horaires-du-marche/",
+   "iri:src": "Commune de Vandœuvres",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-ch-q69525-1",
+  "lat": 46.820791,
+  "lon": 6.937037,
+  "t": {
+   "name": "Marché hebdomadaire de Payerne",
+   "addr:city": "Payerne",
+   "opening_hours": "Le jeudi, de février à mi-décembre (sauf jours fériés)",
+   "iri:oh": "Feb-Dec Th",
+   "website": "https://www.payerne.ch/marches/",
+   "iri:src": "Ville de Payerne",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Marché"
+  }
+ },
+ {
+  "i": "iri-v-lu-q16014-1",
+  "lat": 49.478833,
+  "lon": 6.085193,
+  "t": {
+   "name": "Marché de Dudelange",
+   "addr:city": "Dudelange",
+   "opening_hours": "Le jeudi matin (le 1er jeudi du mois, marché mensuel en plus place Fohrmann)",
+   "iri:oh": "Th",
+   "website": "https://www.dudelange.lu/index.php/marche/",
+   "iri:src": "Ville de Dudelange",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'Hôtel de Ville"
+  }
+ },
+ {
+  "i": "iri-v-be-q456495-1",
+  "lat": 49.5675,
+  "lon": 5.5325,
+  "t": {
+   "name": "Marché de Virton",
+   "addr:city": "Virton",
+   "opening_hours": "Le vendredi, de 8 h à 12 h, toute l'année",
+   "iri:oh": "Fr 08:00-12:00",
+   "website": "https://www.virton.be/vivre-a-virton/marche-hebdomadaire",
+   "iri:src": "Ville de Virton",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-ch-q69035-1",
+  "lat": 46.19737,
+  "lon": 6.19704,
+  "t": {
+   "name": "Marché des producteurs de Chêne-Bourg",
+   "addr:city": "Chêne-Bourg",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.chene-bourg.ch/evenements/commune/marche-de-fin-d-annee-565",
+   "iri:src": "Commune de Chêne-Bourg",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-ch-q69845-1",
+  "lat": 46.243,
+  "lon": 6.23511,
+  "t": {
+   "name": "Marché de Meinier",
+   "addr:city": "Meinier",
+   "opening_hours": "Le vendredi, de 16 h à 20 h",
+   "iri:oh": "Fr 16:00-20:00",
+   "website": "https://www.meinier.ch/vivre-meinier/marche-de-meinier",
+   "iri:src": "Commune de Meinier",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Esplanade de la salle communale"
+  }
+ },
+ {
+  "i": "iri-v-be-q667987-1",
+  "lat": 50.47459,
+  "lon": 4.237515,
+  "t": {
+   "name": "Marché de La Hestre",
+   "addr:city": "Manage",
+   "opening_hours": "Le jeudi, de 12 h à 17 h 30",
+   "iri:oh": "Th 12:00-17:30",
+   "website": "https://www.manage-commune.be/economie/manage-et-son-economie/marche-de-la-hestre",
+   "iri:src": "Commune de Manage",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de La Hestre"
+  }
+ },
+ {
+  "i": "iri-v-be-q681909-1",
+  "lat": 50.475395,
+  "lon": 5.575299,
+  "t": {
+   "name": "Marché de Comblain-au-Pont",
+   "addr:city": "Comblain-au-Pont",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.comblainaupont.be/vivre-a/commerce/marche-de-comblain",
+   "iri:src": "Commune de Comblain-au-Pont",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Leblanc"
+  }
+ },
+ {
+  "i": "iri-v-be-q696104-1",
+  "lat": 50.556978,
+  "lon": 4.984286,
+  "t": {
+   "name": "Petit marché de Noville-les-Bois",
+   "addr:city": "Fernelmont",
+   "opening_hours": "Le jeudi, de 9 h à 13 h",
+   "iri:oh": "Th 09:00-13:00",
+   "website": "https://www.fernelmont.be/economie/marche-et-brocantes/petit-marche-de-noville-les-bois",
+   "iri:src": "Commune de Fernelmont",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Communale, Noville-les-Bois"
+  }
+ },
+ {
+  "i": "iri-v-be-q95136-1",
+  "lat": 50.69189,
+  "lon": 3.430584,
+  "t": {
+   "name": "Marché de Celles",
+   "addr:city": "Celles",
+   "opening_hours": "Le mercredi, de 14 h à 18 h",
+   "iri:oh": "We 14:00-18:00",
+   "website": "https://www.celles.be/au-quotidien/marche-hebdomadaire",
+   "iri:src": "Commune de Celles",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de Celles"
+  }
+ },
+ {
+  "i": "iri-v-be-q314922-1",
+  "lat": 50.483043,
+  "lon": 4.549494,
+  "t": {
+   "name": "Marché de Fleurus",
+   "addr:city": "Fleurus",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://fleurus.be/actualites/tag/marche/",
+   "iri:src": "Ville de Fleurus",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Ferrer"
+  }
+ },
+ {
+  "i": "iri-v-be-q314922-2",
+  "lat": 50.472377,
+  "lon": 4.589175,
+  "t": {
+   "name": "Marché de Wanfercée-Baulet",
+   "addr:city": "Fleurus",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://fleurus.be/actualites/category/marche/",
+   "iri:src": "Ville de Fleurus",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Wanfercée-Baulet"
+  }
+ },
+ {
+  "i": "iri-v-be-q607182-1",
+  "lat": 50.51,
+  "lon": 4.363333,
+  "t": {
+   "name": "Marché de Pont-à-Celles",
+   "addr:city": "Pont-à-Celles",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.pontacelles.be/reprise-du-marche-hebdomadaire-ce-jeudi-21-mai/",
+   "iri:src": "Commune de Pont-à-Celles",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q682105-1",
+  "lat": 50.616667,
+  "lon": 5.85,
+  "t": {
+   "name": "Marché de Dison",
+   "addr:city": "Dison",
+   "opening_hours": "Le mardi, de 7 h à 13 h",
+   "iri:oh": "Tu 07:00-13:00",
+   "website": "https://www.dison.be/au-quotidien/economie/copy_of_marche-hebdomadaire",
+   "iri:src": "Commune de Dison",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Esplanade de la Libération"
+  }
+ },
+ {
+  "i": "iri-v-be-q713615-1",
+  "lat": 50.234167,
+  "lon": 5.503889,
+  "t": {
+   "name": "Petit marché de Rendeux",
+   "addr:city": "Rendeux",
+   "opening_hours": "Le jeudi de mi-mars à fin décembre, de 15 h 30 à 18 h 30 (17 h 30 en novembre et décembre)",
+   "iri:oh": "Mar-Oct Th 15:30-18:30; Nov-Dec Th 15:30-17:30",
+   "website": "https://www.rendeux.be/evenements/petit-marche-des-producteurs",
+   "iri:src": "Commune de Rendeux",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Parking du cabinet rural"
+  }
+ },
+ {
+  "i": "iri-v-be-q95140-1",
+  "lat": 50.47146,
+  "lon": 4.279846,
+  "t": {
+   "name": "Marché de Chapelle-lez-Herlaimont",
+   "addr:city": "Chapelle-lez-Herlaimont",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://chapelle-lez-herlaimont.be/economie/marches",
+   "iri:src": "Commune de Chapelle-lez-Herlaimont",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'Hôtel de Ville"
+  }
+ },
+ {
+  "i": "iri-v-be-q668187-1",
+  "lat": 50.029594,
+  "lon": 4.164911,
+  "t": {
+   "name": "Marché de Momignies",
+   "addr:city": "Momignies",
+   "opening_hours": "Le mercredi, de 8 h à 12 h",
+   "iri:oh": "We 08:00-12:00",
+   "website": "https://www.momignies.be/commune/services-communaux/marche",
+   "iri:src": "Commune de Momignies",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand-Place"
+  }
+ },
+ {
+  "i": "iri-v-be-q670407-1",
+  "lat": 50.733333,
+  "lon": 4.483333,
+  "t": {
+   "name": "Marché de La Hulpe",
+   "addr:city": "La Hulpe",
+   "opening_hours": "Le jeudi matin et le dimanche matin",
+   "iri:oh": "Th,Su",
+   "website": "https://www.lahulpe.be/vivre-a-la-hulpe/commerce/marches",
+   "iri:src": "Commune de La Hulpe",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q793396-1",
+  "lat": 50.472856,
+  "lon": 5.67287,
+  "t": {
+   "name": "Marché d'Aywaille",
+   "addr:city": "Aywaille",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.aywaille.be/fr/economie/marche-hebdomadaire",
+   "iri:src": "Commune d'Aywaille",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Marcellis"
+  }
+ },
+ {
+  "i": "iri-v-ch-q65643-1",
+  "lat": 46.26213,
+  "lon": 6.2283,
+  "t": {
+   "name": "Marché de Corsier",
+   "addr:city": "Corsier",
+   "opening_hours": "Le vendredi, de 7 h à 12 h 30",
+   "iri:oh": "Fr 07:00-12:30",
+   "website": "https://www.corsier.ch/marche",
+   "iri:src": "Commune de Corsier",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'école primaire"
+  }
+ },
+ {
+  "i": "iri-v-be-q95318-1",
+  "lat": 50.586872,
+  "lon": 3.809886,
+  "t": {
+   "name": "Marché dominical de Chièvres",
+   "addr:city": "Chièvres",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.chievres.be/economie/marche-dominical",
+   "iri:src": "Ville de Chièvres",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand Place"
+  }
+ },
+ {
+  "i": "iri-v-be-q668437-1",
+  "lat": 50.38,
+  "lon": 4.38,
+  "t": {
+   "name": "Marché de Montigny-le-Tilleul",
+   "addr:city": "Montigny-le-Tilleul",
+   "opening_hours": "Le lundi (sauf jours fériés)",
+   "iri:oh": "Mo",
+   "website": "https://www.montigny-le-tilleul.be/ma-commune/services-communaux/animation/events/copy_of_marche-hebdomadaire-saison-2024",
+   "iri:src": "Commune de Montigny-le-Tilleul",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q696940-1",
+  "lat": 50.390273,
+  "lon": 4.822791,
+  "t": {
+   "name": "Marché de Profondeville",
+   "addr:city": "Profondeville",
+   "opening_hours": "Le mercredi, de 8 h à 13 h",
+   "iri:oh": "We 08:00-13:00",
+   "website": "https://www.profondeville.be/au-quotidien/marche-hebdomadaire",
+   "iri:src": "Commune de Profondeville",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'église"
+  }
+ },
+ {
+  "i": "iri-v-ch-q69364-1",
+  "lat": 46.184116,
+  "lon": 6.140817,
+  "t": {
+   "name": "Marché de Carouge",
+   "addr:city": "Carouge",
+   "opening_hours": "Le mercredi et le samedi, toute l'année (et le jeudi soir de mars à novembre)",
+   "iri:oh": "We,Sa",
+   "website": "https://www.carouge.ch/vie-pratique/commerces-et-entreprises/marches-de-carouge",
+   "iri:src": "Ville de Carouge",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Marché"
+  }
+ },
+ {
+  "i": "iri-v-lu-q215826-1",
+  "lat": 49.679243,
+  "lon": 6.442279,
+  "t": {
+   "name": "Marché mensuel de Grevenmacher",
+   "addr:city": "Grevenmacher",
+   "opening_hours": "Le 1er lundi du mois",
+   "iri:oh": "Mo[1]",
+   "website": "https://grevenmacher.lu/shopping/marches-mensuels/",
+   "iri:src": "Ville de Grevenmacher",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Marché"
+  }
+ },
+ {
+  "i": "iri-v-lu-q215826-2",
+  "lat": 49.679539,
+  "lon": 6.44485,
+  "t": {
+   "name": "Marché mensuel de Grevenmacher",
+   "addr:city": "Grevenmacher",
+   "opening_hours": "Le 3e vendredi du mois",
+   "iri:oh": "Fr[3]",
+   "website": "https://grevenmacher.lu/shopping/marches-mensuels/",
+   "iri:src": "Ville de Grevenmacher",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Schiltzenplatz"
+  }
+ },
+ {
+  "i": "iri-v-be-q173219-1",
+  "lat": 50.606898,
+  "lon": 3.389429,
+  "t": {
+   "name": "Marché fermier de Tournai",
+   "addr:city": "Tournai",
+   "opening_hours": "Le vendredi, de 16 h à 20 h",
+   "iri:oh": "Fr 16:00-20:00",
+   "website": "https://www.tournai.be/marches-hebdomadaires",
+   "iri:src": "Ville de Tournai",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Paul-Émile Janson"
+  }
+ },
+ {
+  "i": "iri-v-be-q668493-1",
+  "lat": 50.454921,
+  "lon": 4.242668,
+  "t": {
+   "name": "Marché de Morlanwelz",
+   "addr:city": "Morlanwelz",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.morlanwelz.be/economie/marches-hebdomadaires",
+   "iri:src": "Commune de Morlanwelz",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand-Place"
+  }
+ },
+ {
+  "i": "iri-v-be-q675960-1",
+  "lat": 49.683611,
+  "lon": 5.816667,
+  "t": {
+   "name": "Marché d'Arlon",
+   "addr:city": "Arlon",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.arlon.be",
+   "iri:src": "Ville d'Arlon",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Centre-ville"
+  }
+ },
+ {
+  "i": "iri-v-be-q675960-2",
+  "lat": 49.683304,
+  "lon": 5.813238,
+  "t": {
+   "name": "Marché bio d'Arlon",
+   "addr:city": "Arlon",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.arlon.be",
+   "iri:src": "Ville d'Arlon",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Léopold"
+  }
+ },
+ {
+  "i": "iri-v-ch-q68240-1",
+  "lat": 46.183676,
+  "lon": 6.099874,
+  "t": {
+   "name": "Marchés du Monde",
+   "addr:city": "Onex",
+   "opening_hours": "Le dimanche, de 8 h 30 à 14 h",
+   "iri:oh": "Su 08:30-14:00",
+   "website": "https://www.onex.ch/mon-quotidien/economie-emploi/marches-donex-585",
+   "iri:src": "Ville d'Onex",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place des Deux-Églises"
+  }
+ },
+ {
+  "i": "iri-v-ch-q68240-2",
+  "lat": 46.191571,
+  "lon": 6.101604,
+  "t": {
+   "name": "Marché d'Onex-Cité",
+   "addr:city": "Onex",
+   "opening_hours": "Le mercredi (et le samedi d'avril à septembre), de 7 h à 13 h",
+   "iri:oh": "We 07:00-13:00; Apr-Sep Sa 07:00-13:00",
+   "website": "https://www.onex.ch/mon-quotidien/economie-emploi/marches-donex-585",
+   "iri:src": "Ville d'Onex",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Avenue des Grandes-Communes"
+  }
+ },
+ {
+  "i": "iri-v-be-q180775-1",
+  "lat": 50.849682,
+  "lon": 4.330163,
+  "t": {
+   "name": "Marché de la Duchesse",
+   "addr:city": "Molenbeek-Saint-Jean",
+   "opening_hours": "Le mardi, de 8 h à 13 h",
+   "iri:oh": "Tu 08:00-13:00",
+   "website": "https://www.molenbeek.brussels/fr/je-visite/marches-braderies-brocantes/les-marches-a-molenbeek-saint-jean",
+   "iri:src": "Commune de Molenbeek-Saint-Jean",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de la Duchesse de Brabant"
+  }
+ },
+ {
+  "i": "iri-v-be-q180775-2",
+  "lat": 50.856604,
+  "lon": 4.340279,
+  "t": {
+   "name": "Marché du parvis Saint-Jean-Baptiste",
+   "addr:city": "Molenbeek-Saint-Jean",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.molenbeek.brussels/fr/je-visite/marches-braderies-brocantes/les-marches-a-molenbeek-saint-jean",
+   "iri:src": "Commune de Molenbeek-Saint-Jean",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Parvis Saint-Jean-Baptiste"
+  }
+ },
+ {
+  "i": "iri-v-be-q180775-3",
+  "lat": 50.854546,
+  "lon": 4.338666,
+  "t": {
+   "name": "Marché de la place Communale",
+   "addr:city": "Molenbeek-Saint-Jean",
+   "opening_hours": "Le jeudi de 8 h à 13 h et le dimanche de 10 h à 14 h",
+   "iri:oh": "Th 08:00-13:00; Su 10:00-14:00",
+   "website": "https://www.molenbeek.brussels/fr/je-visite/marches-braderies-brocantes/les-marches-a-molenbeek-saint-jean",
+   "iri:src": "Commune de Molenbeek-Saint-Jean",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Communale"
+  }
+ },
+ {
+  "i": "iri-v-be-q666696-1",
+  "lat": 50.416667,
+  "lon": 4.316667,
+  "t": {
+   "name": "Marché de Fontaine-l'Évêque",
+   "addr:city": "Fontaine-l'Évêque",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.villedefontaine.be/ma-ville/l-administration/travaux-et-cadre-de-vie/pole-cadre-de-vie/patrimoine/marche-hebdomadaire",
+   "iri:src": "Ville de Fontaine-l'Évêque",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-ch-q64027-1",
+  "lat": 46.382805,
+  "lon": 6.237685,
+  "t": {
+   "name": "Marché de Nyon",
+   "addr:city": "Nyon",
+   "opening_hours": "Le samedi, de 8 h à 14 h",
+   "iri:oh": "Sa 08:00-14:00",
+   "website": "https://www.nyon.ch/vivre-a-nyon/economie-emploi-formation/marche-du-samedi-9504/",
+   "iri:src": "Ville de Nyon",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Saint-Martin"
+  }
+ },
+ {
+  "i": "iri-v-be-q12887-1",
+  "lat": 50.874595,
+  "lon": 4.385886,
+  "t": {
+   "name": "Marché Riga",
+   "addr:city": "Schaerbeek",
+   "opening_hours": "Le lundi matin",
+   "iri:oh": "Mo",
+   "website": "https://www.1030.be/fr/nieuws/diversite-et-convivialite-les-marches-schaerbeekois",
+   "iri:src": "Commune de Schaerbeek",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Square Riga"
+  }
+ },
+ {
+  "i": "iri-v-be-q12887-2",
+  "lat": 50.852054,
+  "lon": 4.387309,
+  "t": {
+   "name": "Marché Dailly",
+   "addr:city": "Schaerbeek",
+   "opening_hours": "Le mardi matin",
+   "iri:oh": "Tu",
+   "website": "https://www.1030.be/fr/nieuws/diversite-et-convivialite-les-marches-schaerbeekois",
+   "iri:src": "Commune de Schaerbeek",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Dailly"
+  }
+ },
+ {
+  "i": "iri-v-be-q12887-3",
+  "lat": 50.8675,
+  "lon": 4.373611,
+  "t": {
+   "name": "Marché Saint-Servais",
+   "addr:city": "Schaerbeek",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://www.1030.be/fr/nieuws/diversite-et-convivialite-les-marches-schaerbeekois",
+   "iri:src": "Commune de Schaerbeek",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Saint-Servais"
+  }
+ },
+ {
+  "i": "iri-v-be-q12887-4",
+  "lat": 50.849309,
+  "lon": 4.39037,
+  "t": {
+   "name": "Marché des Chasseurs Ardennais",
+   "addr:city": "Schaerbeek",
+   "opening_hours": "Le vendredi après-midi",
+   "iri:oh": "Fr",
+   "website": "https://www.1030.be/fr/nieuws/diversite-et-convivialite-les-marches-schaerbeekois",
+   "iri:src": "Commune de Schaerbeek",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place des Chasseurs Ardennais"
+  }
+ },
+ {
+  "i": "iri-v-be-q12887-5",
+  "lat": 50.87284,
+  "lon": 4.38941,
+  "t": {
+   "name": "Marché Helmet",
+   "addr:city": "Schaerbeek",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.1030.be/fr/nieuws/diversite-et-convivialite-les-marches-schaerbeekois",
+   "iri:src": "Commune de Schaerbeek",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Helmet"
+  }
+ },
+ {
+  "i": "iri-v-be-q181314-1",
+  "lat": 50.716707,
+  "lon": 4.60943,
+  "t": {
+   "name": "Marché de Wavre",
+   "addr:city": "Wavre",
+   "opening_hours": "Le mercredi matin et le samedi matin",
+   "iri:oh": "We,Sa",
+   "website": "https://www.wavre.be/marches",
+   "iri:src": "Ville de Wavre",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Rue Haute"
+  }
+ },
+ {
+  "i": "iri-v-be-q95011-1",
+  "lat": 50.566301,
+  "lon": 3.444028,
+  "t": {
+   "name": "Marché d'Antoing",
+   "addr:city": "Antoing",
+   "opening_hours": "Le mardi, de 8 h à 12 h",
+   "iri:oh": "Tu 08:00-12:00",
+   "website": "https://www.antoing.net/informations-utiles/marche-hebdomadaire-1",
+   "iri:src": "Ville d'Antoing",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Quai de la Pêcherie"
+  }
+ },
+ {
+  "i": "iri-v-ch-q68308-1",
+  "lat": 46.619065,
+  "lon": 7.05829,
+  "t": {
+   "name": "Marché du jeudi",
+   "addr:city": "Bulle",
+   "opening_hours": "Le jeudi matin (avancé au mercredi si férié)",
+   "iri:oh": "Th",
+   "website": "https://www.bulle.ch/evenements/7113140",
+   "iri:src": "Ville de Bulle",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Marché"
+  }
+ },
+ {
+  "i": "iri-v-be-q134121-1",
+  "lat": 50.464478,
+  "lon": 4.856529,
+  "t": {
+   "name": "Marché du Bord de l'Eau",
+   "addr:city": "Namur",
+   "opening_hours": "Le samedi, de 8 h 30 à 13 h",
+   "iri:oh": "Sa 08:30-13:00",
+   "website": "https://www.namur.be/fr/economie/commerce/marches",
+   "iri:src": "Ville de Namur",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Boulevard Frère Orban"
+  }
+ },
+ {
+  "i": "iri-v-be-q374861-1",
+  "lat": 50.664918,
+  "lon": 4.131793,
+  "t": {
+   "name": "Marché de Rebecq",
+   "addr:city": "Rebecq",
+   "opening_hours": "Le vendredi, de 8 h à 13 h",
+   "iri:oh": "Fr 08:00-13:00",
+   "website": "https://www.rebecq.be/vivre-a-rebecq/vie-economique/marche-et-ambulants",
+   "iri:src": "Commune de Rebecq",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand Place"
+  }
+ },
+ {
+  "i": "iri-v-be-q666813-1",
+  "lat": 50.666644,
+  "lon": 3.619326,
+  "t": {
+   "name": "Marché de Frasnes-lez-Buissenal",
+   "addr:city": "Frasnes-lez-Anvaing",
+   "opening_hours": "Le vendredi matin",
+   "iri:oh": "Fr",
+   "website": "https://www.frasnes-lez-anvaing.be/economie/marches-et-foires/marche-hebdomadaire",
+   "iri:src": "Commune de Frasnes-lez-Anvaing",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de l'Hôtel de Ville, Frasnes-lez-Buissenal"
+  }
+ },
+ {
+  "i": "iri-v-be-q666813-2",
+  "lat": 50.682133,
+  "lon": 3.562816,
+  "t": {
+   "name": "Marché fermier d'Anvaing",
+   "addr:city": "Frasnes-lez-Anvaing",
+   "opening_hours": "Le 3e vendredi du mois, de 17 h à 20 h (sauf janvier et août)",
+   "iri:oh": "Feb-Jul,Sep-Dec Fr[3] 17:00-20:00",
+   "website": "https://www.frasnes-lez-anvaing.be/economie/marches-et-foires/marche-fermier",
+   "iri:src": "Commune de Frasnes-lez-Anvaing",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Maison de Village, Anvaing"
+  }
+ },
+ {
+  "i": "iri-v-be-q678920-1",
+  "lat": 50.703897,
+  "lon": 5.858449,
+  "t": {
+   "name": "Marché d'Aubel",
+   "addr:city": "Aubel",
+   "opening_hours": "Le dimanche (grand marché) et le mardi",
+   "iri:oh": "Tu,Su",
+   "website": "https://www.aubel.be/fr/tourisme/bienvenue/decouvrir/marches-du-terroir",
+   "iri:src": "Commune d'Aubel",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Centre du village"
+  }
+ },
+ {
+  "i": "iri-v-be-q95096-1",
+  "lat": 50.63127,
+  "lon": 3.777234,
+  "t": {
+   "name": "Marché d'Ath",
+   "addr:city": "Ath",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.ath.be/economie/commerces/marche-hebdomadaire",
+   "iri:src": "Ville d'Ath",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand-Place"
+  }
+ },
+ {
+  "i": "iri-v-ch-q64065-1",
+  "lat": 46.186776,
+  "lon": 6.126924,
+  "t": {
+   "name": "Marché de Pont-Rouge",
+   "addr:city": "Lancy",
+   "opening_hours": "Le mercredi, de 16 h à 21 h",
+   "iri:oh": "We 16:00-21:00",
+   "website": "https://www.lancy.ch/prestations/marches-de-lancy",
+   "iri:src": "Ville de Lancy",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Pont-Rouge"
+  }
+ },
+ {
+  "i": "iri-v-ch-q64065-2",
+  "lat": 46.189832,
+  "lon": 6.119568,
+  "t": {
+   "name": "Marché des Ormeaux",
+   "addr:city": "Lancy",
+   "opening_hours": "Le lundi et le jeudi, de 6 h à 14 h",
+   "iri:oh": "Mo,Th 06:00-14:00",
+   "website": "https://www.lancy.ch/prestations/marches-de-lancy",
+   "iri:src": "Ville de Lancy",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place des Ormeaux"
+  }
+ },
+ {
+  "i": "iri-v-ch-q64065-3",
+  "lat": 46.182333,
+  "lon": 6.120237,
+  "t": {
+   "name": "Marché du Premier-Août",
+   "addr:city": "Lancy",
+   "opening_hours": "Le mercredi et le vendredi, de 6 h à 14 h",
+   "iri:oh": "We,Fr 06:00-14:00",
+   "website": "https://www.lancy.ch/prestations/marches-de-lancy",
+   "iri:src": "Ville de Lancy",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Premier-Août"
+  }
+ },
+ {
+  "i": "iri-v-ch-q69300-1",
+  "lat": 46.420822,
+  "lon": 6.269191,
+  "t": {
+   "name": "Marché de Gland",
+   "addr:city": "Gland",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.gland.ch/decouvrir-et-sortir/les-grands-rendez-vous/le-marche-de-gland",
+   "iri:src": "Ville de Gland",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de la Gare"
+  }
+ },
+ {
+  "i": "iri-v-be-q194037-1",
+  "lat": 50.604742,
+  "lon": 5.516472,
+  "t": {
+   "name": "Marché de Seraing-Centre",
+   "addr:city": "Seraing",
+   "opening_hours": "Le vendredi, de 8 h à 13 h",
+   "iri:oh": "Fr 08:00-13:00",
+   "website": "https://www.seraing.be/places-marches-2024/",
+   "iri:src": "Ville de Seraing",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Seraing centre"
+  }
+ },
+ {
+  "i": "iri-v-be-q194037-2",
+  "lat": 50.5867,
+  "lon": 5.505802,
+  "t": {
+   "name": "Marché de Seraing Merlot",
+   "addr:city": "Seraing",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.seraing.be/places-marches-2024/",
+   "iri:src": "Ville de Seraing",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Merlot"
+  }
+ },
+ {
+  "i": "iri-v-be-q272243-1",
+  "lat": 50.849609,
+  "lon": 4.374377,
+  "t": {
+   "name": "Marché de la place Saint-Josse",
+   "addr:city": "Saint-Josse-ten-Noode",
+   "opening_hours": "Le jeudi, de 8 h à 14 h",
+   "iri:oh": "Th 08:00-14:00",
+   "website": "https://sjtn.brussels/fr/search/results/marche",
+   "iri:src": "Commune de Saint-Josse-ten-Noode",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Saint-Josse"
+  }
+ },
+ {
+  "i": "iri-v-be-q272243-2",
+  "lat": 50.850833,
+  "lon": 4.369167,
+  "t": {
+   "name": "Marché du Quartier Nord",
+   "addr:city": "Saint-Josse-ten-Noode",
+   "opening_hours": "Le samedi à partir de 9 h",
+   "iri:oh": "Sa",
+   "website": "https://sjtn.brussels/fr/search/results/marche",
+   "iri:src": "Commune de Saint-Josse-ten-Noode",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Esplanade Saint-Lazare"
+  }
+ },
+ {
+  "i": "iri-v-ch-q69451-1",
+  "lat": 46.21406,
+  "lon": 6.03683,
+  "t": {
+   "name": "Marché de Satigny",
+   "addr:city": "Satigny",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.satigny.ch/",
+   "iri:src": "Commune de Satigny",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-ch-q70254-1",
+  "lat": 46.562967,
+  "lon": 6.605392,
+  "t": {
+   "name": "Marché à la ferme de Romanel",
+   "addr:city": "Romanel-sur-Lausanne",
+   "opening_hours": "Le vendredi, de 13 h 30 à 18 h 30",
+   "iri:oh": "Fr 13:30-18:30",
+   "website": "https://www.romanel-sur-lausanne.ch/decouvrir/commerces-et-entreprises/marche-hebdomadaire",
+   "iri:src": "Commune de Romanel-sur-Lausanne",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Chemin du Village 12"
+  }
+ },
+ {
+  "i": "iri-v-be-q713300-1",
+  "lat": 49.698357,
+  "lon": 5.312132,
+  "t": {
+   "name": "Marché mensuel de Florenville",
+   "addr:city": "Florenville",
+   "opening_hours": "Le 1er mercredi du mois, le matin",
+   "iri:oh": "We[1]",
+   "website": "https://www.florenville.be/economie/marches/marche-mensuel",
+   "iri:src": "Commune de Florenville",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Albert Ier"
+  }
+ },
+ {
+  "i": "iri-v-be-q272272-1",
+  "lat": 50.864064,
+  "lon": 4.29544,
+  "t": {
+   "name": "Marché de Berchem-Sainte-Agathe",
+   "addr:city": "Berchem-Sainte-Agathe",
+   "opening_hours": "Le mercredi et le vendredi, de 14 h à 19 h",
+   "iri:oh": "We,Fr 14:00-19:00",
+   "website": "https://berchem.brussels/fr/vous-citoyen/marches-locaux/",
+   "iri:src": "Commune de Berchem-Sainte-Agathe",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Parvis Sainte-Agathe"
+  }
+ },
+ {
+  "i": "iri-v-be-q669051-1",
+  "lat": 50.533333,
+  "lon": 4.25,
+  "t": {
+   "name": "Marché de Seneffe",
+   "addr:city": "Seneffe",
+   "opening_hours": "Le mardi matin et le jeudi après-midi",
+   "iri:oh": "Tu,Th",
+   "website": "https://www.seneffe.be/",
+   "iri:src": "Commune de Seneffe",
+   "iri:vu": "2026-12-22"
+  }
+ },
+ {
+  "i": "iri-v-be-q95112-1",
+  "lat": 50.500741,
+  "lon": 3.660283,
+  "t": {
+   "name": "Marché de Blaton",
+   "addr:city": "Bernissart",
+   "opening_hours": "Le lundi, de 8 h 30 à 12 h",
+   "iri:oh": "Mo 08:30-12:00",
+   "website": "https://www.bernissart.be/marche-hebdomadaire/",
+   "iri:src": "Commune de Bernissart",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de Blaton"
+  }
+ },
+ {
+  "i": "iri-v-be-q207095-1",
+  "lat": 50.522688,
+  "lon": 5.241961,
+  "t": {
+   "name": "Marché du mercredi",
+   "addr:city": "Huy",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.huy.be/vivre-a/marches",
+   "iri:src": "Ville de Huy",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Avenue Delchambre"
+  }
+ },
+ {
+  "i": "iri-v-be-q39865-1",
+  "lat": 50.492319,
+  "lon": 5.862688,
+  "t": {
+   "name": "Marché de Spa",
+   "addr:city": "Spa",
+   "opening_hours": "Le mardi, de 7 h à 13 h",
+   "iri:oh": "Tu 07:00-13:00",
+   "website": "https://www.villedespa.be/loisirs/shopping/marches-1",
+   "iri:src": "Ville de Spa",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Royale"
+  }
+ },
+ {
+  "i": "iri-v-be-q669088-1",
+  "lat": 50.649214,
+  "lon": 3.92338,
+  "t": {
+   "name": "Marché dominical de Silly",
+   "addr:city": "Silly",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.silly.be/ma-commune/marche-dominical/",
+   "iri:src": "Commune de Silly",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place communale"
+  }
+ },
+ {
+  "i": "iri-v-ch-q52743-1",
+  "lat": 46.60665,
+  "lon": 6.229882,
+  "t": {
+   "name": "Marché du Sentier",
+   "addr:city": "Le Chenit",
+   "opening_hours": "Le jeudi matin",
+   "iri:oh": "Th",
+   "website": "https://www.communeduchenit.ch/vie-quotidienne/informations-pratiques/foires-et-marches/",
+   "iri:src": "Commune du Chenit",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Grand-Rue, Le Sentier"
+  }
+ },
+ {
+  "i": "iri-v-be-q274522-1",
+  "lat": 50.594503,
+  "lon": 4.910122,
+  "t": {
+   "name": "Marché dominical d'Éghezée",
+   "addr:city": "Éghezée",
+   "opening_hours": "Le dimanche, de 8 h à 13 h",
+   "iri:oh": "Su 08:00-13:00",
+   "website": "https://www.eghezee.be/votre-commune/services-communaux/affaires-economiques/le-marche-dominical",
+   "iri:src": "Commune d'Éghezée",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Rue de la Gare"
+  }
+ },
+ {
+  "i": "iri-v-be-q710718-1",
+  "lat": 50.582434,
+  "lon": 5.356752,
+  "t": {
+   "name": "Marché de Saint-Georges-sur-Meuse",
+   "addr:city": "Saint-Georges-sur-Meuse",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.saint-georges-sur-meuse.be/vivre-a-saint-georges/economie-commerces/le-marche-hebdomadaire",
+   "iri:src": "Commune de Saint-Georges-sur-Meuse",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place Douffet"
+  }
+ },
+ {
+  "i": "iri-v-ch-q65277-1",
+  "lat": 46.183354,
+  "lon": 6.083323,
+  "t": {
+   "name": "Marché de Confignon",
+   "addr:city": "Confignon",
+   "opening_hours": "Le mardi et le vendredi, de 7 h à 13 h",
+   "iri:oh": "Tu,Fr 07:00-13:00",
+   "website": "https://www.confignon.ch/marches/3615",
+   "iri:src": "Commune de Confignon",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Village"
+  }
+ },
+ {
+  "i": "iri-v-ch-q70202-1",
+  "lat": 46.66871,
+  "lon": 6.79743,
+  "t": {
+   "name": "Marché du terroir de Moudon",
+   "addr:city": "Moudon",
+   "opening_hours": "Le vendredi à partir de 16 h",
+   "iri:oh": "Fr",
+   "website": "https://moudon.ch/foires-et-marches",
+   "iri:src": "Ville de Moudon",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Forum"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-1",
+  "lat": 46.202181,
+  "lon": 6.158374,
+  "t": {
+   "name": "Marché de Pré-l'Évêque",
+   "addr:city": "Genève",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Pré-l'Évêque"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-2",
+  "lat": 46.213861,
+  "lon": 6.126125,
+  "t": {
+   "name": "Marché Liotard",
+   "addr:city": "Genève",
+   "opening_hours": "Le lundi et le jeudi",
+   "iri:oh": "Mo,Th",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Rue Liotard"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-3",
+  "lat": 46.222941,
+  "lon": 6.127628,
+  "t": {
+   "name": "Marché du Petit-Saconnex",
+   "addr:city": "Genève",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place du Petit-Saconnex"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-4",
+  "lat": 46.211888,
+  "lon": 6.149726,
+  "t": {
+   "name": "Marché de la Navigation",
+   "addr:city": "Genève",
+   "opening_hours": "Le mardi et le vendredi",
+   "iri:oh": "Tu,Fr",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de la Navigation"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-5",
+  "lat": 46.19788,
+  "lon": 6.140619,
+  "t": {
+   "name": "Marché de Plainpalais",
+   "addr:city": "Genève",
+   "opening_hours": "Le mardi, le vendredi et le dimanche",
+   "iri:oh": "Tu,Fr,Su",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Plaine de Plainpalais"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-6",
+  "lat": 46.203942,
+  "lon": 6.145683,
+  "t": {
+   "name": "Marché de la Fusterie",
+   "addr:city": "Genève",
+   "opening_hours": "Le mercredi et le samedi",
+   "iri:oh": "We,Sa",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place de la Fusterie"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-7",
+  "lat": 46.200516,
+  "lon": 6.154305,
+  "t": {
+   "name": "Marché Helvétique",
+   "addr:city": "Genève",
+   "opening_hours": "Le mercredi et le samedi",
+   "iri:oh": "We,Sa",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Boulevard Helvétique"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-8",
+  "lat": 46.195425,
+  "lon": 6.150948,
+  "t": {
+   "name": "Marché de Champel",
+   "addr:city": "Genève",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Avenue de Champel"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-9",
+  "lat": 46.210027,
+  "lon": 6.139761,
+  "t": {
+   "name": "Marché des Grottes",
+   "addr:city": "Genève",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Place des Grottes"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-10",
+  "lat": 46.206801,
+  "lon": 6.142244,
+  "t": {
+   "name": "Marché de Coutance",
+   "addr:city": "Genève",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Rue de Coutance"
+  }
+ },
+ {
+  "i": "iri-v-ch-q71-11",
+  "lat": 46.211676,
+  "lon": 6.151863,
+  "t": {
+   "name": "Marché du Léman",
+   "addr:city": "Genève",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.geneve.ch/faire-geneve/marches-ville-geneve",
+   "iri:src": "Ville de Genève",
+   "iri:vu": "2026-12-22",
+   "addr:street": "Rue du Léman"
+  }
+ },
+ {
   "i": "iri-dt-000587b1",
   "lat": 47.90873,
   "lon": 6.97433,
