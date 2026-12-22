@@ -1,345 +1,1562 @@
 [
 {
-"i": "iri-v-ch-q52274-1",
-"q": "Cully, Bourg-en-Lavaux",
-"pays": "ch",
-"lat": 46.5,
-"lon": 6.716666666
-},
-{
-"i": "iri-v-ch-q52261-1",
-"q": "Place du Marché, Bex",
-"pays": "ch",
-"lat": 46.25,
-"lon": 7.016666666
-},
-{
-"i": "iri-v-be-q455969-1",
-"q": "Rue Joseph Wauters, Amay",
+"i": "iri-v2-be-q102728-1",
+"q": "Ieper",
 "pays": "be",
-"lat": 50.5478,
-"lon": 5.3192
+"lat": 50.850833333,
+"lon": 2.885,
+"libre": false
 },
 {
-"i": "iri-v-be-q667790-1",
-"q": "Parking du jeu de balle, Deux-Acren, Lessines",
+"i": "iri-v2-be-q273442-1",
+"q": "Aarschot",
 "pays": "be",
-"lat": 50.7117,
-"lon": 3.83
+"lat": 50.9842,
+"lon": 4.8333,
+"libre": false
 },
 {
-"i": "iri-v-be-q665761-3",
-"q": "Place de la Rabecque, Ploegsteert, Comines-Warneton",
+"i": "iri-v2-be-q688781-1",
+"q": "Stadsplein, Mortsel",
+"pays": "be",
+"lat": 51.170277777,
+"lon": 4.456666666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q724942-1",
+"q": "Marktplein, Kapellen",
+"pays": "be",
+"lat": 51.315,
+"lon": 4.429444444,
+"libre": false
+},
+{
+"i": "iri-v2-ch-q68277-1",
+"q": "Buchs",
+"pays": "ch",
+"lat": 47.165555555,
+"lon": 9.471111111,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10005-1",
+"q": "Marktplein, Nijverdal, Hellendoorn",
+"pays": "nl",
+"lat": 52.3885,
+"lon": 6.4497,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10045-1",
+"q": "Benschopperstraat, IJsselstein",
+"pays": "nl",
+"lat": 52.02,
+"lon": 5.0422,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q166065-1",
+"q": "Noorderwagenplein, Lelystad",
+"pays": "nl",
+"lat": 52.516666666,
+"lon": 5.483333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q166065-2",
+"q": "Lelystad",
+"pays": "nl",
+"lat": 52.516666666,
+"lon": 5.483333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q2680952-1",
+"q": "Binnenrotte, Rotterdam",
+"pays": "nl",
+"lat": 51.95,
+"lon": 4.416666666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q2680952-2",
+"q": "Afrikaanderplein, Rotterdam",
+"pays": "nl",
+"lat": 51.95,
+"lon": 4.416666666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q2680952-3",
+"q": "Middenbaan, Hoogvliet, Rotterdam",
+"pays": "nl",
+"lat": 51.95,
+"lon": 4.416666666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q615491-1",
+"q": "Centrum, Heerde, Heerde",
+"pays": "nl",
+"lat": 52.4,
+"lon": 6.0667,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q615491-2",
+"q": "Klapperdijk, Wapenveld, Heerde",
+"pays": "nl",
+"lat": 52.4,
+"lon": 6.0667,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q753920-1",
+"q": "Raadhuisplein, Ermelo",
+"pays": "nl",
+"lat": 0,
+"lon": 0,
+"libre": true
+},
+{
+"i": "iri-v2-be-q110989-1",
+"q": "Maaseik",
+"pays": "be",
+"lat": 51.101944444,
+"lon": 5.785555555,
+"libre": false
+},
+{
+"i": "iri-v2-be-q275863-1",
+"q": "Stadsplein, Bree",
+"pays": "be",
+"lat": 51.133333333,
+"lon": 5.583333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q456544-1",
+"q": "Marktplein, Tervuren",
+"pays": "be",
+"lat": 50.816666666,
+"lon": 4.5,
+"libre": false
+},
+{
+"i": "iri-v2-be-q58780-1",
+"q": "Parking Gildezaal, Kuringen, Hasselt",
+"pays": "be",
+"lat": 50.930480555,
+"lon": 5.338497222,
+"libre": false
+},
+{
+"i": "iri-v2-be-q58780-2",
+"q": "Banneuxkerk, Hasselt",
+"pays": "be",
+"lat": 50.930480555,
+"lon": 5.338497222,
+"libre": false
+},
+{
+"i": "iri-v2-be-q58780-3",
+"q": "Kermetaplein, Hasselt",
+"pays": "be",
+"lat": 50.930480555,
+"lon": 5.338497222,
+"libre": false
+},
+{
+"i": "iri-v2-be-q58780-4",
+"q": "Kiezelstraat, Godsheide, Hasselt",
+"pays": "be",
+"lat": 50.930480555,
+"lon": 5.338497222,
+"libre": false
+},
+{
+"i": "iri-v2-be-q58780-5",
+"q": "Capucienenplein, Hasselt",
+"pays": "be",
+"lat": 50.930480555,
+"lon": 5.338497222,
+"libre": false
+},
+{
+"i": "iri-v2-be-q688790-1",
+"q": "Rink, Sint-Pieters-Leeuw",
+"pays": "be",
+"lat": 50.783333333,
+"lon": 4.25,
+"libre": false
+},
+{
+"i": "iri-v2-be-q936660-1",
+"q": "Roosdaal",
+"pays": "be",
+"lat": 50.8439,
+"lon": 4.0745,
+"libre": false
+},
+{
+"i": "iri-v2-ch-q66595-1",
+"q": "Dorfplatz, Therwil",
+"pays": "ch",
+"lat": 47.499722222,
+"lon": 7.55,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q273746-1",
+"q": "Ransuil, Urk",
+"pays": "nl",
+"lat": 52.663055555,
+"lon": 5.598611111,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9926-1",
+"q": "Burgemeester Nielenplein, Heemskerk",
+"pays": "nl",
+"lat": 52.510833333,
+"lon": 4.672777777,
+"libre": false
+},
+{
+"i": "iri-v2-be-q215244-1",
+"q": "Grote Markt, Diksmuide",
+"pays": "be",
+"lat": 51.033333333,
+"lon": 2.865,
+"libre": false
+},
+{
+"i": "iri-v2-be-q215244-2",
+"q": "Diksmuide",
+"pays": "be",
+"lat": 51.033333333,
+"lon": 2.865,
+"libre": false
+},
+{
+"i": "iri-v2-be-q329633-1",
+"q": "Eisden-Dorp, Maasmechelen",
+"pays": "be",
+"lat": 50.9967,
+"lon": 5.7025,
+"libre": false
+},
+{
+"i": "iri-v2-be-q492351-1",
+"q": "De Haan",
+"pays": "be",
+"lat": 51.2731,
+"lon": 3.0336,
+"libre": false
+},
+{
+"i": "iri-v2-be-q641134-1",
+"q": "Westrand, Dilbeek",
+"pays": "be",
+"lat": 50.845,
+"lon": 4.265,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9898-1",
+"q": "Stadshart, Amstelveen",
+"pays": "nl",
+"lat": 52.301944444,
+"lon": 4.858055555,
+"libre": false
+},
+{
+"i": "iri-v2-be-q12910-1",
+"q": "Markt, Lokeren",
+"pays": "be",
+"lat": 51.1,
+"lon": 3.983333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q12910-2",
+"q": "Moerbeke, Lokeren",
+"pays": "be",
+"lat": 51.1,
+"lon": 3.983333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q218253-1",
+"q": "Kerkstraat, Zoersel",
+"pays": "be",
+"lat": 51.2689,
+"lon": 4.7125,
+"libre": false
+},
+{
+"i": "iri-v2-be-q492369-1",
+"q": "Arthur Meynneplein, Westende, Middelkerke",
+"pays": "be",
+"lat": 51.1847,
+"lon": 2.8192,
+"libre": false
+},
+{
+"i": "iri-v2-be-q492369-2",
+"q": "Populierenlaan, Middelkerke",
+"pays": "be",
+"lat": 51.1847,
+"lon": 2.8192,
+"libre": false
+},
+{
+"i": "iri-v2-be-q492369-3",
+"q": "Oudstrijdersplein, Middelkerke",
+"pays": "be",
+"lat": 51.1847,
+"lon": 2.8192,
+"libre": false
+},
+{
+"i": "iri-v2-be-q641278-1",
+"q": "Gemeenteplein, Hoeilaart",
 "pays": "be",
 "lat": 50.766666666,
-"lon": 3.0
+"lon": 4.466666666,
+"libre": false
 },
 {
-"i": "iri-v-ch-q69525-1",
-"q": "Place du Marché, Payerne",
+"i": "iri-v2-be-q696942-1",
+"q": "Gemeentepark, Houthulst",
+"pays": "be",
+"lat": 50.9783,
+"lon": 2.9506,
+"libre": false
+},
+{
+"i": "iri-v2-be-q735865-1",
+"q": "Kerkplein, Langemark, Langemark-Poelkapelle",
+"pays": "be",
+"lat": 50.9133,
+"lon": 2.9181,
+"libre": false
+},
+{
+"i": "iri-v2-be-q822795-1",
+"q": "Sint-Maartensplein, Koekelare",
+"pays": "be",
+"lat": 51.0906,
+"lon": 2.9803,
+"libre": false
+},
+{
+"i": "iri-v2-be-q912106-1",
+"q": "Merchtem",
+"pays": "be",
+"lat": 50.966666666,
+"lon": 4.233333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9850-1",
+"q": "Anton Pieckplein, Kaatsheuvel, Loon op Zand",
+"pays": "nl",
+"lat": 51.6275,
+"lon": 5.0758,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9952-1",
+"q": "'t Wuiver, Spanbroek, Opmeer",
+"pays": "nl",
+"lat": 52.7033,
+"lon": 4.9444,
+"libre": false
+},
+{
+"i": "iri-v2-be-q227070-1",
+"q": "Dambord, Zoutleeuw",
+"pays": "be",
+"lat": 50.8333,
+"lon": 5.1036,
+"libre": false
+},
+{
+"i": "iri-v2-be-q499313-1",
+"q": "Markt, Deinze",
+"pays": "be",
+"lat": 50.983333333,
+"lon": 3.527222222,
+"libre": false
+},
+{
+"i": "iri-v2-be-q499313-2",
+"q": "Petegem, Deinze",
+"pays": "be",
+"lat": 50.983333333,
+"lon": 3.527222222,
+"libre": false
+},
+{
+"i": "iri-v2-be-q643980-1",
+"q": "Wetteren",
+"pays": "be",
+"lat": 51.0,
+"lon": 3.883333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q723728-1",
+"q": "Beerse",
+"pays": "be",
+"lat": 51.319166666,
+"lon": 4.856388888,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10026-1",
+"q": "Genemuiden, Zwartewaterland",
+"pays": "nl",
+"lat": 52.5833,
+"lon": 6.0833,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10080-1",
+"q": "Markt, Oostburg, Sluis",
+"pays": "nl",
+"lat": 51.35,
+"lon": 3.5,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10080-2",
+"q": "Spuiplein, Breskens, Sluis",
+"pays": "nl",
+"lat": 51.35,
+"lon": 3.5,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10080-3",
+"q": "Groote Markt, Sluis, Sluis",
+"pays": "nl",
+"lat": 51.35,
+"lon": 3.5,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10080-4",
+"q": "Markt, IJzendijke, Sluis",
+"pays": "nl",
+"lat": 51.35,
+"lon": 3.5,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q145845-1",
+"q": "Doetinchem",
+"pays": "nl",
+"lat": 51.966666666,
+"lon": 6.283333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q204239-1",
+"q": "Binnenhof, Barendrecht",
+"pays": "nl",
+"lat": 51.85,
+"lon": 4.533333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q244327-1",
+"q": "Groenmarkt, Gorinchem",
+"pays": "nl",
+"lat": 51.830555555,
+"lon": 4.974166666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q73226-1",
+"q": "Plein, Nijkerk, Nijkerk",
+"pays": "nl",
+"lat": 52.2167,
+"lon": 5.4833,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q73226-2",
+"q": "Hoevelaken, Nijkerk",
+"pays": "nl",
+"lat": 52.2167,
+"lon": 5.4833,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q932142-1",
+"q": "Markt, Druten",
+"pays": "nl",
+"lat": 51.8889,
+"lon": 5.6044,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9955-1",
+"q": "Laan, Schagen",
+"pays": "nl",
+"lat": 52.78,
+"lon": 4.8,
+"libre": false
+},
+{
+"i": "iri-v2-be-q383723-1",
+"q": "Dorpsplein, Morkhoven, Herentals",
+"pays": "be",
+"lat": 51.176666666,
+"lon": 4.836388888,
+"libre": false
+},
+{
+"i": "iri-v2-be-q383723-2",
+"q": "Herentals",
+"pays": "be",
+"lat": 51.176666666,
+"lon": 4.836388888,
+"libre": false
+},
+{
+"i": "iri-v2-be-q383723-3",
+"q": "Augustijnenlaan, Herentals",
+"pays": "be",
+"lat": 51.176666666,
+"lon": 4.836388888,
+"libre": false
+},
+{
+"i": "iri-v2-be-q736120-1",
+"q": "Koningin Astridplein, Leopoldsburg",
+"pays": "be",
+"lat": 51.1169,
+"lon": 5.2558,
+"libre": false
+},
+{
+"i": "iri-v2-be-q835128-1",
+"q": "Marktplein, Oudenburg",
+"pays": "be",
+"lat": 51.183333333,
+"lon": 3.0,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10027-1",
+"q": "Brink, Baarn",
+"pays": "nl",
+"lat": 52.2125,
+"lon": 5.2861,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10081-1",
+"q": "Keizer Karelplein, Sas van Gent, Terneuzen",
+"pays": "nl",
+"lat": 51.293055555,
+"lon": 3.833888888,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10081-2",
+"q": "Markt, Terneuzen",
+"pays": "nl",
+"lat": 51.293055555,
+"lon": 3.833888888,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10081-3",
+"q": "Winkelcentrum Zuidpolder, Terneuzen",
+"pays": "nl",
+"lat": 51.293055555,
+"lon": 3.833888888,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q10081-4",
+"q": "Noordstraat, Axel, Terneuzen",
+"pays": "nl",
+"lat": 51.293055555,
+"lon": 3.833888888,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q734860-1",
+"q": "Stadsplein, Capelle aan den IJssel",
+"pays": "nl",
+"lat": 51.93567,
+"lon": 4.57819,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9774-1",
+"q": "Weert",
+"pays": "nl",
+"lat": 51.25,
+"lon": 5.7,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9774-2",
+"q": "Kerkplein, Stramproy, Weert",
+"pays": "nl",
+"lat": 51.25,
+"lon": 5.7,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9854-1",
+"q": "Markt, Zevenbergen, Moerdijk",
+"pays": "nl",
+"lat": 51.655,
+"lon": 4.5325,
+"libre": false
+},
+{
+"i": "iri-v2-be-q118958-1",
+"q": "Baron August de Becker-Remyplein, Leuven",
+"pays": "be",
+"lat": 50.8775,
+"lon": 4.704444,
+"libre": false
+},
+{
+"i": "iri-v2-be-q118958-2",
+"q": "Heverlee, Leuven",
+"pays": "be",
+"lat": 50.8775,
+"lon": 4.704444,
+"libre": false
+},
+{
+"i": "iri-v2-be-q118958-3",
+"q": "Wijgmaal, Leuven",
+"pays": "be",
+"lat": 50.8775,
+"lon": 4.704444,
+"libre": false
+},
+{
+"i": "iri-v2-be-q118958-4",
+"q": "Monseigneur Ladeuzeplein, Leuven",
+"pays": "be",
+"lat": 50.8775,
+"lon": 4.704444,
+"libre": false
+},
+{
+"i": "iri-v2-be-q162022-1",
+"q": "Grote Markt, Mechelen",
+"pays": "be",
+"lat": 51.028055555,
+"lon": 4.480277777,
+"libre": false
+},
+{
+"i": "iri-v2-be-q162022-2",
+"q": "Koningin Astridlaan, Mechelen",
+"pays": "be",
+"lat": 51.028055555,
+"lon": 4.480277777,
+"libre": false
+},
+{
+"i": "iri-v2-be-q456550-1",
+"q": "Grote Markt, Tienen",
+"pays": "be",
+"lat": 50.80748,
+"lon": 4.93717,
+"libre": false
+},
+{
+"i": "iri-v2-be-q456550-2",
+"q": "Sint-Jorisplein, Tienen",
+"pays": "be",
+"lat": 50.80748,
+"lon": 4.93717,
+"libre": false
+},
+{
+"i": "iri-v2-be-q587819-1",
+"q": "Kerkstraat, Londerzeel",
+"pays": "be",
+"lat": 51.0,
+"lon": 4.3,
+"libre": false
+},
+{
+"i": "iri-v2-be-q690611-1",
+"q": "Gavere",
+"pays": "be",
+"lat": 50.9283,
+"lon": 3.6611,
+"libre": false
+},
+{
+"i": "iri-v2-be-q817372-1",
+"q": "Sint-Lievens-Houtem",
+"pays": "be",
+"lat": 50.916666666,
+"lon": 3.866666666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q895293-1",
+"q": "Kerkomsesteenweg 55, Boutersem",
+"pays": "be",
+"lat": 50.85,
+"lon": 4.833333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q18088965-1",
+"q": "Millingen aan de Rijn, Berg en Dal",
+"pays": "nl",
+"lat": 51.8292,
+"lon": 5.92583,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q883690-1",
+"q": "Kerkstraat, Berkel en Rodenrijs, Lansingerland",
+"pays": "nl",
+"lat": 0,
+"lon": 0,
+"libre": true
+},
+{
+"i": "iri-v2-nl-q9834-1",
+"q": "Geertruidenberg",
+"pays": "nl",
+"lat": 51.7008,
+"lon": 4.8603,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9928-1",
+"q": "Valkenburgerlaan, Heemstede",
+"pays": "nl",
+"lat": 52.3528,
+"lon": 4.62,
+"libre": false
+},
+{
+"i": "iri-v2-be-q12995-1",
+"q": "Grote Markt, Kortrijk",
+"pays": "be",
+"lat": 50.8275,
+"lon": 3.265833333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q231090-1",
+"q": "Zutendaal",
+"pays": "be",
+"lat": 50.933333333,
+"lon": 5.566666666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q231090-2",
+"q": "Wiemesmeer, Zutendaal",
+"pays": "be",
+"lat": 50.933333333,
+"lon": 5.566666666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q386732-1",
+"q": "Markt, Dessel",
+"pays": "be",
+"lat": 51.239444444,
+"lon": 5.113333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q499599-1",
+"q": "Hamont, Hamont-Achel",
+"pays": "be",
+"lat": 51.25,
+"lon": 5.533333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q499599-2",
+"q": "Achel, Hamont-Achel",
+"pays": "be",
+"lat": 51.25,
+"lon": 5.533333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q723972-1",
+"q": "Boom",
+"pays": "be",
+"lat": 51.0875,
+"lon": 4.366666666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q737538-1",
+"q": "Koutermolen, Sint-Martens-Latem",
+"pays": "be",
+"lat": 51.018611111,
+"lon": 3.637777777,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q328087-1",
+"q": "Meerpaalplein, Dronten",
+"pays": "nl",
+"lat": 52.524166666,
+"lon": 5.7125,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9966-1",
+"q": "Den Burg, Texel",
+"pays": "nl",
+"lat": 53.066666666,
+"lon": 4.8,
+"libre": false
+},
+{
+"i": "iri-v2-be-q12996-1",
+"q": "Wapenplein, Oostende",
+"pays": "be",
+"lat": 51.225833333,
+"lon": 2.919444444,
+"libre": false
+},
+{
+"i": "iri-v2-be-q12996-2",
+"q": "Oostende",
+"pays": "be",
+"lat": 51.225833333,
+"lon": 2.919444444,
+"libre": false
+},
+{
+"i": "iri-v2-be-q231568-1",
+"q": "Zwalm",
+"pays": "be",
+"lat": 50.8769,
+"lon": 3.7256,
+"libre": false
+},
+{
+"i": "iri-v2-be-q388115-1",
+"q": "Zele",
+"pays": "be",
+"lat": 51.066666666,
+"lon": 4.033333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q724025-1",
+"q": "Bornem",
+"pays": "be",
+"lat": 51.095277777,
+"lon": 4.234166666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9827-1",
+"q": "Markt, Mill, Mill",
+"pays": "nl",
+"lat": 51.7269,
+"lon": 5.8794,
+"libre": false
+},
+{
+"i": "iri-v2-be-q242407-1",
+"q": "Beringen-centrum, Beringen",
+"pays": "be",
+"lat": 51.033333333,
+"lon": 5.216666666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q242407-2",
+"q": "Beverlo, Beringen",
+"pays": "be",
+"lat": 51.033333333,
+"lon": 5.216666666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q242407-3",
+"q": "Paal, Beringen",
+"pays": "be",
+"lat": 51.033333333,
+"lon": 5.216666666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q391294-1",
+"q": "Hamme",
+"pays": "be",
+"lat": 51.0919,
+"lon": 4.1356,
+"libre": false
+},
+{
+"i": "iri-v2-be-q742892-1",
+"q": "Gemeenteplein, Oostkamp",
+"pays": "be",
+"lat": 51.1544,
+"lon": 3.2353,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q15858232-1",
+"q": "Zaadmarkt, Zutphen",
+"pays": "nl",
+"lat": 52.1333,
+"lon": 6.2,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q15858232-2",
+"q": "De Dreiumme, Warnsveld, Zutphen",
+"pays": "nl",
+"lat": 52.1333,
+"lon": 6.2,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q739449-1",
+"q": "Nachtegaalstraat, Krimpen aan den IJssel",
+"pays": "nl",
+"lat": 51.92,
+"lon": 4.6,
+"libre": false
+},
+{
+"i": "iri-v2-be-q130298677-1",
+"q": "Markt, Tessenderlo-Ham",
+"pays": "be",
+"lat": 51.078021999,
+"lon": 5.124267625,
+"libre": false
+},
+{
+"i": "iri-v2-be-q506707-1",
+"q": "Veurne",
+"pays": "be",
+"lat": 51.0722,
+"lon": 2.6622,
+"libre": false
+},
+{
+"i": "iri-v2-be-q929459-1",
+"q": "Rijkevorsel",
+"pays": "be",
+"lat": 51.3489,
+"lon": 4.7597,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9792-1",
+"q": "Markt, Maasbracht, Maasbracht",
+"pays": "nl",
+"lat": 51.15,
+"lon": 5.8833,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q208764-1",
+"q": "Piet Heinlaan, Katwijk aan Zee, Katwijk",
+"pays": "nl",
+"lat": 52.2008,
+"lon": 4.4153,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q208764-2",
+"q": "Hoftuinplein, Rijnsburg, Katwijk",
+"pays": "nl",
+"lat": 52.2008,
+"lon": 4.4153,
+"libre": false
+},
+{
+"i": "iri-v2-be-q13121-1",
+"q": "Grote Markt, Aalst",
+"pays": "be",
+"lat": 50.938333333,
+"lon": 4.039166666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q257979-1",
+"q": "Bergstraat, Heist-op-den-Berg",
+"pays": "be",
+"lat": 51.075833333,
+"lon": 4.728611111,
+"libre": false
+},
+{
+"i": "iri-v2-be-q41795471-1",
+"q": "Meeuwen, Oudsbergen",
+"pays": "be",
+"lat": 51.05,
+"lon": 5.6,
+"libre": false
+},
+{
+"i": "iri-v2-be-q41795471-2",
+"q": "Gruitrode, Oudsbergen",
+"pays": "be",
+"lat": 51.05,
+"lon": 5.6,
+"libre": false
+},
+{
+"i": "iri-v2-be-q655203-1",
+"q": "Rodeborgstraat, Schoten",
+"pays": "be",
+"lat": 51.25,
+"lon": 4.5,
+"libre": false
+},
+{
+"i": "iri-v2-be-q929474-1",
+"q": "Dr. V. De Walsplein, Kortenberg",
+"pays": "be",
+"lat": 50.883333333,
+"lon": 4.533333333,
+"libre": false
+},
+{
+"i": "iri-v2-ch-q68258-1",
+"q": "Marktplatz, Weinfelden",
 "pays": "ch",
-"lat": 46.816666666,
-"lon": 6.933333333
+"lat": 47.5698,
+"lon": 9.112,
+"libre": false
 },
 {
-"i": "iri-v-ch-q69845-1",
-"q": "Esplanade de la salle communale, Meinier",
+"i": "iri-v2-nl-q10040-1",
+"q": "Frederik van de Paltshof, Rhenen",
+"pays": "nl",
+"lat": 51.9597,
+"lon": 5.5689,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q104758976-1",
+"q": "Markt, Uden, Uden",
+"pays": "nl",
+"lat": 51.69,
+"lon": 5.62,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q104758976-2",
+"q": "Europaplein, Schaijk, Schaijk",
+"pays": "nl",
+"lat": 51.69,
+"lon": 5.62,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q104758976-3",
+"q": "Zeeland, Noord-Brabant, Zeeland",
+"pays": "nl",
+"lat": 51.69,
+"lon": 5.62,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q104758976-4",
+"q": "Nieuw Heijtmorgen, Reek, Reek",
+"pays": "nl",
+"lat": 51.69,
+"lon": 5.62,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q60425-1",
+"q": "Meppel",
+"pays": "nl",
+"lat": 52.703333333,
+"lon": 6.191666666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9785-1",
+"q": "Panningen, Panningen",
+"pays": "nl",
+"lat": 51.31666667,
+"lon": 5.98333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9860-1",
+"q": "Markt, Reusel, Reusel",
+"pays": "nl",
+"lat": 51.3617,
+"lon": 5.1631,
+"libre": false
+},
+{
+"i": "iri-v2-be-q271783-1",
+"q": "Turnhout",
+"pays": "be",
+"lat": 51.316666666,
+"lon": 4.933333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q724777-1",
+"q": "Dorpsplein, Kalmthout",
+"pays": "be",
+"lat": 51.383333333,
+"lon": 4.476388888,
+"libre": false
+},
+{
+"i": "iri-v2-be-q930292-1",
+"q": "Opwijk",
+"pays": "be",
+"lat": 50.966666666,
+"lon": 4.183333333,
+"libre": false
+},
+{
+"i": "iri-v2-ch-q64077-1",
+"q": "Altstadt, Wil",
 "pays": "ch",
-"lat": 46.243,
-"lon": 6.23511
+"lat": 47.466388888,
+"lon": 9.049722222,
+"libre": false
 },
 {
-"i": "iri-v-be-q667987-1",
-"q": "Place de La Hestre, Manage",
+"i": "iri-v2-nl-q9980-1",
+"q": "Grote Krocht, Zandvoort",
+"pays": "nl",
+"lat": 52.366666666,
+"lon": 4.533333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q281181-1",
+"q": "Eernegem, Eernegem",
 "pays": "be",
-"lat": 50.5,
-"lon": 4.233333333
+"lat": 51.1,
+"lon": 3.0,
+"libre": false
 },
 {
-"i": "iri-v-be-q696104-1",
-"q": "Place Communale, Noville-les-Bois, Fernelmont",
+"i": "iri-v2-be-q692168-1",
+"q": "Vaucampslaan, Huizingen, Huizingen",
 "pays": "be",
-"lat": 50.5536,
-"lon": 4.9856
+"lat": 50.7631,
+"lon": 4.3086,
+"libre": false
 },
 {
-"i": "iri-v-be-q682105-1",
-"q": "Esplanade de la Libération, Dison",
+"i": "iri-v2-be-q817458-1",
+"q": "Kerk, Mere, Mere",
 "pays": "be",
-"lat": 50.616666666,
-"lon": 5.85
+"lat": 50.933333333,
+"lon": 3.966666666,
+"libre": false
 },
 {
-"i": "iri-v-be-q713615-1",
-"q": "Parking du cabinet rural, Rendeux",
+"i": "iri-v2-nl-q275909-1",
+"q": "Markt, Aalten, Aalten",
+"pays": "nl",
+"lat": 51.925,
+"lon": 6.5808,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q275909-2",
+"q": "Dinxperlo, Dinxperlo",
+"pays": "nl",
+"lat": 51.925,
+"lon": 6.5808,
+"libre": false
+},
+{
+"i": "iri-v2-be-q28898-1",
+"q": "Kerkdries, Zaventem",
 "pays": "be",
-"lat": 50.234166666,
-"lon": 5.503888888
+"lat": 50.883333333,
+"lon": 4.466666666,
+"libre": false
 },
 {
-"i": "iri-v-be-q668187-1",
-"q": "Grand-Place, Momignies",
+"i": "iri-v2-be-q461436-1",
+"q": "Raubrandplein, Halen",
 "pays": "be",
-"lat": 50.029444,
-"lon": 4.166667
+"lat": 50.948055555,
+"lon": 5.114444444,
+"libre": false
 },
 {
-"i": "iri-v-ch-q65643-1",
-"q": "Place de l'école primaire, Corsier",
+"i": "iri-v2-be-q587979-1",
+"q": "Herzele",
+"pays": "be",
+"lat": 50.883333333,
+"lon": 3.883333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q725235-1",
+"q": "Kerkplein, Lille, Lille",
+"pays": "be",
+"lat": 51.238333333,
+"lon": 4.824166666,
+"libre": false
+},
+{
+"i": "iri-v2-be-q818621-1",
+"q": "Liedekerke",
+"pays": "be",
+"lat": 50.866666666,
+"lon": 4.083333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q690-1",
+"q": "Markt, Delft",
+"pays": "nl",
+"lat": 52.011666666,
+"lon": 4.359166666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q690-2",
+"q": "Brabantse Turfmarkt, Delft",
+"pays": "nl",
+"lat": 52.011666666,
+"lon": 4.359166666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q803-1",
+"q": "Vredenburg, Utrecht",
+"pays": "nl",
+"lat": 52.090833333,
+"lon": 5.121666666,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q952939-1",
+"q": "Markt, Bemmel, Bemmel",
+"pays": "nl",
+"lat": 51.9,
+"lon": 5.9,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q952939-2",
+"q": "Markt, Huissen, Huissen",
+"pays": "nl",
+"lat": 51.9,
+"lon": 5.9,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9799-1",
+"q": "Bongerd, Heerlen",
+"pays": "nl",
+"lat": 50.883333333,
+"lon": 5.983333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9873-1",
+"q": "Valkenswaard",
+"pays": "nl",
+"lat": 51.35,
+"lon": 5.4592,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9934-1",
+"q": "Marktplein, Hilversum",
+"pays": "nl",
+"lat": 52.23,
+"lon": 5.18,
+"libre": false
+},
+{
+"i": "iri-v2-be-q12437-1",
+"q": "Kaprijke",
+"pays": "be",
+"lat": 51.216666666,
+"lon": 3.6,
+"libre": false
+},
+{
+"i": "iri-v2-be-q300970-1",
+"q": "Sint-Corneliuskerk, Aalter",
+"pays": "be",
+"lat": 51.083333333,
+"lon": 3.45,
+"libre": false
+},
+{
+"i": "iri-v2-be-q300970-2",
+"q": "Aard, Aalter",
+"pays": "be",
+"lat": 51.083333333,
+"lon": 3.45,
+"libre": false
+},
+{
+"i": "iri-v2-be-q464454-1",
+"q": "Havermarkt, Geel",
+"pays": "be",
+"lat": 51.161111111,
+"lon": 4.990277777,
+"libre": false
+},
+{
+"i": "iri-v2-be-q464454-2",
+"q": "Werft, Geel",
+"pays": "be",
+"lat": 51.161111111,
+"lon": 4.990277777,
+"libre": false
+},
+{
+"i": "iri-v2-be-q695278-1",
+"q": "Willebroek",
+"pays": "be",
+"lat": 51.0597,
+"lon": 4.3581,
+"libre": false
+},
+{
+"i": "iri-v2-be-q818787-1",
+"q": "Gemeenteplein, Hoegaarden",
+"pays": "be",
+"lat": 50.77415,
+"lon": 4.88703,
+"libre": false
+},
+{
+"i": "iri-v2-be-q943555-1",
+"q": "Dorp, Oud-Turnhout",
+"pays": "be",
+"lat": 51.317777777,
+"lon": 4.981666666,
+"libre": false
+},
+{
+"i": "iri-v2-ch-q69678-1",
+"q": "Belp",
 "pays": "ch",
-"lat": 46.26213,
-"lon": 6.2283
+"lat": 46.891388888,
+"lon": 7.497222222,
+"libre": false
 },
 {
-"i": "iri-v-be-q675960-1",
-"q": "Centre-ville, Arlon",
+"i": "iri-v2-nl-q27768267-1",
+"q": "Marktplein, Ter Apel, Ter Apel",
+"pays": "nl",
+"lat": 53.091904,
+"lon": 7.126865,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q47104-1",
+"q": "Eibergen, Eibergen",
+"pays": "nl",
+"lat": 52.1167,
+"lon": 6.5167,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q47104-2",
+"q": "Neede, Neede",
+"pays": "nl",
+"lat": 52.1167,
+"lon": 6.5167,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q47104-3",
+"q": "Borculo, Borculo",
+"pays": "nl",
+"lat": 52.1167,
+"lon": 6.5167,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q47104-4",
+"q": "Ruurlo, Ruurlo",
+"pays": "nl",
+"lat": 52.1167,
+"lon": 6.5167,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9875-1",
+"q": "Meiveld, Veldhoven",
+"pays": "nl",
+"lat": 51.41833,
+"lon": 5.40278,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9936-1",
+"q": "Anna Paulowna, Anna Paulowna",
+"pays": "nl",
+"lat": 52.8783,
+"lon": 4.8114,
+"libre": false
+},
+{
+"i": "iri-v2-be-q194366-1",
+"q": "Hertog Janplein, Lommel",
 "pays": "be",
-"lat": 49.683611111,
-"lon": 5.816666666
+"lat": 51.233333333,
+"lon": 5.316666666,
+"libre": false
 },
 {
-"i": "iri-v-ch-q64027-1",
-"q": "Place Saint-Martin, Nyon",
+"i": "iri-v2-be-q3177595-1",
+"q": "Heusdendorp, Heusden",
+"pays": "be",
+"lat": 51.05,
+"lon": 3.8,
+"libre": false
+},
+{
+"i": "iri-v2-be-q465710-1",
+"q": "Mol",
+"pays": "be",
+"lat": 51.184166666,
+"lon": 5.115555555,
+"libre": false
+},
+{
+"i": "iri-v2-be-q912022-1",
+"q": "Sint-Kwintens-Lennik, Lennik",
+"pays": "be",
+"lat": 50.8,
+"lon": 4.15,
+"libre": false
+},
+{
+"i": "iri-v2-ch-q64139-1",
+"q": "Stadtschulhausplatz, Bremgarten",
 "pays": "ch",
-"lat": 46.381961666,
-"lon": 6.23888
+"lat": 47.352777777,
+"lon": 8.34,
+"libre": false
 },
 {
-"i": "iri-v-be-q12887-1",
-"q": "Square Riga, Schaerbeek",
+"i": "iri-v2-nl-q9938-1",
+"q": "Binnenstad, Hoorn",
+"pays": "nl",
+"lat": 52.653333333,
+"lon": 5.073333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9938-2",
+"q": "Kersenboogerd, Hoorn",
+"pays": "nl",
+"lat": 52.653333333,
+"lon": 5.073333333,
+"libre": false
+},
+{
+"i": "iri-v2-nl-q9938-3",
+"q": "Risdam, Hoorn",
+"pays": "nl",
+"lat": 52.653333333,
+"lon": 5.073333333,
+"libre": false
+},
+{
+"i": "iri-v2-be-q125378487-1",
+"q": "Grote Markt, Tongeren",
 "pays": "be",
-"lat": 50.8675,
-"lon": 4.373611111
+"lat": 50.793744704,
+"lon": 5.404460843,
+"libre": false
 },
 {
-"i": "iri-v-be-q12887-3",
-"q": "Place Saint-Servais, Schaerbeek",
+"i": "iri-v2-be-q318532-1",
+"q": "Steenakker, Wervik",
 "pays": "be",
-"lat": 50.8675,
-"lon": 4.373611111
+"lat": 50.7797,
+"lon": 3.04,
+"libre": false
 },
 {
-"i": "iri-v-be-q12887-4",
-"q": "Place des Chasseurs Ardennais, Schaerbeek",
+"i": "iri-v2-be-q623310-1",
+"q": "Marktplein, Nieuwpoort",
 "pays": "be",
-"lat": 50.8675,
-"lon": 4.373611111
+"lat": 51.129444444,
+"lon": 2.751388888,
+"libre": false
 },
 {
-"i": "iri-v-be-q181314-1",
-"q": "Rue Haute, Wavre",
+"i": "iri-v2-be-q822748-1",
+"q": "Marktplein, Ingelmunster",
 "pays": "be",
-"lat": 50.716666666,
-"lon": 4.6
+"lat": 50.9208,
+"lon": 3.2533,
+"libre": false
 },
 {
-"i": "iri-v-ch-q68308-1",
-"q": "Place du Marché, Bulle",
-"pays": "ch",
-"lat": 46.616666666,
-"lon": 7.05
+"i": "iri-v2-nl-q72981-1",
+"q": "Markt, Wijchen",
+"pays": "nl",
+"lat": 51.8067,
+"lon": 5.7211,
+"libre": false
 },
 {
-"i": "iri-v-be-q134121-1",
-"q": "Boulevard Frère Orban, Namur",
-"pays": "be",
-"lat": 50.466666666,
-"lon": 4.866666666
+"i": "iri-v2-nl-q9805-1",
+"q": "Kerkplein, Beesel, Beesel",
+"pays": "nl",
+"lat": 51.2669,
+"lon": 6.0392,
+"libre": false
 },
 {
-"i": "iri-v-be-q374861-1",
-"q": "Grand Place, Rebecq",
-"pays": "be",
-"lat": 50.65,
-"lon": 4.133333333
+"i": "iri-v2-nl-q9805-2",
+"q": "Reuver, Reuver",
+"pays": "nl",
+"lat": 51.2669,
+"lon": 6.0392,
+"libre": false
 },
 {
-"i": "iri-v-be-q666813-1",
-"q": "Place de l'Hôtel de Ville, Frasnes-lez-Buissenal, Frasnes-lez-Anvaing",
-"pays": "be",
-"lat": 50.666666666,
-"lon": 3.616666666
+"i": "iri-v2-nl-q9841-1",
+"q": "Markt, Oud Gastel, Oud Gastel",
+"pays": "nl",
+"lat": 51.5872,
+"lon": 4.5167,
+"libre": false
 },
 {
-"i": "iri-v-be-q666813-2",
-"q": "Maison de Village, Anvaing, Frasnes-lez-Anvaing",
-"pays": "be",
-"lat": 50.666666666,
-"lon": 3.616666666
-},
-{
-"i": "iri-v-be-q95096-1",
-"q": "Grand-Place, Ath",
-"pays": "be",
-"lat": 50.631139,
-"lon": 3.776941
-},
-{
-"i": "iri-v-ch-q64065-1",
-"q": "Pont-Rouge, Lancy",
-"pays": "ch",
-"lat": 46.18969,
-"lon": 6.11578
-},
-{
-"i": "iri-v-ch-q64065-2",
-"q": "Place des Ormeaux, Lancy",
-"pays": "ch",
-"lat": 46.18969,
-"lon": 6.11578
-},
-{
-"i": "iri-v-ch-q64065-3",
-"q": "Place du Premier-Août, Lancy",
-"pays": "ch",
-"lat": 46.18969,
-"lon": 6.11578
-},
-{
-"i": "iri-v-be-q194037-1",
-"q": "Seraing centre, Seraing",
-"pays": "be",
-"lat": 50.5986,
-"lon": 5.5122
-},
-{
-"i": "iri-v-be-q194037-2",
-"q": "Merlot, Seraing",
-"pays": "be",
-"lat": 50.5986,
-"lon": 5.5122
-},
-{
-"i": "iri-v-be-q272243-1",
-"q": "Place Saint-Josse, Saint-Josse-ten-Noode",
-"pays": "be",
-"lat": 50.850833333,
-"lon": 4.369166666
-},
-{
-"i": "iri-v-be-q272243-2",
-"q": "Esplanade Saint-Lazare, Saint-Josse-ten-Noode",
-"pays": "be",
-"lat": 50.850833333,
-"lon": 4.369166666
-},
-{
-"i": "iri-v-ch-q70254-1",
-"q": "Chemin du Village 12, Romanel-sur-Lausanne",
-"pays": "ch",
-"lat": 46.566666666,
-"lon": 6.6
-},
-{
-"i": "iri-v-be-q713300-1",
-"q": "Place Albert Ier, Florenville",
-"pays": "be",
-"lat": 49.698333333,
-"lon": 5.31
-},
-{
-"i": "iri-v-be-q95112-1",
-"q": "Place de Blaton, Bernissart",
-"pays": "be",
-"lat": 50.483333333,
-"lon": 3.65
-},
-{
-"i": "iri-v-be-q207095-1",
-"q": "Avenue Delchambre, Huy",
-"pays": "be",
-"lat": 50.516666666,
-"lon": 5.233333333
-},
-{
-"i": "iri-v-be-q39865-1",
-"q": "Place Royale, Spa",
-"pays": "be",
-"lat": 50.492277196,
-"lon": 5.862210536
-},
-{
-"i": "iri-v-be-q669088-1",
-"q": "Place communale, Silly",
-"pays": "be",
-"lat": 50.65,
-"lon": 3.916666666
-},
-{
-"i": "iri-v-ch-q52743-1",
-"q": "Grand-Rue, Le Sentier, Le Chenit",
-"pays": "ch",
-"lat": 46.6,
-"lon": 6.233333333
-},
-{
-"i": "iri-v-be-q274522-1",
-"q": "Rue de la Gare, Éghezée",
-"pays": "be",
-"lat": 50.583333333,
-"lon": 4.916666666
-},
-{
-"i": "iri-v-ch-q65277-1",
-"q": "Place du Village, Confignon",
-"pays": "ch",
-"lat": 46.183354,
-"lon": 6.083323
-},
-{
-"i": "iri-v-ch-q70202-1",
-"q": "Place du Forum, Moudon",
-"pays": "ch",
-"lat": 46.66871,
-"lon": 6.79743
-},
-{
-"i": "iri-v-ch-q71-1",
-"q": "Place du Pré-l'Évêque, Genève",
-"pays": "ch",
-"lat": 46.2,
-"lon": 6.15
-},
-{
-"i": "iri-v-ch-q71-5",
-"q": "Plaine de Plainpalais, Genève",
-"pays": "ch",
-"lat": 46.2,
-"lon": 6.15
-},
-{
-"i": "iri-v-ch-q71-6",
-"q": "Place de la Fusterie, Genève",
-"pays": "ch",
-"lat": 46.2,
-"lon": 6.15
-},
-{
-"i": "iri-v-ch-q71-7",
-"q": "Boulevard Helvétique, Genève",
-"pays": "ch",
-"lat": 46.2,
-"lon": 6.15
-},
-{
-"i": "iri-v-ch-q71-9",
-"q": "Place des Grottes, Genève",
-"pays": "ch",
-"lat": 46.2,
-"lon": 6.15
-},
-{
-"i": "iri-v-ch-q71-10",
-"q": "Rue de Coutance, Genève",
-"pays": "ch",
-"lat": 46.2,
-"lon": 6.15
-},
-{
-"i": "iri-v-ch-q71-11",
-"q": "Rue du Léman, Genève",
-"pays": "ch",
-"lat": 46.2,
-"lon": 6.15
+"i": "iri-v2-nl-q9841-2",
+"q": "Oudenbosch, Oudenbosch",
+"pays": "nl",
+"lat": 51.5872,
+"lon": 4.5167,
+"libre": false
 }
 ]
