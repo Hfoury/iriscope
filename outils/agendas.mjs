@@ -180,7 +180,7 @@ export async function lireAgendas(from, to) {
       for (const e of got) {
         e.p = e.p.filter(p => p.e >= from && p.s <= to).sort((x, y) => x.s.localeCompare(y.s)).slice(0, 6);
         if (!e.p.length) continue;
-        e.lat = +e.lat.toFixed(5); e.lon = +e.lon.toFixed(5); e.s = a.s; e.src = a.id;
+        e.lat = +e.lat.toFixed(5); e.lon = +e.lon.toFixed(5); e.s = e.s || a.s; e.src = a.id;
         events.push(e);
       }
       bilan[a.id] = { ok: true, n: got.length, nom: a.s };
