@@ -385,10 +385,14 @@ def main():
     except Exception as e:
         plus = []
         print(f"marches-plus.json illisible : {e}", flush=True)
+    plus_ids = {m.get("i") for m in plus if isinstance(m, dict)}
     for m in plus:
         if not isinstance(m, dict) or not m.get("i") or not isinstance(m.get("lat"), (int, float)) or not isinstance(m.get("lon"), (int, float)):
             continue
         for i, v in list(h.extra["marches"].items()):
+            # un marché de la liste ne chasse jamais un autre marché de la liste (même place, autre jour)
+            if i in plus_ids:
+                continue
             if abs(v["lat"] - m["lat"]) < 0.0022 and abs(v["lon"] - m["lon"]) < 0.0033:
                 del h.extra["marches"][i]
         # 22 déc 2026 : la liste officielle remplace aussi les marchés de la collecte qu'elle couvre (même marché un peu plus loin,
