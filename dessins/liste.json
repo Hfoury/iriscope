@@ -112,6 +112,10 @@
   "paniers": {
    "png": "panier-champi.png",
    "v": 2
+  },
+  "photo": {
+   "png": "photo.png",
+   "v": 1
   }
  }
 }
