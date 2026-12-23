@@ -21418,6 +21418,1728 @@
   }
  },
  {
+  "i": "iri-v3-be-q12440-1",
+  "lat": 51.191024,
+  "lon": 3.566534,
+  "t": {
+   "name": "Marché du jeudi d'Eeklo",
+   "addr:city": "Eeklo",
+   "opening_hours": "Le jeudi, de 8 h à 12 h 30",
+   "iri:oh": "Th 08:00-12:30",
+   "website": "https://www.eeklo.be/markt",
+   "iri:src": "Stad Eeklo",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q12440-2",
+  "lat": 51.203902,
+  "lon": 3.517543,
+  "t": {
+   "name": "Marché du dimanche de Balgerhoeke",
+   "addr:city": "Balgerhoeke",
+   "addr:street": "Balgerhoeke",
+   "opening_hours": "Le dimanche, de 8 h 30 à 12 h 30",
+   "iri:oh": "Su 08:30-12:30",
+   "website": "https://www.eeklo.be/markt",
+   "iri:src": "Stad Eeklo",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q695315-1",
+  "lat": 50.889631,
+  "lon": 5.65108,
+  "t": {
+   "name": "Marché du mardi de Lanaken",
+   "addr:city": "Lanaken",
+   "addr:street": "Kerkplein",
+   "opening_hours": "Le mardi, de 8 h à 13 h",
+   "iri:oh": "Tu 08:00-13:00",
+   "website": "https://www.lanaken.be/wekelijkse-markt",
+   "iri:src": "Gemeente Lanaken",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q823623-1",
+  "lat": 51.123794,
+  "lon": 4.214361,
+  "t": {
+   "name": "Marché de Tamise",
+   "addr:city": "Temse",
+   "addr:street": "Markt",
+   "opening_hours": "Le vendredi, de 8 h à 13 h",
+   "iri:oh": "Fr 08:00-13:00",
+   "website": "https://www.temse.be/wekelijkse-markt",
+   "iri:src": "Gemeente Temse",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q992-1",
+  "lat": 52.156439,
+  "lon": 5.389798,
+  "t": {
+   "name": "Marché d'Amersfoort",
+   "addr:city": "Amersfoort",
+   "addr:street": "Hof",
+   "opening_hours": "Le vendredi de 8 h à 13 h et le samedi de 9 h à 17 h",
+   "iri:oh": "Fr 08:00-13:00; Sa 09:00-17:00",
+   "website": "https://www.amersfoort.nl/markten",
+   "iri:src": "Gemeente Amersfoort",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q992-2",
+  "lat": 52.187647,
+  "lon": 5.396787,
+  "t": {
+   "name": "Marché de Kattenbroek",
+   "addr:city": "Amersfoort",
+   "addr:street": "Beurs",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.amersfoort.nl/markten",
+   "iri:src": "Gemeente Amersfoort",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q992-3",
+  "lat": 52.187823,
+  "lon": 5.375308,
+  "t": {
+   "name": "Marché du Kraailandhof",
+   "addr:city": "Amersfoort",
+   "addr:street": "Kraailandhof",
+   "opening_hours": "Le mercredi, de 8 h à 13 h",
+   "iri:oh": "We 08:00-13:00",
+   "website": "https://www.amersfoort.nl/markten",
+   "iri:src": "Gemeente Amersfoort",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q12460-1",
+  "lat": 51.130909,
+  "lon": 4.56938,
+  "t": {
+   "name": "Marché du samedi de Lierre",
+   "addr:city": "Lier",
+   "addr:street": "Grote Markt",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://lier.paddlecms.net/verkeersmaatregelen-zaterdagmarkt",
+   "iri:src": "Stad Lier",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q385026-1",
+  "lat": 50.832765,
+  "lon": 4.015072,
+  "t": {
+   "name": "Marché du mardi de Ninove",
+   "addr:city": "Ninove",
+   "addr:street": "Centrumlaan",
+   "opening_hours": "Le mardi, de 8 h à 12 h",
+   "iri:oh": "Tu 08:00-12:00",
+   "website": "https://www.ninove.be/wekelijkse-dinsdagmarkt",
+   "iri:src": "Stad Ninove",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q696585-1",
+  "lat": 50.940769,
+  "lon": 5.165797,
+  "t": {
+   "name": "Marché du mercredi de Herk-de-Stad",
+   "addr:city": "Herk-de-Stad",
+   "addr:street": "Markt",
+   "opening_hours": "Le mercredi, de 13 h 45 à 17 h",
+   "iri:oh": "We 13:45-17:00",
+   "website": "https://www.herk-de-stad.be/wonen-en-werken/ondernemen-lokale-economie/ambulante-activiteiten-kermissen-en-markten",
+   "iri:src": "Stad Herk-de-Stad",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q281768-1",
+  "lat": 52.020566,
+  "lon": 4.436974,
+  "t": {
+   "name": "Marché de Pijnacker",
+   "addr:city": "Pijnacker",
+   "addr:street": "Pijnacker",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.pijnacker-nootdorp.nl/direct-regelen/ondernemen/standplaats-weekmarkt/",
+   "iri:src": "Gemeente Pijnacker-Nootdorp",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q281768-2",
+  "lat": 52.047552,
+  "lon": 4.414704,
+  "t": {
+   "name": "Marché de Nootdorp",
+   "addr:city": "Nootdorp",
+   "addr:street": "Nootdorp",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.pijnacker-nootdorp.nl/direct-regelen/ondernemen/standplaats-weekmarkt/",
+   "iri:src": "Gemeente Pijnacker-Nootdorp",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9920-1",
+  "lat": 52.379686,
+  "lon": 4.63199,
+  "t": {
+   "name": "Marché du Botermarkt",
+   "addr:city": "Haarlem",
+   "addr:street": "Botermarkt",
+   "opening_hours": "Le samedi, de 9 h à 16 h",
+   "iri:oh": "Sa 09:00-16:00",
+   "website": "https://haarlem.nl/standplaats-weekmarkt",
+   "iri:src": "Gemeente Haarlem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9920-2",
+  "lat": 52.381367,
+  "lon": 4.636093,
+  "t": {
+   "name": "Marché de la Grote Markt",
+   "addr:city": "Haarlem",
+   "addr:street": "Grote Markt",
+   "opening_hours": "Le lundi de 9 h à 16 h et le samedi de 9 h à 17 h",
+   "iri:oh": "Mo 09:00-16:00; Sa 09:00-17:00",
+   "website": "https://haarlem.nl/standplaats-weekmarkt",
+   "iri:src": "Gemeente Haarlem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q478795-1",
+  "lat": 51.031137,
+  "lon": 5.372076,
+  "t": {
+   "name": "Marché du mercredi de Houthalen",
+   "addr:city": "Houthalen-Helchteren",
+   "addr:street": "Houthalen",
+   "opening_hours": "Le mercredi, de 8 h à 12 h 30",
+   "iri:oh": "We 08:00-12:30",
+   "website": "https://www.houthalen-helchteren.be/wekelijkse-woensdagmarkt",
+   "iri:src": "Gemeente Houthalen-Helchteren",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q912084-1",
+  "lat": 51.161111111,
+  "lon": 4.670277777,
+  "t": {
+   "name": "Marché mensuel de Nijlen",
+   "addr:city": "Nijlen",
+   "addr:street": "Kerkplein",
+   "opening_hours": "Le 2e mardi du mois",
+   "iri:oh": "Tu[2]",
+   "website": "https://www.nijlen.be/ambulante-activiteiten-markten-en-kermissen",
+   "iri:src": "Gemeente Nijlen",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q13127-1",
+  "lat": 51.164204,
+  "lon": 4.140237,
+  "t": {
+   "name": "Marché du jeudi de Saint-Nicolas",
+   "addr:city": "Sint-Niklaas",
+   "addr:street": "Grote Markt",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.sint-niklaas.be/markten",
+   "iri:src": "Stad Sint-Niklaas",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q3916626-1",
+  "lat": 52.575471,
+  "lon": 6.618824,
+  "t": {
+   "name": "Marché de Hardenberg",
+   "addr:city": "Hardenberg",
+   "opening_hours": "Le lundi et le mercredi, de 8 h à 13 h",
+   "iri:oh": "Mo,We 08:00-13:00",
+   "website": "https://www.hardenberg.nl/ondernemers/markten-winkels-en-horeca",
+   "iri:src": "Gemeente Hardenberg",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q939964-1",
+  "lat": 52.0821,
+  "lon": 5.490376,
+  "t": {
+   "name": "Marché de Scherpenzeel",
+   "addr:city": "Scherpenzeel",
+   "addr:street": "Marktstraat",
+   "opening_hours": "Le mercredi, de 8 h à 13 h",
+   "iri:oh": "We 08:00-13:00",
+   "website": "https://www.scherpenzeel.nl/week-feestmarkt",
+   "iri:src": "Gemeente Scherpenzeel",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q189692-1",
+  "lat": 50.994862,
+  "lon": 5.492696,
+  "t": {
+   "name": "Marché du jeudi de Genk",
+   "addr:city": "Genk",
+   "addr:street": "Genk-centrum",
+   "opening_hours": "Le jeudi, de 8 h à 13 h",
+   "iri:oh": "Th 08:00-13:00",
+   "website": "https://www.genk.be/markten",
+   "iri:src": "Stad Genk",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q189692-2",
+  "lat": 50.98219,
+  "lon": 5.494533,
+  "t": {
+   "name": "Marché frais de la Vennestraat",
+   "addr:city": "Genk",
+   "addr:street": "Vennestraat",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.genk.be/markten",
+   "iri:src": "Stad Genk",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q492453-1",
+  "lat": 50.941331,
+  "lon": 4.549567,
+  "t": {
+   "name": "Marché du mardi de Kampenhout",
+   "addr:city": "Kampenhout",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.kampenhout.be/kermis-markt",
+   "iri:src": "Gemeente Kampenhout",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q499588-1",
+  "lat": 50.855777,
+  "lon": 2.726918,
+  "t": {
+   "name": "Marché du vendredi de Poperinge",
+   "addr:city": "Poperinge",
+   "addr:street": "Grote Markt",
+   "opening_hours": "Le vendredi, de 8 h 30 à 12 h",
+   "iri:oh": "Fr 08:30-12:00",
+   "website": "https://www.poperinge.be/producten/detail/8359/vrijdagmarkt",
+   "iri:src": "Stad Poperinge",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q730801-1",
+  "lat": 51.0042,
+  "lon": 3.9725,
+  "t": {
+   "name": "Marché du dimanche de Schellebelle",
+   "addr:city": "Schellebelle",
+   "addr:street": "Dorpsplein, Schellebelle",
+   "opening_hours": "Le dimanche, de 9 h à 12 h 30",
+   "iri:oh": "Su 09:00-12:30",
+   "website": "https://www.wichelen.be/zondagsmarkt",
+   "iri:src": "Gemeente Wichelen",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q922260-1",
+  "lat": 50.934162,
+  "lon": 4.328732,
+  "t": {
+   "name": "Marché de Meise",
+   "addr:city": "Meise",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.meise.be/nieuwsdetail/3290/geen-wekelijkse-markt-op-zaterdag-2-januari-2027",
+   "iri:src": "Gemeente Meise",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10056-1",
+  "lat": 52.083333333,
+  "lon": 5.233333333,
+  "t": {
+   "name": "Marché de Zeist",
+   "addr:city": "Zeist",
+   "addr:street": "Marktplein",
+   "opening_hours": "Le jeudi et le samedi, de 8 h 30 à 16 h 30",
+   "iri:oh": "Th,Sa 08:30-16:30",
+   "website": "https://www.zeist.nl/cultuur-sport-en-recreatie/markt-en-openingstijden-winkels",
+   "iri:src": "Gemeente Zeist",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9978-1",
+  "lat": 52.494543,
+  "lon": 4.786409,
+  "t": {
+   "name": "Marché de Wormerveer",
+   "addr:city": "Wormerveer",
+   "addr:street": "Marktplein, Wormerveer",
+   "opening_hours": "Le mercredi, de 8 h 30 à 16 h 30",
+   "iri:oh": "We 08:30-16:30",
+   "website": "https://www.zaanstad.nl/direct-regelen/ondernemen/vergunningen/marktvergunning-aanvragen/",
+   "iri:src": "Gemeente Zaanstad",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q210003-1",
+  "lat": 50.73583,
+  "lon": 4.238365,
+  "t": {
+   "name": "Marché de Hal",
+   "addr:city": "Halle",
+   "addr:street": "Joseph Possozplein",
+   "opening_hours": "Le jeudi matin et le samedi matin",
+   "iri:oh": "Th,Sa",
+   "website": "https://www.halle.be/markten",
+   "iri:src": "Stad Halle",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q735797-1",
+  "lat": 51.058166,
+  "lon": 3.277967,
+  "t": {
+   "name": "Marché du mercredi de Wingene",
+   "addr:city": "Wingene",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.wingene.be/wekelijkse-markt-en-ambulante-handel",
+   "iri:src": "Gemeente Wingene",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q735797-2",
+  "lat": 51.04149,
+  "lon": 3.396696,
+  "t": {
+   "name": "Marché du vendredi de Ruiselede",
+   "addr:city": "Ruiselede",
+   "addr:street": "Markt, Ruiselede",
+   "opening_hours": "Le vendredi, de 8 h à 12 h 30",
+   "iri:oh": "Fr 08:00-12:30",
+   "website": "https://www.wingene.be/wekelijkse-markt-en-ambulante-handel",
+   "iri:src": "Gemeente Wingene",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10072-1",
+  "lat": 51.503103,
+  "lon": 3.88976,
+  "t": {
+   "name": "Marché de Goes",
+   "addr:city": "Goes",
+   "opening_hours": "Le mardi et le samedi",
+   "iri:oh": "Tu,Sa",
+   "website": "https://www.goes.nl/autoluw-ik-heb-een-marktkraam",
+   "iri:src": "Gemeente Goes",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9855-1",
+  "lat": 51.47451,
+  "lon": 5.549415,
+  "t": {
+   "name": "Marché de Nuenen",
+   "addr:city": "Nuenen",
+   "addr:street": "Park, Nuenen",
+   "opening_hours": "Le lundi, de 10 h à 15 h",
+   "iri:oh": "Mo 10:00-15:00",
+   "website": "https://www.nuenen.nl/winkelen-koopzondagen-en-markt",
+   "iri:src": "Gemeente Nuenen",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q527808-1",
+  "lat": 51.227272,
+  "lon": 4.523724,
+  "t": {
+   "name": "Marché de Wijnegem",
+   "addr:city": "Wijnegem",
+   "addr:street": "Marktplein",
+   "opening_hours": "Le vendredi, de 7 h 30 à 13 h",
+   "iri:oh": "Fr 07:30-13:00",
+   "website": "https://www.wijnegem.be/markten",
+   "iri:src": "Gemeente Wijnegem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q930249-1",
+  "lat": 50.870943,
+  "lon": 4.178175,
+  "t": {
+   "name": "Marché du jeudi de Ternat",
+   "addr:city": "Ternat",
+   "addr:street": "Marktplein",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.ternat.be/werken-marktplein",
+   "iri:src": "Gemeente Ternat",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q930249-2",
+  "lat": 50.87528,
+  "lon": 4.144374,
+  "t": {
+   "name": "Marché de Sint-Katherina-Lombeek",
+   "addr:city": "Sint-Katherina-Lombeek",
+   "addr:street": "Sint-Katherina-Lombeek",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.ternat.be/gratis-chocomelk",
+   "iri:src": "Gemeente Ternat",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q528222-1",
+  "lat": 51.022811,
+  "lon": 4.547681,
+  "t": {
+   "name": "Marché de Bonheiden",
+   "addr:city": "Bonheiden",
+   "addr:street": "Kerkplein",
+   "opening_hours": "Le mercredi, de 14 h à 18 h",
+   "iri:oh": "We 14:00-18:00",
+   "website": "https://www.bonheiden.be/markten",
+   "iri:src": "Gemeente Bonheiden",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q735842-1",
+  "lat": 50.875683,
+  "lon": 3.18015,
+  "t": {
+   "name": "Marché du vendredi de Ledegem",
+   "addr:city": "Ledegem",
+   "addr:street": "Kerk, Ledegem",
+   "opening_hours": "Le vendredi, de 14 h 30 à 18 h 30",
+   "iri:oh": "Fr 14:30-18:30",
+   "website": "https://www.ledegem.be/nieuws/wekelijkse-markt-breidt-uit-extra-aanbod-op-vrijdagnamiddag",
+   "iri:src": "Gemeente Ledegem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q930269-1",
+  "lat": 50.912508,
+  "lon": 4.65172,
+  "t": {
+   "name": "Marché du mardi de Herent",
+   "addr:city": "Herent",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.herent.be/markttijdensdekerstvakantie",
+   "iri:src": "Gemeente Herent",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10076-1",
+  "lat": 51.498739,
+  "lon": 3.611142,
+  "t": {
+   "name": "Marché de Middelbourg",
+   "addr:city": "Middelburg",
+   "addr:street": "Markt",
+   "opening_hours": "Le jeudi de 9 h à 16 h et le samedi de 7 h 30 à 16 h",
+   "iri:oh": "Th 09:00-16:00; Sa 07:30-16:00",
+   "website": "https://www.middelburg.nl/marktvergunning",
+   "iri:src": "Gemeente Middelburg",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10076-2",
+  "lat": 51.501532,
+  "lon": 3.669543,
+  "t": {
+   "name": "Marché d'Arnemuiden",
+   "addr:city": "Arnemuiden",
+   "addr:street": "Arnemuiden",
+   "opening_hours": "Le vendredi, de 12 h à 17 h",
+   "iri:oh": "Fr 12:00-17:00",
+   "website": "https://www.middelburg.nl/marktvergunning",
+   "iri:src": "Gemeente Middelburg",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q2114866-1",
+  "lat": 52.892828,
+  "lon": 5.574011,
+  "t": {
+   "name": "Marché de Balk",
+   "addr:city": "Balk",
+   "addr:street": "Balk",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.defryskemarren.nl/actueel/weekmarkt-balk-gaat-niet-door/",
+   "iri:src": "Gemeente De Fryske Marren",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q599127-1",
+  "lat": 50.770711,
+  "lon": 4.533072,
+  "t": {
+   "name": "Marché d'Overijse",
+   "addr:city": "Overijse",
+   "addr:street": "Stationsplein",
+   "opening_hours": "Le jeudi, de 8 h à 12 h 30",
+   "iri:oh": "Th 08:00-12:30",
+   "website": "https://www.overijse.be/markt",
+   "iri:src": "Gemeente Overijse",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q950129-1",
+  "lat": 50.976947,
+  "lon": 4.638312,
+  "t": {
+   "name": "Marché du mercredi de Haacht",
+   "addr:city": "Haacht",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.haacht.be/markt",
+   "iri:src": "Gemeente Haacht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9767-1",
+  "lat": 50.813988,
+  "lon": 5.889958,
+  "t": {
+   "name": "Marché de Gulpen",
+   "addr:city": "Gulpen",
+   "addr:street": "Gulpen",
+   "opening_hours": "Le jeudi, de 8 h 30 à 12 h 30",
+   "iri:oh": "Th 08:30-12:30",
+   "website": "https://www.gulpen-wittem.nl/onderwerpen/vergunningen/markt",
+   "iri:src": "Gemeente Gulpen-Wittem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q228863-1",
+  "lat": 50.922633,
+  "lon": 3.442912,
+  "t": {
+   "name": "Marché du dimanche de Zulte",
+   "addr:city": "Zulte",
+   "addr:street": "Gaston Martensplein",
+   "opening_hours": "Le dimanche, de 7 h à 13 h",
+   "iri:oh": "Su 07:00-13:00",
+   "website": "https://www.zulte.be/markten",
+   "iri:src": "Gemeente Zulte",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q984874-1",
+  "lat": 50.891795,
+  "lon": 5.114468,
+  "t": {
+   "name": "Marché du vendredi de Geetbets",
+   "addr:city": "Geetbets",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.geetbets.be/wekelijkse-markt",
+   "iri:src": "Gemeente Geetbets",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q68144-1",
+  "lat": 47.16697,
+  "lon": 8.514846,
+  "t": {
+   "name": "Marché du samedi de Zoug",
+   "addr:city": "Zug",
+   "addr:street": "Landsgemeindeplatz",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://stadtzug.ch:443/de/freizeit/maerkte",
+   "iri:src": "Stadt Zug",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9768-1",
+  "lat": 50.771003,
+  "lon": 6.019227,
+  "t": {
+   "name": "Marché de Vaals",
+   "addr:city": "Vaals",
+   "addr:street": "Koningin Julianaplein",
+   "opening_hours": "Le mardi, de 8 h à 13 h",
+   "iri:oh": "Tu 08:00-13:00",
+   "website": "https://www.vaals.nl/inwoners/wekelijkse-markt",
+   "iri:src": "Gemeente Vaals",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q125522830-1",
+  "lat": 50.870821,
+  "lon": 5.518217,
+  "t": {
+   "name": "Marché du mercredi de Bilzen",
+   "addr:city": "Bilzen",
+   "addr:street": "Markt, Bilzen",
+   "opening_hours": "Le mercredi matin",
+   "iri:oh": "We",
+   "website": "https://www.bilzenhoeselt.be/markten",
+   "iri:src": "Stad Bilzen-Hoeselt",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q14570-1",
+  "lat": 47.019071,
+  "lon": 8.309008,
+  "t": {
+   "name": "Marché de Horw",
+   "addr:city": "Horw",
+   "addr:street": "Gemeindehausplatz",
+   "opening_hours": "Le vendredi, de 8 h à 12 h",
+   "iri:oh": "Fr 08:00-12:00",
+   "website": "https://www.horw.ch/maerkte",
+   "iri:src": "Gemeinde Horw",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9814-1",
+  "lat": 51.494476,
+  "lon": 4.287154,
+  "t": {
+   "name": "Marché de Berg-op-Zoom",
+   "addr:city": "Bergen op Zoom",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.bergenopzoom.nl/koopzondagen-koopavond-en-weekmarkt",
+   "iri:src": "Gemeente Bergen op Zoom",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9814-2",
+  "lat": 51.529493,
+  "lon": 4.278884,
+  "t": {
+   "name": "Marché de Halsteren",
+   "addr:city": "Halsteren",
+   "addr:street": "Halsteren",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.bergenopzoom.nl/koopzondagen-koopavond-en-weekmarkt",
+   "iri:src": "Gemeente Bergen op Zoom",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q244513-1",
+  "lat": 50.813301,
+  "lon": 3.333817,
+  "t": {
+   "name": "Marché de Zwevegem",
+   "addr:city": "Zwevegem",
+   "addr:street": "Theophiel Toyeplein",
+   "opening_hours": "Le mardi, de 8 h à 12 h",
+   "iri:oh": "Tu 08:00-12:00",
+   "website": "https://www.zwevegem.be/wekelijkse-markt",
+   "iri:src": "Gemeente Zwevegem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q244513-2",
+  "lat": 50.768512,
+  "lon": 3.399038,
+  "t": {
+   "name": "Marché de Moen",
+   "addr:city": "Moen",
+   "addr:street": "Moenplaats",
+   "opening_hours": "Le jeudi, de 14 h à 18 h",
+   "iri:oh": "Th 14:00-18:00",
+   "website": "https://www.zwevegem.be/wekelijkse-markt",
+   "iri:src": "Gemeente Zwevegem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q742906-1",
+  "lat": 50.930406,
+  "lon": 3.398017,
+  "t": {
+   "name": "Marché de Wakken",
+   "addr:city": "Wakken",
+   "addr:street": "Wapenplaats, Wakken",
+   "opening_hours": "Le mardi, de 7 h à 12 h 30",
+   "iri:oh": "Tu 07:00-12:30",
+   "website": "https://www.dentergem.be/wekelijkse-markt",
+   "iri:src": "Gemeente Dentergem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q746078-1",
+  "lat": 50.983333333,
+  "lon": 4.566666666,
+  "t": {
+   "name": "Marché de Boortmeerbeek",
+   "addr:city": "Boortmeerbeek",
+   "addr:street": "Kerkplein",
+   "opening_hours": "Le jeudi après-midi",
+   "iri:oh": "Th",
+   "website": "https://www.boortmeerbeek.be/wekelijks-markt",
+   "iri:src": "Gemeente Boortmeerbeek",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q104758977-1",
+  "lat": 52.670501,
+  "lon": 4.844201,
+  "t": {
+   "name": "Marché de Heerhugowaard",
+   "addr:city": "Heerhugowaard",
+   "addr:street": "Raadhuisplein, Heerhugowaard",
+   "opening_hours": "Le lundi, de 10 h à 16 h 30",
+   "iri:oh": "Mo 10:00-16:30",
+   "website": "https://www.dijkenwaard.nl/ondernemen/vergunningen/collecte-verkoop-en-reclame/marktstandplaats",
+   "iri:src": "Gemeente Dijk en Waard",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q104758977-2",
+  "lat": 52.679327,
+  "lon": 4.804654,
+  "t": {
+   "name": "Marché de Broek op Langedijk",
+   "addr:city": "Broek op Langedijk",
+   "addr:street": "Broekerplein, Broek op Langedijk",
+   "opening_hours": "Le jeudi, de 9 h à 18 h",
+   "iri:oh": "Th 09:00-18:00",
+   "website": "https://www.dijkenwaard.nl/ondernemen/vergunningen/collecte-verkoop-en-reclame/marktstandplaats",
+   "iri:src": "Gemeente Dijk en Waard",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q633063-1",
+  "lat": 50.945784,
+  "lon": 4.389097,
+  "t": {
+   "name": "Marché du dimanche de Grimbergen",
+   "addr:city": "Grimbergen",
+   "opening_hours": "Le dimanche",
+   "iri:oh": "Su",
+   "website": "https://www.grimbergen.be/ontbijt-op-de-markt",
+   "iri:src": "Gemeente Grimbergen",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q218691-1",
+  "lat": 47.337985,
+  "lon": 8.575653,
+  "t": {
+   "name": "Marché de Zollikon",
+   "addr:city": "Zollikon",
+   "addr:street": "Dorfplatz",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.zollikon.ch/maerkte/63142",
+   "iri:src": "Gemeinde Zollikon",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q303246-1",
+  "lat": 51.129433,
+  "lon": 4.390296,
+  "t": {
+   "name": "Marché du vendredi d'Aartselaar",
+   "addr:city": "Aartselaar",
+   "addr:street": "Kapellestraat",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.aartselaar.be/wekelijkse-markt",
+   "iri:src": "Gemeente Aartselaar",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q4191-1",
+  "lat": 47.051941,
+  "lon": 8.306929,
+  "t": {
+   "name": "Marché de Lucerne",
+   "addr:city": "Luzern",
+   "addr:street": "Rathausquai",
+   "opening_hours": "Le mardi et le samedi, de 7 h à 12 h (bords de la Reuss et Helvetiaplatz)",
+   "iri:oh": "Tu,Sa 07:00-12:00",
+   "website": "https://www.stadtluzern.ch/dienstleistungeninformation/9815",
+   "iri:src": "Stadt Luzern",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9789-1",
+  "lat": 51.282881,
+  "lon": 5.747369,
+  "t": {
+   "name": "Marché de Nederweert",
+   "addr:city": "Nederweert",
+   "addr:street": "Raadhuisplein",
+   "opening_hours": "Le mercredi, de 9 h à 12 h",
+   "iri:oh": "We 09:00-12:00",
+   "website": "https://www.nederweert.nl/markt",
+   "iri:src": "Gemeente Nederweert",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q819164-1",
+  "lat": 51.153798,
+  "lon": 5.392305,
+  "t": {
+   "name": "Marché du mardi d'Eksel",
+   "addr:city": "Eksel",
+   "addr:street": "Eksel",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.hechtel-eksel.be/dinsdagmarkt-eksel",
+   "iri:src": "Gemeente Hechtel-Eksel",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q819164-2",
+  "lat": 51.123675,
+  "lon": 5.363857,
+  "t": {
+   "name": "Marché du jeudi de Hechtel",
+   "addr:city": "Hechtel",
+   "addr:street": "Hechtel",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.hechtel-eksel.be/donderdagmarkt-hechtel",
+   "iri:src": "Gemeente Hechtel-Eksel",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q1309-1",
+  "lat": 50.851485,
+  "lon": 5.690681,
+  "t": {
+   "name": "Marché de Maastricht",
+   "addr:city": "Maastricht",
+   "addr:street": "Markt",
+   "opening_hours": "Le mercredi et le vendredi, de 9 h à 15 h",
+   "iri:oh": "We,Fr 09:00-15:00",
+   "website": "https://www.gemeentemaastricht.nl/stad/markten-maastricht",
+   "iri:src": "Gemeente Maastricht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q1309-2",
+  "lat": 50.846927,
+  "lon": 5.699179,
+  "t": {
+   "name": "Marché bio de Maastricht",
+   "addr:city": "Maastricht",
+   "addr:street": "Ruiterij",
+   "opening_hours": "Le jeudi, de 13 h à 18 h",
+   "iri:oh": "Th 13:00-18:00",
+   "website": "https://www.gemeentemaastricht.nl/stad/markten-maastricht",
+   "iri:src": "Gemeente Maastricht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q2536628-1",
+  "lat": 53.174576,
+  "lon": 5.421517,
+  "t": {
+   "name": "Marché de Harlingen",
+   "addr:city": "Harlingen",
+   "addr:street": "Voorstraat",
+   "opening_hours": "Le mercredi de 8 h à 12 h et le samedi de 9 h à 18 h",
+   "iri:oh": "We 08:00-12:00; Sa 09:00-18:00",
+   "website": "https://www.harlingen.nl/warenmarkt-harlingen",
+   "iri:src": "Gemeente Harlingen",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q72974-1",
+  "lat": 51.972057,
+  "lon": 6.720544,
+  "t": {
+   "name": "Marché de Winterswijk",
+   "addr:city": "Winterswijk",
+   "addr:street": "Jacobskerk",
+   "opening_hours": "Le mercredi et le samedi",
+   "iri:oh": "We,Sa",
+   "website": "https://www.winterswijk.nl/marktvergunning",
+   "iri:src": "Gemeente Winterswijk",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q319792-1",
+  "lat": 51.0268,
+  "lon": 5.316,
+  "t": {
+   "name": "MijnMarkt",
+   "addr:city": "Heusden-Zolder",
+   "addr:street": "Mijnsite Zolder",
+   "opening_hours": "Les 2e et 4e mercredis du mois",
+   "iri:oh": "We[2,4]",
+   "website": "https://www.heusden-zolder.be/MijnMarkt",
+   "iri:src": "Gemeente Heusden-Zolder",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q674954-1",
+  "lat": 51.101,
+  "lon": 2.592159,
+  "t": {
+   "name": "Marché du samedi de La Panne",
+   "addr:city": "De Panne",
+   "addr:street": "Zeelaan",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.depanne.be/nl/zien-doen/wat-te-doen-in-de-panne-activiteiten-evenementen/zaterdagmarkt",
+   "iri:src": "Gemeente De Panne",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q674954-2",
+  "lat": 51.074854,
+  "lon": 2.601392,
+  "t": {
+   "name": "Marché du vendredi d'Adinkerke",
+   "addr:city": "Adinkerke",
+   "addr:street": "Dorpsstraat, Adinkerke",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.depanne.be/nl/zien-doen/wat-te-doen-in-de-panne-activiteiten-evenementen/zaterdagmarkt",
+   "iri:src": "Gemeente De Panne",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q822763-1",
+  "lat": 51.028495,
+  "lon": 3.042957,
+  "t": {
+   "name": "Marché du jeudi de Kortemark",
+   "addr:city": "Kortemark",
+   "addr:street": "Markt",
+   "opening_hours": "Le jeudi, de 7 h à 13 h",
+   "iri:oh": "Th 07:00-13:00",
+   "website": "https://www.kortemark.be/donderdagmarkt",
+   "iri:src": "Gemeente Kortemark",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q328104-1",
+  "lat": 51.311259,
+  "lon": 3.132343,
+  "t": {
+   "name": "Marché de Blankenberge",
+   "addr:city": "Blankenberge",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.blankenberge.be/geen-wekelijkse-markt-op-25-december-en-1-januari",
+   "iri:src": "Stad Blankenberge",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q329628-1",
+  "lat": 50.986081,
+  "lon": 5.192145,
+  "t": {
+   "name": "Marché du samedi de Lummen",
+   "addr:city": "Lummen",
+   "addr:street": "Gemeenteplein",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.lummen.be/wonen-en-werken/ondernemen-handel-en-horeca/markten",
+   "iri:src": "Gemeente Lummen",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q822777-1",
+  "lat": 50.920397,
+  "lon": 3.334688,
+  "t": {
+   "name": "Marché du vendredi d'Oostrozebeke",
+   "addr:city": "Oostrozebeke",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.oostrozebeke.be/wekelijkse-markt-en-ambulante-handel",
+   "iri:src": "Gemeente Oostrozebeke",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q68269-1",
+  "lat": 47.403058,
+  "lon": 8.79566,
+  "t": {
+   "name": "Marché de Pfäffikon",
+   "addr:city": "Pfäffikon",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.pfaeffikon.ch/kultur-freizeit/events/maerkte-in-pfaeffikon-zh/",
+   "iri:src": "Gemeinde Pfäffikon",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10001-1",
+  "lat": 52.252514,
+  "lon": 6.160525,
+  "t": {
+   "name": "Marché de Deventer",
+   "addr:city": "Deventer",
+   "addr:street": "Brink",
+   "opening_hours": "Le vendredi et le samedi",
+   "iri:oh": "Fr,Sa",
+   "website": "https://www.deventer.nl/evenementen-en-winkelen/markt-in-deventer",
+   "iri:src": "Gemeente Deventer",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q125550409-1",
+  "lat": 50.958583,
+  "lon": 3.596903,
+  "t": {
+   "name": "Marché de Nazareth",
+   "addr:city": "Nazareth",
+   "addr:street": "Dorp, Nazareth",
+   "opening_hours": "Le jeudi, de 8 h à 12 h",
+   "iri:oh": "Th 08:00-12:00",
+   "website": "https://www.nazarethdepinte.be/markt",
+   "iri:src": "Gemeente Nazareth-De Pinte",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q125550409-2",
+  "lat": 50.996642,
+  "lon": 3.649523,
+  "t": {
+   "name": "Marché fermier de De Pinte",
+   "addr:city": "De Pinte",
+   "addr:street": "De Pinte",
+   "opening_hours": "Le vendredi, de 15 h à 19 h",
+   "iri:oh": "Fr 15:00-19:00",
+   "website": "https://www.nazarethdepinte.be/markt",
+   "iri:src": "Gemeente Nazareth-De Pinte",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q42878311-1",
+  "lat": 51.229323,
+  "lon": 5.430973,
+  "t": {
+   "name": "Marché du samedi de Neerpelt",
+   "addr:city": "Neerpelt",
+   "addr:street": "Marktplein, Neerpelt",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.gemeentepelt.be/weekmarkten",
+   "iri:src": "Gemeente Pelt",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q42878311-2",
+  "lat": 51.21187,
+  "lon": 5.423445,
+  "t": {
+   "name": "Marché du jeudi d'Overpelt",
+   "addr:city": "Overpelt",
+   "addr:street": "Oude Markt, Overpelt",
+   "opening_hours": "Le jeudi, de 14 h à 18 h",
+   "iri:oh": "Th 14:00-18:00",
+   "website": "https://www.gemeentepelt.be/weekmarkten",
+   "iri:src": "Gemeente Pelt",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q14571-1",
+  "lat": 47.034146,
+  "lon": 8.280799,
+  "t": {
+   "name": "Marché du samedi de Kriens",
+   "addr:city": "Kriens",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.stadt-kriens.ch/stadtbuero/dienstleistungen/marktleben.page/945",
+   "iri:src": "Stadt Kriens",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9817-1",
+  "lat": 51.369189,
+  "lon": 5.25234,
+  "t": {
+   "name": "Marché de Bladel",
+   "addr:city": "Bladel",
+   "addr:street": "Markt",
+   "opening_hours": "Le mercredi, de 11 h à 16 h",
+   "iri:oh": "We 11:00-16:00",
+   "website": "https://www.bladel.nl/weekmarkt",
+   "iri:src": "Gemeente Bladel",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q68363-1",
+  "lat": 47.416666666,
+  "lon": 7.5,
+  "t": {
+   "name": "Marché mensuel de Laufon",
+   "addr:city": "Laufen",
+   "addr:street": "Städtli",
+   "opening_hours": "Le 1er mardi du mois",
+   "iri:oh": "Tu[1]",
+   "website": "https://www.laufen-bl.ch/leben/wirtschaft/maerkte/monatsmarkt.html/291",
+   "iri:src": "Stadt Laufen",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10021-1",
+  "lat": 52.633333333,
+  "lon": 6.2,
+  "t": {
+   "name": "Marché de Staphorst",
+   "addr:city": "Staphorst",
+   "addr:street": "Marktplein",
+   "opening_hours": "Le mercredi, de 8 h à 12 h 30",
+   "iri:oh": "We 08:00-12:30",
+   "website": "https://www.staphorst.nl/week-maand-en-jaarmarkten",
+   "iri:src": "Gemeente Staphorst",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9942-1",
+  "lat": 52.429036,
+  "lon": 4.912421,
+  "t": {
+   "name": "Marché de Landsmeer",
+   "addr:city": "Landsmeer",
+   "addr:street": "Marktplein",
+   "opening_hours": "Le vendredi, de 9 h à 16 h",
+   "iri:oh": "Fr 09:00-16:00",
+   "website": "https://publieksbalie.landsmeer.nl/producten/markt_in_landsmeer",
+   "iri:src": "Gemeente Landsmeer",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q12896-1",
+  "lat": 51.208953,
+  "lon": 3.445732,
+  "t": {
+   "name": "Marché du lundi de Maldegem",
+   "addr:city": "Maldegem",
+   "addr:street": "Markt",
+   "opening_hours": "Le lundi, de 8 h à 12 h",
+   "iri:oh": "Mo 08:00-12:00",
+   "website": "https://www.maldegem.be/markten-in-maldegem",
+   "iri:src": "Gemeente Maldegem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q12896-2",
+  "lat": 51.202115,
+  "lon": 3.505217,
+  "t": {
+   "name": "Marché fermier d'Adegem",
+   "addr:city": "Adegem",
+   "addr:street": "Adegem",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.maldegem.be/markten-in-maldegem",
+   "iri:src": "Gemeente Maldegem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q432610-1",
+  "lat": 51.018866,
+  "lon": 4.783538,
+  "t": {
+   "name": "Marché du jeudi de Begijnendijk",
+   "addr:city": "Begijnendijk",
+   "addr:street": "Kerkstraat 3",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.begijnendijk.be/marktbus",
+   "iri:src": "Gemeente Begijnendijk",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q845980-1",
+  "lat": 50.803892,
+  "lon": 3.765047,
+  "t": {
+   "name": "Marché de Nederbrakel",
+   "addr:city": "Nederbrakel",
+   "addr:street": "Marktplein, Nederbrakel",
+   "opening_hours": "Le mercredi de 8 h à 13 h, et le dimanche de 7 h à 12 h",
+   "iri:oh": "We 08:00-13:00; Su 07:00-12:00",
+   "website": "https://www.brakel.be/toelating-voor-losse-standplaats-op-een-openbare-markt",
+   "iri:src": "Gemeente Brakel",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q64070-1",
+  "lat": 47.404993,
+  "lon": 8.4032,
+  "t": {
+   "name": "Marché de Dietikon",
+   "addr:city": "Dietikon",
+   "addr:street": "Kirchplatz",
+   "opening_hours": "Le samedi, de 8 h à 12 h",
+   "iri:oh": "Sa 08:00-12:00",
+   "website": "https://www.dietikon.ch/traditionelleanlaesse/38413",
+   "iri:src": "Stadt Dietikon",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q932042-1",
+  "lat": 52.460622,
+  "lon": 6.000389,
+  "t": {
+   "name": "Marché de Wezep",
+   "addr:city": "Wezep",
+   "addr:street": "Meidoornplein, Wezep",
+   "opening_hours": "Le jeudi, de 13 h à 17 h",
+   "iri:oh": "Th 13:00-17:00",
+   "website": "https://www.oldebroek.nl/Ondernemers/Standplaats_weekmarkt",
+   "iri:src": "Gemeente Oldebroek",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q932042-2",
+  "lat": 52.447116,
+  "lon": 5.897966,
+  "t": {
+   "name": "Marché d'Oldebroek",
+   "addr:city": "Oldebroek",
+   "addr:street": "Lambertusplein, Oldebroek",
+   "opening_hours": "Le vendredi, de 8 h à 12 h",
+   "iri:oh": "Fr 08:00-12:00",
+   "website": "https://www.oldebroek.nl/Ondernemers/Standplaats_weekmarkt",
+   "iri:src": "Gemeente Oldebroek",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q911995-1",
+  "lat": 51.013571,
+  "lon": 4.359694,
+  "t": {
+   "name": "Marché de Kapelle-op-den-Bos",
+   "addr:city": "Kapelle-op-den-Bos",
+   "addr:street": "Marktplein",
+   "opening_hours": "Le jeudi, de 8 h à 12 h",
+   "iri:oh": "Th 08:00-12:00",
+   "website": "https://www.kapelle-op-den-bos.be/markt",
+   "iri:src": "Gemeente Kapelle-op-den-Bos",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10025-1",
+  "lat": 52.35747,
+  "lon": 6.590726,
+  "t": {
+   "name": "Marché de Wierden",
+   "addr:city": "Wierden",
+   "addr:street": "Binnenhof, Wierden",
+   "opening_hours": "Le mardi, de 8 h à 13 h",
+   "iri:oh": "Tu 08:00-13:00",
+   "website": "https://www.wierden.nl/marktplaats-aanvragen",
+   "iri:src": "Gemeente Wierden",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10025-2",
+  "lat": 52.295532,
+  "lon": 6.577842,
+  "t": {
+   "name": "Marché d'Enter",
+   "addr:city": "Enter",
+   "addr:street": "Dorpsplein, Enter",
+   "opening_hours": "Le samedi, de 8 h à 13 h",
+   "iri:oh": "Sa 08:00-13:00",
+   "website": "https://www.wierden.nl/marktplaats-aanvragen",
+   "iri:src": "Gemeente Wierden",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q1840-1",
+  "lat": 52.023204,
+  "lon": 5.5518,
+  "t": {
+   "name": "Marché de Veenendaal",
+   "addr:city": "Veenendaal",
+   "opening_hours": "Le mardi de 8 h 30 à 12 h 30 et le samedi de 8 h 30 à 17 h",
+   "iri:oh": "Tu 08:30-12:30; Sa 08:30-17:00",
+   "website": "https://www.veenendaal.nl/ondernemen/detailhandel-en-markt/markten",
+   "iri:src": "Gemeente Veenendaal",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9945-1",
+  "lat": 52.254287,
+  "lon": 5.229328,
+  "t": {
+   "name": "Marché de Laren",
+   "addr:city": "Laren",
+   "addr:street": "Plein 1945",
+   "opening_hours": "Le vendredi, de 10 h à 17 h",
+   "iri:oh": "Fr 10:00-17:00",
+   "website": "https://www.laren.nl/weekmarkt-en-standplaatsen",
+   "iri:src": "Gemeente Laren",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q723822-1",
+  "lat": 51.175464,
+  "lon": 4.523566,
+  "t": {
+   "name": "Marché de Vremde",
+   "addr:city": "Vremde",
+   "addr:street": "Vremde",
+   "opening_hours": "Le jeudi, de 7 h à 13 h",
+   "iri:oh": "Th 07:00-13:00",
+   "website": "https://boechout.be/wekelijkse-markt",
+   "iri:src": "Gemeente Boechout",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q912045-1",
+  "lat": 51.389264,
+  "lon": 4.596038,
+  "t": {
+   "name": "Marché du mercredi de Wuustwezel",
+   "addr:city": "Wuustwezel",
+   "addr:street": "D'Hoven",
+   "opening_hours": "Le mercredi, de 8 h 30 à 12 h",
+   "iri:oh": "We 08:30-12:00",
+   "website": "https://www.wuustwezel.be/uit-wuustwezel/wekelijkse-markt",
+   "iri:src": "Gemeente Wuustwezel",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10032-1",
+  "lat": 52.039152,
+  "lon": 5.22032,
+  "t": {
+   "name": "Marché de Bunnik",
+   "addr:city": "Bunnik",
+   "opening_hours": "Le jeudi",
+   "iri:oh": "Th",
+   "website": "https://www.bunnik.nl/ondernemen/weekmarkten-en-standplaatsen",
+   "iri:src": "Gemeente Bunnik",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q184454-1",
+  "lat": 52.331324,
+  "lon": 5.541949,
+  "t": {
+   "name": "Marché de Zeewolde",
+   "addr:city": "Zeewolde",
+   "addr:street": "Kerkplein",
+   "opening_hours": "Le vendredi, de 8 h 30 à 12 h 30",
+   "iri:oh": "Fr 08:30-12:30",
+   "website": "https://www.zeewolde.nl/marktplaatsvergunning-weekmarkt",
+   "iri:src": "Gemeente Zeewolde",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q9947-1",
+  "lat": 52.729439,
+  "lon": 5.167568,
+  "t": {
+   "name": "Marché de Medemblik",
+   "addr:city": "Medemblik",
+   "addr:street": "Nieuwstraat, Medemblik",
+   "opening_hours": "Le lundi après-midi",
+   "iri:oh": "Mo",
+   "website": "https://www.medemblik.nl/wonen-en-leefomgeving/week-en-jaarmarkten",
+   "iri:src": "Gemeente Medemblik",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q130298413-1",
+  "lat": 51.208271,
+  "lon": 4.259705,
+  "t": {
+   "name": "Marché de Beveren",
+   "addr:city": "Beveren",
+   "addr:street": "Beveren",
+   "opening_hours": "Le mardi et le samedi",
+   "iri:oh": "Tu,Sa",
+   "website": "https://www.gemeentebkz.be/marktdagen",
+   "iri:src": "Gemeente Beveren-Kruibeke-Zwijndrecht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q130298413-2",
+  "lat": 51.172659,
+  "lon": 4.228934,
+  "t": {
+   "name": "Marché de Haasdonk",
+   "addr:city": "Haasdonk",
+   "addr:street": "Haasdonk",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.gemeentebkz.be/marktdagen",
+   "iri:src": "Gemeente Beveren-Kruibeke-Zwijndrecht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q130298413-3",
+  "lat": 51.210709,
+  "lon": 4.286788,
+  "t": {
+   "name": "Marché de Melsele",
+   "addr:city": "Melsele",
+   "addr:street": "Melsele",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.gemeentebkz.be/marktdagen",
+   "iri:src": "Gemeente Beveren-Kruibeke-Zwijndrecht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q130298413-4",
+  "lat": 51.124555,
+  "lon": 4.290142,
+  "t": {
+   "name": "Marché de Rupelmonde",
+   "addr:city": "Rupelmonde",
+   "addr:street": "Rupelmonde",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.gemeentebkz.be/marktdagen",
+   "iri:src": "Gemeente Beveren-Kruibeke-Zwijndrecht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q130298413-5",
+  "lat": 51.175933,
+  "lon": 4.325541,
+  "t": {
+   "name": "Marché de Kruibeke",
+   "addr:city": "Kruibeke",
+   "addr:street": "Kruibeke",
+   "opening_hours": "Le mercredi",
+   "iri:oh": "We",
+   "website": "https://www.gemeentebkz.be/marktdagen",
+   "iri:src": "Gemeente Beveren-Kruibeke-Zwijndrecht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q130298413-6",
+  "lat": 51.206961,
+  "lon": 4.344623,
+  "t": {
+   "name": "Marché de Burcht",
+   "addr:city": "Burcht",
+   "addr:street": "Burcht",
+   "opening_hours": "Le lundi",
+   "iri:oh": "Mo",
+   "website": "https://www.gemeentebkz.be/marktdagen",
+   "iri:src": "Gemeente Beveren-Kruibeke-Zwijndrecht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q130298413-7",
+  "lat": 51.217,
+  "lon": 4.329,
+  "t": {
+   "name": "Marché de Zwijndrecht",
+   "addr:city": "Zwijndrecht",
+   "addr:street": "Zwijndrecht, Antwerpen",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.gemeentebkz.be/marktdagen",
+   "iri:src": "Gemeente Beveren-Kruibeke-Zwijndrecht",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q724238-1",
+  "lat": 51.154807,
+  "lon": 4.445831,
+  "t": {
+   "name": "Marché du mardi d'Edegem",
+   "addr:city": "Edegem",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.edegem.be/",
+   "iri:src": "Gemeente Edegem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-nl-q10037-1",
+  "lat": 52.253806,
+  "lon": 5.264336,
+  "t": {
+   "name": "Marché d'Eemnes",
+   "addr:city": "Eemnes",
+   "addr:street": "De Minnehof",
+   "opening_hours": "Le jeudi, de 8 h à 16 h 15",
+   "iri:oh": "Th 08:00-16:15",
+   "website": "https://www.eemnes.nl/weekmarkt-en-standplaatsen",
+   "iri:src": "Gemeente Eemnes",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q13122-1",
+  "lat": 51.031021,
+  "lon": 4.098073,
+  "t": {
+   "name": "Marché du lundi de Termonde",
+   "addr:city": "Dendermonde",
+   "addr:street": "Grote Markt",
+   "opening_hours": "Le lundi, de 8 h à 13 h",
+   "iri:oh": "Mo 08:00-13:00",
+   "website": "https://www.dendermonde.be/markten",
+   "iri:src": "Stad Dendermonde",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-be-q724448-1",
+  "lat": 51.143768,
+  "lon": 4.345051,
+  "t": {
+   "name": "Marché d'Hemiksem",
+   "addr:city": "Hemiksem",
+   "addr:street": "Gemeenteplaats",
+   "opening_hours": "Le mercredi, à partir de 8 h",
+   "iri:oh": "We",
+   "website": "https://www.hemiksem.be/markt",
+   "iri:src": "Gemeente Hemiksem",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
+  "i": "iri-v3-ch-q65506-1",
+  "lat": 47.414285,
+  "lon": 9.188178,
+  "t": {
+   "name": "Marché de Flawil",
+   "addr:city": "Flawil",
+   "addr:street": "Bahnhofstrasse",
+   "opening_hours": "Le vendredi",
+   "iri:oh": "Fr",
+   "website": "https://www.flawil.ch/maerkte",
+   "iri:src": "Gemeinde Flawil",
+   "iri:vu": "2026-12-23"
+  }
+ },
+ {
   "i": "iri-dt-000587b1",
   "lat": 47.90873,
   "lon": 6.97433,
