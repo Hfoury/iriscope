@@ -16,9 +16,11 @@ async function lire(url) {
   const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml,*/*;q=0.8', 'Accept-Language': 'fr-FR,fr;q=0.9' }, redirect: 'follow', signal: AbortSignal.timeout(25000) });
   return { code: r.status, url: r.url, type: r.headers.get('content-type') || '', html: await r.text() };
 }
-// Le squelette : sans scripts, styles, dessins ni commentaires ; les données JSON-LD d'événements sont gardées (elles servent aux lecteurs).
+// Le squelette : sans scripts, styles, dessins ni commentaires ; les données JSON-LD d'événements sont gardées (elles servent aux lecteurs),
+// sans leur texte de présentation, qui prendrait toute la place.
 function squelette(html, ancre) {
-  const ld = [...html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1].replace(/\s+/g, ' ').trim()).filter(x => /Event/.test(x)).map(x => `«JSON-LD ${x.slice(0, 1500)}»`).join(' ');
+  const ld = [...html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1].replace(/\s+/g, ' ').trim()).filter(x => /Event/.test(x))
+    .map(x => `«JSON-LD ${x.replace(/"(description|articleBody)":\s*"(?:[^"\\]|\\.)*"/g, '"$1":"…"').slice(0, 1800)}»`).join(' ');
   let h = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>|<!--[\s\S]*?-->|<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/\s+/g, ' ');
   // Où commencer : le motif DEBUT ; sinon un peu avant le premier lien à suivre (la liste des événements est autour) ;
   // sinon un peu avant le grand titre ; sinon <main>, sinon <body>.
