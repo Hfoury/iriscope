@@ -3,9 +3,10 @@
 // Pour chaque site de la liste (outils/essais/neopse-candidats.json, tirée du relevé des modèles) : sa page d'accueil, l'adresse
 // de sa ou ses rubriques d'agenda (/fr/ev/<n°>/<nom>), puis la première page de chacune, lue avec le lecteur du robot (mairies.mjs).
 // Le journal donne de quoi remplir outils/mairies-liste.json (forme « neopse », champ « agenda ») et les écritures de dates que le
-// lecteur ne sait pas encore lire. Politesse par hébergeur (politesse.mjs) : 3 sites à la fois au plus sur une même machine.
+// lecteur ne sait pas encore lire. Chaque ligne dit aussi si la commune se reconnaît dans le titre du site, sur ses cartes ou dans son
+// adresse. Politesse par hébergeur (politesse.mjs) : 3 sites à la fois au plus sur une même machine.
 import fs from 'node:fs';
-import { lireListeNeopse, periodeNeopse } from './mairies.mjs';
+import { lireListeNeopse, periodeNeopse, ent, nommeLaCommune } from './mairies.mjs';
 import { reperer, passe } from './politesse.mjs';
 
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
@@ -46,12 +47,15 @@ await passe(sites, { par: 12, max24: 3, max16: 4, ecart: 250 }, async s => {
     if (!vus.has(rub)) vus.set(rub, u.href);
   }
   if (!vus.size) { compte(bilan, 'sans rubrique agenda'); console.log([...out, 'SANS RUBRIQUE AGENDA', new URL(a.url).origin].join('|')); return; }
-  const lus = [];
+  // Le site déclaré dans l'annuaire n'est pas toujours celui de la commune (un village renvoie parfois au site du bourg voisin) :
+  // le journal donne le titre du site et les communes écrites sur les cartes, pour ne ranger chaque agenda que sous SA commune.
+  const lus = [], communes = {}, titre = net(ent((a.html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '')).slice(0, 90);
   for (const u of [...vus.values()].slice(0, 3)) {
     await sleep(700);
     const r = await get(u), l = lireListeNeopse(r.html, u);
     let ok = 0, in30 = 0, premiere = '';
     for (const c of l.arts) {
+      if (c.commune) compte(communes, `${c.commune} ${c.cp}`.trim());
       const p = periodeNeopse(c.quand);
       if (!p) { compte(illisibles, c.quand.replace(/\d/g, '9').slice(0, 60)); continue; }
       ok++; if (!premiere) premiere = p.s; if (p.e >= from && p.s <= to) in30++;
@@ -63,7 +67,12 @@ await passe(sites, { par: 12, max24: 3, max16: 4, ecart: 250 }, async s => {
   cartes += lus.reduce((n, x) => n + x.n, 0); dans30 += lus.reduce((n, x) => n + x.in30, 0);
   compte(bilan, meilleur.n ? 'agenda avec des sorties' : 'agenda vide');
   if (lus.filter(x => x.n).length > 1) compte(bilan, 'dont plusieurs rubriques garnies');
-  console.log([...out, meilleur.n ? 'AGENDA' : 'AGENDA VIDE', new URL(a.url).origin, s.ip, vus.size, ...lus.map(x => `${x.u} : ${x.n} cartes, ${x.pages} p., ${x.ok} dates lues, ${x.in30} dans les 30 jours, première ${x.premiere || '?'}${x.code === 200 ? '' : `, réponse ${x.code}`}`)].join('|'));
+  // La commune est-elle bien celle du site ? Par son titre, sinon par les cartes (la commune la plus souvent écrite), sinon par son adresse.
+  const surCartes = Object.entries(communes).sort((x, y) => y[1] - x[1]), hote = new URL(a.url).hostname;
+  const sure = nommeLaCommune(s.nom, titre) ? 'titre' : surCartes.length && nommeLaCommune(s.nom, surCartes[0][0].replace(/ \d{5}$/, '')) ? 'cartes' : nommeLaCommune(s.nom, hote, true) ? 'adresse' : '';
+  compte(bilan, sure ? `commune reconnue par ${sure === 'titre' ? 'le titre' : sure === 'cartes' ? 'les cartes' : "l'adresse du site"}` : 'COMMUNE NON RECONNUE');
+  console.log([...out, meilleur.n ? 'AGENDA' : 'AGENDA VIDE', new URL(a.url).origin, s.ip, vus.size, sure || 'COMMUNE NON RECONNUE', titre, surCartes.slice(0, 4).map(([k, v]) => `${v} ${k}`).join(' ; '),
+    ...lus.map(x => `${x.u} : ${x.n} cartes, ${x.pages} p., ${x.ok} dates lues, ${x.in30} dans les 30 jours, première ${x.premiere || '?'}${x.code === 200 ? '' : `, réponse ${x.code}`}`)].join('|'));
 }, { suivi: (f, t) => { if (f % 100 === 0) console.log(`… ${f}/${t}`, JSON.stringify(bilan)); } });
 console.log('BILAN Neopse', JSON.stringify(bilan), `· ${cartes} cartes sur les premières pages, dont ${dans30} dans les 30 jours`);
 console.log('BILAN noms des rubriques', haut(rubriques, 30));
