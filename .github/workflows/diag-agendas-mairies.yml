@@ -12,12 +12,21 @@ on:
       essai:
         description: '1 = essai du lecteur des mairies au lieu du relevé'
         default: '0'
+      forme:
+        description: "Essai d'un seul modèle de site (creasit, tribe, eolas), vide = tous"
+        default: ''
+      detail:
+        description: "1 = l'essai écrit chaque sortie lue"
+        default: '0'
+      outil:
+        description: 'Autre outil de relevé à lancer (dans outils/), par exemple diag-modeles-agendas.mjs'
+        default: ''
 permissions:
   contents: read
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,4 +36,10 @@ jobs:
           node-version: 22
       - env:
           POP_MIN: ${{ inputs.pop_min }}
-        run: if [ "${{ inputs.essai }}" = "1" ]; then node outils/essai-mairies.mjs; else node outils/diag-agendas-mairies.mjs; fi
+          FORME: ${{ inputs.forme }}
+          DETAIL: ${{ inputs.detail }}
+          OUTIL: ${{ inputs.outil }}
+        run: |
+          if [ -n "$OUTIL" ]; then node "outils/$OUTIL"
+          elif [ "${{ inputs.essai }}" = "1" ]; then node outils/essai-mairies.mjs
+          else node outils/diag-agendas-mairies.mjs; fi

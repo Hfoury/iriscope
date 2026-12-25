@@ -358,6 +358,14 @@
 "forme": "creasit"
 },
 {
+"insee": "29232",
+"nom": "Quimper",
+"site": "https://www.quimper.bzh",
+"forme": "eolas",
+"agenda": "https://www.quimper.bzh/151-agenda-des-evenements.htm",
+"n": 60
+},
+{
 "insee": "29260",
 "nom": "Saint-Renan",
 "site": "https://www.saint-renan.fr",
