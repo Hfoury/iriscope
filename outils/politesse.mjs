@@ -1,0 +1,68 @@
+// Politesse envers les HÉBERGEURS (25 déc 2026). Des centaines de mairies partagent la même machine ou le même hébergeur : un robot
+// qui frappe à trop de portes à la fois s'y fait refuser alors que les sites vont bien. Essai du 25 déc 2026 (outils/diag-muets.mjs) :
+// sur 440 sites restés muets pendant un relevé à 64 visites à la fois, 316 répondent quand on revient doucement (o2switch répondait
+// « 503 », la plateforme en 46.18.231 ne répondait plus du tout).
+// La politesse se compte donc par machine et par hébergeur, pas par site. Une seule pièce pour le relevé des modèles
+// (diag-modeles-agendas.mjs), les essais (diag-neopse.mjs) et le robot de nuit (mairies.mjs) :
+//   adresse(site)        adresse de la machine qui héberge le site ('' si on ne la trouve pas)
+//   reperer(sites)       pose sur chaque site son adresse (ip) et ses groupes : r24 (256 adresses voisines) et r16 (65 536)
+//   passe(sites, regles, chaque, options)   visite la liste sans jamais dépasser les limites par groupe
+import dns from 'node:dns/promises';
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const resolveur = new dns.Resolver({ timeout: 4000, tries: 2 });
+
+export async function adresse(site) {
+  let hote; try { hote = new URL(site).hostname; } catch { return ''; }
+  try { return (await resolveur.resolve4(hote))[0] || ''; } catch { /* on essaie l'autre façon */ }
+  try { return (await dns.lookup(hote, 4)).address || ''; } catch { return ''; }
+}
+
+export async function reperer(sites, par = 80) {
+  let i = 0;
+  await Promise.all(Array.from({ length: par }, async () => {
+    while (i < sites.length) {
+      const s = sites[i++]; s.ip = await adresse(s.site);
+      const o = s.ip.split('.'), sans = `?${String(s.site).replace(/^https?:\/\/(?:www\.)?/, '')}`;
+      s.r24 = s.ip ? o.slice(0, 3).join('.') : sans; s.r16 = s.ip ? o.slice(0, 2).join('.') : sans;
+    }
+  }));
+  return sites;
+}
+
+// Une passe : « par » visites à la fois, chacune à son rythme (un site lent ne retient pas les autres), sans jamais dépasser max24
+// visites à la fois dans un groupe de 256 adresses ni max16 dans un groupe de 65 536, avec « ecart » millisecondes entre deux départs
+// vers le même groupe de 256. Les plus gros hébergeurs passent en premier, pour ne pas rester seuls à la fin.
+// options.finAvant = heure limite (les sites pas encore partis sont laissés) ; options.suivi(faits, total) après chaque visite.
+// Rend le nombre de sites restés sans visite. « chaque » ne doit pas lever d'erreur (une erreur est comptée et la passe continue).
+export async function passe(sites, { par = 16, max24 = 2, max16 = 4, ecart = 0 }, chaque, { finAvant = Infinity, suivi = null } = {}) {
+  const files = new Map();
+  for (const s of sites) { if (!files.has(s.r16)) files.set(s.r16, []); files.get(s.r16).push(s); }
+  let cles = [...files.keys()].sort((a, b) => files.get(b).length - files.get(a).length), tour = 0, reste = sites.length, faits = 0;
+  const n24 = new Map(), n16 = new Map(), t24 = new Map();
+  const prendre = () => {
+    const now = Date.now();
+    for (let i = 0; i < cles.length; i++) {
+      const k = cles[(tour + i) % cles.length], f = files.get(k);
+      if (!f.length || (n16.get(k) || 0) >= max16) continue;
+      let j = -1;
+      for (let x = 0; x < f.length && x < 40; x++) if ((n24.get(f[x].r24) || 0) < max24 && now - (t24.get(f[x].r24) || 0) >= ecart) { j = x; break; }
+      if (j < 0) continue;
+      const [s] = f.splice(j, 1);
+      n16.set(k, (n16.get(k) || 0) + 1); n24.set(s.r24, (n24.get(s.r24) || 0) + 1); t24.set(s.r24, now); reste--;
+      if (f.length) tour = (tour + i + 1) % cles.length; else { cles = cles.filter(c => files.get(c).length); tour = 0; }
+      return s;
+    }
+    return null;
+  };
+  await Promise.all(Array.from({ length: par }, async () => {
+    while (reste > 0 && Date.now() < finAvant) {
+      const s = prendre();
+      if (!s) { await sleep(40); continue; }
+      try { await chaque(s); } catch (x) { /* comptée par l'appelant s'il le veut */ }
+      n16.set(s.r16, n16.get(s.r16) - 1); n24.set(s.r24, n24.get(s.r24) - 1);
+      if (suivi) suivi(++faits, sites.length);
+    }
+  }));
+  return reste;
+}
