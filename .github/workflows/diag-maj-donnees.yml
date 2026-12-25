@@ -1,0 +1,17 @@
+name: Diagnostic mise à jour des données
+# Manuel uniquement : mesure la durée et le poids de chaque source lue par l'appli pendant la mise à jour (villes d'exemple).
+# Affiche des chiffres, ne publie rien.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mesure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node outils/diag-maj-donnees.mjs
