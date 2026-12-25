@@ -69,7 +69,7 @@ await passe(sites, { par: 12, max24: 3, max16: 4, ecart: 250 }, async s => {
   if (lus.filter(x => x.n).length > 1) compte(bilan, 'dont plusieurs rubriques garnies');
   // La commune est-elle bien celle du site ? Par son titre, sinon par les cartes (la commune la plus souvent écrite), sinon par son adresse.
   const surCartes = Object.entries(communes).sort((x, y) => y[1] - x[1]), hote = new URL(a.url).hostname;
-  const sure = nommeLaCommune(s.nom, titre) ? 'titre' : surCartes.length && nommeLaCommune(s.nom, surCartes[0][0].replace(/ \d{5}$/, '')) ? 'cartes' : nommeLaCommune(s.nom, hote, true) ? 'adresse' : '';
+  const sure = nommeLaCommune(s.nom, titre) ? 'titre' : surCartes.length && nommeLaCommune(s.nom, surCartes[0][0].replace(/ \d{5}$/, '')) ? 'cartes' : nommeLaCommune(s.nom, hote) || nommeLaCommune(s.nom, hote, true) ? 'adresse' : '';
   compte(bilan, sure ? `commune reconnue par ${sure === 'titre' ? 'le titre' : sure === 'cartes' ? 'les cartes' : "l'adresse du site"}` : 'COMMUNE NON RECONNUE');
   console.log([...out, meilleur.n ? 'AGENDA' : 'AGENDA VIDE', new URL(a.url).origin, s.ip, vus.size, sure || 'COMMUNE NON RECONNUE', titre, surCartes.slice(0, 4).map(([k, v]) => `${v} ${k}`).join(' ; '),
     ...lus.map(x => `${x.u} : ${x.n} cartes, ${x.pages} p., ${x.ok} dates lues, ${x.in30} dans les 30 jours, première ${x.premiere || '?'}${x.code === 200 ? '' : `, réponse ${x.code}`}`)].join('|'));

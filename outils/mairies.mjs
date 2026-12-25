@@ -351,12 +351,12 @@ async function commune(insee) {
 // Le site déclaré dans l'annuaire n'est pas toujours celui de la commune : un village renvoie parfois au site du bourg voisin ou de
 // son intercommunalité. Avant de ranger un agenda sous une mairie, les relevés vérifient donc que le nom de la commune se lit dans le
 // titre du site ou sur ses cartes (mots entiers : « Chenoise » dans « Chenoise-Cucharmoy », « Crocq » dans « Mairie du Crocq ») ou,
-// collé, dans l'adresse du site (« saintmartindebernegoue.fr »).
+// collé, dans l'adresse du site (« saintmartindebernegoue.fr », « stsulpicesurleze.fr »).
 const mots = s => norm(s).replace(/\b(ste?)\b\.?/g, (_, x) => (x === 'ste' ? 'sainte' : 'saint')).replace(/[^a-z0-9]+/g, ' ').trim();
 export function nommeLaCommune(nom, texte, colle = false) {
   const n = mots(nom).replace(/^(?:le|la|les|l) /, ''), t = mots(texte);
   if (!n || !t) return false;
-  if (colle) return n.length >= 5 && t.replace(/ /g, '').includes(n.replace(/ /g, ''));
+  if (colle) return n.length >= 5 && [n, n.replace(/\bsainte\b/g, 'ste').replace(/\bsaint\b/g, 'st')].some(x => t.replace(/ /g, '').includes(x.replace(/ /g, '')));
   return ` ${t} `.includes(` ${n} `) || (t.length >= 5 && ` ${n} `.includes(` ${t} `));
 }
 
