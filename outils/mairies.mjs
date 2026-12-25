@@ -9,6 +9,7 @@
 // Le flux ne donne pas de coordonnées : la sortie est posée au centre de la commune, le lieu écrit par la mairie va dans « a ».
 // Un lieu situé dans une AUTRE commune (code postal différent) est écarté : on ne devine pas une adresse.
 import fs from 'node:fs';
+import { reperer, passe } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const ent = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
@@ -351,28 +352,38 @@ async function commune(insee) {
 // puis ranger sous cette forme toutes les mairies qui ont ce modèle (relevé : outils/diag-modeles-agendas.mjs).
 const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse };
 
+// Le nom affiché sous chaque sortie : « Mairie d'Aurillac », « Mairie des Andelys », « Mairie du Portel », « Mairie de La Tronche ».
+// Devant un H, on garde « de » (Hendaye, Honfleur et bien d'autres ne s'élident pas) ; devant un Y suivi d'une voyelle aussi (Yutz).
+// Une intercommunalité ou un office public porte son propre nom dans le champ « source » de mairies-liste.json.
+export function nomMairie(nom) {
+  if (/^Le /.test(nom)) return `Mairie du ${nom.slice(3)}`;
+  if (/^Les /.test(nom)) return `Mairie des ${nom.slice(4)}`;
+  if (/^(?:[AÀÂÄEÉÈÊËIÎÏOÔÖUÙÛÜaàâäeéèêëiîïoôöuùûü]|[Yy](?![aeiouyàâäéèêëîïôöùûü]))/.test(nom)) return `Mairie d'${nom}`;
+  return `Mairie de ${nom}`;
+}
+
 // Une seule entrée au format de AGENDAS (agendas.mjs) pour toutes les mairies : chaque sortie garde le nom de SA mairie (champ s).
 // « garde » ne sert qu'aux essais (une seule forme, une seule mairie).
 export const AGENDAS_MAIRIES = [{
   id: 'mairies', s: 'Agendas des mairies (informations publiques)',
   async lire(from, to, garde = () => true) {
-    const tout = [], bilan = {}, ecartes = {};
-    // Huit mairies à la fois, chacune à son rythme. Les sites lus fiche par fiche (une par seconde) partent en premier,
-    // pour que le passage ne s'allonge pas en les attendant à la fin.
-    const file = LISTE.filter(garde).sort((a, b) => (b.forme === 'eolas') - (a.forme === 'eolas'));
-    let i = 0;
-    await Promise.all(Array.from({ length: 8 }, async () => {
-      while (i < file.length) {
-        const l = file[i++];
-        try {
-          const m = { ...l, ...(await commune(l.insee)), nomSource: `Mairie de ${l.nom}` };
-          const r = await (LECTEURS[l.forme] || lireMairie)(m, from, to);
-          tout.push(...r.events); bilan[l.insee] = r.events.length;
-          for (const [k, n] of Object.entries(r.ecartes || {})) ecartes[k] = (ecartes[k] || 0) + n;
-        } catch (e) { bilan[l.insee] = `erreur ${String(e.message).slice(0, 60)}`; }
-      }
-    }));
-    console.log('Mairies', file.length, 'sorties', tout.length, JSON.stringify(bilan));
+    const tout = [], bilan = {}, ecartes = {}, file = LISTE.filter(garde);
+    if (file.some(l => l.forme === 'neopse')) console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
+    // Politesse par HÉBERGEUR, pas par site (politesse.mjs) : douze mairies à la fois, chacune à son rythme (une page par seconde),
+    // mais jamais plus de deux à la fois sur un même groupe de 256 adresses, ni plus de quatre sur un même groupe de 65 536.
+    // Les plus gros hébergeurs passent en premier, pour que le passage ne s'allonge pas en les attendant à la fin.
+    await reperer(file, 16);
+    await passe(file, { par: 12, max24: 2, max16: 4 }, async l => {
+      const cle = l.cle || l.insee;
+      try {
+        const m = { ...l, ...(await commune(l.insee)), nomSource: l.source || nomMairie(l.nom) };
+        const r = await (LECTEURS[l.forme] || lireMairie)(m, from, to);
+        tout.push(...r.events); bilan[cle] = r.events.length;
+        for (const [k, n] of Object.entries(r.ecartes || {})) ecartes[k] = (ecartes[k] || 0) + n;
+      } catch (e) { bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`; }
+    });
+    const nul = Object.values(bilan).filter(v => v === 0).length, err = Object.values(bilan).filter(v => typeof v === 'string').length;
+    console.log('Mairies', file.length, 'sorties', tout.length, `· ${nul} à zéro, ${err} en erreur`, JSON.stringify(bilan));
     console.log('Mairies, écartées', JSON.stringify(ecartes));
     return tout;
   },

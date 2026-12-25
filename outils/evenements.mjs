@@ -185,6 +185,7 @@ function splitCsv(line) { const out = []; let cur = '', q = false;
 
 // 8 déc 2026 (Hervé) : « Suc�� », « Cin��ma »… : certaines fiches arrivent déjà avec des lettres accentuées cassées. On les répare avant de publier.
 import { repairEvents } from './accents.mjs';
+import { FICHES, fichesAGarder } from './mairies.mjs';
 console.log(`Lettres accentuées réparées : ${repairEvents(Object.values(byTile))} champs.`);
 fs.mkdirSync(path.join(OUT, 't'), { recursive: true });
 const index = { source: 'DATAtourisme (Licence Ouverte 2.0) et agendas ouverts d\'appoint', updated: now.toISOString(), from, to, total: kept + ajoutes, datatourisme: kept, agendas: extra.bilan, tiles: Object.keys(byTile).length, depts: byDept };
@@ -193,5 +194,7 @@ for (const [t, list] of Object.entries(byTile)) {
   fs.writeFileSync(path.join(OUT, 't', `${t}.json`), JSON.stringify({ updated: index.updated, events: list }));
 }
 fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index));
+// Les fiches de mairies déjà lues (lieu, adresse, catégories) sont gardées pour la nuit suivante : une fiche ne se relit pas (mairies.mjs).
+if (Object.keys(FICHES.lues).length) fs.writeFileSync(path.join(OUT, 'mairies-fiches.json'), JSON.stringify(fichesAGarder(from)));
 fs.writeFileSync(path.join(OUT, '..', 'README.md'), `Données publiées automatiquement pour l'appli Iriscope.\n\nÉvénements : DATAtourisme (Licence Ouverte 2.0) et agendas ouverts (${Object.values(extra.bilan).map(b => b.nom).join(', ')}), crédit dans le champ s de chaque événement. Mise à jour : ${index.updated}. ${kept} événements, ${Object.keys(byDept).length} départements, ${index.tiles} tuiles.\n`);
 console.log(`${kept} événements gardés sur ${seen}, ${Object.keys(byDept).length} départements, ${index.tiles} tuiles, ${req} requêtes.`);
