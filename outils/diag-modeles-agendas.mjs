@@ -9,6 +9,7 @@
 // branche « sources » (offices.json, tiré de DATAtourisme) pour les offices de tourisme.
 // POP_MIN = population minimale des communes (0 = toutes). SITES_FILE = liste JSON toute faite, pour un essai sur quelques sites.
 import fs from 'node:fs';
+import dns from 'node:dns/promises';
 import { execSync } from 'node:child_process';
 import { lireListeEolas, lireFicheEolas } from './mairies.mjs';
 
@@ -53,12 +54,40 @@ else {
 const par = t => sites.filter(s => s.type === t).length;
 console.log(`Sites à visiter : ${sites.length} (mairies ${par('mairie')}, intercommunalités ${par('epci')}, offices de tourisme ${par('office')}) · communes ≥ ${POP_MIN} hab.`);
 
+// ——— La machine qui héberge chaque site ———
+// Des centaines de mairies partagent le même hébergeur. Un relevé qui frappe à 64 portes à la fois se fait refuser par les plus gros
+// alors que les sites vont bien (essai du 25 déc 2026, outils/diag-muets.mjs : sur 440 sites restés muets, 316 répondent quand on
+// revient doucement ; o2switch répondait « 503 », la plateforme en 46.18.231 ne répondait plus). On relève donc l'adresse de la
+// machine de chaque site, et on ne visite jamais plus de 2 sites à la fois dans un même groupe de 256 adresses, ni plus de 4 dans
+// un même groupe de 65 536. Les sites refusés quand même sont revus à la fin, encore plus doucement (partie 1 bis).
+const resolveur = new dns.Resolver({ timeout: 4000, tries: 2 });
+async function adresse(site) {
+  let hote; try { hote = new URL(site).hostname; } catch { return ''; }
+  try { return (await resolveur.resolve4(hote))[0] || ''; } catch { /* on essaie l'autre façon */ }
+  try { return (await dns.lookup(hote, 4)).address || ''; } catch { return ''; }
+}
+{
+  let i = 0;
+  await Promise.all(Array.from({ length: 80 }, async () => {
+    while (i < sites.length) {
+      const s = sites[i++]; s.ip = await adresse(s.site);
+      const o = s.ip.split('.'), sans = `?${s.site.replace(/^https?:\/\/(?:www\.)?/, '')}`;
+      s.r24 = s.ip ? o.slice(0, 3).join('.') : sans; s.r16 = s.ip ? o.slice(0, 2).join('.') : sans;
+    }
+  }));
+  console.log(`Machines : ${new Set(sites.map(s => s.ip)).size} adresses pour ${sites.length} sites, ${sites.filter(s => !s.ip).length} sites sans adresse trouvée`);
+}
+
 async function get(url, ms = 12000) {
   try {
     const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml,*/*;q=0.8' }, redirect: 'follow', signal: AbortSignal.timeout(ms) });
-    if (!r.ok) return { code: r.status, html: '', url: r.url || url };
-    return { code: 200, html: (await r.text()).slice(0, 900000), url: r.url || url };
-  } catch (e) { return { code: 0, html: '', url, err: String((e.cause && e.cause.code) || e.name || e.message).slice(0, 30) }; }
+    const serveur = net(r.headers.get('server')).slice(0, 30);
+    if (!r.ok) {
+      const t = (await r.text().catch(() => '')).slice(0, 6000);
+      return { code: r.status, html: '', url: r.url || url, serveur, titre: net((t.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1]).slice(0, 60) };
+    }
+    return { code: 200, html: (await r.text()).slice(0, 900000), url: r.url || url, serveur };
+  } catch (e) { return { code: 0, html: '', url, serveur: '', titre: '', err: String((e.cause && e.cause.code) || e.name || e.message).slice(0, 30) }; }
 }
 
 // ——— Les modèles reconnus à coup sûr (le premier qui répond gagne) ; le reste se lit dans les relevés « hôtes » et « chemins » ———
@@ -120,34 +149,85 @@ function empreinte(html, urlFinale) {
 // ——— 1) La page d'accueil de chaque site ———
 const compte = (o, k) => { o[k] = (o[k] || 0) + 1; };
 const bilan = {}, bilanType = {}, gens = {}, hotesN = {}, cheminsN = {}, formes = {}, signesN = {}, eolas = [];
-async function visite(s) {
+const causes = {}, refus = {}, machines = {}, aRevoir = [];
+// Un refus qui peut n'être que passager (trop de visites à la fois, serveur occupé, connexion sans réponse) : le site est revu à la fin.
+const PASSAGER = c => [429, 500, 502, 503, 504, 520, 521, 522, 523, 524].includes(c) || /TIMEOUT|Timeout|ETIMEDOUT|ECONNREFUSED|ECONNRESET|UND_ERR_SOCKET|EAI_AGAIN|AbortError/.test(String(c));
+async function visite(s, dernier = false) {
   let r = await get(s.site);
   // Second essai en https seulement quand le site a répondu vite par un refus : après un nom introuvable ou un délai dépassé, on n'insiste pas
   if (!r.html && /^http:/.test(s.site) && !['ENOTFOUND', 'TimeoutError', 'AbortError'].includes(r.err)) r = await get(s.site.replace(/^http:/, 'https:'));
-  if (!r.html) { compte(bilan, 'muet'); compte(bilanType, `${s.type} muet`); console.log(['S', s.type, s.id, s.pop, net(s.nom), s.site, r.code || r.err || 0, '', 'muet'].join('|')); return; }
+  if (!r.html) {
+    const cause = r.code || r.err || 0;
+    if (!dernier && PASSAGER(cause)) { aRevoir.push(s); return; }
+    compte(bilan, 'muet'); compte(bilanType, `${s.type} muet`); compte(causes, cause);
+    if (r.serveur || r.titre) compte(refus, `${cause} ${r.serveur || '?'} « ${r.titre || ''} »`);
+    console.log(['S', s.type, s.id, s.pop, net(s.nom), s.site, cause, s.ip || '', 'muet', r.serveur || '', r.titre || ''].join('|'));
+    return;
+  }
+  if (dernier) compte(bilan, 'revenus à la repasse');
   let e; try { e = empreinte(r.html, r.url); } catch (x) { compte(bilan, 'illisible'); return; }
+  if (s.ip) { const m = machines[s.r24] || (machines[s.r24] = { n: 0, modeles: {}, serveurs: {} }); m.n++; compte(m.modeles, e.modele); compte(m.serveurs, r.serveur || '?'); }
   compte(bilan, e.modele); compte(bilanType, `${s.type} ${e.modele}`); if (e.gen) compte(gens, e.gen.replace(/[\d.]+/g, '').trim() || e.gen);
   for (const h of e.hotes) compte(hotesN, h);
   for (const c of e.chemins) compte(cheminsN, `${e.modele} ${c}`);
   for (const g of e.signes) compte(signesN, g);
   if (e.forme) compte(formes, `${e.modele} ${e.forme}`);
-  console.log(['S', s.type, s.id, s.pop, net(s.nom), s.site, r.code, new URL(r.url).hostname, e.modele, e.gen, e.forme, e.signes.join(','), e.hotes.join(','), e.chemins.join(',')].join('|'));
+  console.log(['S', s.type, s.id, s.pop, net(s.nom), s.site, r.code, new URL(r.url).hostname, e.modele, e.gen, e.forme, e.signes.join(','), e.hotes.join(','), e.chemins.join(','), s.ip || '', r.serveur || ''].join('|'));
   if (e.modele === 'eolas') eolas.push({ ...s, final: new URL(r.url).origin, agendas: e.agendas, accueil: r.html.length });
 }
-// PAR visites à la fois, chacune à son rythme : un site lent ne retient pas les autres (par lots, chaque lot attendait son site le plus lent).
+// Une passe : « par » visites à la fois, chacune à son rythme (un site lent ne retient pas les autres), sans jamais dépasser
+// max24 visites à la fois dans un groupe de 256 adresses ni max16 dans un groupe de 65 536, avec « ecart » millisecondes entre deux
+// départs vers le même groupe de 256. Les plus gros hébergeurs passent en premier. Rend le nombre de sites restés sans visite à « finAvant ».
+async function passe(liste, { par, max24, max16, ecart }, finAvant, chaque) {
+  const files = new Map();
+  for (const s of liste) { if (!files.has(s.r16)) files.set(s.r16, []); files.get(s.r16).push(s); }
+  let cles = [...files.keys()].sort((a, b) => files.get(b).length - files.get(a).length), tour = 0, reste = liste.length, faits = 0;
+  const n24 = new Map(), n16 = new Map(), t24 = new Map();
+  const prendre = () => {
+    const now = Date.now();
+    for (let i = 0; i < cles.length; i++) {
+      const k = cles[(tour + i) % cles.length], f = files.get(k);
+      if (!f.length || (n16.get(k) || 0) >= max16) continue;
+      let j = -1;
+      for (let x = 0; x < f.length && x < 40; x++) if ((n24.get(f[x].r24) || 0) < max24 && now - (t24.get(f[x].r24) || 0) >= ecart) { j = x; break; }
+      if (j < 0) continue;
+      const [s] = f.splice(j, 1);
+      n16.set(k, (n16.get(k) || 0) + 1); n24.set(s.r24, (n24.get(s.r24) || 0) + 1); t24.set(s.r24, now); reste--;
+      if (f.length) tour = (tour + i + 1) % cles.length; else { cles = cles.filter(c => files.get(c).length); tour = 0; }
+      return s;
+    }
+    return null;
+  };
+  await Promise.all(Array.from({ length: par }, async () => {
+    while (reste > 0 && Date.now() < finAvant) {
+      const s = prendre();
+      if (!s) { await sleep(40); continue; }
+      try { await chaque(s); } catch (x) { compte(bilan, 'erreur'); }
+      n16.set(s.r16, n16.get(s.r16) - 1); n24.set(s.r24, n24.get(s.r24) - 1);
+      if (++faits % 1600 === 0) console.log(`… ${faits}/${liste.length}`, JSON.stringify(bilan), `à revoir ${aRevoir.length}`);
+    }
+  }));
+  return reste;
+}
 // TEMPS_MIN = minutes accordées à cette première partie : passé ce temps on s'arrête, pour que les bilans et la partie 2 sortent toujours.
-const TEMPS_MIN = +(process.env.TEMPS_MIN || 70), fin1 = Date.now() + TEMPS_MIN * 60000;
-let rang = 0, faits = 0;
-await Promise.all(Array.from({ length: PAR }, async () => {
-  while (rang < sites.length && Date.now() < fin1) {
-    const s = sites[rang++];
-    try { await visite(s); } catch (x) { compte(bilan, 'erreur'); }
-    if (++faits % 1600 === 0) console.log(`… ${faits}/${sites.length}`, JSON.stringify(bilan));
-  }
-}));
-if (rang < sites.length) console.log(`ARRÊT AU BOUT DE ${TEMPS_MIN} MINUTES : ${sites.length - rang} sites non visités sur ${sites.length} (à partir du rang ${rang})`);
+const TEMPS_MIN = +(process.env.TEMPS_MIN || 60), TEMPS_REPASSE = +(process.env.TEMPS_REPASSE || 30);
+const oublies = await passe(sites, { par: PAR, max24: 2, max16: 4, ecart: 150 }, Date.now() + TEMPS_MIN * 60000, s => visite(s));
+if (oublies) console.log(`ARRÊT AU BOUT DE ${TEMPS_MIN} MINUTES : ${oublies} sites non visités sur ${sites.length}`);
+
+// ——— 1 bis) Les sites refusés ou sans réponse au premier passage : on y revient, un seul à la fois par groupe de 256 adresses ———
+if (aRevoir.length) {
+  const liste = aRevoir.splice(0);
+  console.log(`Repasse : ${liste.length} sites refusés ou sans réponse au premier passage`, JSON.stringify(bilan));
+  await sleep(20000);
+  const restes = await passe(liste, { par: 32, max24: 1, max16: 2, ecart: 500 }, Date.now() + TEMPS_REPASSE * 60000, s => visite(s, true));
+  if (restes) console.log(`REPASSE ARRÊTÉE AU BOUT DE ${TEMPS_REPASSE} MINUTES : ${restes} sites non revus sur ${liste.length}`);
+}
 const haut = (o, min, n) => Object.entries(o).filter(x => x[1] >= min).sort((a, b) => b[1] - a[1]).slice(0, n).map(([k, v]) => `${v} ${k}`).join(' ; ');
+const tete = o => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([k, v]) => `${k} ${v}`).join(', ');
 console.log('BILAN modèles', JSON.stringify(bilan));
+console.log('BILAN sites muets, par cause', haut(causes, 1, 40));
+console.log('BILAN sites muets, ce que répond le serveur', haut(refus, 3, 40));
+console.log('BILAN machines les plus chargées (groupe de 256 adresses : sites lus, modèles, serveurs)', Object.entries(machines).sort((a, b) => b[1].n - a[1].n).slice(0, 60).map(([k, m]) => `${k} : ${m.n} (${tete(m.modeles)} ; ${tete(m.serveurs)})`).join(' | '));
 console.log('BILAN par type', JSON.stringify(bilanType));
 console.log('BILAN outils déclarés (generator)', haut(gens, 3, 80));
 console.log('BILAN agendas de tiers et formats', haut(signesN, 1, 40));
