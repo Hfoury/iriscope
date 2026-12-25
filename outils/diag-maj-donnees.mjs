@@ -21,9 +21,10 @@ const med = a => { const s = [...a].sort((x, y) => x - y); return s.length ? s[M
 const stat = l => `médiane ${med(l.map(x => x.ms))} ms, pire ${Math.max(...l.map(x => x.ms))} ms, statuts ${[...new Set(l.map(x => x.status))].join('/')}`;
 const ko = n => `${Math.round(n / 1024)} ko`;
 const title = t => console.log(`\n===== ${t} =====`);
+const PART = process.argv[2] || 'tout', want = p => PART === 'tout' || PART === p;
 
-title('1. geo.api.gouv.fr (département d\'un point, communes d\'un département)');
-{
+if (want('geo')) {
+  title('1. geo.api.gouv.fr (département d\'un point, communes d\'un département)');
   const pts = [];
   for (const [, la, lo, km] of ZONES) for (const deg of [0, 45, 90, 135, 180, 225, 270, 315]) { const r = deg * Math.PI / 180; pts.push([la + (km * 0.9 * Math.cos(r)) / 111, lo + (km * 0.9 * Math.sin(r)) / (111 * Math.max(0.2, Math.cos(la * Math.PI / 180)))]); }
   const url = ([a, b]) => `https://geo.api.gouv.fr/communes?lat=${a.toFixed(4)}&lon=${b.toFixed(4)}&fields=departement&limit=1`;
@@ -38,10 +39,10 @@ title('1. geo.api.gouv.fr (département d\'un point, communes d\'un département
   for (const d of ['29', '35', '69', '972']) { const r = await hit(`https://geo.api.gouv.fr/departements/${d}/communes?fields=nom,centre&format=json`); let n = 0; try { n = JSON.parse(r.body).length; } catch (e) { /* */ } console.log(`communes du département ${d} : HTTP ${r.status}, ${r.ms} ms, ${ko(r.bytes)}, ${n} communes, compression « ${r.enc} »`); }
 }
 
-title('2. Agenda public (OpenAgenda sur Opendatasoft) : pages, poids, variantes');
 const ODS = 'https://public.opendatasoft.com/api/explore/v2.1/catalog/datasets/evenements-publics-openagenda';
 const SELECT = ['uid', 'slug', 'canonicalurl', 'title_fr', 'description_fr', 'keywords_fr', 'conditions_fr', 'timings', 'firstdate_begin', 'firstdate_end', 'lastdate_begin', 'lastdate_end', 'location_coordinates', 'location_name', 'location_city', 'location_postalcode', 'originagenda_title'];
-{
+if (want('agenda')) {
+  title('2. Agenda public (OpenAgenda sur Opendatasoft) : pages, poids, variantes');
   let shown = false;
   for (const [name, la, lo, km] of ZONES.slice(0, 6)) {
     const geo = `within_distance(location_coordinates, geom'POINT(${lo} ${la})', ${Math.ceil(2 * km)}km)`;
@@ -69,8 +70,8 @@ const SELECT = ['uid', 'slug', 'canonicalurl', 'title_fr', 'description_fr', 'ke
   const b = await pool(firsts.map(u => `${u}&select=${encodeURIComponent(SELECT.join(','))}`), 4); console.log(`les mêmes avec la liste des champs utiles : ${b.total} ms ; ${stat(b.out)} ; poids ${ko(b.out.reduce((n, x) => n + x.bytes, 0))} contre ${ko(a.out.reduce((n, x) => n + x.bytes, 0))}`);
 }
 
-title('3. Google Actualités (recherches par zone)');
-{
+if (want('actus')) {
+  title('3. Google Actualités (recherches par zone)');
   const q = t => `https://news.google.com/rss/search?q=${encodeURIComponent(`"${t}" when:4d`)}&hl=fr&gl=FR&ceid=FR:fr`;
   const q2 = t => `https://news.google.com/rss/search?q=${encodeURIComponent(`"${t}" (route OR travaux OR déviation OR circulation OR accident OR fermeture OR pont) when:4d`)}&hl=fr&gl=FR&ceid=FR:fr`;
   const seq = []; for (const [n] of ZONES.slice(0, 6)) seq.push(await hit(q(n), 15000));
@@ -79,8 +80,8 @@ title('3. Google Actualités (recherches par zone)');
   console.log(`28 recherches, 4 à la fois : ${p4.total} ms au total ; ${stat(p4.out)}`);
 }
 
-title('4. Restrictions d\'eau (VigiEau)');
-{
+if (want('eau')) {
+  title('4. Restrictions d\'eau (VigiEau)');
   const l = [];
   for (const [n, la, lo] of ZONES.slice(0, 8)) {
     const c = await hit(`https://geo.api.gouv.fr/communes?lat=${la}&lon=${lo}&fields=code&format=json`, 10000); let code = null; try { code = JSON.parse(c.body)[0].code; } catch (e) { /* */ }
@@ -90,8 +91,8 @@ title('4. Restrictions d\'eau (VigiEau)');
   console.log(`8 zones à la suite : ${l.reduce((n, x) => n + x.ms, 0)} ms`);
 }
 
-title('5. Fichiers uniques (vigilance, séismes, risques, tuiles des offices de tourisme, météo, vacances)');
-for (const [n, u] of [['vigilance MeteoAlarm (direct)', 'https://feeds.meteoalarm.org/api/v1/warnings/feeds-france'],
+if (want('fichiers')) title('5. Fichiers uniques (vigilance, séismes, risques, tuiles des offices de tourisme, météo, vacances)');
+if (want('fichiers')) for (const [n, u] of [['vigilance MeteoAlarm (direct)', 'https://feeds.meteoalarm.org/api/v1/warnings/feeds-france'],
   ['vigilance (copie horaire du dépôt)', 'https://raw.githubusercontent.com/Hfoury/iriscope/risques/risques/vigilance.json'],
   ['risques (fichier préparé)', 'https://raw.githubusercontent.com/Hfoury/iriscope/risques/risques/index.json'],
   ['séismes USGS', 'https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson'],
@@ -104,12 +105,45 @@ for (const [n, u] of [['vigilance MeteoAlarm (direct)', 'https://feeds.meteoalar
   const r = await hit(u, 25000, n.startsWith('météo') ? { Accept: 'application/json', 'User-Agent': 'IriScope-diagnostic/1.0 github.com/Hfoury/iriscope' } : UA);
   console.log(`${n} : HTTP ${r.status}, ${r.ms} ms, ${ko(r.bytes)}, compression « ${r.enc} »${r.err ? ` · ${r.err}` : ''}`);
 }
-{
+if (want('fichiers')) {
   // tuiles des offices de tourisme pour 14 zones, comme l'appli les demande (5 à la fois)
   const keys = new Set();
   for (const [, la, lo, km] of ZONES) { const dLat = km / 111, dLon = km / (111 * Math.max(0.2, Math.cos(la * Math.PI / 180))), xLat = 2 * dLat, xLon = 2 * dLon;
     for (let a = Math.floor((la - xLat) * 2); a <= Math.floor((la + xLat) * 2); a++) for (let b = Math.floor((lo - xLon) * 2); b <= Math.floor((lo + xLon) * 2); b++) keys.add(`${a}_${b}`); }
   const r = await pool([...keys].map(k => `https://raw.githubusercontent.com/Hfoury/iriscope/donnees/evenements/t/${k}.json`), 5, 15000);
   console.log(`${keys.size} tuiles pour 14 zones, 5 à la fois : ${r.total} ms ; ${stat(r.out)} ; poids total ${ko(r.out.reduce((n, x) => n + x.bytes, 0))} ; absentes ${r.out.filter(x => x.status === 404).length}`);
+}
+
+// Partie « export » : l'agenda en UNE demande par zone (au lieu de 3 pages) et avec les seuls champs utiles. Avant de s'en servir dans l'appli :
+// mêmes fiches, même ordre, mêmes valeurs que les pages d'aujourd'hui ? Le serveur freine-t-il les exports répétés ?
+if (want('export')) {
+  title('6. Agenda : export en une demande contre pages (14 zones + Paris), valeurs comparées champ par champ');
+  const USED = ['title_fr', 'description_fr', 'keywords_fr', 'conditions_fr', 'timings', 'firstdate_begin', 'firstdate_end', 'lastdate_end', 'location_coordinates', 'location_name', 'location_city', 'location_postalcode', 'canonicalurl', 'slug', 'originagenda_title'];
+  const weights = {}; let allBytes = 0;
+  const zones = [...ZONES, ['Paris', 48.8566, 2.3522, 10]];
+  const urls = [];
+  for (const [name, la, lo, km] of zones) {
+    const where = `within_distance(location_coordinates, geom'POINT(${lo} ${la})', ${Math.ceil(2 * km)}km) AND lastdate_end >= date'${day(now)}' AND firstdate_begin <= date'${day(horizon)}'`;
+    const page = o => `${ODS}/records?limit=100&offset=${o}&order_by=firstdate_begin&where=${encodeURIComponent(where)}`;
+    const t0 = Date.now(); const pages = []; let bytesP = 0;
+    for (const o of [0, 100, 200]) { const r = await hit(page(o)); bytesP += r.bytes; let j = {}; try { j = JSON.parse(r.body); } catch (e) { /* */ } pages.push(...(j.results || [])); if ((j.results || []).length < 100) break; }
+    const msP = Date.now() - t0;
+    for (const rec of pages) for (const k of Object.keys(rec)) { const n = JSON.stringify(rec[k] ?? null).length; weights[k] = (weights[k] || 0) + n; allBytes += n; }
+    const eu = `${ODS}/exports/json?limit=300&order_by=firstdate_begin&select=${encodeURIComponent(SELECT.join(','))}&where=${encodeURIComponent(where)}`; urls.push(eu);
+    const ex = await hit(eu, 40000); let je = []; try { je = JSON.parse(ex.body); } catch (e) { /* */ }
+    const sameOrder = Array.isArray(je) && je.length === pages.length && je.every((x, i) => x.uid === pages[i].uid);
+    const sameSet = Array.isArray(je) && je.length === pages.length && new Set(je.map(x => x.uid)).size === new Set([...je.map(x => x.uid), ...pages.map(x => x.uid)]).size;
+    const byUid = new Map(pages.map(x => [x.uid, x])); const diff = {};
+    if (Array.isArray(je)) for (const x of je) { const y = byUid.get(x.uid); if (!y) continue; for (const k of USED) if (JSON.stringify(x[k] ?? null) !== JSON.stringify(y[k] ?? null)) diff[k] = (diff[k] || 0) + 1; }
+    const dupP = pages.length - new Set(pages.map(x => x.uid)).size;
+    console.log(`${name} : pages ${pages.length} fiches en ${msP} ms (${ko(bytesP)}, doublons entre pages ${dupP}) ; export HTTP ${ex.status} ${Array.isArray(je) ? je.length : '?'} fiches en ${ex.ms} ms (${ko(ex.bytes)}) ; même ordre ${sameOrder ? 'oui' : 'NON'}, mêmes fiches ${sameSet ? 'oui' : 'NON'}, champs différents ${Object.keys(diff).length ? JSON.stringify(diff) : 'aucun'}${ex.ok ? '' : ` · ${ex.body.slice(0, 200)}`}`);
+    if (name === 'Quimper' && Array.isArray(je) && je[0]) console.log(`   forme des champs à l'export : timings ${typeof je[0].timings}${Array.isArray(je[0].timings) ? ' (liste)' : ''}, location_coordinates ${JSON.stringify(je[0].location_coordinates)}, keywords_fr ${JSON.stringify(je[0].keywords_fr).slice(0, 80)} ; aux pages : timings ${typeof pages[0].timings}, location_coordinates ${JSON.stringify(pages[0].location_coordinates)}, keywords_fr ${JSON.stringify(pages[0].keywords_fr).slice(0, 80)}`);
+  }
+  console.log(`poids par champ, toutes zones : ${Object.entries(weights).sort((a, b) => b[1] - a[1]).slice(0, 12).map(([k, n]) => `${k} ${Math.round(100 * n / allBytes)} %`).join(', ')}`);
+  for (let round = 1; round <= 3; round++) { const r = await pool(urls, 4, 40000); console.log(`tour ${round} : 15 exports, 4 à la fois : ${r.total} ms ; ${stat(r.out)} ; poids ${ko(r.out.reduce((n, x) => n + x.bytes, 0))}`); }
+  const h = await fetch(urls[0], { headers: UA }); console.log(`en-têtes de l'export : ${[...h.headers.entries()].filter(([k]) => /rate|limit|quota|retry|cache|age|x-/.test(k)).map(([k, v]) => `${k}=${v}`).join(' ; ')}`); await h.text();
+  const h2 = await fetch(`${ODS}/records?limit=1`, { headers: UA }); console.log(`en-têtes d'une page : ${[...h2.headers.entries()].filter(([k]) => /rate|limit|quota|retry|cache|age|x-/.test(k)).map(([k, v]) => `${k}=${v}`).join(' ; ')}`); await h2.text();
+  // champ inconnu demandé : que répond le serveur ? (l'appli doit alors revenir à l'ancienne demande)
+  const bad = await hit(`${ODS}/exports/json?limit=5&select=uid,champ_qui_n_existe_pas`); console.log(`champ inconnu : HTTP ${bad.status} · ${bad.body.slice(0, 160)}`);
 }
 console.log('\nFin du diagnostic.');

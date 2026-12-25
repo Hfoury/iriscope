@@ -3,6 +3,10 @@ name: Diagnostic mise à jour des données
 # Affiche des chiffres, ne publie rien.
 on:
   workflow_dispatch:
+    inputs:
+      partie:
+        description: "Partie à mesurer : tout, geo, agenda, actus, eau, fichiers, export"
+        default: tout
 permissions:
   contents: read
 jobs:
@@ -14,4 +18,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node outils/diag-maj-donnees.mjs
+      - run: node outils/diag-maj-donnees.mjs "${{ inputs.partie }}"
