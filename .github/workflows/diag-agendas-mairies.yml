@@ -30,6 +30,9 @@ on:
       debut:
         description: "Pour diag-page.mjs : motif où commencer l'extrait"
         default: ''
+      max:
+        description: "Pour diag-page.mjs : taille de l'extrait, en signes"
+        default: '18000'
 permissions:
   contents: read
 jobs:
@@ -51,6 +54,7 @@ jobs:
           PAGES: ${{ inputs.pages }}
           SUIVRE: ${{ inputs.suivre }}
           DEBUT: ${{ inputs.debut }}
+          MAX: ${{ inputs.max }}
         run: |
           if [ -n "$OUTIL" ]; then node "outils/$OUTIL"
           elif [ "${{ inputs.essai }}" = "1" ]; then node outils/essai-mairies.mjs
