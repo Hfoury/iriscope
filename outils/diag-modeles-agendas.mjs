@@ -122,7 +122,8 @@ const compte = (o, k) => { o[k] = (o[k] || 0) + 1; };
 const bilan = {}, bilanType = {}, gens = {}, hotesN = {}, cheminsN = {}, formes = {}, signesN = {}, eolas = [];
 async function visite(s) {
   let r = await get(s.site);
-  if (!r.html && /^http:/.test(s.site) && r.err !== 'ENOTFOUND') r = await get(s.site.replace(/^http:/, 'https:'));
+  // Second essai en https seulement quand le site a répondu vite par un refus : après un nom introuvable ou un délai dépassé, on n'insiste pas
+  if (!r.html && /^http:/.test(s.site) && !['ENOTFOUND', 'TimeoutError', 'AbortError'].includes(r.err)) r = await get(s.site.replace(/^http:/, 'https:'));
   if (!r.html) { compte(bilan, 'muet'); compte(bilanType, `${s.type} muet`); console.log(['S', s.type, s.id, s.pop, net(s.nom), s.site, r.code || r.err || 0, '', 'muet'].join('|')); return; }
   let e; try { e = empreinte(r.html, r.url); } catch (x) { compte(bilan, 'illisible'); return; }
   compte(bilan, e.modele); compte(bilanType, `${s.type} ${e.modele}`); if (e.gen) compte(gens, e.gen.replace(/[\d.]+/g, '').trim() || e.gen);
@@ -133,10 +134,18 @@ async function visite(s) {
   console.log(['S', s.type, s.id, s.pop, net(s.nom), s.site, r.code, new URL(r.url).hostname, e.modele, e.gen, e.forme, e.signes.join(','), e.hotes.join(','), e.chemins.join(',')].join('|'));
   if (e.modele === 'eolas') eolas.push({ ...s, final: new URL(r.url).origin, agendas: e.agendas, accueil: r.html.length });
 }
-for (let i = 0; i < sites.length; i += PAR) {
-  await Promise.all(sites.slice(i, i + PAR).map(visite));
-  if ((i / PAR) % 25 === 0) console.log(`… ${Math.min(i + PAR, sites.length)}/${sites.length}`, JSON.stringify(bilan));
-}
+// PAR visites à la fois, chacune à son rythme : un site lent ne retient pas les autres (par lots, chaque lot attendait son site le plus lent).
+// TEMPS_MIN = minutes accordées à cette première partie : passé ce temps on s'arrête, pour que les bilans et la partie 2 sortent toujours.
+const TEMPS_MIN = +(process.env.TEMPS_MIN || 70), fin1 = Date.now() + TEMPS_MIN * 60000;
+let rang = 0, faits = 0;
+await Promise.all(Array.from({ length: PAR }, async () => {
+  while (rang < sites.length && Date.now() < fin1) {
+    const s = sites[rang++];
+    try { await visite(s); } catch (x) { compte(bilan, 'erreur'); }
+    if (++faits % 1600 === 0) console.log(`… ${faits}/${sites.length}`, JSON.stringify(bilan));
+  }
+}));
+if (rang < sites.length) console.log(`ARRÊT AU BOUT DE ${TEMPS_MIN} MINUTES : ${sites.length - rang} sites non visités sur ${sites.length} (à partir du rang ${rang})`);
 const haut = (o, min, n) => Object.entries(o).filter(x => x[1] >= min).sort((a, b) => b[1] - a[1]).slice(0, n).map(([k, v]) => `${v} ${k}`).join(' ; ');
 console.log('BILAN modèles', JSON.stringify(bilan));
 console.log('BILAN par type', JSON.stringify(bilanType));
@@ -180,5 +189,11 @@ async function sondeEolas(s) {
 }
 const bilanE = {};
 console.log(`Sites Eolas : ${eolas.length}`);
-for (let i = 0; i < eolas.length; i += 8) for (const x of await Promise.all(eolas.slice(i, i + 8).map(s => sondeEolas(s).catch(e => `erreur ${String(e.message).slice(0, 40)}`)))) compte(bilanE, x);
+let rangE = 0;
+await Promise.all(Array.from({ length: 8 }, async () => {
+  while (rangE < eolas.length) {
+    const s = eolas[rangE++];
+    compte(bilanE, await sondeEolas(s).catch(e => { console.log(['EOLAS', s.type, s.id, s.pop, net(s.nom), s.site, 'ERREUR', String(e.message).slice(0, 80)].join('|')); return 'erreur'; }));
+  }
+}));
 console.log('BILAN Eolas', JSON.stringify(bilanE));
