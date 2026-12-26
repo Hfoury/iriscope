@@ -9,7 +9,7 @@
 // Le flux ne donne pas de coordonnées : la sortie est posée au centre de la commune, le lieu écrit par la mairie va dans « a ».
 // Un lieu situé dans une AUTRE commune (code postal différent) est écarté : on ne devine pas une adresse.
 import fs from 'node:fs';
-import { reperer, passe, robotsPermet } from './politesse.mjs';
+import { reperer, passe, robotsPermet, auRythme } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 export const ent = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
@@ -108,11 +108,13 @@ async function page(url) {
     if (attente > 0) await sleep(attente);
     DERNIERE.set(o, Date.now());
   }
+  let cause = '';
   for (let k = 0; k < 3; k++) {
-    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return ''; if (r.ok) return await r.text(); } catch (e) { /* nouvel essai */ }
+    await auRythme(url); // un hébergeur sensible ne reçoit qu'une lecture à la fois (politesse.mjs)
+    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return ''; if (r.ok) return await r.text(); cause = String(r.status); } catch (e) { cause = String((e.cause && e.cause.code) || e.name || 'sans réponse'); }
     await sleep(3000 * (k + 1));
   }
-  throw new Error(`flux illisible ${url}`);
+  throw new Error(`flux illisible (${cause}) ${url}`);
 }
 
 // Lit toutes les pages du flux Créasit d'une mairie (30 au plus, une seconde entre deux pages). Renvoie { events, ecartes: { motif: n } }.
