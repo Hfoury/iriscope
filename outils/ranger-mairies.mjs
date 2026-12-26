@@ -6,6 +6,7 @@
 // dans la liste n'est pas ajoutée une seconde fois ; un site déclaré par plusieurs communes va à la plus peuplée de celles qu'il nomme ;
 // les intercommunalités et les offices de tourisme ne sont pas rangés ici (leurs sorties sont dans plusieurs communes) : ils sont listés.
 import fs from 'node:fs';
+import { nommeLaCommune } from './mairies.mjs';
 
 const [journal, ...opts] = process.argv.slice(2), ecrire = opts.includes('--ecrire');
 if (!journal) { console.error('Usage : node outils/ranger-mairies.mjs journal.txt [--ecrire]'); process.exit(1); }
@@ -21,7 +22,12 @@ function candidat(c) {
     const rub = c.slice(13).map(x => { const m = x.match(/^(\S+) : (\d+) cartes.*?(\d+) dans les 30 jours/); return m ? { u: m[1], n: +m[2], n30: +m[3] } : null; }).filter(Boolean).sort((x, y) => y.n - x.n)[0];
     return rub ? { ...base, site: c[7], forme: 'neopse', agenda: rub.u, n: rub.n30, sure: c[10] } : null;
   }
-  if (c[0] === 'WP' && (c[6] === 'CREASIT' || c[6] === 'TRIBE')) return { ...base, site: c[5], forme: c[6].toLowerCase(), n: +c[9] || 0, sure: c[7] };
+  // Le relevé a pu ne pas reconnaître la commune (« Bœrsch » sur boersch.net) : on revérifie ici avec le titre et l'adresse du site.
+  if (c[0] === 'WP' && (c[6] === 'CREASIT' || c[6] === 'TRIBE')) {
+    const hote = c[5].replace(/^https?:\/\/(www\.)?/, '').split('/')[0].split('.').slice(0, -1).join(' ');
+    const sure = c[7] && !/NON RECONNUE/.test(c[7]) ? c[7] : nommeLaCommune(c[4], c[8] || '') ? 'titre' : nommeLaCommune(c[4], hote, true) ? 'adresse' : c[7];
+    return { ...base, site: c[5], forme: c[6].toLowerCase(), n: +c[9] || 0, sure };
+  }
   if (c[0] === 'EOLAS' && c[6] === 'LU') return { ...base, site: c[5], forme: 'eolas', agenda: c[7], n: +c[8] || 0, sure: c[9] || '' };
   return null;
 }
