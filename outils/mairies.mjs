@@ -36,6 +36,10 @@ export function horsSortie(titre, cats = []) {
   const t = norm(titre);
   if (ANNULEE.test(t)) return 'annulée ou reportée';
   if (PRATIQUE.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
+  if (/^\W*(?:la |le |l.)?(?:bibliotheque|mediatheque|mairie|dechett?erie|agence postale|ludotheque)(?: municipale| communale)?\W*$/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  // Exemples livrés avec une extension d'agenda et jamais effacés (« Daily each 3 days », « Yearly on August 20th and 21st »)
+  if (/^(?:daily each|weekly on|monthly on|yearly on|every (?:day|week|month|year)|one day event|multiple days? event|hello world)\b/.test(t)) return 'exemple laissé par le logiciel du site';
   // « Plats à emporter pour les fêtes », huîtres vendues par le club : on passe chercher une commande, ce n'est pas une sortie.
   if (/\bplats? a emporter\b|\bvente a emporter\b/.test(t) || cats.some(c => /vente a emporter/.test(norm(c)))) return 'vente à emporter';
   return '';
@@ -886,18 +890,19 @@ export async function lireCalendrier(m, from, to, lirePage = page) {
 const MOIS_EN = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 export function dateWp(v, repere = '') {
   const s = String(v ?? '').trim();
-  const rend = (j, h = '') => (vraie(j) ? { j, h } : null);
-  let m = s.match(/^(\d{4})(\d{2})(\d{2})$/);
-  if (m) return rend(`${m[1]}-${m[2]}-${m[3]}`);
-  m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?/);
+  // Une heure à la seconde près (« 15:11:29 », « 23:59:59 ») est une heure de saisie ou une fin de journée, pas celle de la sortie
+  const rend = (j, h = '', sec = '') => (vraie(j) ? { j, h: sec && sec !== '00' ? '' : h } : null);
+  let m = s.match(/^(\d{4})(\d{2})(\d{2})(?:[T ](\d{2}):(\d{2}))?$/);
   if (m) return rend(`${m[1]}-${m[2]}-${m[3]}`, m[4] ? `${m[4]}:${m[5]}` : '');
+  m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?)?/);
+  if (m) return rend(`${m[1]}-${m[2]}-${m[3]}`, m[4] ? `${m[4]}:${m[5]}` : '', m[6]);
   m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})(?:\D{1,3}(\d{1,2}) ?[:h] ?(\d{2}))?/);
   if (m) return rend(iso(m[3], +m[2], +m[1]), m[4] ? hhmm(m[4], m[5]) : '');
   if (/^\d{10}$/.test(s) && +s > 1420070400 && +s < 2082758400) { const d = new Date(+s * 1000).toISOString(); return rend(d.slice(0, 10), d.slice(11, 16)); }
   // « Sat, 15 May 2027 10:00:00 », « sam, 14 Nov 2026 20:30:00 » : le jour de la semaine, abrégé, ne sert à rien
   const sansJour = s.replace(/^[A-Za-zéû]{2,4}\.?,? (?=\d)/, '');
-  m = sansJour.match(/^(\d{1,2}) ([A-Za-z]{3}) (\d{4})(?: (\d{2}):(\d{2}))?/);
-  if (m && MOIS_EN[m[2].toLowerCase()]) return rend(iso(m[3], MOIS_EN[m[2].toLowerCase()], +m[1]), m[4] ? `${m[4]}:${m[5]}` : '');
+  m = sansJour.match(/^(\d{1,2}) ([A-Za-z]{3}) (\d{4})(?: (\d{2}):(\d{2})(?::(\d{2}))?)?/);
+  if (m && MOIS_EN[m[2].toLowerCase()]) return rend(iso(m[3], MOIS_EN[m[2].toLowerCase()], +m[1]), m[4] ? `${m[4]}:${m[5]}` : '', m[6]);
   const p = s.length < 60 ? periodeFr(sansJour, repere) : null;
   return p ? { j: p.s, h: p.st } : null;
 }
@@ -908,6 +913,15 @@ export function heureWp(v) {
   const h = +m[1] % 12 + (m[3] && /pm/i.test(m[3]) ? 12 : 0);
   return hhmm(String(m[3] ? h : +m[1]), m[2]);
 }
+// Les heures d'une période, nettoyées : minuit (ou 1 h, 2 h : minuit rangé en heure universelle) sans vraie fin = heure non donnée ;
+// une fin à 23 h 59, ou avant le début le même jour, n'est pas une heure de fin.
+function heuresWp(st, et, memeJour) {
+  const nuit = h => /^0[0-2]:00$/.test(h);
+  if (nuit(st) && (!et || et === st || nuit(et) || et === '23:59')) return { st: '', et: '' };
+  return { st, et: !st || et === '23:59' || (memeJour && et <= st) ? '' : et };
+}
+// Le lien d'un article est-il sur le site de la mairie (avec ou sans « www. ») ?
+const surLeSite = (lien, site) => { try { return new URL(lien).hostname.replace(/^www\./, '') === new URL(site).hostname.replace(/^www\./, ''); } catch { return false; } };
 const WP_SAUTE = new Set(['_links', '_embedded', 'content', 'excerpt', 'title', 'guid', 'class_list', 'yoast_head', 'yoast_head_json']);
 // Les valeurs simples d'un article, avec leur chemin (« acf.dates[1].start_date ») et le chemin de leur groupe (« acf.dates[1] »)
 function feuillesWp(o, chemin = '', out = [], prof = 0) {
@@ -939,12 +953,15 @@ export function quandOuWp(article, repere = '', cleDebut = '') {
     const autour = f.filter(x => x.groupe === g || g.startsWith(`${x.groupe}.`) || g.startsWith(`${x.groupe}[`));
     const heures = autour.filter(x => WP_HEURE.test(x.cle) && !/^\d{4}-\d{2}-\d{2}|^\d{8}$|^\d{10}$|^\d{1,2}\/\d{1,2}\/\d{4}/.test(String(x.v).trim())).map(x => ({ ...x, h: heureWp(x.v) })).filter(x => x.h);
     const hd = heures.filter(x => !WP_FIN.test(x.cle) && !/ferm/.test(x.cle)), hf = heures.filter(x => WP_FIN.test(x.cle) || /ferm/.test(x.cle));
-    let st = d.d.h || (hd[0] && hd[0].h) || '', et = (fin && fin.d.h) || (hf.length ? hf[hf.length - 1].h : '');
-    const e = fin ? fin.d.j : d.d.j;
-    if (st === '00:00' && (!et || et === '00:00' || et === '23:59')) { st = ''; et = ''; }
-    if (!st || et === '23:59' || (et <= st && e === d.d.j)) et = '';
+    const e = fin ? fin.d.j : d.d.j, h0 = d.d.h || (hd[0] && hd[0].h) || '';
+    // Deux créneaux dans la journée (« heure_fin_1 », « heure_fin_2 ») : la fin est celle du dernier créneau qui suit le début
+    const apres = hf.filter(x => e > d.d.j || x.h > h0);
+    const { st, et } = heuresWp(h0, (fin && fin.d.h) || (apres.length ? apres[apres.length - 1].h : ''), e === d.d.j);
     const cle = `${d.d.j}|${e}|${st}`;
     if (vus.has(cle)) continue;
+    // La même période écrite deux fois (« meta.start_date » et « acf.start_date ») : on garde celle qui dit l'heure
+    const jumelle = ps.findIndex(p => p.s === d.d.j && p.e === e && (!p.st || !st));
+    if (jumelle >= 0) { if (st) ps[jumelle] = { s: d.d.j, e, st, et }; continue; }
     vus.add(cle); ps.push({ s: d.d.j, e, st, et });
     champs = champs || `${d.chemin}${fin ? ` → ${fin.chemin}` : ''}${!d.d.h && hd[0] ? ` ; heure ${hd[0].chemin}` : ''}`;
   }
@@ -956,7 +973,7 @@ export function quandOuWp(article, repere = '', cleDebut = '') {
   const lat = nombre(/(?:^|_)lat(?:itude)?$/), lon = nombre(/(?:^|_)(?:lng|lon|long|longitude)$/);
   // « Route de Courseulles, 14990, Bernières-sur-Mer » : une adresse entière est rangée comme celle d'une fiche (lieuLibre)
   const brute = texte(/(?:^|_)(?:adresse|address)$/), rangee = /\b\d{5}\b/.test(brute) ? lieuLibre(brute.split(/\s*,\s*/).filter(Boolean)) : null;
-  return { ps, lieu: texte(/^_?(?:[a-z0-9]+_)*(?:lieu|place|venue|salle|location)(?:_(?:text|nom|name|evenement))?$/) || (rangee && rangee.adresse ? rangee.lieu : ''),
+  return { ps, lieu: texte(/^_?(?:[a-z0-9]+_)*(?:lieu|place|venue|salle|location)(?:_(?:text|nom|name|evenement|event))?$/) || (rangee && rangee.adresse ? rangee.lieu : ''),
     adresse: rangee ? rangee.adresse || rangee.lieu : brute, cp: cp || (rangee ? rangee.cp : ''),
     commune: texte(/(?:^|_)(?:ville|city|commune)$/) || (rangee ? rangee.commune : ''), ...(lat != null && lon != null ? { lat, lon } : {}), champs };
 }
@@ -964,18 +981,25 @@ export function quandOuWp(article, repere = '', cleDebut = '') {
 // du site ferme les adresses à paramètres, l'interface est lue sans paramètre : elle rend alors les dix derniers articles.
 export async function lireWpInterface(m, from, to, lirePage = page, autorise = permis) {
   const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), base = `${m.site}/wp-json/wp/v2/${m.type}`;
-  const demande = ['id', 'link', 'title', 'meta', 'acf', '_links', '_embedded', ...(m.plus || [])].join(',');
-  let lus = 0, dates = 0, champs = '', pages = 0;
+  const demande = ['id', 'link', 'title', 'meta', 'acf', ...(m.plus || [])].join(',');
+  // « riche » : avec le nom des catégories de chaque article. Sur quelques sites cette réponse est si lourde qu'elle revient vide :
+  // la page est alors redemandée sans les catégories, et la suite aussi.
+  const adresse = (k, riche) => `${base}?per_page=100&page=${k}${riche ? '&_embed=wp:term' : ''}&_fields=${demande}${riche ? ',_links,_embedded' : ''}`;
+  const tableau = txt => { try { const j = JSON.parse(txt); return Array.isArray(j) ? j : null; } catch { return null; } };
+  let lus = 0, dates = 0, champs = '', pages = 0, riche = true;
   for (let k = 1; k <= 3; k++) {
-    let url = `${base}?per_page=100&page=${k}&_embed=wp:term&_fields=${demande}`;
+    let url = adresse(k, riche), j = null;
     if (!(await autorise(url)).ok) { if (k > 1) break; url = base; }
-    let j = null;
-    try { j = JSON.parse(await lirePage(url)); } catch (e) { if (e.robots || k === 1) throw e; break; }
-    if (!Array.isArray(j) || !j.length) break;
+    try {
+      j = tableau(await lirePage(url));
+      if (!j && riche && url !== base) { riche = false; await sleep(1000); j = tableau(await lirePage(adresse(k, false))); }
+    } catch (e) { if (e.robots || k === 1) throw e; break; }
+    if (!j && k === 1) throw new Error(`interface vide ou illisible ${base}`);
+    if (!j || !j.length) break;
     pages++;
     for (const a of j) {
       const titre = ent(a.title && a.title.rendered), lien = String(a.link || '');
-      if (!titre || !a.id || !lien.startsWith(new URL(m.site).origin)) { non('sans titre ou lien hors du site'); continue; }
+      if (!titre || !a.id || !surLeSite(lien, m.site)) { non('sans titre ou lien hors du site'); continue; }
       lus++;
       const q = quandOuWp(a, from, m.debut || '');
       if (!q) { non('sans date'); continue; }
@@ -990,7 +1014,7 @@ export async function lireWpInterface(m, from, to, lirePage = page, autorise = p
     if (j.length < 100 || url === base) break;
     await sleep(1000);
   }
-  return { events, ecartes, suivi: { voie: 'interface', pages, articles: lus, 'avec date': dates, champs } };
+  return { events, ecartes, suivi: { voie: 'interface', pages, articles: lus, 'avec date': dates, champs, ...(riche ? {} : { 'sans les catégories': 1 }) } };
 }
 // Un article du flux → { titre, lien, num, cats, s, e, st, et, lieu } ; les balises de dates sont reconnues à leur nom
 export function lireFluxWp(xml, repere = '') {
@@ -999,13 +1023,12 @@ export function lireFluxWp(xml, repere = '') {
     const bal = [...sans.matchAll(/<([A-Za-z_][\w:.-]*)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/g)].map(x => [x[1].replace(/^.*:/, '').toLowerCase(), ent(x[2])]);
     const une = re => (bal.find(([k, v]) => re.test(k) && v) || [])[1] || '';
     const d = dateWp(une(/^start_?date$/), repere), f = dateWp(une(/^end_?date$/), repere);
-    let st = heureWp(une(/^start_?hour$/)) || (d && d.h) || '', et = heureWp(une(/^end_?hour$/)) || (f && f.h) || '';
     const e = d && f && f.j >= d.j ? f.j : d ? d.j : '';
-    if (st === '00:00' && (!et || et === '00:00' || et === '23:59')) { st = ''; et = ''; }
-    if (!st || et === '23:59' || (d && et <= st && e === d.j)) et = '';
+    const { st, et } = heuresWp(heureWp(une(/^start_?hour$/)) || (d && d.h) || '', heureWp(une(/^end_?hour$/)) || (f && f.h) || '', !!d && e === d.j);
     const lien = champ(it, 'link'), guid = ent((it.match(/<guid\b[^>]*>([\s\S]*?)<\/guid>/) || [])[1]);
     return { titre: champ(it, 'title'), lien, num: (guid.match(/[?&]p=(\d+)/) || [])[1] || une(/^post-id$/) || numCourt(lien), s: d ? d.j : '', e, st, et, lieu: une(/^location$/),
-      cats: [...it.matchAll(/<(?:[a-z_]+:)?category\b[^>]*>([\s\S]*?)<\/(?:[a-z_]+:)?category>/g)].map(x => ent(x[1])).filter(Boolean) };
+      // « mec:category » range toutes les catégories dans une seule balise, séparées par des virgules
+      cats: [...it.matchAll(/<((?:[a-z_]+:)?category)\b[^>]*>([\s\S]*?)<\/\1>/g)].flatMap(x => (x[1].startsWith('mec:') ? ent(x[2]).split(/\s*,\s*/) : [ent(x[2])])).filter(Boolean) };
   });
 }
 // Voie « flux » : dix articles par page, cinq pages au plus (les derniers publiés)
@@ -1020,7 +1043,7 @@ export async function lireWpFlux(m, from, to, lirePage = page) {
     pages++;
     for (const a of neufs) {
       nums.add(a.num); lus++;
-      if (!a.titre || !a.lien.startsWith(new URL(m.site).origin)) { non('sans titre ou lien hors du site'); continue; }
+      if (!a.titre || !surLeSite(a.lien, m.site)) { non('sans titre ou lien hors du site'); continue; }
       if (!a.s) { non('sans date'); continue; }
       dates++;
       const cle = `${norm(a.titre)}|${a.s}|${a.st}`;
