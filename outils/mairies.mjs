@@ -732,7 +732,9 @@ const VOIE = /\b(?:rue|avenue|av\.?|boulevard|bd|place|chemin|all[ée]e|route|im
 
 // « Maison des Arts / Place Bichat / 01450 Poncin », « Hôtel de Ville - 1 rue de l'Hôtel de Ville - 38070 Saint-Quentin-Fallavier »,
 // « Médiathèque 32 rue Gabriel-Péri 92120 MONTROUGE » → { lieu, adresse, cp, commune }
-export function lieuLibre(lignes) {
+export function lieuLibre(lignes0) {
+  // « 8, rue de la Paix » coupé aux virgules : le numéro seul retrouve sa rue
+  const lignes = lignes0.reduce((acc, x) => { if (acc.length && /^\d{1,4}(?: ?(?:bis|ter))?$/i.test(acc[acc.length - 1])) acc[acc.length - 1] += ` ${x}`; else acc.push(x); return acc; }, []);
   // « Salle et horaire à préciser » : la mairie ne sait pas encore, ce n'est pas un lieu
   let l = lignes.filter(x => !/^(?:lieux?|adresse|o[uù] ?\??|se rendre .*|comment s.y rendre.*|acc[èe]s) ?:?$/i.test(x) && !/(?:^|\s)[àa] (?:pr[ée]ciser|d[ée]finir|confirmer|d[ée]terminer)\b/i.test(x)).map(x => x.replace(/^(?:lieux?|adresse|o[uù]) ?:? ?(?=\S)/i, '').replace(/\s*(?:comment s.y rendre|voir (?:sur )?(?:la|le) (?:carte|plan)|itin[ée]raire|plan d.acc[èe]s|afficher (?:la carte|le plan)).*$/i, '').trim()).filter(Boolean);
   if (l.length === 1) l = l[0].split(/\s+[-–|]\s+/).map(x => x.trim()).filter(Boolean);
@@ -923,7 +925,7 @@ export function heureWp(v) {
 // une fin à 23 h 59, ou avant le début le même jour, n'est pas une heure de fin.
 function heuresWp(st, et, memeJour) {
   const nuit = h => /^0[0-2]:00$/.test(h);
-  if (nuit(st) && (!et || et === st || nuit(et) || et === '23:59')) return { st: '', et: '' };
+  if (st === '00:00' || (nuit(st) && (!et || et === st || nuit(et) || et === '23:59'))) return { st: '', et: '' }; // « 00:00 → 19:00 » : début non saisi
   return { st, et: !st || et === '23:59' || (memeJour && et <= st) ? '' : et };
 }
 // Le lien d'un article est-il sur le site de la mairie (avec ou sans « www. ») ?
@@ -1023,12 +1025,28 @@ export async function lireWpInterface(m, from, to, lirePage = page, autorise = p
   return { events, ecartes, suivi: { voie: 'interface', pages, articles: lus, 'avec date': dates, champs, ...(riche ? {} : { 'sans les catégories': 1 }) } };
 }
 // Un article du flux → { titre, lien, num, cats, s, e, st, et, lieu } ; les balises de dates sont reconnues à leur nom
-export function lireFluxWp(xml, repere = '') {
-  return [...String(xml).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/g)].map(([, it]) => {
+// Quelques sites écrivent leurs dates en heure universelle (« Fri, 19 Feb 2027 23:00:00 +0000 » pour une journée du 20 février,
+// Saint-Jean-de-Braye) : lues telles quelles, toutes leurs sorties seraient décalées d'un jour. Le signe sûr : une sortie qui, ramenée
+// à l'heure de Paris, va de 0 h 00 à 23 h 59. Dès qu'un article du site le porte (« etat.univ », gardé d'une page du flux à l'autre),
+// toutes ses dates marquées +0000 sont ramenées à l'heure de Paris. Sans ce signe, rien ne change (« +0000 » posé sur une heure locale).
+const UNIV = /^(?:[A-Za-zéû]{2,4}\.?,? )?\d{1,2} [A-Za-z]{3} \d{4} \d{2}:\d{2}:\d{2} (?:\+0000|GMT|UTC|Z)$/;
+const PARIS = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' });
+export function aParis(v) {
+  const t = UNIV.test(String(v).trim()) ? Date.parse(String(v).trim().replace(/^[^\d]*/, '').replace(/ (?:GMT|UTC|Z)$/, ' +0000')) : NaN;
+  if (!Number.isFinite(t)) return null;
+  const x = PARIS.format(new Date(t)); // « 2027-02-20 00:00:00 »
+  return { j: x.slice(0, 10), h: x.slice(17, 19) === '00' ? x.slice(11, 16) : '', brut: x.slice(11, 19) };
+}
+export function lireFluxWp(xml, repere = '', etat = {}) {
+  const items = [...String(xml).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/g)].map(([, it]) => {
     const sans = it.replace(/<(description|content:encoded)\b[^>]*>[\s\S]*?<\/\1>/g, '');
     const bal = [...sans.matchAll(/<([A-Za-z_][\w:.-]*)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/g)].map(x => [x[1].replace(/^.*:/, '').toLowerCase(), ent(x[2])]);
-    const une = re => (bal.find(([k, v]) => re.test(k) && v) || [])[1] || '';
-    const d = dateWp(une(/^start_?date$/), repere), f = dateWp(une(/^end_?date$/), repere);
+    return { it, bal, une: re => (bal.find(([k, v]) => re.test(k) && v) || [])[1] || '' };
+  });
+  if (items.some(({ une }) => { const d = aParis(une(/^start_?date$/)), f = aParis(une(/^end_?date$/)); return d && f && d.brut === '00:00:00' && f.brut === '23:59:59'; })) etat.univ = true;
+  const quand = v => (etat.univ && aParis(v)) || dateWp(v, repere);
+  return items.map(({ it, une }) => {
+    const d = quand(une(/^start_?date$/)), f = quand(une(/^end_?date$/));
     const e = d && f && f.j >= d.j ? f.j : d ? d.j : '';
     const { st, et } = heuresWp(heureWp(une(/^start_?hour$/)) || (d && d.h) || '', heureWp(une(/^end_?hour$/)) || (f && f.h) || '', !!d && e === d.j);
     const lien = champ(it, 'link'), guid = ent((it.match(/<guid\b[^>]*>([\s\S]*?)<\/guid>/) || [])[1]);
@@ -1041,11 +1059,11 @@ export function lireFluxWp(xml, repere = '') {
 // par date, sous le même numéro : ses dates sont réunies en une seule sortie.
 export async function lireWpFlux(m, from, to, lirePage = page) {
   const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vues = new Set(), parNum = new Map(), doubles = new Set();
-  const flux = m.agenda || `${m.site}/feed/?post_type=${m.type}`;
+  const flux = m.agenda || `${m.site}/feed/?post_type=${m.type}`, etat = {};
   let lus = 0, dates = 0, pages = 0;
   for (let k = 1; k <= 5; k++) {
     let arts = [];
-    try { arts = lireFluxWp(await lirePage(k === 1 ? flux : `${flux}${flux.includes('?') ? '&' : '?'}paged=${k}`), from); } catch (e) { if (e.robots || k === 1) throw e; break; }
+    try { arts = lireFluxWp(await lirePage(k === 1 ? flux : `${flux}${flux.includes('?') ? '&' : '?'}paged=${k}`), from, etat); } catch (e) { if (e.robots || k === 1) throw e; break; }
     const neufs = arts.filter(a => !vues.has(`${a.num}|${a.s}|${a.st}`));
     if (!neufs.length) break;
     pages++;
