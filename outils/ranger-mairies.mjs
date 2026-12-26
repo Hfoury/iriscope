@@ -36,7 +36,8 @@ function candidat(c) {
 
 // Autres agendas WordPress (relevé W2) : la voie de lecture se décide ici, avec la même reconnaissance des champs que le lecteur
 // (quandOuWp), sur le premier article que le relevé a montré. Ordre : champs de date dans l'interface, calendrier de l'extension,
-// balises de date dans le flux. Les autres sites (dates à lire fiche par fiche) ne sont pas rangés ici.
+// balises de date dans le flux, puis données d'événement de la page de chaque sortie (voie « fiches »). Les sites dont la date n'est
+// écrite qu'en clair sur la page ne sont pas rangés ici.
 function pose(o, chemin, v) {
   const pas = chemin.replace(/\[(\d+)\]/g, '.$1').split('.').filter(Boolean);
   let x = o;
@@ -73,6 +74,8 @@ function candidatWp(c, base) {
   const balise = /(?:^|[ ;:])start_?date=\S/i;
   if (/^FLUX 200 /.test(c[9]) && balise.test(c[9])) return { ...base, site, forme: 'wp', sure, n: 1, plus: { type: c[6], voie: 'flux' }, note: 'flux du type' };
   if (/ = FLUX 200 /.test(c[10]) && balise.test(c[10])) return { ...base, site, forme: 'wp', sure, n: 1, plus: { type: c[6], voie: 'flux', agenda: site + c[10].match(/^ICAL (\S+)/)[1] }, note: 'flux de l’extension' };
+  // Ni champs ni flux ni calendrier, mais la page de chaque sortie porte des données d'événement : la liste par l'interface, la date par la page
+  if (/^INTERFACE (sans paramètre )?200 /.test(c[8]) && /données Event: oui|startDate: oui/.test(c[11])) return { ...base, site, forme: 'wp', sure, n: 1, plus: { type: c[7], voie: 'fiches' }, note: 'données d’événement de la page de chaque sortie' };
   return null;
 }
 
@@ -83,6 +86,8 @@ for (const l of lignes) {
   const c = candidat(l.split('|'));
   if (!c) continue;
   if (c.type !== 'mairie') { compte(bilan, `mis de côté : ${c.type}`); aPart.push(c); continue; }
+  // Une mairie qui déclare pour site celui de son office de tourisme : ce n'est pas le site d'une mairie (un office peut être associatif)
+  if (/touris|otsi/.test(c.site.replace(/^https?:\/\/(www\.)?/, '').split('/')[0])) { compte(bilan, 'mis de côté : site d’un office de tourisme'); aPart.push({ ...c, type: 'office' }); continue; }
   if (!c.sure || /NON RECONNUE/.test(c.sure)) { compte(bilan, 'mis de côté : commune non reconnue sur le site'); douteux.push(c); continue; }
   if (deja.has(c.insee)) { compte(bilan, 'déjà dans la liste'); continue; }
   const cle = c.site.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), autre = parSite.get(cle);
