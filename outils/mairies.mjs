@@ -27,7 +27,7 @@ const HORS = /conseils? municipa|permanence|r[ée]unions? publiques?|r[ée]union
 // Vie pratique : utile aux habitants, mais ce n'est pas une sortie. Essai du 26 déc 2026 sur 324 agendas de mairies : collecte des
 // sapins, coupure de courant, fermeture de la mairie, recensement, architecte conseil, bus France services, assemblées générales,
 // battues. Motifs lus sur le titre sans accents ni capitales.
-const PRATIQUE = /\bcollectes?\b|\bramassage|\bencombrants?\b|depot des? sapins?|\bbroyage|coupures? (?:de |d.)(?:courant|electricite|eau|gaz)|ferm\w*tures? (?:de |du |des |d.|exceptionnel|estival|annuel|hivernal)|^\W*horaires?\b|horaires? d.ouverture|\brecensement|architecte.conseil|\bconciliateur|france services|\bpmi\b|assemblees? generales?|\bbattues?\b|elections? (?:municipales?|presidentielles?|legislatives?|europeennes?|departementales?|regionales?)|bureaux? de vote|listes? electorales?|route barree|circulation (?:alternee|interdite)|stationnement interdit|^\W*travaux\b|travaux (?:de |d.)(?:voirie|assainissement|refection|renovation|reseaux?)|\bdechett?erie|ordures menageres|\bbalayage|\bderatisation|releves? des? compteurs|rencontres? (?:avec les |des |)elus/;
+const PRATIQUE = /\bcollectes?\b|\bramassage|\bencombrants?\b|depot des? sapins?|\bbroyage|coupures? (?:de |d.)(?:courant|electricite|eau|gaz)|ferm\w*tures? (?:de |du |des |d.|exceptionnel|estival|annuel|hivernal|(?:la |le |l.)?(?:mediatheque|bibliotheque|mairie|agence postale|poste|decheterie|dechetterie|piscine|secretariat|accueil|creche|ludotheque))|^\W*horaires?\b|horaires? d.ouverture|\brecensement|architecte.conseil|\bconciliateur|france services|\bpmi\b|assemblees? generales?|\bbattues?\b|elections? (?:municipales?|presidentielles?|legislatives?|europeennes?|departementales?|regionales?)|bureaux? de vote|listes? electorales?|route barree|circulation (?:alternee|interdite)|stationnement interdit|^\W*travaux\b|travaux (?:de |d.)(?:voirie|assainissement|refection|renovation|reseaux?)|\bdechett?erie|ordures menageres|\bbalayage|\bderatisation|releves? des? compteurs|rencontres? (?:avec les |des |)elus/;
 // Une sortie annulée ou reportée n'est pas annoncée : on n'envoie personne devant une porte close.
 const ANNULEE = /\bannul(?:ee?s?|ation)\b|\breportee?s?\b/;
 // Une seule règle pour tous les lecteurs : le motif d'écart d'un titre (et de ses catégories), ou '' quand rien ne s'y oppose.
@@ -506,7 +506,7 @@ export function enSortieFiche(m, a, f, from, to, lettre = 'n') {
   // « Adresse : Thônes » : quand la mairie n'a écrit que le nom de la commune, ce n'est pas une adresse.
   // « Ékinox - Bourg-en-Bresse » : le nom du lieu ne répète pas la commune, qui est déjà écrite à côté.
   // « . » ou « - » saisi pour remplir une case obligatoire : pas un lieu
-  const vide = t => (/[\p{L}\d]/u.test(t || '') ? t : '');
+  const vide = t => (/[\p{L}\d]/u.test(t || '') && !/^(?:aucun lieu|lieu (?:non|a) \w+|non (?:defini|precise|communique|renseigne)|a (?:definir|preciser|confirmer|venir))$/.test(norm(t)) ? t : ''); // « aucun lieu », « à définir »
   const lieu0 = vide((f && f.lieu) || ''), coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(norm);
   const rue0 = vide((f && f.adresse) || ''), coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(norm(coupeRue[2])) ? coupeRue[1] : rue0;
   const rue = communes.includes(norm(rue1)) ? '' : rue1;
