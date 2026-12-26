@@ -36,6 +36,7 @@ export function horsSortie(titre, cats = []) {
   const t = norm(titre);
   if (ANNULEE.test(t)) return 'annulée ou reportée';
   if (PRATIQUE.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  if (/reprise des? concessions?|concessions? (?:a l.etat d.abandon|funeraires?|du cimetiere)/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
   if (/^\W*(?:la |le |l.)?(?:bibliotheque|mediatheque|mairie|dechett?erie|agence postale|ludotheque)(?: municipale| communale)?\W*$/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // Exemples livrés avec une extension d'agenda et jamais effacés (« Daily each 3 days », « Yearly on August 20th and 21st »)
@@ -1080,7 +1081,7 @@ export function lireFicheEvent(html, lien = '') {
   for (const m of h.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) { try { visite(JSON.parse(m[1])); } catch { /* données illisibles */ } }
   // Une page peut annoncer d'autres sorties autour de la sienne : on garde celles qui portent son adresse, sinon la première
   const miennes = evs.filter(x => x.url && propre(x.url) === propre(lien)), gardees = miennes.length ? miennes : evs.slice(0, 1);
-  const quand = v => { const m = String(v || '').trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})(?:[T ](\d{1,2}):(\d{2})(?::(\d{2}))?)?/); if (!m) return null; const j = iso(m[1], +m[2], +m[3]); return vraie(j) ? { j, h: m[4] && (!m[6] || m[6] === '00') ? hhmm(m[4], m[5]) : '' } : null; };
+  const quand = v => { const m = String(v || '').trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})(?:[T ](\d{1,2}):(\d{2})(?::(\d{2}))?)?/); if (!m) return null; const j = iso(m[1], +m[2], +m[3]); return vraie(j) ? { j, h: m[4] && (!m[6] || m[6] === '00') && +m[5] % 5 === 0 ? hhmm(m[4], m[5]) : '' } : null; }; // « 08:53 » : une heure de saisie, pas celle de la sortie
   const p = [];
   for (const x of gardees) {
     const d = quand(x.startDate), f = quand(x.endDate);
@@ -1096,19 +1097,21 @@ export function lireFicheEvent(html, lien = '') {
   const L = [].concat((gardees[0] || {}).location || [])[0], A = L && typeof L.address === 'object' && L.address ? L.address : {}, G = (L && L.geo) || {};
   const nom = L && typeof L === 'object' ? ent(L.name) : ent(typeof L === 'string' ? L : ''), brute = L && typeof L.address === 'string' ? ent(L.address) : '';
   const rangee = /\b\d{5}\b/.test(brute) ? lieuLibre(brute.split(/\s*,\s*/).filter(Boolean)) : null, lat = +G.latitude, lon = +G.longitude;
+  // « 18 rue Centrale38090 Vaulx-Milieu » : la rue s'arrête au code postal, qui sert s'il n'est pas donné à part
+  const rue = ent(A.streetAddress), cpRue = (rue.match(/(\d{5})(?!\d)/) || [])[1] || '';
   return { p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)).slice(0, 12), lieu: nom.slice(0, 80),
-    adresse: (ent(A.streetAddress) || (rangee ? rangee.adresse || '' : brute)).slice(0, 80), cp: (String(A.postalCode || '').match(/\d{5}/) || [rangee ? rangee.cp || '' : ''])[0],
+    adresse: (rue.replace(/[\s,;-]*\d{5}(?!\d).*$/, '') || (rangee ? rangee.adresse || '' : brute)).slice(0, 80), cp: (String(A.postalCode || '').match(/\d{5}/) || [cpRue || (rangee ? rangee.cp || '' : '')])[0],
     commune: (ent(A.addressLocality) || (rangee ? rangee.commune || '' : '')).slice(0, 60), ...(Number.isFinite(lat) && Number.isFinite(lon) && lat && lon ? { lat, lon } : {}) };
 }
 // Les 200 derniers articles publiés (deux pages de cent). Une page de sortie est lue quand elle est nouvelle ou que son article a
-// changé (12 pages au plus par mairie et par passage : un site neuf se remplit en quelques nuits). Une sortie passée ne se relit
+// changé (25 pages au plus par mairie et par passage : un site neuf se remplit en deux ou trois nuits). Une sortie passée ne se relit
 // pas : son numéro est gardé dans la mémoire du site (« insee-w », avec la date du dernier changement vu sur le site).
 export async function lireWpFiches(m, from, to, lirePage = page, autorise = permis) {
   const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, base = `${m.site}/wp-json/wp/v2/${m.type}`, doubles = new Set();
   const tableau = txt => { try { const j = JSON.parse(txt); return Array.isArray(j) ? j : null; } catch { return null; } };
   const cleSite = `${m.cle || m.insee}-w`, site = FICHES.lues[cleSite] || {}, passees = new Set(site.pass || []), vues = [];
   const ancien = new Date(Date.parse(`${from}T12:00:00Z`) - 400 * 86400000).toISOString().slice(0, 10);
-  let lus = 0, lues = 0, connues = 0, pages = 0, mod = site.mod || '';
+  let lus = 0, lues = 0, connues = 0, pages = 0, sans = 0, attente = 0, mod = site.mod || '';
   for (let k = 1; k <= 2; k++) {
     let url = `${base}?per_page=100&page=${k}&_fields=id,link,title,date,modified`, j = null;
     if (!(await autorise(url)).ok) { if (k > 1) break; url = base; }
@@ -1127,10 +1130,10 @@ export async function lireWpFiches(m, from, to, lirePage = page, autorise = perm
       if (!f && passees.has(a.id) && change <= (site.mod || '')) { connues++; non('hors période'); continue; }
       if (!f && String(a.date || '').slice(0, 10) < ancien && !passees.has(a.id)) { passees.add(a.id); non('publiée il y a plus de 13 mois'); continue; }
       if (!f || f.mod !== change) {
-        if (FICHES.reste <= 0 || lues >= 12) { if (!f) { non('page pas encore lue (12 par passage)'); continue; } } else {
+        if (FICHES.reste <= 0 || lues >= 25) { if (!f) { attente++; non('page pas encore lue (25 par passage)'); continue; } } else {
           await sleep(1000); FICHES.reste--; lues++;
           try { const x = lireFicheEvent(await lirePage(lien), lien); f = { ...x, mod: change, vu: from, fin: x.p.reduce((y, q) => (q.e > y ? q.e : y), '') }; } catch (e) { if (e.robots) throw e; if (!f) { non('page illisible'); continue; } }
-          if (!f.p.length) { passees.add(a.id); delete FICHES.lues[cle]; non('sans date'); continue; }
+          if (!f.p.length) { passees.add(a.id); delete FICHES.lues[cle]; sans++; non('sans date'); continue; }
           FICHES.lues[cle] = f;
         }
       }
@@ -1146,7 +1149,7 @@ export async function lireWpFiches(m, from, to, lirePage = page, autorise = perm
   }
   // La mémoire du site : les numéros des sorties passées encore listées, et la date du dernier changement vu
   if (vues.length) FICHES.lues[cleSite] = { vu: from, mod, pass: vues.filter(id => passees.has(id)) };
-  return { events, ecartes, suivi: { voie: 'fiches', pages, articles: lus, 'pages lues': lues, 'déjà connues comme passées': connues } };
+  return { events, ecartes, suivi: { voie: 'fiches', pages, articles: lus, 'pages lues': lues, 'déjà connues comme passées': connues, ...(sans ? { 'pages sans date': sans } : {}), ...(attente ? { 'pages en attente': attente } : {}) } };
 }
 // La forme « wp » de mairies-liste.json : « voie » dit par où le site se lit, « type » le nom de son type d'articles
 export const lireWp = (m, from, to) => (m.voie === 'flux' ? lireWpFlux(m, from, to) : m.voie === 'fiches' ? lireWpFiches(m, from, to) : lireWpInterface(m, from, to));
