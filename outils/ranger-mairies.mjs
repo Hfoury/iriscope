@@ -46,7 +46,7 @@ function pose(o, chemin, v) {
 // Une adresse courte dit aussi la commune, quand elle ne dit rien d'autre : « nice.fr », « sagy.fr », « villedegien.fr »,
 // « alex-village.com », « villederueil.fr » (Rueil-Malmaison), « mairie-castelnau-medoc.fr » (Castelnau-de-Médoc), « ville-montereau77.fr ».
 // Deux sites qui s'écrivent en initiales sont connus à la main.
-const INITIALES = { 'ville-jsv.fr': '30135', 'stgo.fr': '31483' };
+const INITIALES = { 'ville-jsv.fr': '30135', 'stgo.fr': '31483', 'prunellidifiumorbu.fr': '2B251', 'rostrenn.bzh': '22266', 'ville-lepecq.fr': '78481' }; // noms corse et breton, « Le Pecq » collé
 function adresseCourte(nom, site) {
   const h = site.replace(/^https?:\/\/(www\d?\.)?/, '').split('/')[0], colle = x => norm(x).replace(/[^a-z0-9]/g, '');
   const entier = colle(nom.replace(/^(?:Le|La|Les|L')\s*/i, '')), court = colle(nom.replace(/\b(?:de|du|des|d'|le|la|les|l'|sur|sous|en|et)\b/gi, ' '));
