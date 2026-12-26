@@ -14,6 +14,17 @@
 "agenda": "https://www.blyes.fr/fr/ev/530753/agenda-439"
 },
 {
+"insee": "01053",
+"nom": "Bourg-en-Bresse",
+"cle": "epci-grand-bourg",
+"source": "Grand Bourg Agglomération",
+"site": "https://www.grandbourg.fr",
+"forme": "fiches",
+"agenda": "https://www.grandbourg.fr/93-tous-les-evenements.htm",
+"filtre": "periodeDebut={d}&periodeFin={f}&idtf=93&Find=Trouver",
+"territoire": true
+},
+{
 "insee": "01071",
 "nom": "Cessy",
 "site": "https://www.mairie-cessy.fr",
@@ -91,6 +102,13 @@
 "forme": "neopse",
 "agenda": "https://www.presles-et-thierny.fr/fr/ev/2061854/agenda-920",
 "n": 1
+},
+{
+"insee": "02691",
+"nom": "Saint-Quentin",
+"site": "https://www.saint-quentin.fr",
+"forme": "fiches",
+"agenda": "https://www.saint-quentin.fr/264-tous-les-evenements.htm"
 },
 {
 "insee": "04101",
@@ -762,11 +780,32 @@
 "agenda": "https://www.guichainville.fr/fr/ev/1781405/agenda-1219"
 },
 {
+"insee": "27391",
+"nom": "Marcilly-sur-Eure",
+"site": "https://marcillysureure.evreuxportesdenormandie.fr",
+"forme": "fiches",
+"agenda": "https://marcillysureure.evreuxportesdenormandie.fr/586-agenda.htm"
+},
+{
+"insee": "27406",
+"nom": "Mesnil-sur-l'Estrée",
+"site": "https://mesnilsurlestree.evreuxportesdenormandie.fr",
+"forme": "fiches",
+"agenda": "https://mesnilsurlestree.evreuxportesdenormandie.fr/2442-agenda.htm"
+},
+{
 "insee": "27425",
 "nom": "Nassandres sur Risle",
 "site": "https://www.nassandres-sur-risle.fr",
 "forme": "neopse",
 "agenda": "https://www.nassandres-sur-risle.fr/fr/ev/958674/agenda-128"
+},
+{
+"insee": "27439",
+"nom": "Normanville",
+"site": "https://normanville.evreuxportesdenormandie.fr",
+"forme": "fiches",
+"agenda": "https://normanville.evreuxportesdenormandie.fr/664-agenda.htm"
 },
 {
 "insee": "27481",
@@ -1424,11 +1463,29 @@
 "n": 3
 },
 {
+"insee": "38140",
+"nom": "Crolles",
+"cle": "epci-gresivaudan",
+"source": "Le Grésivaudan",
+"site": "https://www.le-gresivaudan.fr",
+"forme": "fiches",
+"agenda": "https://www.le-gresivaudan.fr/162-agenda.htm",
+"filtre": "periodeDebut={d}&periodeFin={f}&Find=Trouver",
+"territoire": true
+},
+{
 "insee": "38146",
 "nom": "Dizimieu",
 "site": "https://dizimieu.fr",
 "forme": "neopse",
 "agenda": "https://dizimieu.fr/fr/ev/1111086/agenda-799"
+},
+{
+"insee": "38158",
+"nom": "Eybens",
+"site": "https://www.eybens.fr",
+"forme": "fiches",
+"agenda": "https://www.eybens.fr/4-agendas.htm"
 },
 {
 "insee": "38180",
@@ -1438,11 +1495,29 @@
 "agenda": "https://gillonnay.fr/fr/ev/1138581/agenda-816"
 },
 {
+"insee": "38185",
+"nom": "Grenoble",
+"cle": "epci-grenoble-alpes",
+"source": "Grenoble Alpes Métropole",
+"site": "https://www.grenoblealpesmetropole.fr",
+"forme": "fiches",
+"agenda": "https://www.grenoblealpesmetropole.fr/915-l-agenda-de-la-metropole.htm",
+"territoire": true
+},
+{
 "insee": "38197",
 "nom": "Janneyrias",
 "site": "https://janneyrias.fr",
 "forme": "neopse",
 "agenda": "https://janneyrias.fr/fr/ev/1214657/agenda-859"
+},
+{
+"insee": "38229",
+"nom": "Meylan",
+"site": "https://www.meylan.fr",
+"forme": "fiches",
+"agenda": "https://www.meylan.fr/41-agenda.htm",
+"filtre": "AGP_DATEDEBUT={d}&AGP_DATEFIN={f}&searchSubmit=Rechercher"
 },
 {
 "insee": "38281",
@@ -1489,6 +1564,13 @@
 "n": 2
 },
 {
+"insee": "38449",
+"nom": "Saint-Quentin-Fallavier",
+"site": "https://www.st-quentin-fallavier.fr",
+"forme": "fiches",
+"agenda": "https://www.st-quentin-fallavier.fr/34-agenda.htm"
+},
+{
 "insee": "38464",
 "nom": "Saint-Victor-de-Cessieu",
 "site": "https://saintvictordecessieu.fr",
@@ -1508,6 +1590,20 @@
 "site": "https://www.ville-seyssinet-pariset.fr",
 "forme": "tribe",
 "n": 13
+},
+{
+"insee": "38486",
+"nom": "Seyssins",
+"site": "https://www.seyssins.fr",
+"forme": "fiches",
+"agenda": "https://www.seyssins.fr/TPL_CODE/TPL_AGENDALISTE/19-evenements.htm"
+},
+{
+"insee": "38516",
+"nom": "La Tronche",
+"site": "https://www.latronche.fr",
+"forme": "fiches",
+"agenda": "https://www.latronche.fr/118-agenda.htm"
 },
 {
 "insee": "38537",
@@ -3592,6 +3688,16 @@
 "n": 3
 },
 {
+"insee": "74281",
+"nom": "Thonon-les-Bains",
+"cle": "epci-thonon",
+"source": "Thonon Agglomération",
+"site": "https://www.thononagglo.fr",
+"forme": "fiches",
+"agenda": "https://www.thononagglo.fr/10-agenda.htm",
+"territoire": true
+},
+{
 "insee": "74288",
 "nom": "Valleiry",
 "site": "https://www.valleiry.fr",
@@ -4383,6 +4489,20 @@
 "site": "https://soisysurecole.fr",
 "forme": "neopse",
 "agenda": "https://soisysurecole.fr/fr/ev/197433/agenda-180"
+},
+{
+"insee": "92024",
+"nom": "Clichy",
+"site": "https://www.ville-clichy.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-clichy.fr/163-agenda-clichy.htm"
+},
+{
+"insee": "92049",
+"nom": "Montrouge",
+"site": "https://www.ville-montrouge.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-montrouge.fr/TPL_CODE/TPL_AGENDALISTE/494-montrougescope.htm"
 },
 {
 "insee": "93033",

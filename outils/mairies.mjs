@@ -322,10 +322,13 @@ export function enSortieFiche(m, a, f, from, to, lettre = 'n') {
   const cp = (f && f.cp) || a.cp;
   if (cp && !m.cps.includes(cp)) return { motif: 'lieu dans une autre commune' };
   // « Adresse : Thônes » : quand la mairie n'a écrit que le nom de la commune, ce n'est pas une adresse.
-  const rue = f && f.adresse && norm(f.adresse) !== norm(f.commune || m.nom) && norm(f.adresse) !== norm(m.nom) ? f.adresse : '', lieu = (f && f.lieu) || '';
+  // « Ékinox - Bourg-en-Bresse » : le nom du lieu ne répète pas la commune, qui est déjà écrite à côté.
+  const lieu0 = (f && f.lieu) || '', coupe = lieu0.match(/^(.*\S)\s+[-–]\s+([^-–]+)$/);
+  const rue = f && f.adresse && norm(f.adresse) !== norm(f.commune || m.nom) && norm(f.adresse) !== norm(m.nom) ? f.adresse : '';
+  const lieu = coupe && [f.commune, m.nom].some(x => x && norm(x) === norm(coupe[2])) ? coupe[1] : lieu0;
   // Le point donné par la fiche est gardé s'il tombe à moins de 60 km de la commune (sinon c'est une erreur de saisie)
   const pt = f && f.lat != null && km(f.lat, f.lon, m.lat, m.lon) < 60 ? { lat: f.lat, lon: f.lon } : { lat: m.lat, lon: m.lon };
-  return { ev: { id: `mairie-${m.insee}-${lettre}${a.num}`, t: a.titre.slice(0, 140), ...pt, c: m.nom, a: (rue || lieu).slice(0, 80), ...(rue && lieu ? { n: lieu.slice(0, 80) } : {}),
+  return { ev: { id: `mairie-${m.cle || m.insee}-${lettre}${a.num}`, t: a.titre.slice(0, 140), ...pt, c: m.nom, a: (rue || lieu).slice(0, 80), ...(rue && lieu ? { n: lieu.slice(0, 80) } : {}),
     cp: cp || m.cps[0], p: p.slice(0, 6), d: '', k: cats.map(norm).filter(x => x && x.length < 25).slice(0, 3), u: a.lien, s: m.nomSource } };
 }
 
@@ -374,9 +377,12 @@ export async function lireFiches(m, from, to, lirePage = page) {
   const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set();
   const j2 = d => encodeURIComponent(jjmmaaaa(d)), vieux = new Date(Date.parse(`${from}T12:00:00Z`) - 3 * 86400000).toISOString().slice(0, 10);
   let url = m.filtre ? `${m.agenda}${m.agenda.includes('?') ? '&' : '?'}${m.filtre.replace('{d}', j2(from)).replace('{f}', j2(to))}` : m.agenda;
-  let lues = 0, apres = 0;
-  pages: for (let n = 1; n <= 15 && url; n++) {
+  // Une intercommunalité a plus de sorties qu'une commune : son plafond est plus haut, elle reste lue en moins de trois minutes
+  const plafond = m.territoire ? 150 : 60;
+  let lues = 0, apres = 0, n = 0;
+  pages: while (url && n < 15) {
     const h = await lirePage(url), liens = [];
+    n++;
     for (const [, lien, num] of h.matchAll(/href="([^"]*\/(?:agenda|evenement)\/(\d+)\/[^"]*)"/g)) {
       if (vus.has(num)) continue;
       vus.add(num);
@@ -386,16 +392,17 @@ export async function lireFiches(m, from, to, lirePage = page) {
       if (!a.lien.startsWith(new URL(m.agenda).origin)) { non('lien hors du site'); continue; }
       const cle = `${m.cle || m.insee}-f${a.num}`;
       let f = FICHES.lues[cle];
-      if ((!f || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < 60) {
+      if ((!f || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < plafond) {
         await sleep(1000); FICHES.reste--; lues++;
         try { const x = lireFicheLibre(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
-      if (!f) { non(lues >= 60 ? 'fiche pas encore lue (60 par passage)' : 'fiche illisible'); continue; }
+      if (!f) { non(lues >= plafond ? `fiche pas encore lue (${plafond} par passage)` : 'fiche illisible'); continue; }
       if (!f.p.length) { non('sans date lisible'); continue; }
       f.fin = f.p.reduce((x, y) => (y.e > x ? y.e : x), '');
       apres = f.p.every(x => x.s > to) ? apres + 1 : 0;
       let ici = m;
-      if (m.territoire && !(f.cp && m.cps.includes(f.cp))) {
+      // Intercommunalité : la sortie va dans la commune de son lieu. Un code postal sert souvent plusieurs communes : c'est le nom qui décide.
+      if (m.territoire && !(f.commune && norm(f.commune) === norm(m.nom))) {
         const ou = await communeDuLieu(f.cp, f.commune || (f.cp ? '' : f.lieu), m.dep);
         if (!ou) { if (f.p.some(x => x.e >= from && x.s <= to)) non('lieu sans commune reconnue'); continue; }
         ici = { ...m, ...ou };
@@ -404,11 +411,14 @@ export async function lireFiches(m, from, to, lirePage = page) {
       if (r.ev) events.push(r.ev); else non(r.motif);
       if (apres >= 8) break pages;
     }
-    const suite = [...h.matchAll(/href="([^"]*[?&](?:amp;)?ip=(\d+)[^"]*)"/g)].find(x => +x[2] === n + 1);
-    url = liens.length && suite ? new URL(suite[1].replace(/&amp;/g, '&'), url).href : '';
+    // La page suivante : le bouton « Plus de résultats » (indicePage=1, puis 2…), sinon le lien de la page n + 1 (ip=2, puis 3…)
+    const hrefs = [...h.matchAll(/href="([^"]+)"/g)].map(x => x[1].replace(/&amp;/g, '&'));
+    const suite = hrefs.find(x => +(x.match(/[?&]indicePage=(\d+)/) || [])[1] === n) || hrefs.find(x => +(x.match(/[?&]ip=(\d+)/) || [])[1] === n + 1);
+    url = '';
+    if (liens.length && suite) { try { url = new URL(suite, m.agenda).href; } catch { /* lien illisible */ } }
     if (url) await sleep(1000);
   }
-  return { events, ecartes };
+  return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues } };
 }
 
 // Centre et codes postaux de chaque commune (geo.api.gouv.fr), lus une fois par passage.
@@ -620,7 +630,7 @@ export function nomMairie(nom) {
 export const AGENDAS_MAIRIES = [{
   id: 'mairies', s: 'Agendas des mairies (informations publiques)',
   async lire(from, to, garde = () => true) {
-    const tout = [], bilan = {}, ecartes = {}, file = LISTE.filter(garde);
+    const tout = [], bilan = {}, ecartes = {}, suivi = {}, file = LISTE.filter(garde);
     if (file.some(l => l.forme === 'neopse' || l.forme === 'fiches')) console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
     // Politesse par HÉBERGEUR, pas par site (politesse.mjs) : douze mairies à la fois, chacune à son rythme (une page par seconde),
     // mais jamais plus de deux à la fois sur un même groupe de 256 adresses, ni plus de quatre sur un même groupe de 65 536.
@@ -632,12 +642,14 @@ export const AGENDAS_MAIRIES = [{
         const m = { ...l, ...(await commune(l.insee)), nomSource: l.source || nomMairie(l.nom) };
         const r = await (LECTEURS[l.forme] || lireMairie)(m, from, to);
         tout.push(...r.events); bilan[cle] = r.events.length;
+        if (r.suivi) suivi[cle] = r.suivi;
         for (const [k, n] of Object.entries(r.ecartes || {})) ecartes[k] = (ecartes[k] || 0) + n;
       } catch (e) { bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`; }
     });
     const nul = Object.values(bilan).filter(v => v === 0).length, err = Object.values(bilan).filter(v => typeof v === 'string').length;
     console.log('Mairies', file.length, 'sorties', tout.length, `· ${nul} à zéro, ${err} en erreur`, JSON.stringify(bilan));
     console.log('Mairies, écartées', JSON.stringify(ecartes));
+    if (Object.keys(suivi).length) console.log('Mairies, agendas lus fiche par fiche (pages de liste, fiches vues, fiches lues cette nuit)', JSON.stringify(suivi));
     return tout;
   },
 }];

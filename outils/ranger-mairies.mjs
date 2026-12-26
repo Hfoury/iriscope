@@ -26,7 +26,8 @@ function candidat(c) {
   return null;
 }
 
-const bilan = {}, deja = new Set(liste.map(l => l.insee)), parSite = new Map(), aPart = [], douteux = [];
+// Une entrée qui porte une « cle » est une intercommunalité, rangée sous la commune de son siège : elle n'empêche pas d'ajouter cette commune.
+const bilan = {}, deja = new Set(liste.filter(l => !l.cle).map(l => l.insee)), parSite = new Map(), aPart = [], douteux = [];
 for (const l of lignes) {
   if (!/^(NEOPSE|WP|EOLAS)\|/.test(l)) continue;
   const c = candidat(l.split('|'));
