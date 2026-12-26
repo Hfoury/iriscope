@@ -505,8 +505,10 @@ export function enSortieFiche(m, a, f, from, to, lettre = 'n') {
   if (cp && !m.cps.includes(cp)) return { motif: 'lieu dans une autre commune' };
   // « Adresse : Thônes » : quand la mairie n'a écrit que le nom de la commune, ce n'est pas une adresse.
   // « Ékinox - Bourg-en-Bresse » : le nom du lieu ne répète pas la commune, qui est déjà écrite à côté.
-  const lieu0 = (f && f.lieu) || '', coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(norm);
-  const rue0 = (f && f.adresse) || '', coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(norm(coupeRue[2])) ? coupeRue[1] : rue0;
+  // « . » ou « - » saisi pour remplir une case obligatoire : pas un lieu
+  const vide = t => (/[\p{L}\d]/u.test(t || '') ? t : '');
+  const lieu0 = vide((f && f.lieu) || ''), coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(norm);
+  const rue0 = vide((f && f.adresse) || ''), coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(norm(coupeRue[2])) ? coupeRue[1] : rue0;
   const rue = communes.includes(norm(rue1)) ? '' : rue1;
   const lieu1 = coupe && communes.includes(norm(coupe[2])) ? coupe[1] : lieu0, lieu = communes.includes(norm(lieu1)) ? '' : lieu1;
   // Le point donné par la fiche est gardé s'il tombe à moins de 60 km de la commune (sinon c'est une erreur de saisie)
