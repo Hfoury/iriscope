@@ -65,6 +65,12 @@
 "n": 16
 },
 {
+"insee": "01165",
+"nom": "Francheleins",
+"site": "https://francheleins.fr",
+"forme": "tribe"
+},
+{
 "insee": "01166",
 "nom": "Frans",
 "site": "https://www.frans.fr",
@@ -86,10 +92,25 @@
 "n": 7
 },
 {
+"insee": "01183",
+"nom": "Guéreins",
+"site": "https://guereins.fr",
+"forme": "neopse",
+"agenda": "https://guereins.fr/fr/ev/317085/agenda-270"
+},
+{
 "insee": "01192",
 "nom": "Izernore",
 "site": "https://www.izernore.fr",
 "forme": "tribe"
+},
+{
+"insee": "01199",
+"nom": "Jujurieux",
+"site": "https://www.jujurieux.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "01238",
@@ -105,6 +126,14 @@
 "site": "https://massignieuderives.fr",
 "forme": "neopse",
 "agenda": "https://massignieuderives.fr/fr/ev/400519/agenda-341"
+},
+{
+"insee": "01265",
+"nom": "Montréal-la-Cluse",
+"site": "http://www.montreal-lacluse.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "01281",
@@ -165,6 +194,13 @@
 "forme": "tribe"
 },
 {
+"insee": "01380",
+"nom": "Saint-Nizier-le-Bouchoux",
+"site": "https://www.saintnizierlebouchoux.com",
+"forme": "tribe",
+"n": 2
+},
+{
 "insee": "01382",
 "nom": "Sainte-Olive",
 "site": "https://sainte-olive.fr",
@@ -176,6 +212,14 @@
 "site": "https://www.sergy.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "01410",
+"nom": "Sonthonnax-la-Montagne",
+"site": "https://www.sonthonnax-la-montagne.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "01418",
@@ -202,11 +246,39 @@
 "forme": "tribe"
 },
 {
+"insee": "02165",
+"nom": "Charmes",
+"site": "https://www.charmes-aisne.fr",
+"forme": "tribe",
+"n": 2
+},
+{
 "insee": "02173",
 "nom": "Chauny",
 "site": "https://ville-chauny.fr",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "02231",
+"nom": "Couvron-et-Aumencourt",
+"site": "http://www.couvron.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "02232",
+"nom": "Coyolles",
+"site": "http://www.coyolles.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
+"insee": "02237",
+"nom": "Crécy-sur-Serre",
+"site": "https://www.crecysurserre.fr",
+"forme": "tribe"
 },
 {
 "insee": "02307",
@@ -216,11 +288,25 @@
 "agenda": "https://www.lafertemilon.fr/fr/ev/1344098/agenda-941"
 },
 {
+"insee": "02339",
+"nom": "Gandelu",
+"site": "http://www.gandelu.com",
+"forme": "tribe"
+},
+{
 "insee": "02361",
 "nom": "Guise",
 "site": "https://www.ville-guise.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "02396",
+"nom": "Jumigny",
+"site": "https://jumigny.net",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "02566",
@@ -244,6 +330,34 @@
 "agenda": "https://www.saint-quentin.fr/264-tous-les-evenements.htm"
 },
 {
+"insee": "03026",
+"nom": "Besson",
+"site": "https://www.besson.fr",
+"forme": "tribe"
+},
+{
+"insee": "03055",
+"nom": "La Chapelaude",
+"site": "https://www.lachapelaude03.fr",
+"forme": "tribe"
+},
+{
+"insee": "03094",
+"nom": "Creuzier-le-Vieux",
+"site": "https://www.creuzier-le-vieux.com",
+"forme": "wp",
+"type": "pec-events",
+"voie": "fiches"
+},
+{
+"insee": "03111",
+"nom": "Estivareilles",
+"site": "https://www.estivareilles03.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "03151",
 "nom": "Louroux-de-Beaune",
 "site": "https://www.louroux-de-beaune.fr",
@@ -255,6 +369,14 @@
 "site": "https://www.haut-bocage.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "03201",
+"nom": "Nizerolles",
+"site": "https://www.nizerolles.com",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "03273",
@@ -282,6 +404,23 @@
 "forme": "tribe"
 },
 {
+"insee": "04031",
+"nom": "Bras-d'Asse",
+"site": "https://brasdasse.com",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://brasdasse.com/?feed=event_feed"
+},
+{
+"insee": "04036",
+"nom": "Le Brusquet",
+"site": "https://www.lebrusquet.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "04065",
 "nom": "Cruis",
 "site": "https://www.cruis.fr",
@@ -299,6 +438,13 @@
 "site": "https://www.lardiers04.fr",
 "forme": "neopse",
 "agenda": "https://www.lardiers04.fr/fr/ev/2673101/agenda-1778"
+},
+{
+"insee": "04155",
+"nom": "Prads-Haute-Bléone",
+"site": "https://prads-haute-bleone.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "04158",
@@ -321,9 +467,57 @@
 "forme": "tribe"
 },
 {
+"insee": "05004",
+"nom": "Ancelle",
+"site": "https://mairieancelle.fr",
+"forme": "tribe",
+"n": 90
+},
+{
+"insee": "05016",
+"nom": "La Bâtie-Montsaléon",
+"site": "https://labatiemontsaleon.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "05047",
+"nom": "Éourres",
+"site": "https://eourres.fr",
+"forme": "tribe"
+},
+{
+"insee": "05148",
+"nom": "Saint-Laurent-du-Cros",
+"site": "https://mairiestlaurentducros.fr",
+"forme": "tribe",
+"n": 43
+},
+{
+"insee": "05153",
+"nom": "Saint-Michel-de-Chaillol",
+"site": "https://www.mairie-chaillol.fr",
+"forme": "tribe",
+"n": 10
+},
+{
+"insee": "06003",
+"nom": "Andon",
+"site": "http://www.ville-andon.com",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "06015",
 "nom": "Berre-les-Alpes",
 "site": "https://www.berrelesalpes.fr",
+"forme": "tribe"
+},
+{
+"insee": "06026",
+"nom": "Cabris",
+"site": "https://www.cabris.fr",
 "forme": "tribe"
 },
 {
@@ -342,6 +536,15 @@
 "forme": "ical",
 "agenda": "https://www.cap-dail.fr/events.ics",
 "n": 13
+},
+{
+"insee": "06044",
+"nom": "La Colle-sur-Loup",
+"site": "https://www.lacollesurloup.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://www.lacollesurloup.fr/?feed=event_feed"
 },
 {
 "insee": "06054",
@@ -385,10 +588,27 @@
 "forme": "tribe"
 },
 {
+"insee": "06117",
+"nom": "Saint-Blaise",
+"site": "http://www.mairie-saint-blaise06.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "06122",
 "nom": "Saint-Jeannet",
 "site": "https://www.saintjeannet.org",
 "forme": "tribe"
+},
+{
+"insee": "06127",
+"nom": "Saint-Martin-Vésubie",
+"site": "https://www.saintmartinvesubie.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "06128",
@@ -413,6 +633,14 @@
 "voie": "flux"
 },
 {
+"insee": "06134",
+"nom": "Séranon",
+"site": "https://mairiedeseranon.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "06138",
 "nom": "Théoule-sur-Mer",
 "site": "https://theoule-sur-mer.fr",
@@ -425,6 +653,14 @@
 "site": "https://www.tourrette-levens.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "06152",
+"nom": "Valbonne",
+"site": "https://www.ville-valbonne.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
 },
 {
 "insee": "06157",
@@ -463,12 +699,42 @@
 "voie": "flux"
 },
 {
+"insee": "07055",
+"nom": "Charmes-sur-Rhône",
+"site": "https://charmessurrhone.fr",
+"forme": "tribe"
+},
+{
 "insee": "07070",
 "nom": "Cornas",
 "site": "https://www.cornas.fr",
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "07086",
+"nom": "Étables",
+"site": "https://etables.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "07089",
+"nom": "Félines",
+"site": "https://felines-ardeche.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "07182",
+"nom": "Prades",
+"site": "https://www.pradesardeche.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "07201",
@@ -505,6 +771,12 @@
 "n": 4
 },
 {
+"insee": "07340",
+"nom": "Veyras",
+"site": "https://www.veyras.fr",
+"forme": "tribe"
+},
+{
 "insee": "07349",
 "nom": "La Voulte-sur-Rhône",
 "site": "https://lavoultesurrhone.fr",
@@ -518,10 +790,26 @@
 "forme": "tribe"
 },
 {
+"insee": "08081",
+"nom": "Bogny-sur-Meuse",
+"site": "https://www.bognysurmeuse.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "08260",
 "nom": "Lonny",
 "site": "https://lonny.fr",
 "forme": "tribe"
+},
+{
+"insee": "08327",
+"nom": "Nouvion-sur-Meuse",
+"site": "https://www.nouvionsurmeuse.com",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "08331",
@@ -547,11 +835,58 @@
 "n": 2
 },
 {
+"insee": "09015",
+"nom": "Arignac",
+"site": "https://www.mairie-arignac.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "09049",
+"nom": "Bénac",
+"site": "https://www.commune-benac.fr",
+"forme": "tribe"
+},
+{
 "insee": "09076",
 "nom": "Canté",
 "site": "https://mairiedecante.fr",
 "forme": "neopse",
 "agenda": "https://mairiedecante.fr/fr/ev/2368329/agenda-1534"
+},
+{
+"insee": "09194",
+"nom": "Mirepoix",
+"site": "https://www.mairie-mirepoix.fr",
+"forme": "tribe"
+},
+{
+"insee": "09280",
+"nom": "Saurat",
+"site": "https://www.mairie-saurat.fr",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "09285",
+"nom": "Seix",
+"site": "https://seix.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "09295",
+"nom": "Siguer",
+"site": "https://mairie-siguer.fr",
+"forme": "tribe"
+},
+{
+"insee": "09334",
+"nom": "Val-de-Sos",
+"site": "https://val-de-sos.fr",
+"forme": "tribe"
 },
 {
 "insee": "10080",
@@ -576,11 +911,23 @@
 "forme": "tribe"
 },
 {
+"insee": "10211",
+"nom": "Macey",
+"site": "https://macey.fr",
+"forme": "tribe"
+},
+{
 "insee": "10233",
 "nom": "Méry-sur-Seine",
 "site": "https://www.mery-sur-seine.fr",
 "forme": "neopse",
 "agenda": "https://www.mery-sur-seine.fr/fr/ev/1674506/agenda-1148"
+},
+{
+"insee": "10246",
+"nom": "Montceaux-lès-Vaudes",
+"site": "https://mairiemontceauxlesvaudes.fr",
+"forme": "tribe"
 },
 {
 "insee": "10261",
@@ -596,6 +943,12 @@
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "10325",
+"nom": "Rosières-près-Troyes",
+"site": "https://commune-rosieres10.fr",
+"forme": "tribe"
 },
 {
 "insee": "10343",
@@ -619,15 +972,50 @@
 "agenda": "https://www.thennelieres.fr/fr/ev/1328979/agenda-932"
 },
 {
+"insee": "10417",
+"nom": "Villemoiron-en-Othe",
+"site": "https://mairiedevillemoiron.fr",
+"forme": "tribe"
+},
+{
 "insee": "10420",
 "nom": "Villenauxe-la-Grande",
 "site": "https://villenauxelagrande.fr",
 "forme": "tribe"
 },
 {
+"insee": "11009",
+"nom": "Alzonne",
+"site": "https://www.alzonne.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "11018",
+"nom": "Arzens",
+"site": "https://arzens.com",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "11021",
+"nom": "Axat",
+"site": "https://www.axat.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "11030",
 "nom": "Belflou",
 "site": "https://belflou.fr",
+"forme": "tribe"
+},
+{
+"insee": "11052",
+"nom": "Brousses-et-Villaret",
+"site": "https://www.brousses-et-villaret.fr",
 "forme": "tribe"
 },
 {
@@ -642,6 +1030,13 @@
 "site": "https://www.counozouls.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "11111",
+"nom": "Cruscades",
+"site": "https://cruscades.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "11113",
@@ -663,6 +1058,20 @@
 "n": 1
 },
 {
+"insee": "11202",
+"nom": "Leucate",
+"site": "https://www.leucate.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "11253",
+"nom": "Montolieu",
+"site": "https://www.montolieu.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "11255",
 "nom": "Montredon-des-Corbières",
 "site": "https://montredondescorbieres.fr",
@@ -675,10 +1084,50 @@
 "forme": "tribe"
 },
 {
+"insee": "11279",
+"nom": "Pennautier",
+"site": "https://www.pennautier.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "11288",
+"nom": "Pezens",
+"site": "https://www.pezens.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "interface",
+"debut": "date"
+},
+{
 "insee": "11301",
 "nom": "Puichéric",
 "site": "https://www.mairiepuicheric.fr",
 "forme": "tribe"
+},
+{
+"insee": "11304",
+"nom": "Quillan",
+"site": "https://www.quillan.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "11361",
+"nom": "Saint-Papoul",
+"site": "https://www.saint-papoul.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "11370",
+"nom": "Salles-d'Aude",
+"site": "https://www.sallesdaude.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "11371",
@@ -688,6 +1137,12 @@
 "n": 2
 },
 {
+"insee": "11372",
+"nom": "Salsigne",
+"site": "https://salsigne.fr",
+"forme": "tribe"
+},
+{
 "insee": "11401",
 "nom": "Tuchan",
 "site": "https://tuchan.fr",
@@ -695,10 +1150,31 @@
 "n": 6
 },
 {
+"insee": "11404",
+"nom": "Ventenac-Cabardès",
+"site": "https://mairie-ventenac-cabardes.fr",
+"forme": "tribe"
+},
+{
 "insee": "11418",
 "nom": "Villasavary",
 "site": "https://www.villasavary.fr",
 "forme": "tribe"
+},
+{
+"insee": "11433",
+"nom": "Villeneuve-Minervois",
+"site": "https://www.villeneuve-minervois.com",
+"forme": "tribe",
+"n": 6
+},
+{
+"insee": "11441",
+"nom": "Vinassan",
+"site": "https://vinassan.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "12082",
@@ -716,10 +1192,26 @@
 "forme": "tribe"
 },
 {
+"insee": "12180",
+"nom": "Peyreleau",
+"site": "https://peyreleau.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "12183",
 "nom": "Plaisance",
 "site": "https://www.plaisance12.com",
 "forme": "tribe"
+},
+{
+"insee": "12208",
+"nom": "Saint-Affrique",
+"site": "https://ville-saintaffrique.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "12298",
@@ -736,10 +1228,26 @@
 "n": 9
 },
 {
+"insee": "13012",
+"nom": "Beaurecueil",
+"site": "https://www.mairie-beaurecueil.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "13013",
 "nom": "Belcodène",
 "site": "https://belcodene.fr",
 "forme": "tribe"
+},
+{
+"insee": "13019",
+"nom": "Cabriès",
+"site": "https://www.cabries.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
 },
 {
 "insee": "13029",
@@ -806,6 +1314,14 @@
 "n": 3
 },
 {
+"insee": "13093",
+"nom": "Saint-Estève-Janson",
+"site": "https://www.saint-esteve-janson.com",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "13095",
 "nom": "Saint-Marc-Jaumegarde",
 "site": "https://www.saint-marc-jaumegarde.fr",
@@ -825,6 +1341,13 @@
 "site": "https://www.salondeprovence.fr",
 "forme": "tribe",
 "n": 34
+},
+{
+"insee": "13105",
+"nom": "Sénas",
+"site": "https://www.senas.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "13117",
@@ -865,6 +1388,23 @@
 "forme": "tribe"
 },
 {
+"insee": "14030",
+"nom": "Authie",
+"site": "https://www.mairieauthie.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "14036",
+"nom": "Banneville-la-Campagne",
+"site": "https://www.bannevillelacampagne.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "fiches"
+},
+{
 "insee": "14046",
 "nom": "Bavent",
 "site": "https://bavent.fr",
@@ -884,6 +1424,20 @@
 "nom": "Biéville-Beuville",
 "site": "https://www.bieville-beuville.fr",
 "forme": "tribe"
+},
+{
+"insee": "14077",
+"nom": "Blangy-le-Château",
+"site": "https://www.blangy-le-chateau.fr",
+"forme": "tribe"
+},
+{
+"insee": "14085",
+"nom": "Bonneville-la-Louvet",
+"site": "https://www.bonneville-la-louvet.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "fiches"
 },
 {
 "insee": "14102",
@@ -976,6 +1530,12 @@
 "debut": "debut_num"
 },
 {
+"insee": "14394",
+"nom": "Maizières",
+"site": "https://maizieres14.fr",
+"forme": "tribe"
+},
+{
 "insee": "14398",
 "nom": "Manerbe",
 "site": "https://www.manerbe.fr",
@@ -1052,6 +1612,14 @@
 "forme": "tribe"
 },
 {
+"insee": "14558",
+"nom": "Saint-Aubin-d'Arquenay",
+"site": "https://saintaubindarquenay.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "14592",
 "nom": "Sainte-Honorine-du-Fay",
 "site": "https://sainte-honorine-du-fay.fr",
@@ -1073,10 +1641,26 @@
 "debut": "debut_num"
 },
 {
+"insee": "14643",
+"nom": "Saint-Paul-du-Vernay",
+"site": "https://saintpaulduvernay.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "14661",
 "nom": "Saint-Vaast-sur-Seulles",
 "site": "https://saintvaastsurseulles.fr",
 "forme": "tribe"
+},
+{
+"insee": "14680",
+"nom": "Sully",
+"site": "https://sully-calvados.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
 },
 {
 "insee": "14685",
@@ -1149,6 +1733,21 @@
 "n": 8
 },
 {
+"insee": "15037",
+"nom": "Champagnac",
+"site": "http://www.champagnac.org",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "15104",
+"nom": "Leynhac",
+"site": "https://www.leynhac.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "15134",
 "nom": "Montsalvy",
 "site": "https://www.montsalvy.fr",
@@ -1163,10 +1762,49 @@
 "voie": "flux"
 },
 {
+"insee": "15174",
+"nom": "Saint-Bonnet-de-Salers",
+"site": "https://www.saintbonnetdesalers.fr",
+"forme": "tribe"
+},
+{
+"insee": "15228",
+"nom": "Siran",
+"site": "https://siran-cantal.fr",
+"forme": "tribe"
+},
+{
+"insee": "16003",
+"nom": "Agris",
+"site": "https://www.agris.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "16016",
 "nom": "Ansac-sur-Vienne",
 "site": "https://ansac-sur-vienne.fr",
 "forme": "tribe"
+},
+{
+"insee": "16025",
+"nom": "Baignes-Sainte-Radegonde",
+"site": "http://www.baignes-sainte-radegonde.fr",
+"forme": "tribe"
+},
+{
+"insee": "16055",
+"nom": "Bouëx",
+"site": "https://www.bouex.fr",
+"forme": "tribe"
+},
+{
+"insee": "16058",
+"nom": "Boutiers-Saint-Trojan",
+"site": "https://www.boutiers-saint-trojan.fr",
+"forme": "tribe",
+"n": 4
 },
 {
 "insee": "16061",
@@ -1224,11 +1862,31 @@
 "forme": "tribe"
 },
 {
+"insee": "16124",
+"nom": "Écuras",
+"site": "https://www.ecuras.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "16131",
+"nom": "Esse",
+"site": "https://esse-16.fr",
+"forme": "tribe"
+},
+{
 "insee": "16138",
 "nom": "Fléac",
 "site": "https://www.fleac.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "16146",
+"nom": "Garat",
+"site": "http://www.garat.fr",
+"forme": "tribe"
 },
 {
 "insee": "16154",
@@ -1263,6 +1921,12 @@
 "forme": "tribe"
 },
 {
+"insee": "16175",
+"nom": "Val des Vignes",
+"site": "http://www.valdesvignes.fr",
+"forme": "tribe"
+},
+{
 "insee": "16187",
 "nom": "Linars",
 "site": "https://www.linars.fr",
@@ -1272,6 +1936,19 @@
 "insee": "16199",
 "nom": "Magnac-sur-Touvre",
 "site": "https://www.magnacsurtouvre.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "16260",
+"nom": "Pillac",
+"site": "https://pillac.fr",
+"forme": "tribe"
+},
+{
+"insee": "16279",
+"nom": "Rioux-Martin",
+"site": "https://www.rioux-martin.fr",
 "forme": "tribe",
 "n": 1
 },
@@ -1297,6 +1974,20 @@
 "n": 2
 },
 {
+"insee": "16323",
+"nom": "Saint-Germain-de-Montbron",
+"site": "https://www.saintgermaindemontbron.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "16329",
+"nom": "Saint-Laurent-de-Céris",
+"site": "https://www.saint-laurent-de-ceris.fr",
+"forme": "tribe"
+},
+{
 "insee": "16341",
 "nom": "Saint-Michel",
 "site": "https://www.stmichel-charente.fr",
@@ -1307,6 +1998,14 @@
 "nom": "Saint-Romain",
 "site": "https://commune-de-saint-romain.fr",
 "forme": "tribe"
+},
+{
+"insee": "16353",
+"nom": "Saint-Sornin",
+"site": "https://www.saint-sornin.com",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "16358",
@@ -1342,9 +2041,27 @@
 "n": 2
 },
 {
+"insee": "16384",
+"nom": "Touvérac",
+"site": "http://www.touverac.fr",
+"forme": "tribe"
+},
+{
 "insee": "16388",
 "nom": "Trois-Palis",
 "site": "https://trois-palis.fr",
+"forme": "tribe"
+},
+{
+"insee": "16400",
+"nom": "Verteuil-sur-Charente",
+"site": "https://www.verteuil-charente.fr",
+"forme": "tribe"
+},
+{
+"insee": "16406",
+"nom": "Moulins-sur-Tardoire",
+"site": "https://www.moulins-sur-tardoire.fr",
 "forme": "tribe"
 },
 {
@@ -1361,6 +2078,14 @@
 "n": 5
 },
 {
+"insee": "17028",
+"nom": "Aytré",
+"site": "https://www.aytre.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
 "insee": "17034",
 "nom": "Barzan",
 "site": "https://barzan.fr",
@@ -1371,6 +2096,31 @@
 "insee": "17086",
 "nom": "Chaniers",
 "site": "https://www.chaniers.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "17108",
+"nom": "Clam",
+"site": "https://clam17.fr",
+"forme": "tribe"
+},
+{
+"insee": "17133",
+"nom": "Cravans",
+"site": "https://www.cravans.fr",
+"forme": "tribe"
+},
+{
+"insee": "17137",
+"nom": "La Croix-Comtesse",
+"site": "https://www.lacroixcomtesse.fr",
+"forme": "tribe"
+},
+{
+"insee": "17139",
+"nom": "Dœuil-sur-le-Mignon",
+"site": "http://www.doeuil-sur-le-mignon.fr",
 "forme": "tribe",
 "n": 2
 },
@@ -1388,10 +2138,22 @@
 "agenda": "https://www.mairie-lhoumeau.fr/fr/ev/1412608/agenda-982"
 },
 {
+"insee": "17192",
+"nom": "Jarnac-Champagne",
+"site": "https://jarnac-champagne.fr",
+"forme": "tribe"
+},
+{
 "insee": "17230",
 "nom": "Meschers-sur-Gironde",
 "site": "https://www.meschers.com",
 "forme": "creasit"
+},
+{
+"insee": "17244",
+"nom": "Montpellier-de-Médillan",
+"site": "http://www.montpellierdemedillan.fr",
+"forme": "tribe"
 },
 {
 "insee": "17283",
@@ -1408,11 +2170,34 @@
 "n": 4
 },
 {
+"insee": "17291",
+"nom": "Puilboreau",
+"site": "https://www.ville-puilboreau.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
+"insee": "17310",
+"nom": "Saint-André-de-Lidon",
+"site": "http://www.saint-andre-de-lidon.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "17318",
 "nom": "Saint-Clément-des-Baleines",
 "site": "https://saintclementdesbaleines.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "17380",
+"nom": "Saint-Palais-sur-Mer",
+"site": "https://www.stpalaissurmer.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
 },
 {
 "insee": "17391",
@@ -1421,6 +2206,12 @@
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "17412",
+"nom": "Saint-Vaize",
+"site": "https://www.commune-saint-vaize.fr",
+"forme": "tribe"
 },
 {
 "insee": "17452",
@@ -1439,6 +2230,13 @@
 "nom": "Mareuil-sur-Arnon",
 "site": "https://commune-mareuil-sur-arnon.fr",
 "forme": "tribe"
+},
+{
+"insee": "18159",
+"nom": "Nançay",
+"site": "http://www.nancay-sologne.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "18167",
@@ -1469,6 +2267,27 @@
 "n": 1
 },
 {
+"insee": "19028",
+"nom": "Bort-les-Orgues",
+"site": "http://www.bort-les-orgues.com",
+"forme": "tribe"
+},
+{
+"insee": "19029",
+"nom": "Branceilles",
+"site": "https://www.branceilles.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "19063",
+"nom": "Cosnac",
+"site": "http://www.cosnac.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "19078",
 "nom": "Estivaux",
 "site": "https://www.estivaux.fr",
@@ -1476,11 +2295,33 @@
 "agenda": "https://www.estivaux.fr/fr/ev/2280306/agenda-1477"
 },
 {
+"insee": "19138",
+"nom": "Meyssac",
+"site": "https://www.meyssac.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "19202",
+"nom": "Sainte-Féréole",
+"site": "https://sainte-fereole.fr",
+"forme": "tribe"
+},
+{
 "insee": "19203",
 "nom": "Sainte-Fortunade",
 "site": "https://sainte-fortunade19.fr",
 "forme": "neopse",
 "agenda": "https://sainte-fortunade19.fr/fr/ev/2509951/agenda-1632"
+},
+{
+"insee": "19235",
+"nom": "Saint-Paul",
+"site": "http://saintpaul19.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "19261",
@@ -1493,6 +2334,19 @@
 "insee": "19286",
 "nom": "Vignols",
 "site": "https://www.vignols.fr",
+"forme": "tribe"
+},
+{
+"insee": "21059",
+"nom": "Bellefond",
+"site": "https://mairie-bellefond21.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "21127",
+"nom": "Chaignay",
+"site": "https://www.mairie-chaignay.fr",
 "forme": "tribe"
 },
 {
@@ -1517,10 +2371,34 @@
 "agenda": "https://www.corcelles-les-monts.fr/fr/ev/1884300/agenda-1293"
 },
 {
+"insee": "21196",
+"nom": "Corpeau",
+"site": "https://commune-de-corpeau.neopse-site.com",
+"forme": "neopse",
+"agenda": "https://commune-de-corpeau.neopse-site.com/fr/ev/2531063/agenda-1645"
+},
+{
 "insee": "21261",
 "nom": "Fauverney",
 "site": "https://mairie-de-fauverney.fr",
 "forme": "tribe"
+},
+{
+"insee": "21464",
+"nom": "Nuits-Saint-Georges",
+"site": "https://ville-nuits-saint-georges.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "21534",
+"nom": "Ruffey-lès-Beaune",
+"site": "https://www.ruffeylesbeaune.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "interface",
+"debut": "date_debut"
 },
 {
 "insee": "21584",
@@ -1537,11 +2415,49 @@
 "forme": "creasit"
 },
 {
+"insee": "21710",
+"nom": "Vitteaux",
+"site": "http://www.vitteaux.fr",
+"forme": "tribe"
+},
+{
 "insee": "22025",
 "nom": "Callac",
 "site": "https://mairie-callac.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "22039",
+"nom": "La Chèze",
+"site": "https://lacheze.bzh",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "22050",
+"nom": "Dinan",
+"site": "https://www.dinan.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
+"insee": "22060",
+"nom": "Gausson",
+"site": "https://mairie-gausson.bzh",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "22061",
+"nom": "Glomel",
+"site": "https://www.glomel.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "22075",
@@ -1556,6 +2472,32 @@
 "site": "https://www.langrolay-sur-rance.fr",
 "forme": "creasit",
 "n": 3
+},
+{
+"insee": "22106",
+"nom": "Langueux",
+"site": "https://www.langueux.fr",
+"forme": "creasit"
+},
+{
+"insee": "22118",
+"nom": "Lanvallay",
+"site": "https://www.lanvallay.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
+"insee": "22119",
+"nom": "Lanvellec",
+"site": "https://www.lanvellec.fr",
+"forme": "tribe"
+},
+{
+"insee": "22124",
+"nom": "Lescouët-Gouarec",
+"site": "https://www.lescouet-gouarec.fr",
+"forme": "tribe"
 },
 {
 "insee": "22136",
@@ -1622,6 +2564,15 @@
 "n": 1
 },
 {
+"insee": "22239",
+"nom": "Plumaudan",
+"site": "https://www.plumaudan.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://www.plumaudan.fr/?feed=event_feed"
+},
+{
 "insee": "22246",
 "nom": "Pommeret",
 "site": "https://www.pommeret22.fr",
@@ -1630,11 +2581,25 @@
 "n": 2
 },
 {
+"insee": "22263",
+"nom": "Le Quiou",
+"site": "https://www.le-quiou.fr",
+"forme": "tribe"
+},
+{
 "insee": "22264",
 "nom": "La Roche-Jaudy",
 "site": "https://larochejaudy.bzh",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "22266",
+"nom": "Rostrenen",
+"site": "https://rostrenn.bzh",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "22273",
@@ -1658,10 +2623,24 @@
 "forme": "tribe"
 },
 {
+"insee": "22366",
+"nom": "Trémel",
+"site": "https://www.tremel.bzh",
+"forme": "tribe"
+},
+{
 "insee": "22368",
 "nom": "Tréméreuc",
 "site": "https://www.tremereuc.fr",
 "forme": "creasit"
+},
+{
+"insee": "22376",
+"nom": "Trévé",
+"site": "https://treve.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "22377",
@@ -1669,6 +2648,12 @@
 "site": "https://treveneuc.fr",
 "forme": "neopse",
 "agenda": "https://treveneuc.fr/fr/ev/882169/agenda-665"
+},
+{
+"insee": "22379",
+"nom": "Trévou-Tréguignec",
+"site": "https://trevou-treguignec.bzh",
+"forme": "tribe"
 },
 {
 "insee": "22389",
@@ -1694,11 +2679,45 @@
 "forme": "tribe"
 },
 {
+"insee": "23025",
+"nom": "Bonnat",
+"site": "https://mairiedebonnat.portesdelacreuseenmarche.fr",
+"forme": "tribe"
+},
+{
+"insee": "23077",
+"nom": "Faux-la-Montagne",
+"site": "https://fauxlamontagne.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "23081",
+"nom": "Flayat",
+"site": "https://www.flayat.fr",
+"forme": "tribe"
+},
+{
 "insee": "23137",
 "nom": "Mourioux-Vieilleville",
 "site": "https://mouriouxvieilleville.fr",
 "forme": "neopse",
 "agenda": "https://mouriouxvieilleville.fr/fr/ev/1921155/agenda-1319"
+},
+{
+"insee": "23139",
+"nom": "Moutier-Malcard",
+"site": "https://www.moutiermalcard.com",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "23167",
+"nom": "Sannat",
+"site": "https://sannat.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "23169",
@@ -1707,6 +2726,12 @@
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "24008",
+"nom": "Angoisse",
+"site": "https://angoisseperigord.fr",
+"forme": "tribe"
 },
 {
 "insee": "24010",
@@ -1720,6 +2745,14 @@
 "nom": "Augignac",
 "site": "https://augignac.fr",
 "forme": "tribe"
+},
+{
+"insee": "24037",
+"nom": "Bergerac",
+"site": "https://www.bergerac.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "24040",
@@ -1751,11 +2784,28 @@
 "n": 3
 },
 {
+"insee": "24076",
+"nom": "Campagne",
+"site": "https://www.campagne-en-perigord.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "date_debut"
+},
+{
 "insee": "24100",
 "nom": "Champniers-et-Reilhac",
 "site": "https://champniers-et-reilhac.fr",
 "forme": "tribe",
 "n": 15
+},
+{
+"insee": "24102",
+"nom": "Chancelade",
+"site": "https://www.mairie-chancelade.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "24120",
@@ -1779,6 +2829,34 @@
 "forme": "tribe"
 },
 {
+"insee": "24211",
+"nom": "Issac",
+"site": "https://issac.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "24240",
+"nom": "Limeuil",
+"site": "https://www.limeuil-en-perigord.com",
+"forme": "tribe"
+},
+{
+"insee": "24253",
+"nom": "Mareuil en Périgord",
+"site": "https://www.mareuil-en-perigord.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "24255",
+"nom": "Marquay",
+"site": "https://www.marquayenperigord.fr",
+"forme": "tribe"
+},
+{
 "insee": "24325",
 "nom": "Pechs-de-l'Espérance",
 "site": "https://pechsdelesperance.com",
@@ -1791,6 +2869,14 @@
 "forme": "tribe"
 },
 {
+"insee": "24372",
+"nom": "Saint-Astier",
+"site": "https://mairie-saint-astier.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "24448",
 "nom": "Saint-Martial-d'Albarède",
 "site": "https://saintmartialdalbarede.com",
@@ -1800,6 +2886,20 @@
 "insee": "24470",
 "nom": "Sainte-Mondane",
 "site": "https://www.saintemondane.fr",
+"forme": "tribe"
+},
+{
+"insee": "24471",
+"nom": "Sainte-Nathalène",
+"site": "https://www.saintenathalene.com",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "24479",
+"nom": "Saint-Pardoux-la-Rivière",
+"site": "https://saint-pardoux-la-riviere.fr",
 "forme": "tribe"
 },
 {
@@ -1816,6 +2916,21 @@
 "forme": "neopse",
 "agenda": "https://www.tremolat.fr/fr/ev/2558194/agenda-1000",
 "n": 3
+},
+{
+"insee": "24580",
+"nom": "Villac",
+"site": "https://mairie-villac.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "24585",
+"nom": "Villefranche-du-Périgord",
+"site": "https://www.villefrancheduperigord.fr",
+"forme": "neopse",
+"agenda": "https://www.villefrancheduperigord.fr/fr/ev/1948481/numeros-utiles-17"
 },
 {
 "insee": "25040",
@@ -1844,6 +2959,14 @@
 "agenda": "https://www.dammartinlestempliers.fr/fr/ev/1911015/manifestations-communales"
 },
 {
+"insee": "25196",
+"nom": "Dasle",
+"site": "https://www.ville-dasle.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "25267",
 "nom": "Gennes",
 "site": "https://gennes25.fr",
@@ -1864,6 +2987,13 @@
 "n": 3
 },
 {
+"insee": "25424",
+"nom": "Les Premiers Sapins",
+"site": "https://www.lespremierssapins.fr",
+"forme": "tribe",
+"n": 4
+},
+{
 "insee": "25527",
 "nom": "Saint-Vit",
 "site": "https://www.saintvit.fr",
@@ -1878,6 +3008,14 @@
 "type": "evenement",
 "voie": "interface",
 "debut": "date_de_levenement"
+},
+{
+"insee": "25575",
+"nom": "Vaire",
+"site": "https://www.commune-vaire.fr",
+"forme": "ical",
+"agenda": "https://www.commune-vaire.fr/?mec-ical-feed=1",
+"n": 68
 },
 {
 "insee": "25586",
@@ -1941,6 +3079,22 @@
 "n": 1
 },
 {
+"insee": "26115",
+"nom": "Divajeu",
+"site": "https://mairie-divajeu.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "26139",
+"nom": "Génissieux",
+"site": "http://www.genissieux.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "26144",
 "nom": "Grane",
 "site": "https://grane.fr",
@@ -1978,6 +3132,14 @@
 "agenda": "https://www.rochefortsamson.fr/fr/ev/653902/agenda-517"
 },
 {
+"insee": "26308",
+"nom": "Saint-Julien-en-Quint",
+"site": "https://www.saint-julien-en-quint.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "26330",
 "nom": "Saint-Sorlin-en-Valloire",
 "site": "https://www.stsorlinenvalloire.com",
@@ -1998,6 +3160,14 @@
 "forme": "neopse",
 "agenda": "https://www.saulce.com/fr/ev/894870/agenda-674",
 "n": 1
+},
+{
+"insee": "26361",
+"nom": "Valdrôme",
+"site": "https://www.mairie-valdrome.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "26367",
@@ -2034,6 +3204,12 @@
 "site": "https://www.ville-andelys.fr",
 "forme": "tribe",
 "n": 24
+},
+{
+"insee": "27025",
+"nom": "Autheuil-Authouillet",
+"site": "http://www.autheuil-authouillet.fr",
+"forme": "tribe"
 },
 {
 "insee": "27049",
@@ -2165,6 +3341,14 @@
 "debut": "debut_num"
 },
 {
+"insee": "27263",
+"nom": "Le Perrey",
+"site": "https://www.leperrey.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "fiches"
+},
+{
 "insee": "27267",
 "nom": "Freneuse-sur-Risle",
 "site": "https://freneuse-sur-risle.fr",
@@ -2179,6 +3363,12 @@
 "n": 2
 },
 {
+"insee": "27282",
+"nom": "Gauville-la-Campagne",
+"site": "https://www.gauville-la-campagne.fr",
+"forme": "tribe"
+},
+{
 "insee": "27285",
 "nom": "Giverny",
 "site": "https://www.giverny27.fr",
@@ -2186,11 +3376,23 @@
 "agenda": "https://www.giverny27.fr/fr/ev/2041314/agenda-454"
 },
 {
+"insee": "27287",
+"nom": "Glisolles",
+"site": "http://www.glisolles.fr",
+"forme": "tribe"
+},
+{
 "insee": "27306",
 "nom": "Guichainville",
 "site": "https://www.guichainville.fr",
 "forme": "neopse",
 "agenda": "https://www.guichainville.fr/fr/ev/1781405/agenda-1219"
+},
+{
+"insee": "27351",
+"nom": "Incarville",
+"site": "http://www.incarville.fr",
+"forme": "tribe"
 },
 {
 "insee": "27391",
@@ -2207,6 +3409,12 @@
 "type": "agenda",
 "voie": "interface",
 "debut": "debut_num"
+},
+{
+"insee": "27403",
+"nom": "Le Mesnil-Jourdain",
+"site": "https://www.mesniljourdain.fr",
+"forme": "tribe"
 },
 {
 "insee": "27406",
@@ -2264,11 +3472,24 @@
 "debut": "debut_num"
 },
 {
+"insee": "27477",
+"nom": "Pressagny-l'Orgueilleux",
+"site": "http://www.pressagny-l-orgueilleux.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "27481",
 "nom": "Pullay",
 "site": "https://www.pullay.fr",
 "forme": "neopse",
 "agenda": "https://www.pullay.fr/fr/ev/2298922/agenda-1489"
+},
+{
+"insee": "27483",
+"nom": "Quatremare",
+"site": "https://www.quatremare.fr",
+"forme": "tribe"
 },
 {
 "insee": "27497",
@@ -2307,6 +3528,14 @@
 "debut": "debut_num"
 },
 {
+"insee": "27591",
+"nom": "Saint-Pierre-de-Cormeilles",
+"site": "https://www.saintpierredecormeilles.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "fiches"
+},
+{
 "insee": "27622",
 "nom": "Serquigny",
 "site": "https://www.serquigny.fr",
@@ -2323,6 +3552,12 @@
 "type": "agenda",
 "voie": "interface",
 "debut": "debut_num"
+},
+{
+"insee": "27666",
+"nom": "La Vacherie",
+"site": "https://www.la-vacherie.fr",
+"forme": "tribe"
 },
 {
 "insee": "27674",
@@ -2345,6 +3580,14 @@
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "28012",
+"nom": "Vald'Yerre",
+"site": "https://valdyerre.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "28024",
@@ -2389,10 +3632,24 @@
 "forme": "tribe"
 },
 {
+"insee": "28226",
+"nom": "Maillebois",
+"site": "https://www.maillebois.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "28298",
 "nom": "Pierres",
 "site": "https://www.mairie-pierres.fr",
 "forme": "tribe"
+},
+{
+"insee": "28309",
+"nom": "Prunay-le-Gillon",
+"site": "https://www.prunay-le-gillon.fr",
+"forme": "tribe",
+"n": 2
 },
 {
 "insee": "28325",
@@ -2404,6 +3661,12 @@
 "insee": "28366",
 "nom": "Santeuil",
 "site": "https://santeuil28.fr",
+"forme": "tribe"
+},
+{
+"insee": "28380",
+"nom": "Sours",
+"site": "https://www.sours.fr",
 "forme": "tribe"
 },
 {
@@ -2426,6 +3689,14 @@
 "forme": "creasit"
 },
 {
+"insee": "29032",
+"nom": "Clohars-Fouesnant",
+"site": "https://www.clohars-fouesnant.bzh",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "29061",
 "nom": "Gouesnou",
 "site": "https://www.gouesnou.bzh",
@@ -2440,6 +3711,14 @@
 "n": 47
 },
 {
+"insee": "29079",
+"nom": "Henvic",
+"site": "https://www.henvic.fr",
+"forme": "neopse",
+"agenda": "https://www.henvic.fr/fr/ev/1712011/agenda-1172",
+"n": 3
+},
+{
 "insee": "29097",
 "nom": "Lampaul-Guimiliau",
 "site": "https://www.mairie-lampaul-guimiliau.fr",
@@ -2451,6 +3730,22 @@
 "site": "https://landivisiau.fr",
 "forme": "neopse",
 "agenda": "https://landivisiau.fr/fr/ev/1436099/agenda-999"
+},
+{
+"insee": "29135",
+"nom": "Loctudy",
+"site": "https://www.loctudy.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
+"insee": "29150",
+"nom": "Moëlan-sur-Mer",
+"site": "http://www.moelan-sur-mer.bzh",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
 },
 {
 "insee": "29165",
@@ -2477,6 +3772,14 @@
 "n": 1
 },
 {
+"insee": "29175",
+"nom": "Plonévez-du-Faou",
+"site": "https://www.plonevezdufaou.bzh",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "29181",
 "nom": "Plouédern",
 "site": "https://www.plouedern.fr",
@@ -2493,6 +3796,13 @@
 "nom": "Pouldergat",
 "site": "https://www.pouldergat.fr",
 "forme": "tribe"
+},
+{
+"insee": "29230",
+"nom": "Querrien",
+"site": "https://www.querrien.bzh",
+"forme": "tribe",
+"n": 8
 },
 {
 "insee": "29232",
@@ -2526,11 +3836,41 @@
 "forme": "creasit"
 },
 {
+"insee": "29274",
+"nom": "Scaër",
+"site": "https://www.scaer.bzh",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "29278",
+"nom": "Spézet",
+"site": "https://www.spezet.bzh",
+"forme": "tribe"
+},
+{
 "insee": "29300",
 "nom": "Le Trévoux",
 "site": "https://letrevoux.bzh",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "2A001",
+"nom": "Afa",
+"site": "https://afa.corsica",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "2A017",
+"nom": "Appietto",
+"site": "https://appietto.corsica",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "2A215",
@@ -2550,6 +3890,14 @@
 "n": 1
 },
 {
+"insee": "2A270",
+"nom": "Sari-d'Orcino",
+"site": "https://saridorcino.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "2A284",
 "nom": "Sollacaro",
 "site": "https://mairie-sollacaro.fr",
@@ -2558,10 +3906,64 @@
 "voie": "flux"
 },
 {
+"insee": "2A323",
+"nom": "Tavaco",
+"site": "https://tavaco.corsica",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "2A351",
+"nom": "Villanova",
+"site": "https://www.villanova-mairie.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "2B030",
+"nom": "Barrettali",
+"site": "https://barrettali.corsica",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "2B107",
+"nom": "Ersa",
+"site": "https://www.ersa.corsica",
+"forme": "tribe"
+},
+{
 "insee": "2B123",
 "nom": "Ghisonaccia",
 "site": "https://ghisonaccia.fr",
 "forme": "tribe"
+},
+{
+"insee": "2B199",
+"nom": "Palasca",
+"site": "https://palasca.corsica",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "2B225",
+"nom": "Pietra-di-Verde",
+"site": "https://pietradiverde.corsica",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "2B251",
+"nom": "Prunelli-di-Fiumorbo",
+"site": "https://prunellidifiumorbu.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "2B346",
@@ -2590,6 +3992,12 @@
 "forme": "neopse",
 "agenda": "https://www.aubord.fr/fr/ev/1391379/agenda-970",
 "n": 1
+},
+{
+"insee": "30022",
+"nom": "Aujac",
+"site": "http://www.aujac.fr",
+"forme": "tribe"
 },
 {
 "insee": "30027",
@@ -2639,10 +4047,38 @@
 "forme": "tribe"
 },
 {
+"insee": "30101",
+"nom": "Deaux",
+"site": "https://www.deaux.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "30104",
+"nom": "Domessargues",
+"site": "http://www.mairie-domessargues.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "30114",
 "nom": "Fontanès",
 "site": "https://fontanes30.fr",
 "forme": "tribe"
+},
+{
+"insee": "30120",
+"nom": "Gagnières",
+"site": "https://mairie-gagnieres.fr",
+"forme": "tribe"
+},
+{
+"insee": "30122",
+"nom": "Gajan",
+"site": "https://www.gajan.fr",
+"forme": "tribe",
+"n": 4
 },
 {
 "insee": "30124",
@@ -2650,6 +4086,14 @@
 "site": "https://www.legarn.com",
 "forme": "neopse",
 "agenda": "https://www.legarn.com/fr/ev/1573782/agenda-1086"
+},
+{
+"insee": "30132",
+"nom": "La Grand-Combe",
+"site": "https://www.lagrandcombe.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "30135",
@@ -2661,6 +4105,12 @@
 "debut": "date_debut"
 },
 {
+"insee": "30163",
+"nom": "Mauressargues",
+"site": "http://www.mauressargues.fr",
+"forme": "tribe"
+},
+{
 "insee": "30172",
 "nom": "Monoblet",
 "site": "https://www.monoblet.fr",
@@ -2668,9 +4118,27 @@
 "n": 7
 },
 {
+"insee": "30180",
+"nom": "Montignargues",
+"site": "http://www.montignargues.fr",
+"forme": "tribe"
+},
+{
 "insee": "30181",
 "nom": "Montmirat",
 "site": "https://www.montmirat.fr",
+"forme": "tribe"
+},
+{
+"insee": "30183",
+"nom": "Moulézan",
+"site": "https://www.moulezan.fr",
+"forme": "tribe"
+},
+{
+"insee": "30193",
+"nom": "Parignargues",
+"site": "https://www.parignargues.fr",
 "forme": "tribe"
 },
 {
@@ -2702,9 +4170,35 @@
 "forme": "tribe"
 },
 {
+"insee": "30224",
+"nom": "La Rouvière",
+"site": "https://www.mairielarouviere.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "30226",
 "nom": "Saint-Alexandre",
 "site": "https://saintalexandre.fr",
+"forme": "tribe"
+},
+{
+"insee": "30233",
+"nom": "Saint-Bauzély",
+"site": "https://www.mairiesaintbauzely.fr",
+"forme": "tribe"
+},
+{
+"insee": "30248",
+"nom": "Saint-Dézéry",
+"site": "https://www.saint-dezery.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "30255",
+"nom": "Saint-Geniès-de-Malgoirès",
+"site": "http://www.saintgeniesdemalgoires.fr",
 "forme": "tribe"
 },
 {
@@ -2720,6 +4214,27 @@
 "site": "https://www.saintnazaire30.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "30299",
+"nom": "Saint-Siffret",
+"site": "http://www.mairiesaintsiffret.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "30305",
+"nom": "Salindres",
+"site": "https://ville-salindres.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
+"insee": "30313",
+"nom": "Sauzet",
+"site": "https://www.sauzet-gard.fr",
+"forme": "tribe"
 },
 {
 "insee": "30317",
@@ -2743,6 +4258,12 @@
 "n": 1
 },
 {
+"insee": "30331",
+"nom": "Tresques",
+"site": "https://www.tresques.fr",
+"forme": "tribe"
+},
+{
 "insee": "30339",
 "nom": "Val-d'Aigoual",
 "site": "https://valdaigoual.fr",
@@ -2755,6 +4276,33 @@
 "site": "https://www.vauvert.com",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "30354",
+"nom": "Montagnac",
+"site": "http://www.montagnac30.fr",
+"forme": "tribe"
+},
+{
+"insee": "31028",
+"nom": "Aurignac",
+"site": "https://www.aurignac.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "31032",
+"nom": "Aussonne",
+"site": "https://www.aussonne.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "_event_date_deb",
+"plus": [
+"_event_date_deb",
+"_event_date_fin"
+]
 },
 {
 "insee": "31035",
@@ -2809,6 +4357,14 @@
 ]
 },
 {
+"insee": "31205",
+"nom": "Gagnac-sur-Garonne",
+"site": "http://www.gagnac-sur-garonne.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "31227",
 "nom": "Goyrans",
 "site": "https://www.goyrans.fr",
@@ -2819,6 +4375,14 @@
 "nom": "Gragnague",
 "site": "https://www.gragnague.fr",
 "forme": "tribe"
+},
+{
+"insee": "31247",
+"nom": "Labarthe-Rivière",
+"site": "https://www.labarthe-riviere.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "31253",
@@ -2833,6 +4397,36 @@
 "site": "https://www.lagardellesurleze.fr",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "31281",
+"nom": "Launac",
+"site": "http://www.mairie-launac.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "31282",
+"nom": "Launaguet",
+"site": "https://www.mairie-launaguet.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "_event_date_deb",
+"plus": [
+"_event_date_deb",
+"_event_date_fin"
+]
+},
+{
+"insee": "31291",
+"nom": "Léguevin",
+"site": "https://www.ville-leguevin.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "31293",
@@ -2868,6 +4462,12 @@
 "site": "https://www.la-magdelaine-sur-tarn.fr",
 "forme": "neopse",
 "agenda": "https://www.la-magdelaine-sur-tarn.fr/fr/ev/138712/agenda-127"
+},
+{
+"insee": "31328",
+"nom": "Mauremont",
+"site": "https://mairie-mauremont.fr",
+"forme": "tribe"
 },
 {
 "insee": "31344",
@@ -2929,6 +4529,37 @@
 "forme": "tribe"
 },
 {
+"insee": "31451",
+"nom": "Revel",
+"site": "https://www.mairie-revel.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
+},
+{
+"insee": "31460",
+"nom": "Roquettes",
+"site": "https://www.roquettes.fr",
+"forme": "ical",
+"agenda": "https://www.roquettes.fr/events.ics",
+"n": 11
+},
+{
+"insee": "31463",
+"nom": "Roumens",
+"site": "https://www.mairie-roumens.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "31467",
+"nom": "Saint-Alban",
+"site": "https://saint-alban31.fr",
+"forme": "tribe"
+},
+{
 "insee": "31483",
 "nom": "Saint-Gaudens",
 "site": "https://www.stgo.fr",
@@ -2975,6 +4606,12 @@
 "n": 4
 },
 {
+"insee": "31575",
+"nom": "Vieille-Toulouse",
+"site": "https://www.vieille-toulouse.fr",
+"forme": "tribe"
+},
+{
 "insee": "31579",
 "nom": "Villariès",
 "site": "https://www.villaries.fr",
@@ -2995,6 +4632,15 @@
 "forme": "tribe"
 },
 {
+"insee": "32107",
+"nom": "Condom",
+"site": "https://www.condom.org",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://www.condom.org/?feed=event_feed"
+},
+{
 "insee": "32120",
 "nom": "Encausse",
 "site": "https://www.encausse32.fr",
@@ -3007,6 +4653,20 @@
 "site": "https://pujaudran.fr",
 "forme": "neopse",
 "agenda": "https://pujaudran.fr/fr/ev/1060776/agenda-775"
+},
+{
+"insee": "32446",
+"nom": "Tillac",
+"site": "https://tillac.fr",
+"forme": "tribe"
+},
+{
+"insee": "33006",
+"nom": "Anglade",
+"site": "https://www.mairie-anglade.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "33013",
@@ -3024,11 +4684,27 @@
 "debut": "wp_arveyres_date_debut"
 },
 {
+"insee": "33021",
+"nom": "Auros",
+"site": "https://auros.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "33030",
 "nom": "Barsac",
 "site": "https://www.barsac.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "33039",
+"nom": "Bègles",
+"site": "https://www.mairie-begles.fr",
+"forme": "ical",
+"agenda": "https://www.mairie-begles.fr/events.ics",
+"n": 1742
 },
 {
 "insee": "33050",
@@ -3047,6 +4723,14 @@
 "voie": "flux"
 },
 {
+"insee": "33120",
+"nom": "Cérons",
+"site": "https://www.cerons.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "33122",
 "nom": "Cestas",
 "site": "https://www.mairie-cestas.fr",
@@ -3059,6 +4743,12 @@
 "forme": "neopse",
 "agenda": "https://mairiecezac.fr/fr/ev/492299/agenda-113",
 "n": 1
+},
+{
+"insee": "33145",
+"nom": "Cursan",
+"site": "http://www.cursan.fr",
+"forme": "tribe"
 },
 {
 "insee": "33146",
@@ -3088,6 +4778,14 @@
 "n": 3
 },
 {
+"insee": "33233",
+"nom": "Laruscade",
+"site": "https://www.mairie-laruscade.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "33236",
 "nom": "Lège-Cap-Ferret",
 "site": "https://www.ville-lege-capferret.fr",
@@ -3102,6 +4800,20 @@
 "site": "https://www.lesparre-medoc.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "33252",
+"nom": "Loupes",
+"site": "https://www.loupes.fr",
+"forme": "tribe"
+},
+{
+"insee": "33262",
+"nom": "Macau",
+"site": "https://www.ville-macau.fr",
+"forme": "neopse",
+"agenda": "https://www.ville-macau.fr/fr/ev/1634180/agenda-432",
+"n": 3
 },
 {
 "insee": "33273",
@@ -3122,6 +4834,14 @@
 "site": "https://www.mairie-montagne33.fr",
 "forme": "neopse",
 "agenda": "https://www.mairie-montagne33.fr/fr/ev/521614/agenda-des-manifestations-5"
+},
+{
+"insee": "33322",
+"nom": "Le Pian-Médoc",
+"site": "https://www.lepianmedoc.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "33323",
@@ -3158,6 +4878,15 @@
 "n": 1
 },
 {
+"insee": "33393",
+"nom": "Saint-Denis-de-Pile",
+"site": "http://www.mairie-saintdenisdepile.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "http://www.mairie-saintdenisdepile.fr/?feed=event_feed"
+},
+{
 "insee": "33395",
 "nom": "Saint-Estèphe",
 "site": "https://www.mairie-saint-estephe.fr",
@@ -3178,6 +4907,14 @@
 "voie": "flux"
 },
 {
+"insee": "33484",
+"nom": "Saint-Symphorien",
+"site": "https://mairie-saint-symphorien-gironde.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
+},
+{
 "insee": "33504",
 "nom": "Sauternes",
 "site": "https://www.sauternes.com",
@@ -3191,10 +4928,26 @@
 "forme": "tribe"
 },
 {
+"insee": "33540",
+"nom": "Vendays-Montalivet",
+"site": "https://www.vendays-montalivet.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
 "insee": "33544",
 "nom": "Le Verdon-sur-Mer",
 "site": "https://le-verdon-sur-mer.fr",
 "forme": "tribe"
+},
+{
+"insee": "33545",
+"nom": "Vertheuil",
+"site": "https://www.vertheuil-medoc.com",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "33555",
@@ -3212,10 +4965,26 @@
 "forme": "tribe"
 },
 {
+"insee": "34022",
+"nom": "Baillargues",
+"site": "https://www.baillargues.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "34037",
 "nom": "Boujan-sur-Libron",
 "site": "https://www.boujansurlibron.com",
 "forme": "tribe"
+},
+{
+"insee": "34039",
+"nom": "Bouzigues",
+"site": "http://www.bouzigues.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "http://www.bouzigues.fr/?feed=event_feed"
 },
 {
 "insee": "34053",
@@ -3241,6 +5010,22 @@
 "nom": "Lansargues",
 "site": "https://www.lansargues.fr",
 "forme": "tribe"
+},
+{
+"insee": "34136",
+"nom": "Lézignan-la-Cèbe",
+"site": "https://lezignanlacebe.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "34153",
+"nom": "Les Matelles",
+"site": "https://www.mairiedesmatelles.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "34154",
@@ -3284,6 +5069,20 @@
 "forme": "tribe"
 },
 {
+"insee": "34189",
+"nom": "Olonzac",
+"site": "https://www.olonzac.fr",
+"forme": "tribe"
+},
+{
+"insee": "34199",
+"nom": "Pézenas",
+"site": "https://www.ville-pezenas.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "flux"
+},
+{
 "insee": "34204",
 "nom": "Plaissan",
 "site": "https://plaissan.fr",
@@ -3305,6 +5104,14 @@
 "site": "https://www.ville-puisserguier.com",
 "forme": "tribe",
 "n": 10
+},
+{
+"insee": "34227",
+"nom": "Restinclières",
+"site": "https://restinclieres.com",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "34239",
@@ -3340,6 +5147,29 @@
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "34310",
+"nom": "Thézan-lès-Béziers",
+"site": "http://www.ville-thezan-les-beziers.fr",
+"forme": "tribe"
+},
+{
+"insee": "34311",
+"nom": "Tourbes",
+"site": "http://www.tourbes.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "http://www.tourbes.fr/?feed=event_feed"
+},
+{
+"insee": "34313",
+"nom": "Tressan",
+"site": "https://www.tressan.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "34320",
@@ -3427,6 +5257,14 @@
 "n": 1
 },
 {
+"insee": "35047",
+"nom": "Bruz",
+"site": "https://www.ville-bruz.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
 "insee": "35054",
 "nom": "Chanteloup",
 "site": "https://www.chanteloup35.fr",
@@ -3437,6 +5275,22 @@
 "nom": "La Chapelle-Bouëxic",
 "site": "https://www.lachapellebouexic.fr",
 "forme": "creasit"
+},
+{
+"insee": "35059",
+"nom": "La Chapelle-des-Fougeretz",
+"site": "https://www.lachapelledesfougeretz.bzh",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "35064",
+"nom": "La Chapelle-de-Brain",
+"site": "https://www.lachapelledebrain.fr",
+"forme": "tribe",
+"n": 2
 },
 {
 "insee": "35067",
@@ -3557,6 +5411,12 @@
 "forme": "creasit"
 },
 {
+"insee": "35149",
+"nom": "Lassy",
+"site": "https://www.lassy35.fr",
+"forme": "creasit"
+},
+{
 "insee": "35152",
 "nom": "Liffré",
 "site": "https://www.ville-liffre.bzh",
@@ -3577,6 +5437,21 @@
 "site": "https://lourmais.fr",
 "forme": "neopse",
 "agenda": "https://lourmais.fr/fr/ev/1449853/agenda-1007"
+},
+{
+"insee": "35173",
+"nom": "Melesse",
+"site": "https://www.melesse.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "35175",
+"nom": "Mernel",
+"site": "https://www.mernel.fr",
+"forme": "creasit"
 },
 {
 "insee": "35176",
@@ -3696,6 +5571,12 @@
 "forme": "creasit"
 },
 {
+"insee": "35250",
+"nom": "Saint-Armel",
+"site": "http://www.saint-armel-35.fr",
+"forme": "tribe"
+},
+{
 "insee": "35253",
 "nom": "Saint-Aubin-du-Cormier",
 "site": "https://www.saint-aubin-du-cormier.bzh",
@@ -3718,6 +5599,13 @@
 "type": "agendas",
 "voie": "interface",
 "debut": "date_de_debut"
+},
+{
+"insee": "35289",
+"nom": "Saint-Malo-de-Phily",
+"site": "https://www.saintmalodephily.fr",
+"forme": "creasit",
+"n": 6
 },
 {
 "insee": "35296",
@@ -3745,6 +5633,13 @@
 "site": "https://www.saintouendesalleux.fr",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "35311",
+"nom": "Saint-Séglin",
+"site": "https://www.saint-seglin.fr",
+"forme": "creasit",
+"n": 1
 },
 {
 "insee": "35312",
@@ -3785,6 +5680,14 @@
 "forme": "creasit"
 },
 {
+"insee": "35356",
+"nom": "Vignoc",
+"site": "https://vignoc.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "35363",
 "nom": "Pont-Péan",
 "site": "https://www.pontpean.fr",
@@ -3808,6 +5711,14 @@
 "forme": "tribe"
 },
 {
+"insee": "36055",
+"nom": "Clion",
+"site": "https://clion-sur-indre.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "36062",
 "nom": "Cuzion",
 "site": "https://cuzion.fr",
@@ -3824,6 +5735,14 @@
 "nom": "Montgivray",
 "site": "https://montgivray.fr",
 "forme": "tribe"
+},
+{
+"insee": "36188",
+"nom": "Saint-Cyran-du-Jambot",
+"site": "https://saint-cyran-du-jambot.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "36239",
@@ -3853,6 +5772,12 @@
 "site": "https://avrillelesponceaux.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "37024",
+"nom": "Benais",
+"site": "https://www.benais.fr",
+"forme": "tribe"
 },
 {
 "insee": "37031",
@@ -3945,6 +5870,15 @@
 "n": 1
 },
 {
+"insee": "37130",
+"nom": "Ligueil",
+"site": "https://www.ville-ligueil.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "37134",
 "nom": "Louans",
 "site": "https://louans.eu",
@@ -3957,6 +5891,14 @@
 "nom": "Lublé",
 "site": "https://luble.fr",
 "forme": "tribe"
+},
+{
+"insee": "37141",
+"nom": "Luzillé",
+"site": "https://www.luzille.fr",
+"forme": "wp",
+"type": "event",
+"voie": "fiches"
 },
 {
 "insee": "37146",
@@ -3985,6 +5927,23 @@
 "voie": "flux"
 },
 {
+"insee": "37177",
+"nom": "Orbigny",
+"site": "https://www.orbigny.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "37185",
+"nom": "Pocé-sur-Cisse",
+"site": "https://poce-sur-cisse.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "37198",
 "nom": "Rillé",
 "site": "https://www.rille.fr",
@@ -3995,6 +5954,14 @@
 "nom": "Saint-Branchs",
 "site": "https://www.saint-branchs.fr",
 "forme": "tribe"
+},
+{
+"insee": "37213",
+"nom": "Saint-Christophe-sur-le-Nais",
+"site": "http://www.mairie-saintchristophesurlenais.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "37216",
@@ -4024,6 +5991,12 @@
 "insee": "37241",
 "nom": "Savigné-sur-Lathan",
 "site": "https://savignesurlathan.fr",
+"forme": "tribe"
+},
+{
+"insee": "37242",
+"nom": "Savigny-en-Véron",
+"site": "https://mairie-savignyenveron.fr",
 "forme": "tribe"
 },
 {
@@ -4075,12 +6048,33 @@
 "forme": "tribe"
 },
 {
+"insee": "38015",
+"nom": "Artas",
+"site": "https://artas-mairie.neopse-site.com",
+"forme": "neopse",
+"agenda": "https://artas-mairie.neopse-site.com/fr/ev/2207857/agenda-1434"
+},
+{
+"insee": "38017",
+"nom": "Assieu",
+"site": "https://www.mairie-assieu.com",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "38045",
 "nom": "Biviers",
 "site": "https://mairie-biviers.fr",
 "forme": "neopse",
 "agenda": "https://mairie-biviers.fr/fr/ev/727105/agenda-des-manifestations-9",
 "n": 2
+},
+{
+"insee": "38054",
+"nom": "Bouvesse-Quirieu",
+"site": "https://bouvessequirieu.com",
+"forme": "tribe"
 },
 {
 "insee": "38072",
@@ -4090,6 +6084,22 @@
 "type": "event_listing",
 "voie": "flux",
 "agenda": "https://www.mairie-chanas.fr/?feed=event_feed"
+},
+{
+"insee": "38087",
+"nom": "Chasse-sur-Rhône",
+"site": "https://www.chasse-sur-rhone.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "38097",
+"nom": "Chavanoz",
+"site": "https://ville-chavanoz.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "38106",
@@ -4104,6 +6114,15 @@
 "site": "https://corbelin.fr",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "38130",
+"nom": "La Côte-Saint-André",
+"site": "http://www.lacotesaintandre.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "interface",
+"debut": "_piecal_start_date"
 },
 {
 "insee": "38140",
@@ -4129,6 +6148,14 @@
 "site": "https://www.eybens.fr",
 "forme": "fiches",
 "agenda": "https://www.eybens.fr/4-agendas.htm"
+},
+{
+"insee": "38161",
+"nom": "Faramans",
+"site": "https://faramans.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "38166",
@@ -4161,6 +6188,13 @@
 "agenda": "https://janneyrias.fr/fr/ev/1214657/agenda-859"
 },
 {
+"insee": "38206",
+"nom": "Laval-en-Belledonne",
+"site": "https://www.laval-en-belledonne.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "38229",
 "nom": "Meylan",
 "site": "https://www.meylan.fr",
@@ -4183,6 +6217,21 @@
 "agenda": "https://optevoz.fr/fr/ev/518780/calendrier-des-fetes"
 },
 {
+"insee": "38288",
+"nom": "Oytier-Saint-Oblas",
+"site": "https://www.oytier.fr",
+"forme": "wp",
+"type": "events",
+"voie": "fiches"
+},
+{
+"insee": "38303",
+"nom": "La Pierre",
+"site": "https://mairie-lapierre.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "38308",
 "nom": "Plan",
 "site": "https://www.mairie-plan.fr",
@@ -4195,6 +6244,15 @@
 "forme": "neopse",
 "agenda": "https://mairiereventinvaugris.fr/fr/ev/1076064/agenda-782",
 "n": 2
+},
+{
+"insee": "38349",
+"nom": "Sablons",
+"site": "https://www.commune-sablons.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "38352",
@@ -4225,6 +6283,14 @@
 "n": 1
 },
 {
+"insee": "38399",
+"nom": "Saint-Jean-de-Bournay",
+"site": "https://saintjeandebournay.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
+},
+{
 "insee": "38415",
 "nom": "Saint-Marcel-Bel-Accueil",
 "site": "https://saintmarcelbelaccueil.fr",
@@ -4244,6 +6310,12 @@
 "site": "https://www.st-quentin-fallavier.fr",
 "forme": "fiches",
 "agenda": "https://www.st-quentin-fallavier.fr/34-agenda.htm"
+},
+{
+"insee": "38462",
+"nom": "Saint-Théoffrey",
+"site": "https://www.saint-theoffrey.fr",
+"forme": "tribe"
 },
 {
 "insee": "38464",
@@ -4281,6 +6353,14 @@
 "agenda": "https://www.latronche.fr/118-agenda.htm"
 },
 {
+"insee": "38530",
+"nom": "Vaulx-Milieu",
+"site": "https://www.vaulx-milieu.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "38537",
 "nom": "La Verpillière",
 "site": "https://www.laverpilliere.fr",
@@ -4293,6 +6373,14 @@
 "site": "https://commune-vertrieu.fr",
 "forme": "neopse",
 "agenda": "https://commune-vertrieu.fr/fr/ev/1307828/agenda-917"
+},
+{
+"insee": "38540",
+"nom": "Veurey-Voroize",
+"site": "https://www.veurey-voroize.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "38546",
@@ -4313,6 +6401,12 @@
 "site": "https://commune-vourey.fr",
 "forme": "tribe",
 "n": 4
+},
+{
+"insee": "39006",
+"nom": "Aiglepierre",
+"site": "https://aiglepierre.fr",
+"forme": "tribe"
 },
 {
 "insee": "39097",
@@ -4342,6 +6436,13 @@
 "n": 2
 },
 {
+"insee": "39297",
+"nom": "Longchaumois",
+"site": "https://longchaumois.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "39300",
 "nom": "Lons-le-Saunier",
 "site": "https://lonslesaunier.fr",
@@ -4349,6 +6450,28 @@
 "type": "agenda",
 "voie": "interface",
 "debut": "date_from"
+},
+{
+"insee": "39345",
+"nom": "Monnières",
+"site": "https://www.monnieres39.fr",
+"forme": "tribe"
+},
+{
+"insee": "39400",
+"nom": "Our",
+"site": "https://our39.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://our39.fr/?feed=event_feed"
+},
+{
+"insee": "39441",
+"nom": "Prémanon",
+"site": "https://www.premanon.com",
+"forme": "tribe",
+"n": 3
 },
 {
 "insee": "39447",
@@ -4371,6 +6494,12 @@
 "n": 4
 },
 {
+"insee": "39522",
+"nom": "Supt",
+"site": "https://www.supt.fr",
+"forme": "tribe"
+},
+{
 "insee": "39546",
 "nom": "Vaudrey",
 "site": "https://vaudrey.fr",
@@ -4388,6 +6517,33 @@
 "site": "https://www.ondres.fr",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "40217",
+"nom": "Parentis-en-Born",
+"site": "https://www.parentis.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "40224",
+"nom": "Peyrehorade",
+"site": "https://www.peyrehorade.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "40234",
+"nom": "Pouydesseaux",
+"site": "https://www.pouydesseaux.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "event_start_date"
 },
 {
 "insee": "40254",
@@ -4411,6 +6567,14 @@
 "forme": "tribe"
 },
 {
+"insee": "41029",
+"nom": "Candé-sur-Beuvron",
+"site": "https://www.cande-sur-beuvron.com",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "41040",
 "nom": "La Chapelle-Vendômoise",
 "site": "https://www.lachapellevendomoise.fr",
@@ -4420,6 +6584,12 @@
 "insee": "41043",
 "nom": "Châtillon-sur-Cher",
 "site": "https://www.chatillon-sur-cher.fr",
+"forme": "tribe"
+},
+{
+"insee": "41051",
+"nom": "Chissay-en-Touraine",
+"site": "http://www.chissay-en-touraine.fr",
 "forme": "tribe"
 },
 {
@@ -4469,6 +6639,12 @@
 "n": 4
 },
 {
+"insee": "41172",
+"nom": "Ouzouer-le-Doyen",
+"site": "https://ouzouerledoyen.com",
+"forme": "tribe"
+},
+{
 "insee": "41173",
 "nom": "Beauce la Romaine",
 "site": "https://www.beaucelaromaine.fr",
@@ -4489,6 +6665,28 @@
 "nom": "Souvigny-en-Sologne",
 "site": "https://www.souvigny-en-sologne.fr",
 "forme": "tribe"
+},
+{
+"insee": "41276",
+"nom": "Villebarou",
+"site": "http://www.villebarou.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "42022",
+"nom": "Bonson",
+"site": "https://www.mairie-bonson.fr",
+"forme": "tribe"
+},
+{
+"insee": "42028",
+"nom": "Burdignes",
+"site": "http://www.burdignes.com",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "42050",
@@ -4527,11 +6725,25 @@
 "agenda": "https://www.ecotaylolme.fr/fr/ev/516960/agenda-431"
 },
 {
+"insee": "42103",
+"nom": "La Grand-Croix",
+"site": "https://www.lagrandcroix.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
+},
+{
 "insee": "42118",
 "nom": "Lay",
 "site": "https://villagedelay.fr",
 "forme": "neopse",
 "agenda": "https://villagedelay.fr/fr/ev/1710100/agenda-1233"
+},
+{
+"insee": "42120",
+"nom": "Lentigny",
+"site": "http://lentigny.fr",
+"forme": "tribe"
 },
 {
 "insee": "42134",
@@ -4567,9 +6779,21 @@
 "forme": "tribe"
 },
 {
+"insee": "42178",
+"nom": "Pradines",
+"site": "https://pradines-loire.fr",
+"forme": "tribe"
+},
+{
 "insee": "42189",
 "nom": "Roche-la-Molière",
 "site": "https://www.roche-la-moliere.fr",
+"forme": "tribe"
+},
+{
+"insee": "42198",
+"nom": "Saint-Alban-les-Eaux",
+"site": "https://www.saintalbanleseaux.fr",
 "forme": "tribe"
 },
 {
@@ -4577,6 +6801,21 @@
 "nom": "Sainte-Croix-en-Jarez",
 "site": "https://saintecroixenjarez.fr",
 "forme": "tribe"
+},
+{
+"insee": "42211",
+"nom": "Saint-Cyprien",
+"site": "https://www.saintcyprien.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "42215",
+"nom": "Saint-Denis-de-Cabanne",
+"site": "https://mairie-de-saint-denis-de-cabanne.neopse-site.com",
+"forme": "neopse",
+"agenda": "https://mairie-de-saint-denis-de-cabanne.neopse-site.com/fr/ev/2487331/agenda-1614",
+"n": 1
 },
 {
 "insee": "42223",
@@ -4620,6 +6859,15 @@
 "agenda": "https://www.stsauveurenrue.fr/fr/ev/1019449/agenda-749"
 },
 {
+"insee": "42305",
+"nom": "La Talaudière",
+"site": "https://www.mairie-la-talaudiere.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "archive_date"
+},
+{
 "insee": "42320",
 "nom": "Valfleury",
 "site": "https://www.valfleury.fr",
@@ -4642,11 +6890,23 @@
 "n": 4
 },
 {
+"insee": "43118",
+"nom": "Lavoûte-Chilhac",
+"site": "https://www.lavoute-chilhac.fr",
+"forme": "tribe"
+},
+{
 "insee": "43152",
 "nom": "Polignac",
 "site": "https://www.mairiedepolignac.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "43222",
+"nom": "Saint-Privat-du-Dragon",
+"site": "http://www.saintprivatdudragon.com",
+"forme": "tribe"
 },
 {
 "insee": "44001",
@@ -4711,10 +6971,47 @@
 "n": 4
 },
 {
+"insee": "44081",
+"nom": "Legé",
+"site": "https://www.ville-lege44.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
 "insee": "44082",
 "nom": "Ligné",
 "site": "https://www.ligne.fr",
 "forme": "creasit"
+},
+{
+"insee": "44085",
+"nom": "Louisfert",
+"site": "https://www.louisfert.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "44087",
+"nom": "Machecoul-Saint-Même",
+"site": "https://www.machecoul-saint-meme.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
+"insee": "44097",
+"nom": "Mesquer",
+"site": "https://www.mesquer-quimiac.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "44099",
+"nom": "Moisdon-la-Rivière",
+"site": "https://www.moisdon-la-riviere.fr",
+"forme": "tribe"
 },
 {
 "insee": "44102",
@@ -4793,6 +7090,12 @@
 "n": 1
 },
 {
+"insee": "44153",
+"nom": "Saint-Aubin-des-Châteaux",
+"site": "https://www.saint-aubin-des-chateaux.fr",
+"forme": "tribe"
+},
+{
 "insee": "44154",
 "nom": "Saint-Brevin-les-Pins",
 "site": "https://www.saint-brevin.fr",
@@ -4805,6 +7108,15 @@
 "forme": "neopse",
 "agenda": "https://corcoue-sur-logne.fr/fr/ev/1251213/agenda-882",
 "n": 1
+},
+{
+"insee": "44157",
+"nom": "Saint-Étienne-de-Mer-Morte",
+"site": "https://www.saintetiennedemermorte.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "44161",
@@ -4844,6 +7156,14 @@
 "forme": "creasit"
 },
 {
+"insee": "44184",
+"nom": "Saint-Nazaire",
+"site": "https://www.saintnazaire.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
 "insee": "44188",
 "nom": "Saint-Philbert-de-Grand-Lieu",
 "site": "https://www.stphilbert.fr",
@@ -4854,6 +7174,21 @@
 "nom": "Sainte-Reine-de-Bretagne",
 "site": "https://www.sainte-reine-de-bretagne.fr",
 "forme": "creasit"
+},
+{
+"insee": "44199",
+"nom": "Soudan",
+"site": "http://www.communedesoudan44110.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "44201",
+"nom": "Sucé-sur-Erdre",
+"site": "https://suce-sur-erdre.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "44208",
@@ -4885,6 +7220,13 @@
 "nom": "La Grigonnais",
 "site": "https://www.lagrigonnais.fr",
 "forme": "creasit"
+},
+{
+"insee": "45008",
+"nom": "Artenay",
+"site": "https://www.ville-artenay.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "45020",
@@ -4987,6 +7329,14 @@
 "voie": "flux"
 },
 {
+"insee": "45173",
+"nom": "Jargeau",
+"site": "https://www.jargeau.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "45185",
 "nom": "Lombreuil",
 "site": "https://www.lombreuil.fr",
@@ -5027,10 +7377,34 @@
 "forme": "tribe"
 },
 {
+"insee": "45284",
+"nom": "Saint-Jean-de-Braye",
+"site": "https://www.saintjeandebraye.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
 "insee": "45296",
 "nom": "Saint-Péravy-la-Colombe",
 "site": "https://www.saintperavylacolombe.fr",
 "forme": "tribe"
+},
+{
+"insee": "45298",
+"nom": "Saint-Pryvé-Saint-Mesmin",
+"site": "https://www.saint-pryve.com",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "45326",
+"nom": "Tournoisis",
+"site": "https://mairie-tournoisis.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "46102",
@@ -5045,6 +7419,14 @@
 "site": "https://fontanes.net",
 "forme": "tribe",
 "n": 4
+},
+{
+"insee": "46148",
+"nom": "Lalbenque",
+"site": "https://lalbenque.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "46180",
@@ -5098,11 +7480,24 @@
 "forme": "tribe"
 },
 {
+"insee": "47065",
+"nom": "Clairac",
+"site": "https://clairac.com",
+"forme": "tribe"
+},
+{
 "insee": "47068",
 "nom": "Cocumont",
 "site": "https://www.cocumont.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "47078",
+"nom": "Damazan",
+"site": "https://damazan.fr",
+"forme": "tribe",
+"n": 3
 },
 {
 "insee": "47088",
@@ -5166,10 +7561,24 @@
 "forme": "tribe"
 },
 {
+"insee": "47233",
+"nom": "Sainte-Bazeille",
+"site": "https://www.mairie-saintebazeille.fr",
+"forme": "tribe"
+},
+{
 "insee": "47234",
 "nom": "Saint-Caprais-de-Lerm",
 "site": "https://saintcapraisdelerm.fr",
 "forme": "tribe"
+},
+{
+"insee": "47239",
+"nom": "Saint-Étienne-de-Fougères",
+"site": "https://www.saintetiennedefougeres.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "47257",
@@ -5224,6 +7633,14 @@
 "nom": "Arzenc-de-Randon",
 "site": "https://www.arzenc-de-randon.fr",
 "forme": "tribe"
+},
+{
+"insee": "48009",
+"nom": "Peyre en Aubrac",
+"site": "https://peyreenaubrac.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "48019",
@@ -5331,6 +7748,18 @@
 "forme": "creasit"
 },
 {
+"insee": "49058",
+"nom": "Les Cerqueux",
+"site": "https://www.lescerqueux.fr",
+"forme": "tribe"
+},
+{
+"insee": "49070",
+"nom": "Chanteloup-les-Bois",
+"site": "https://www.chantelouplesbois.fr",
+"forme": "tribe"
+},
+{
 "insee": "49086",
 "nom": "Terranjou",
 "site": "https://mairie-terranjou.fr",
@@ -5342,6 +7771,22 @@
 "nom": "Cheffes",
 "site": "https://cheffes.fr",
 "forme": "tribe"
+},
+{
+"insee": "49125",
+"nom": "Doué-en-Anjou",
+"site": "https://www.doue-en-anjou.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "49127",
+"nom": "Durtal",
+"site": "https://www.ville-durtal.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "49129",
@@ -5367,6 +7812,14 @@
 "nom": "Longuenée-en-Anjou",
 "site": "https://www.longuenee-en-anjou.fr",
 "forme": "creasit"
+},
+{
+"insee": "49223",
+"nom": "Mûrs-Erigné",
+"site": "http://www.murs-erigne.fr",
+"forme": "ical",
+"agenda": "http://www.murs-erigne.fr/events.ics",
+"n": 36
 },
 {
 "insee": "49241",
@@ -5408,6 +7861,13 @@
 "voie": "flux"
 },
 {
+"insee": "49306",
+"nom": "Saint-Martin-du-Fouilloux",
+"site": "https://www.saintmartindufouilloux49.fr",
+"forme": "tribe",
+"n": 6
+},
+{
 "insee": "49307",
 "nom": "Loire-Authion",
 "site": "https://www.loire-authion.fr",
@@ -5441,6 +7901,19 @@
 "n": 8
 },
 {
+"insee": "49352",
+"nom": "Toutlemonde",
+"site": "https://www.toutlemonde.fr",
+"forme": "tribe"
+},
+{
+"insee": "49371",
+"nom": "Vezins",
+"site": "https://www.mairie-de-vezins.com",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "50025",
 "nom": "Avranches",
 "site": "https://www.avranches.fr",
@@ -5463,9 +7936,30 @@
 "debut": "debut_num"
 },
 {
+"insee": "50083",
+"nom": "Bricquebosq",
+"site": "https://www.bricqueboscq.fr",
+"forme": "tribe"
+},
+{
 "insee": "50099",
 "nom": "Carentan-les-Marais",
 "site": "https://carentanlesmarais.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "50168",
+"nom": "Ducey-Les Chéris",
+"site": "https://ducey.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "50200",
+"nom": "Ger",
+"site": "https://www.commune-ger50.fr",
 "forme": "tribe",
 "n": 1
 },
@@ -5475,6 +7969,13 @@
 "site": "https://gouville-sur-mer.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "50237",
+"nom": "La Haye-Pesnel",
+"site": "https://lahayepesnel.fr",
+"forme": "tribe",
+"n": 2
 },
 {
 "insee": "50267",
@@ -5500,6 +8001,13 @@
 "n": 1
 },
 {
+"insee": "50393",
+"nom": "Percy-en-Normandie",
+"site": "https://percyennormandie.fr",
+"forme": "tribe",
+"n": 2
+},
+{
 "insee": "50394",
 "nom": "Périers",
 "site": "https://www.ville-periers.fr",
@@ -5523,6 +8031,13 @@
 "insee": "50444",
 "nom": "Saint-Amand-Villages",
 "site": "https://www.saint-amand-villages.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "50474",
+"nom": "Saint-Georges-de-Rouelley",
+"site": "https://www.saintgeorgesderouelley.fr",
 "forme": "tribe",
 "n": 1
 },
@@ -5554,16 +8069,38 @@
 "agenda": "https://www.saintloup50.fr/fr/ev/1761866/agenda-1207"
 },
 {
+"insee": "50531",
+"nom": "Saint-Ovin",
+"site": "https://www.saint-ovin.fr",
+"forme": "tribe"
+},
+{
 "insee": "50536",
 "nom": "Saint-Pierre-d'Arthéglise",
 "site": "https://stpierredartheglise.fr",
 "forme": "tribe"
 },
 {
+"insee": "50582",
+"nom": "Sourdeval",
+"site": "https://sourdeval.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "50594",
 "nom": "Teurthéville-Hague",
 "site": "https://www.teurtheville-hague.fr",
 "forme": "tribe"
+},
+{
+"insee": "50601",
+"nom": "Torigny-les-Villes",
+"site": "https://torignylesvilles.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "51028",
@@ -5589,6 +8126,14 @@
 "site": "https://ville-betheny.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "51115",
+"nom": "Champfleury",
+"site": "https://www.champfleury.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "51118",
@@ -5625,11 +8170,29 @@
 "forme": "tribe"
 },
 {
+"insee": "51267",
+"nom": "Germigny",
+"site": "https://www.germigny51.fr",
+"forme": "tribe"
+},
+{
 "insee": "51282",
 "nom": "Gueux",
 "site": "https://gueux.fr",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "51289",
+"nom": "Heiltz-le-Maurupt",
+"site": "https://www.heiltz-le-maurupt.fr",
+"forme": "tribe"
+},
+{
+"insee": "51308",
+"nom": "Jonchery-sur-Vesle",
+"site": "http://www.joncherysurvesle.com",
+"forme": "tribe"
 },
 {
 "insee": "51329",
@@ -5651,12 +8214,24 @@
 "forme": "tribe"
 },
 {
+"insee": "51572",
+"nom": "Tilloy-et-Bellay",
+"site": "https://www.tilloy-et-bellay.fr",
+"forme": "tribe"
+},
+{
 "insee": "51573",
 "nom": "Tinqueux",
 "site": "https://ville-tinqueux.fr",
 "forme": "wp",
 "type": "lsvrevent",
 "voie": "flux"
+},
+{
+"insee": "51597",
+"nom": "Vauciennes",
+"site": "https://www.vauciennes.fr",
+"forme": "tribe"
 },
 {
 "insee": "52093",
@@ -5667,6 +8242,15 @@
 "n": 2
 },
 {
+"insee": "52121",
+"nom": "Chaumont",
+"site": "https://www.ville-chaumont.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "52182",
 "nom": "Éclaron-Braucourt-Sainte-Livière",
 "site": "https://www.eclaron-braucourt-steliviere.fr",
@@ -5674,9 +8258,23 @@
 "agenda": "https://www.eclaron-braucourt-steliviere.fr/fr/ev/1603695/agenda-1107"
 },
 {
+"insee": "52240",
+"nom": "Heuilley-le-Grand",
+"site": "https://heuilley-le-grand.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "52269",
 "nom": "Langres",
 "site": "https://langres.fr",
+"forme": "tribe"
+},
+{
+"insee": "52456",
+"nom": "Saint-Urbain-Maconcourt",
+"site": "https://www.saint-urbain-maconcourt.fr",
 "forme": "tribe"
 },
 {
@@ -5686,10 +8284,34 @@
 "forme": "tribe"
 },
 {
+"insee": "52550",
+"nom": "Wassy",
+"site": "https://www.wassy.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
+},
+{
 "insee": "53007",
 "nom": "Argentré",
 "site": "https://www.argentre.fr",
 "forme": "tribe"
+},
+{
+"insee": "53026",
+"nom": "Beaulieu-sur-Oudon",
+"site": "https://beaulieu-sur-oudon.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "53049",
+"nom": "Châlons-du-Maine",
+"site": "https://chalonsdumaine.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "53097",
@@ -5705,6 +8327,12 @@
 "nom": "L'Huisserie",
 "site": "https://www.lhuisserie.fr",
 "forme": "creasit"
+},
+{
+"insee": "53121",
+"nom": "Javron-les-Chapelles",
+"site": "https://www.javronleschapelles.fr",
+"forme": "tribe"
 },
 {
 "insee": "53124",
@@ -5727,6 +8355,15 @@
 "n": 1
 },
 {
+"insee": "53245",
+"nom": "Saint-Pierre-des-Landes",
+"site": "https://www.saintpierredeslandes.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "54012",
 "nom": "Amance",
 "site": "https://www.amance.fr",
@@ -5746,10 +8383,24 @@
 "forme": "tribe"
 },
 {
+"insee": "54269",
+"nom": "Hudiviller",
+"site": "https://www.hudiviller.fr",
+"forme": "tribe"
+},
+{
 "insee": "54296",
 "nom": "Laneuvelotte",
 "site": "https://laneuvelotte.fr",
 "forme": "tribe"
+},
+{
+"insee": "54311",
+"nom": "Lenoncourt",
+"site": "https://www.lenoncourt.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "54329",
@@ -5772,10 +8423,32 @@
 "forme": "tribe"
 },
 {
+"insee": "54382",
+"nom": "Mont-Saint-Martin",
+"site": "https://mairie-montsaintmartin.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "54397",
+"nom": "Neuves-Maisons",
+"site": "https://www.neuves-maisons.fr",
+"forme": "tribe"
+},
+{
 "insee": "54533",
 "nom": "Trieux",
 "site": "https://trieux.net",
 "forme": "tribe"
+},
+{
+"insee": "54549",
+"nom": "Varangéville",
+"site": "https://www.varangeville.fr",
+"forme": "wp",
+"type": "evenements",
+"voie": "flux"
 },
 {
 "insee": "54593",
@@ -5845,6 +8518,28 @@
 "agenda": "https://www.campeneac.fr/fr/ev/569038/agenda-464"
 },
 {
+"insee": "56050",
+"nom": "La Croix-Helléan",
+"site": "https://www.lacroixhellean.bzh",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
+},
+{
+"insee": "56083",
+"nom": "Hennebont",
+"site": "https://www.hennebont.bzh",
+"forme": "tribe"
+},
+{
+"insee": "56089",
+"nom": "Inguiniel",
+"site": "https://www.inguiniel.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "56090",
 "nom": "Inzinzac-Lochrist",
 "site": "https://inzinzac-lochrist.fr",
@@ -5880,6 +8575,13 @@
 "n": 4
 },
 {
+"insee": "56122",
+"nom": "Loyat",
+"site": "https://www.loyat.fr",
+"forme": "neopse",
+"agenda": "https://www.loyat.fr/fr/ev/1515893/agenda-1051"
+},
+{
 "insee": "56132",
 "nom": "Meucon",
 "site": "https://www.meucon.fr",
@@ -5896,6 +8598,14 @@
 "nom": "Nivillac",
 "site": "https://www.nivillac.fr",
 "forme": "tribe"
+},
+{
+"insee": "56160",
+"nom": "Pleugriffet",
+"site": "https://pleugriffet.bzh",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "56161",
@@ -5923,10 +8633,24 @@
 "debut": "_agm_debut"
 },
 {
+"insee": "56195",
+"nom": "La Roche-Bernard",
+"site": "http://www.laroche-bernard.com",
+"forme": "tribe"
+},
+{
 "insee": "56196",
 "nom": "Rochefort-en-Terre",
 "site": "https://www.rochefort-en-terre.fr",
 "forme": "creasit"
+},
+{
+"insee": "56198",
+"nom": "Rohan",
+"site": "https://communederohan.bzh",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "56205",
@@ -5943,11 +8667,35 @@
 "forme": "creasit"
 },
 {
+"insee": "56207",
+"nom": "Saint-Barthélemy",
+"site": "https://saint-barthelemy56.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "56214",
 "nom": "Saint-Gildas-de-Rhuys",
 "site": "https://www.saint-gildas-de-rhuys.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "56215",
+"nom": "Saint-Gonnery",
+"site": "https://stgonnery.bzh",
+"forme": "neopse",
+"agenda": "https://stgonnery.bzh/fr/ev/1244453/agenda-878",
+"n": 2
+},
+{
+"insee": "56220",
+"nom": "Sainte-Hélène",
+"site": "https://saintehelenesurmer.bzh",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "56224",
@@ -5975,6 +8723,29 @@
 "forme": "creasit"
 },
 {
+"insee": "56245",
+"nom": "Silfiac",
+"site": "https://www.silfiac.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "56251",
+"nom": "Theix-Noyalo",
+"site": "https://www.theix-noyalo.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "56255",
+"nom": "Treffléan",
+"site": "http://www.trefflean.com",
+"forme": "tribe"
+},
+{
 "insee": "56259",
 "nom": "La Trinité-Surzur",
 "site": "https://www.latrinitesurzur.fr",
@@ -5991,6 +8762,12 @@
 "insee": "57012",
 "nom": "Algrange",
 "site": "https://ville-algrange.fr",
+"forme": "tribe"
+},
+{
+"insee": "57076",
+"nom": "Beyren-lès-Sierck",
+"site": "https://beyren-gandren.fr",
 "forme": "tribe"
 },
 {
@@ -6038,6 +8815,22 @@
 "n": 1
 },
 {
+"insee": "57370",
+"nom": "Kœnigsmacker",
+"site": "https://mairie-koenigsmacker.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
+},
+{
+"insee": "57426",
+"nom": "Luttange",
+"site": "https://mairie.luttange.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "57443",
 "nom": "Marange-Silvange",
 "site": "https://ville-marange-silvange.fr",
@@ -6064,6 +8857,15 @@
 "nom": "Montbronn",
 "site": "https://www.montbronn.fr",
 "forme": "tribe"
+},
+{
+"insee": "57480",
+"nom": "Montigny-lès-Metz",
+"site": "https://www.montigny-les-metz.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "interface",
+"debut": "meta_start_date"
 },
 {
 "insee": "57484",
@@ -6093,6 +8895,14 @@
 "n": 7
 },
 {
+"insee": "57630",
+"nom": "Sarrebourg",
+"site": "https://www.sarrebourg.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "57660",
 "nom": "Stiring-Wendel",
 "site": "https://www.stiring-wendel.fr",
@@ -6101,9 +8911,30 @@
 "voie": "flux"
 },
 {
+"insee": "57678",
+"nom": "Tressange",
+"site": "https://tressange.fr",
+"forme": "neopse",
+"agenda": "https://tressange.fr/fr/ev/1035751/agenda-759",
+"n": 2
+},
+{
 "insee": "57738",
 "nom": "Waldhouse",
 "site": "https://www.waldhouse.fr",
+"forme": "tribe"
+},
+{
+"insee": "57742",
+"nom": "Walscheid",
+"site": "https://walscheid.com",
+"forme": "tribe",
+"n": 7
+},
+{
+"insee": "57750",
+"nom": "Wœlfling-lès-Sarreguemines",
+"site": "https://www.woelfling.fr",
 "forme": "tribe"
 },
 {
@@ -6114,10 +8945,24 @@
 "n": 6
 },
 {
+"insee": "58007",
+"nom": "Annay",
+"site": "https://www.mairie-annay58.fr",
+"forme": "tribe"
+},
+{
 "insee": "58065",
 "nom": "Châtillon-en-Bazois",
 "site": "https://www.ville-chatillon-en-bazois.fr",
 "forme": "tribe"
+},
+{
+"insee": "58079",
+"nom": "Clamecy",
+"site": "https://www.clamecy.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "58086",
@@ -6142,6 +8987,14 @@
 "n": 1
 },
 {
+"insee": "58129",
+"nom": "Gouloux",
+"site": "https://gouloux.com",
+"forme": "wp",
+"type": "eventkoi_event",
+"voie": "fiches"
+},
+{
 "insee": "58144",
 "nom": "Livry",
 "site": "https://livry.fr",
@@ -6164,6 +9017,26 @@
 "nom": "Saint-Honoré-les-Bains",
 "site": "https://www.st-honore-les-bains.com",
 "forme": "tribe"
+},
+{
+"insee": "58309",
+"nom": "Villapourçon",
+"site": "https://www.xn--villapouron-u9a.fr",
+"forme": "tribe"
+},
+{
+"insee": "59004",
+"nom": "Aix-en-Pévèle",
+"site": "https://www.aixenpevele.fr",
+"forme": "tribe"
+},
+{
+"insee": "59005",
+"nom": "Allennes-les-Marais",
+"site": "https://www.ville.allennes.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "59022",
@@ -6214,6 +9087,13 @@
 "n": 1
 },
 {
+"insee": "59120",
+"nom": "Caëstre",
+"site": "https://www.caestre.fr",
+"forme": "neopse",
+"agenda": "https://www.caestre.fr/fr/ev/1805156/agenda-1236"
+},
+{
 "insee": "59133",
 "nom": "Carnin",
 "site": "https://www.carnin.fr",
@@ -6239,6 +9119,22 @@
 "forme": "tribe"
 },
 {
+"insee": "59163",
+"nom": "Croix",
+"site": "https://www.ville-croix.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
+},
+{
+"insee": "59173",
+"nom": "Deûlémont",
+"site": "https://www.deulemont.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "59187",
 "nom": "Éclaibes",
 "site": "https://www.commune-eclaibes.fr",
@@ -6258,6 +9154,12 @@
 "site": "https://www.ville-feignies.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "59238",
+"nom": "Flines-lès-Mortagne",
+"site": "https://flines-lez-mortagne.fr",
+"forme": "tribe"
 },
 {
 "insee": "59244",
@@ -6295,10 +9197,40 @@
 "n": 4
 },
 {
+"insee": "59330",
+"nom": "Landas",
+"site": "https://www.mairie-landas.fr",
+"forme": "tribe"
+},
+{
+"insee": "59332",
+"nom": "Lannoy",
+"site": "https://ville-lannoy.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "59340",
+"nom": "Leffrinckoucke",
+"site": "https://leffrinckoucke.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
 "insee": "59345",
 "nom": "Lewarde",
 "site": "https://www.ville-lewarde.fr",
 "forme": "tribe"
+},
+{
+"insee": "59365",
+"nom": "Louvroil",
+"site": "https://www.louvroil.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "59366",
@@ -6316,11 +9248,33 @@
 "n": 1
 },
 {
+"insee": "59386",
+"nom": "Marquette-lez-Lille",
+"site": "https://www.marquettelezlille.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
+"insee": "59403",
+"nom": "Millonfosse",
+"site": "https://www.millonfosse.fr",
+"forme": "tribe"
+},
+{
 "insee": "59409",
 "nom": "Monchecourt",
 "site": "https://www.monchecourt.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "59466",
+"nom": "Pont-à-Marcq",
+"site": "https://ville-pontamarcq.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "59476",
@@ -6347,6 +9301,12 @@
 "site": "https://www.ville-roostwarendin.fr",
 "forme": "creasit",
 "n": 1
+},
+{
+"insee": "59513",
+"nom": "Roucourt",
+"site": "http://www.roucourt.fr",
+"forme": "tribe"
 },
 {
 "insee": "59516",
@@ -6378,6 +9338,14 @@
 "n": 1
 },
 {
+"insee": "59566",
+"nom": "Sequedin",
+"site": "https://www.sequedin.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "59571",
 "nom": "Solesmes",
 "site": "https://www.solesmes.fr",
@@ -6401,6 +9369,21 @@
 "agenda": "https://www.ville-tcv.fr/?feed=event_feed"
 },
 {
+"insee": "59590",
+"nom": "Thiennes",
+"site": "https://www.thiennes.fr",
+"forme": "neopse",
+"agenda": "https://www.thiennes.fr/fr/ev/2390793/agenda-1548"
+},
+{
+"insee": "59598",
+"nom": "Toufflers",
+"site": "https://toufflers.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "59605",
 "nom": "Uxem",
 "site": "https://www.uxem.fr",
@@ -6418,6 +9401,12 @@
 "insee": "59619",
 "nom": "Villereau",
 "site": "https://www.villereau.fr",
+"forme": "tribe"
+},
+{
+"insee": "59627",
+"nom": "Villers-Sire-Nicole",
+"site": "https://www.villers-sire-nicole.fr",
 "forme": "tribe"
 },
 {
@@ -6463,6 +9452,24 @@
 "agenda": "https://auchylamontagne.fr/fr/ev/2279201/les-evenements-a-venir-5"
 },
 {
+"insee": "60068",
+"nom": "Béthisy-Saint-Pierre",
+"site": "https://www.bethisysaintpierre.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "60070",
+"nom": "Bienville",
+"site": "https://www.bienville60.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "60082",
 "nom": "Bonneuil-les-Eaux",
 "site": "https://www.bonneuil-les-eaux.fr",
@@ -6478,12 +9485,27 @@
 "n": 1
 },
 {
+"insee": "60117",
+"nom": "Bussy",
+"site": "https://bussy.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
+},
+{
 "insee": "60122",
 "nom": "Campeaux",
 "site": "https://www.campeaux.fr",
 "forme": "neopse",
 "agenda": "https://www.campeaux.fr/fr/ev/2503061/les-evenements-a-venir-7",
 "n": 1
+},
+{
+"insee": "60125",
+"nom": "Canly",
+"site": "https://www.canly.fr",
+"forme": "tribe",
+"n": 5
 },
 {
 "insee": "60131",
@@ -6520,6 +9542,15 @@
 "n": 1
 },
 {
+"insee": "60151",
+"nom": "Choisy-au-Bac",
+"site": "https://www.choisyaubac.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "60153",
 "nom": "Choqueuse-les-Bénards",
 "site": "https://www.choqueuse-les-benards.fr",
@@ -6542,6 +9573,15 @@
 "agenda": "https://www.conteville60.fr/fr/ev/1438218/les-evenements-a-venir-15"
 },
 {
+"insee": "60169",
+"nom": "Courcelles-lès-Gisors",
+"site": "https://www.courcelleslesgisors.fr",
+"forme": "wp",
+"type": "mairie_evenement",
+"voie": "interface",
+"debut": "_mairie_debut"
+},
+{
 "insee": "60199",
 "nom": "Doméliers",
 "site": "https://www.domeliers.fr",
@@ -6557,6 +9597,20 @@
 "n": 1
 },
 {
+"insee": "60233",
+"nom": "Feuquières",
+"site": "https://feuquieres.fr",
+"forme": "neopse",
+"agenda": "https://feuquieres.fr/fr/ev/2425399/les-evenements-a-venir-4",
+"n": 3
+},
+{
+"insee": "60234",
+"nom": "Fitz-James",
+"site": "https://www.commune-fitz-james.fr",
+"forme": "tribe"
+},
+{
 "insee": "60239",
 "nom": "Fleury",
 "site": "https://www.fleury60.fr",
@@ -6570,6 +9624,12 @@
 "site": "https://www.fontaine-bonneleau.fr",
 "forme": "neopse",
 "agenda": "https://www.fontaine-bonneleau.fr/fr/ev/1313093/les-evenements-a-venir-9"
+},
+{
+"insee": "60245",
+"nom": "Formerie",
+"site": "https://www.formerie.fr",
+"forme": "tribe"
 },
 {
 "insee": "60261",
@@ -6594,9 +9654,42 @@
 "agenda": "https://gouy-les-groseillers.fr/fr/ev/1321023/agenda-926"
 },
 {
+"insee": "60325",
+"nom": "Jaux",
+"site": "https://www.jaux.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "60326",
+"nom": "Jonquières",
+"site": "https://www.jonquieres60.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "60330",
 "nom": "Laboissière-en-Thelle",
 "site": "https://www.laboissiere-en-thelle.fr",
+"forme": "tribe"
+},
+{
+"insee": "60337",
+"nom": "Lachelle",
+"site": "https://www.lachelle.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "60350",
+"nom": "Lassigny",
+"site": "https://www.lassigny.fr",
 "forme": "tribe"
 },
 {
@@ -6612,6 +9705,36 @@
 "site": "https://luchy.fr",
 "forme": "neopse",
 "agenda": "https://luchy.fr/fr/ev/2449527/les-evenements-a-venir-6"
+},
+{
+"insee": "60377",
+"nom": "Maisoncelle-Tuilerie",
+"site": "https://maisoncelletuilerie.fr",
+"forme": "neopse",
+"agenda": "https://maisoncelletuilerie.fr/fr/ev/1588394/lagenda-de-la-commune"
+},
+{
+"insee": "60392",
+"nom": "Mélicocq",
+"site": "https://melicocq.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "60404",
+"nom": "Mogneville",
+"site": "https://www.mairie-de-mogneville60.fr",
+"forme": "tribe"
+},
+{
+"insee": "60447",
+"nom": "Néry",
+"site": "https://nery.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "60451",
@@ -6642,6 +9765,20 @@
 "agenda": "https://plainville.fr/fr/ev/1567009/les-evenements-a-venir-14"
 },
 {
+"insee": "60497",
+"nom": "Le Plessier-sur-Bulles",
+"site": "http://www.leplessiersurbulles.fr",
+"forme": "tribe"
+},
+{
+"insee": "60504",
+"nom": "Ponchon",
+"site": "https://ponchon.fr",
+"forme": "ical",
+"agenda": "https://ponchon.fr/events.ics",
+"n": 1
+},
+{
 "insee": "60520",
 "nom": "Le Quesnel-Aubry",
 "site": "https://lequesnelaubry.fr",
@@ -6662,6 +9799,15 @@
 "forme": "neopse",
 "agenda": "https://www.rhuis60.fr/fr/ev/1222288/agenda-864",
 "n": 2
+},
+{
+"insee": "60540",
+"nom": "Rivecourt",
+"site": "http://www.rivecourt.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "60574",
@@ -6685,10 +9831,27 @@
 "n": 1
 },
 {
+"insee": "60581",
+"nom": "Saint-Just-en-Chaussée",
+"site": "https://saintjustenchaussee.fr",
+"forme": "neopse",
+"agenda": "https://saintjustenchaussee.fr/fr/ev/1333360/agenda-936",
+"n": 7
+},
+{
 "insee": "60585",
 "nom": "Saint-Martin-aux-Bois",
 "site": "https://www.saintmartinauxbois.fr",
 "forme": "tribe"
+},
+{
+"insee": "60600",
+"nom": "Saint-Vaast-de-Longmont",
+"site": "https://www.saintvaastdelongmont.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "60615",
@@ -6718,6 +9881,20 @@
 "agenda": "https://www.trie-chateau.fr/fr/ev/154260/agenda-140"
 },
 {
+"insee": "60682",
+"nom": "Villers-Saint-Frambourg-Ognon",
+"site": "https://villerssaintframbourgognon.fr",
+"forme": "tribe"
+},
+{
+"insee": "60686",
+"nom": "Villers-sous-Saint-Leu",
+"site": "https://villerssoussaintleu.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "60695",
 "nom": "Vineuil-Saint-Firmin",
 "site": "https://www.vineuilsaintfirmin.fr",
@@ -6729,6 +9906,13 @@
 "nom": "Berd'huis",
 "site": "https://mairie-berdhuis.fr",
 "forme": "tribe"
+},
+{
+"insee": "61079",
+"nom": "Ceton",
+"site": "https://www.ceton.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "61145",
@@ -6751,11 +9935,42 @@
 "forme": "tribe"
 },
 {
+"insee": "61339",
+"nom": "Putanges-le-Lac",
+"site": "https://www.putangeslelac.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "61341",
 "nom": "Écouves",
 "site": "https://www.commune-ecouves.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "61372",
+"nom": "Saint-Céneri-le-Gérei",
+"site": "https://www.saintceneri.org",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "61397",
+"nom": "Saint-Germain-du-Corbéis",
+"site": "http://www.stgermainducorbeis.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "61474",
+"nom": "Gouffern en Auge",
+"site": "https://www.gouffernenauge.fr",
+"forme": "tribe"
 },
 {
 "insee": "61484",
@@ -6771,6 +9986,28 @@
 "forme": "neopse",
 "agenda": "https://www.tinchebray.fr/fr/ev/1146017/agenda-820",
 "n": 1
+},
+{
+"insee": "62015",
+"nom": "Airon-Notre-Dame",
+"site": "https://www.aironnotredame.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "62019",
+"nom": "Aix-Noulette",
+"site": "http://www.aix-noulette.fr",
+"forme": "tribe"
+},
+{
+"insee": "62023",
+"nom": "Allouagne",
+"site": "https://www.ville-allouagne.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "62032",
@@ -6844,6 +10081,22 @@
 "forme": "tribe"
 },
 {
+"insee": "62235",
+"nom": "Condette",
+"site": "https://condette.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "62261",
+"nom": "Cucq",
+"site": "https://www.cucq.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
 "insee": "62271",
 "nom": "Dohem",
 "site": "https://www.dohem.fr",
@@ -6881,6 +10134,14 @@
 "nom": "Fampoux",
 "site": "https://fampoux.fr",
 "forme": "tribe"
+},
+{
+"insee": "62356",
+"nom": "Fresnicourt-le-Dolmen",
+"site": "https://www.fresnicourtledolmen.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "62367",
@@ -6995,10 +10256,26 @@
 "n": 1
 },
 {
+"insee": "62684",
+"nom": "Racquinghem",
+"site": "https://www.mairie-racquinghem.fr",
+"forme": "neopse",
+"agenda": "https://www.mairie-racquinghem.fr/fr/ev/618217/agenda-494",
+"n": 6
+},
+{
 "insee": "62711",
 "nom": "Rinxent",
 "site": "https://www.ville-rinxent.fr",
 "forme": "tribe"
+},
+{
+"insee": "62730",
+"nom": "Ruminghem",
+"site": "https://www.ruminghem.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "62735",
@@ -7066,9 +10343,31 @@
 "n": 2
 },
 {
+"insee": "62893",
+"nom": "Wimereux",
+"site": "https://www.ville-wimereux.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "62902",
 "nom": "Wizernes",
 "site": "https://www.wizernes.fr",
+"forme": "tribe"
+},
+{
+"insee": "63010",
+"nom": "Arlanc",
+"site": "https://arlanc.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "63014",
+"nom": "Aubière",
+"site": "https://ville-aubiere.fr",
 "forme": "tribe"
 },
 {
@@ -7117,6 +10416,14 @@
 "forme": "tribe"
 },
 {
+"insee": "63187",
+"nom": "Lapeyrouse",
+"site": "https://www.63lapeyrouse.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "63193",
 "nom": "Lempdes",
 "site": "https://ville-lempdes.fr",
@@ -7145,10 +10452,32 @@
 "n": 1
 },
 {
+"insee": "63236",
+"nom": "Mont-Dore",
+"site": "https://mairie-mont-dore.fr",
+"forme": "neopse",
+"agenda": "https://mairie-mont-dore.fr/fr/ev/199539/agenda-181"
+},
+{
+"insee": "63244",
+"nom": "Chambaron sur Morge",
+"site": "https://mairiechambaronsurmorge.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "63245",
 "nom": "Mozac",
 "site": "https://www.ville-mozac.com",
 "forme": "tribe"
+},
+{
+"insee": "63273",
+"nom": "Pérignat-ès-Allier",
+"site": "https://www.perignat-es-allier.fr",
+"forme": "neopse",
+"agenda": "https://www.perignat-es-allier.fr/fr/ev/1828023/agenda-1252"
 },
 {
 "insee": "63276",
@@ -7165,6 +10494,14 @@
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "63308",
+"nom": "Royat",
+"site": "https://www.royat.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "63310",
@@ -7184,6 +10521,14 @@
 "nom": "Saint-Bonnet-près-Riom",
 "site": "https://www.saint-bonnet-pres-riom.fr",
 "forme": "tribe"
+},
+{
+"insee": "63345",
+"nom": "Saint-Genès-Champanelle",
+"site": "https://saint-genes-champanelle.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "63368",
@@ -7211,6 +10556,14 @@
 "n": 9
 },
 {
+"insee": "63439",
+"nom": "Usson",
+"site": "https://www.usson.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "64009",
 "nom": "Ahetze",
 "site": "https://www.ahetze.fr",
@@ -7218,11 +10571,25 @@
 "n": 1
 },
 {
+"insee": "64035",
+"nom": "Arbonne",
+"site": "https://www.arbonne.fr",
+"forme": "tribe"
+},
+{
 "insee": "64038",
 "nom": "Arcangues",
 "site": "https://www.arcangues.fr",
 "forme": "tribe",
 "n": 8
+},
+{
+"insee": "64109",
+"nom": "Bénéjacq",
+"site": "https://benejacq.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "64119",
@@ -7245,10 +10612,32 @@
 "n": 1
 },
 {
+"insee": "64165",
+"nom": "Cardesse",
+"site": "https://cardesse.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "64168",
+"nom": "Carresse-Cassaber",
+"site": "http://www.mairie-carresse-cassaber.fr",
+"forme": "tribe"
+},
+{
 "insee": "64227",
 "nom": "Gabaston",
 "site": "https://gabaston.fr",
 "forme": "tribe"
+},
+{
+"insee": "64254",
+"nom": "Hagetaubin",
+"site": "https://www.hagetaubin.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
 },
 {
 "insee": "64256",
@@ -7285,11 +10674,25 @@
 "forme": "tribe"
 },
 {
+"insee": "64422",
+"nom": "Oloron-Sainte-Marie",
+"site": "https://www.oloron-ste-marie.fr",
+"forme": "ical",
+"agenda": "https://www.oloron-ste-marie.fr/?mec-ical-feed=1",
+"n": 1560
+},
+{
 "insee": "64483",
 "nom": "Saint-Jean-de-Luz",
 "site": "https://www.saintjeandeluz.fr",
 "forme": "tribe",
 "n": 82
+},
+{
+"insee": "64491",
+"nom": "Saint-Médard",
+"site": "https://www.saintmedard64.fr",
+"forme": "tribe"
 },
 {
 "insee": "64502",
@@ -7311,6 +10714,14 @@
 "forme": "tribe"
 },
 {
+"insee": "64546",
+"nom": "Urt",
+"site": "https://www.urt.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "65047",
 "nom": "Aureilhan",
 "site": "https://www.ville-aureilhan.fr",
@@ -7326,11 +10737,34 @@
 "agenda": "https://www.borderes-louron-ilhan.fr/fr/ev/2619255/agenda-1758"
 },
 {
+"insee": "65133",
+"nom": "Castéra-Lou",
+"site": "https://castera-lou.com",
+"forme": "wp",
+"type": "evenements",
+"voie": "fiches"
+},
+{
 "insee": "65183",
 "nom": "Galan",
 "site": "https://mairiedegalan.fr",
 "forme": "tribe",
 "n": 4
+},
+{
+"insee": "65189",
+"nom": "Gayan",
+"site": "http://www.mairie-gayan.fr",
+"forme": "tribe"
+},
+{
+"insee": "65262",
+"nom": "Larreule",
+"site": "http://www.larreule.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "http://www.larreule.fr/?feed=event_feed"
 },
 {
 "insee": "65313",
@@ -7408,12 +10842,32 @@
 "n": 1
 },
 {
+"insee": "66072",
+"nom": "Estavar",
+"site": "https://mairiedestavar.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "66088",
 "nom": "Ille-sur-Têt",
 "site": "https://www.ille-sur-tet.com",
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "66091",
+"nom": "Lamanère",
+"site": "https://lamanere.fr",
+"forme": "tribe"
+},
+{
+"insee": "66094",
+"nom": "Latour-Bas-Elne",
+"site": "http://www.latour-bas-elne.com",
+"forme": "tribe"
 },
 {
 "insee": "66096",
@@ -7448,11 +10902,35 @@
 "forme": "tribe"
 },
 {
+"insee": "66161",
+"nom": "Ria-Sirach",
+"site": "http://www.riasirach.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "66164",
+"nom": "Rivesaltes",
+"site": "http://www.rivesaltes.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
 "insee": "66172",
 "nom": "Saint-Estève",
 "site": "https://www.st-esteve.com",
 "forme": "tribe",
 "n": 10
+},
+{
+"insee": "66174",
+"nom": "Saint-Féliu-d'Avall",
+"site": "https://saintfeliu-avall.com",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "66178",
@@ -7462,9 +10940,37 @@
 "n": 3
 },
 {
+"insee": "66180",
+"nom": "Saint-Laurent-de-la-Salanque",
+"site": "https://www.saintlaurentdelasalanque.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "66181",
 "nom": "Sainte-Léocadie",
 "site": "https://sainte-leocadie.fr",
+"forme": "tribe"
+},
+{
+"insee": "66188",
+"nom": "Saint-Pierre-dels-Forcats",
+"site": "https://www.stpierreforcats.fr",
+"forme": "tribe"
+},
+{
+"insee": "66189",
+"nom": "Saleilles",
+"site": "https://www.saleilles.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
+"insee": "66190",
+"nom": "Salses-le-Château",
+"site": "https://www.salses-le-chateau.fr",
 "forme": "tribe"
 },
 {
@@ -7473,6 +10979,18 @@
 "site": "https://www.lesoler.fr",
 "forme": "tribe",
 "n": 6
+},
+{
+"insee": "66196",
+"nom": "Sorède",
+"site": "https://sorede.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "interface",
+"debut": "event-start",
+"plus": [
+"spectra_custom_meta"
+]
 },
 {
 "insee": "66210",
@@ -7495,6 +11013,35 @@
 "site": "https://www.villelongue-de-la-salanque.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "66225",
+"nom": "Villelongue-dels-Monts",
+"site": "http://www.villelongue-dels-monts.com",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "66227",
+"nom": "Villeneuve-de-la-Raho",
+"site": "https://www.villeneuvedelaraho.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
+"insee": "67001",
+"nom": "Achenheim",
+"site": "https://achenheim.fr",
+"forme": "tribe"
+},
+{
+"insee": "67037",
+"nom": "Biblisheim",
+"site": "https://www.biblisheim.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "67040",
@@ -7539,11 +11086,43 @@
 "forme": "tribe"
 },
 {
+"insee": "67090",
+"nom": "Diebolsheim",
+"site": "http://www.diebolsheim.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "67092",
+"nom": "Dieffenbach-au-Val",
+"site": "https://dieffenbach-au-val.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "67097",
 "nom": "Dingsheim",
 "site": "https://www.dingsheim.fr",
 "forme": "neopse",
 "agenda": "https://www.dingsheim.fr/fr/ev/271637/agenda-240"
+},
+{
+"insee": "67106",
+"nom": "Drusenheim",
+"site": "https://www.drusenheim.fr",
+"forme": "wp",
+"type": "manifestation",
+"voie": "flux"
+},
+{
+"insee": "67131",
+"nom": "Eschau",
+"site": "https://www.eschau.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "67140",
@@ -7556,6 +11135,13 @@
 "nom": "Fort-Louis",
 "site": "https://fort-louis.fr",
 "forme": "tribe"
+},
+{
+"insee": "67143",
+"nom": "Fouchy",
+"site": "https://fouchy.fr",
+"forme": "tribe",
+"n": 3
 },
 {
 "insee": "67146",
@@ -7588,6 +11174,14 @@
 "n": 2
 },
 {
+"insee": "67177",
+"nom": "Gunstett",
+"site": "https://www.gunstett.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "67182",
 "nom": "Hangenbieten",
 "site": "https://hangenbieten.fr",
@@ -7609,6 +11203,21 @@
 "forme": "neopse",
 "agenda": "https://www.hochfelden.fr/fr/ev/1378795/agenda-962",
 "n": 1
+},
+{
+"insee": "67247",
+"nom": "Kolbsheim",
+"site": "https://kolbsheim.fr",
+"forme": "tribe",
+"n": 4
+},
+{
+"insee": "67252",
+"nom": "Kurtzenhouse",
+"site": "https://kurtzenhouse.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "67276",
@@ -7660,6 +11269,14 @@
 "forme": "tribe"
 },
 {
+"insee": "67351",
+"nom": "Seebach",
+"site": "https://www.seebach.alsace",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "67362",
 "nom": "Orschwiller",
 "site": "https://www.mairie-orschwiller.fr",
@@ -7672,6 +11289,14 @@
 "site": "https://mairie-osthoffen.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "67382",
+"nom": "Quatzenheim",
+"site": "https://quatzenheim.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "67401",
@@ -7701,6 +11326,14 @@
 "n": 529
 },
 {
+"insee": "67478",
+"nom": "Steinbourg",
+"site": "https://steinbourg.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "67497",
 "nom": "Uhlwiller",
 "site": "https://uhlwiller.fr",
@@ -7720,6 +11353,19 @@
 "site": "https://www.weislingen.fr",
 "forme": "neopse",
 "agenda": "https://www.weislingen.fr/fr/ev/1952966/agenda-1341"
+},
+{
+"insee": "67525",
+"nom": "Westhoffen",
+"site": "https://westhoffen.com",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "67528",
+"nom": "Weyer",
+"site": "https://www.mairieweyer.fr",
+"forme": "tribe"
 },
 {
 "insee": "67550",
@@ -7744,11 +11390,43 @@
 "n": 3
 },
 {
+"insee": "68043",
+"nom": "Bollwiller",
+"site": "https://www.bollwiller.fr",
+"forme": "neopse",
+"agenda": "https://www.bollwiller.fr/fr/ev/1071371/evenements-3"
+},
+{
 "insee": "68055",
 "nom": "Bruebach",
 "site": "https://bruebach.fr",
 "forme": "neopse",
 "agenda": "https://bruebach.fr/fr/ev/1636325/agenda-1124"
+},
+{
+"insee": "68068",
+"nom": "Dannemarie",
+"site": "https://www.dannemarie.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
+},
+{
+"insee": "68072",
+"nom": "Dietwiller",
+"site": "https://www.mairie-dietwiller.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "68075",
+"nom": "Durmenach",
+"site": "https://www.durmenach.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "68091",
@@ -7784,6 +11462,12 @@
 "site": "https://jebsheim.fr",
 "forme": "neopse",
 "agenda": "https://jebsheim.fr/fr/ev/110073/agenda-96"
+},
+{
+"insee": "68159",
+"nom": "Jungholtz",
+"site": "https://jungholtz.fr",
+"forme": "tribe"
 },
 {
 "insee": "68208",
@@ -7825,6 +11509,12 @@
 "site": "https://www.richwiller.fr",
 "forme": "neopse",
 "agenda": "https://www.richwiller.fr/fr/ev/1028692/agenda-755"
+},
+{
+"insee": "68289",
+"nom": "Ruelisheim",
+"site": "http://ruelisheim.fr",
+"forme": "tribe"
 },
 {
 "insee": "68290",
@@ -7916,6 +11606,27 @@
 "forme": "creasit"
 },
 {
+"insee": "69036",
+"nom": "Cercié",
+"site": "https://www.cercie.fr",
+"forme": "neopse",
+"agenda": "https://www.cercie.fr/fr/ev/1956710/agenda-1344"
+},
+{
+"insee": "69042",
+"nom": "La Chapelle-sur-Coise",
+"site": "https://lachapellesurcoise.com",
+"forme": "tribe"
+},
+{
+"insee": "69055",
+"nom": "Les Chères",
+"site": "https://mairie-lescheres.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "69057",
 "nom": "Chevinay",
 "site": "https://www.mairie-chevinay.fr",
@@ -7987,6 +11698,13 @@
 "site": "https://www.grignysurrhone.fr",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "69097",
+"nom": "Les Haies",
+"site": "https://www.leshaies.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "69103",
@@ -8084,10 +11802,43 @@
 "n": 5
 },
 {
+"insee": "69220",
+"nom": "Saint-Laurent-de-Chamousset",
+"site": "https://www.saint-laurent-de-chamousset.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "69231",
+"nom": "Saint-Pierre-la-Palud",
+"site": "https://www.saintpierrelapalud.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "69233",
 "nom": "Saint-Romain-au-Mont-d'Or",
 "site": "https://saintromainaumontdor.fr",
 "forme": "tribe"
+},
+{
+"insee": "69248",
+"nom": "Thizy-les-Bourgs",
+"site": "https://thizylesbourgs.fr",
+"forme": "neopse",
+"agenda": "https://thizylesbourgs.fr/fr/ev/1749659/agenda-1200",
+"n": 4
+},
+{
+"insee": "69254",
+"nom": "Valsonne",
+"site": "https://www.valsonne.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "69260",
@@ -8132,11 +11883,27 @@
 "n": 5
 },
 {
+"insee": "70107",
+"nom": "Bussières",
+"site": "https://www.bussieres70.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "70195",
 "nom": "Dambenoît-lès-Colombe",
 "site": "https://dambenoit-les-colombe.fr",
 "forme": "neopse",
 "agenda": "https://dambenoit-les-colombe.fr/fr/ev/2500981/agenda-1625"
+},
+{
+"insee": "70248",
+"nom": "Frahier-et-Chatebier",
+"site": "https://www.frahieretchatebier.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "70324",
@@ -8197,6 +11964,20 @@
 "n": 2
 },
 {
+"insee": "71154",
+"nom": "Crissey",
+"site": "https://mairie-crissey.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "71182",
+"nom": "Dracy-le-Fort",
+"site": "https://www.mairie-dracy-le-fort.fr",
+"forme": "tribe"
+},
+{
 "insee": "71258",
 "nom": "Leynes",
 "site": "https://leynes.fr",
@@ -8210,6 +11991,13 @@
 "forme": "tribe"
 },
 {
+"insee": "71293",
+"nom": "Ménetreuil",
+"site": "https://www.menetreuil.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "71306",
 "nom": "Montceau-les-Mines",
 "site": "https://www.montceaulesmines.fr",
@@ -8217,11 +12005,34 @@
 "n": 1
 },
 {
+"insee": "71371",
+"nom": "La Roche-Vineuse",
+"site": "https://www.larochevineuse-mairie.fr",
+"forme": "tribe",
+"n": 4
+},
+{
 "insee": "71372",
 "nom": "Romanèche-Thorins",
 "site": "https://romaneche-thorins.fr",
 "forme": "neopse",
 "agenda": "https://romaneche-thorins.fr/fr/ev/1896559/agenda-1302"
+},
+{
+"insee": "71383",
+"nom": "Saint-Albain",
+"site": "https://www.saint-albain71.fr",
+"forme": "neopse",
+"agenda": "https://www.saint-albain71.fr/fr/ev/2336440/agenda-1512"
+},
+{
+"insee": "71414",
+"nom": "Saint-Forgeot",
+"site": "https://www.mairie-saint-forgeot.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "71416",
@@ -8246,11 +12057,23 @@
 "voie": "flux"
 },
 {
+"insee": "71509",
+"nom": "La Celle-en-Morvan",
+"site": "https://www.lacelleenmorvan.fr",
+"forme": "tribe"
+},
+{
 "insee": "71583",
 "nom": "Vinzelles",
 "site": "https://vinzelles71.fr",
 "forme": "neopse",
 "agenda": "https://vinzelles71.fr/fr/ev/1157743/agenda-826"
+},
+{
+"insee": "72016",
+"nom": "Auvers-le-Hamon",
+"site": "https://auverslehamon.fr",
+"forme": "tribe"
 },
 {
 "insee": "72045",
@@ -8269,6 +12092,14 @@
 "nom": "Coulaines",
 "site": "https://www.coulaines.fr",
 "forme": "creasit"
+},
+{
+"insee": "72100",
+"nom": "Courcelles-la-Forêt",
+"site": "https://www.courcelles-la-foret.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "72113",
@@ -8311,6 +12142,13 @@
 "forme": "tribe"
 },
 {
+"insee": "72220",
+"nom": "Nogent-le-Bernard",
+"site": "https://nogent-le-bernard.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "72243",
 "nom": "Pontvallain",
 "site": "https://www.pontvallain.com",
@@ -8327,11 +12165,27 @@
 "voie": "flux"
 },
 {
+"insee": "72255",
+"nom": "Rouessé-Vassé",
+"site": "https://www.rouesse-vasse.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "72269",
 "nom": "Saint-Calais",
 "site": "https://www.saint-calais.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "72281",
+"nom": "Saint-Georges-du-Rosay",
+"site": "https://www.saintgeorgesdurosay.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "fiches"
 },
 {
 "insee": "72328",
@@ -8353,6 +12207,12 @@
 "forme": "tribe"
 },
 {
+"insee": "72363",
+"nom": "Tuffé Val de la Chéronne",
+"site": "https://www.tuffe.fr",
+"forme": "tribe"
+},
+{
 "insee": "73011",
 "nom": "Albertville",
 "site": "https://www.albertville.fr",
@@ -8364,6 +12224,13 @@
 "nom": "Beaufort",
 "site": "https://www.ville-beaufort.fr",
 "forme": "tribe"
+},
+{
+"insee": "73040",
+"nom": "Bessans",
+"site": "http://www.mairie-bessans.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "73051",
@@ -8386,11 +12253,26 @@
 "n": 2
 },
 {
+"insee": "73104",
+"nom": "Dullin",
+"site": "https://www.dullin.fr",
+"forme": "tribe"
+},
+{
 "insee": "73114",
 "nom": "Flumet",
 "site": "https://www.flumet.fr",
 "forme": "neopse",
 "agenda": "https://www.flumet.fr/fr/ev/989952/agenda-644"
+},
+{
+"insee": "73116",
+"nom": "Fontcouverte-la-Toussuire",
+"site": "https://www.fontcouverte-latoussuire.com",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "73124",
@@ -8414,11 +12296,26 @@
 "n": 2
 },
 {
+"insee": "73187",
+"nom": "La Léchère",
+"site": "https://www.la-lechere.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
+},
+{
 "insee": "73188",
 "nom": "Notre-Dame-des-Millières",
 "site": "https://notre-dame-des-millieres.fr",
 "forme": "neopse",
 "agenda": "https://notre-dame-des-millieres.fr/fr/ev/1352327/agenda-946"
+},
+{
+"insee": "73190",
+"nom": "Notre-Dame-du-Pré",
+"site": "https://commune-de-notre-dame-du-pre.neopse-site.com",
+"forme": "neopse",
+"agenda": "https://commune-de-notre-dame-du-pre.neopse-site.com/fr/ev/2362258/agenda-1529"
 },
 {
 "insee": "73233",
@@ -8437,6 +12334,14 @@
 "nom": "Sainte-Hélène-sur-Isère",
 "site": "https://stehelenesurisere.fr",
 "forme": "tribe"
+},
+{
+"insee": "73270",
+"nom": "Saint-Pierre-d'Albigny",
+"site": "https://saintpierredalbigny.fr",
+"forme": "wp",
+"type": "no_agenda",
+"voie": "fiches"
 },
 {
 "insee": "73283",
@@ -8476,6 +12381,18 @@
 "agenda": "https://mairie-charvonnex.fr/fr/ev/1907596/agenda-1310"
 },
 {
+"insee": "74065",
+"nom": "Chaumont",
+"site": "http://www.chaumont-74.fr",
+"forme": "tribe"
+},
+{
+"insee": "74074",
+"nom": "Chevrier",
+"site": "http://www.chevrier.fr",
+"forme": "tribe"
+},
+{
 "insee": "74090",
 "nom": "Cornier",
 "site": "https://cornier.fr",
@@ -8500,6 +12417,12 @@
 "site": "https://www.faverges-seythenex.fr",
 "forme": "tribe",
 "n": 17
+},
+{
+"insee": "74140",
+"nom": "Habère-Poche",
+"site": "https://www.habere-poche.fr",
+"forme": "tribe"
 },
 {
 "insee": "74143",
@@ -8529,6 +12452,22 @@
 "agenda": "https://massingy74.fr/fr/ev/1830675/agenda-1254"
 },
 {
+"insee": "74172",
+"nom": "Maxilly-sur-Léman",
+"site": "http://www.maxilly-sur-leman.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "74174",
+"nom": "Mégevette",
+"site": "https://communedemegevette.com",
+"forme": "neopse",
+"agenda": "https://communedemegevette.com/fr/ev/551579/agenda-451"
+},
+{
 "insee": "74189",
 "nom": "Mont-Saxonnex",
 "site": "https://www.mont-saxonnex.fr",
@@ -8537,11 +12476,43 @@
 "voie": "flux"
 },
 {
+"insee": "74190",
+"nom": "Morillon",
+"site": "https://www.mairie-morillon.com",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "74201",
+"nom": "Neydens",
+"site": "https://neydens.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "74209",
 "nom": "Peillonnex",
 "site": "https://peillonnex.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "74211",
+"nom": "Pers-Jussy",
+"site": "https://www.mairie-pers-jussy.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "74222",
+"nom": "Reyvroz",
+"site": "https://reyvroz.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "74226",
@@ -8597,6 +12568,14 @@
 "territoire": true
 },
 {
+"insee": "74282",
+"nom": "Fillière",
+"site": "https://www.commune-filliere.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
 "insee": "74288",
 "nom": "Valleiry",
 "site": "https://www.valleiry.fr",
@@ -8609,6 +12588,14 @@
 "site": "https://www.villard74.fr",
 "forme": "neopse",
 "agenda": "https://www.villard74.fr/fr/ev/1534834/agenda-1062"
+},
+{
+"insee": "74305",
+"nom": "Ville-la-Grand",
+"site": "https://www.ville-la-grand.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
 },
 {
 "insee": "74306",
@@ -8624,10 +12611,34 @@
 "forme": "tribe"
 },
 {
+"insee": "74314",
+"nom": "Vulbens",
+"site": "https://www.vulbens.fr",
+"forme": "tribe",
+"n": 1
+},
+{
+"insee": "76057",
+"nom": "Barentin",
+"site": "https://ville-barentin.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "76092",
 "nom": "Beuzevillette",
 "site": "https://beuzevillette.fr",
 "forme": "tribe"
+},
+{
+"insee": "76114",
+"nom": "Bolbec",
+"site": "http://www.bolbec.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "interface",
+"debut": "debut_num"
 },
 {
 "insee": "76135",
@@ -8641,6 +12652,14 @@
 "site": "https://www.buresenbray.fr",
 "forme": "neopse",
 "agenda": "https://www.buresenbray.fr/fr/ev/2123006/agenda-1410"
+},
+{
+"insee": "76157",
+"nom": "Canteleu",
+"site": "http://www.ville-canteleu.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
 },
 {
 "insee": "76164",
@@ -8668,6 +12687,14 @@
 "debut": "debut_num"
 },
 {
+"insee": "76222",
+"nom": "Duclair",
+"site": "https://www.duclair.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "76231",
 "nom": "Elbeuf",
 "site": "https://www.mairie-elbeuf.fr",
@@ -8688,6 +12715,14 @@
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "76285",
+"nom": "Fresne-le-Plan",
+"site": "https://fresneleplan.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
 },
 {
 "insee": "76289",
@@ -8811,6 +12846,14 @@
 "forme": "tribe"
 },
 {
+"insee": "76655",
+"nom": "Saint-Valery-en-Caux",
+"site": "https://saintvaleryencaux.fr",
+"forme": "wp",
+"type": "evenements",
+"voie": "fiches"
+},
+{
 "insee": "76672",
 "nom": "Serqueux",
 "site": "https://www.serqueux76.fr",
@@ -8823,6 +12866,12 @@
 "site": "https://servaville-salmonville.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "76682",
+"nom": "Sotteville-sous-le-Val",
+"site": "http://www.sotteville-sous-le-val.fr",
+"forme": "tribe"
 },
 {
 "insee": "76727",
@@ -8855,6 +12904,19 @@
 "forme": "tribe"
 },
 {
+"insee": "77042",
+"nom": "Boissy-le-Châtel",
+"site": "https://www.boissy-le-chatel.com",
+"forme": "tribe"
+},
+{
+"insee": "77075",
+"nom": "Chalifert",
+"site": "https://www.chalifert.fr",
+"forme": "tribe",
+"n": 2
+},
+{
 "insee": "77077",
 "nom": "Chambry",
 "site": "https://chambry77.fr",
@@ -8866,6 +12928,18 @@
 "site": "https://www.champdeuil.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "77088",
+"nom": "La Chapelle-la-Reine",
+"site": "https://www.lachapellelareine.fr",
+"forme": "tribe"
+},
+{
+"insee": "77095",
+"nom": "Charny",
+"site": "http://www.charny77.fr",
+"forme": "tribe"
 },
 {
 "insee": "77108",
@@ -8889,6 +12963,14 @@
 "nom": "Conches-sur-Gondoire",
 "site": "https://www.conches-sur-gondoire.fr",
 "forme": "tribe"
+},
+{
+"insee": "77132",
+"nom": "Coupvray",
+"site": "https://www.coupvray.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
 },
 {
 "insee": "77142",
@@ -8918,6 +13000,26 @@
 "insee": "77161",
 "nom": "Dormelles",
 "site": "https://www.dormelles.fr",
+"forme": "tribe"
+},
+{
+"insee": "77172",
+"nom": "Esmans",
+"site": "https://www.esmans.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "77173",
+"nom": "Étrépilly",
+"site": "https://www.etrepilly.fr",
+"forme": "tribe"
+},
+{
+"insee": "77177",
+"nom": "Favières",
+"site": "https://www.favieres77.fr",
 "forme": "tribe"
 },
 {
@@ -8955,6 +13057,19 @@
 "agenda": "https://www.jouylechatel.fr/fr/ev/1131327/agenda-812"
 },
 {
+"insee": "77241",
+"nom": "Juilly",
+"site": "https://www.juilly77.fr",
+"forme": "neopse",
+"agenda": "https://www.juilly77.fr/fr/ev/2044291/agenda-600"
+},
+{
+"insee": "77244",
+"nom": "Larchant",
+"site": "http://www.larchant.fr",
+"forme": "tribe"
+},
+{
 "insee": "77248",
 "nom": "Lesches",
 "site": "https://mairie-lesches.fr",
@@ -8968,10 +13083,24 @@
 "forme": "tribe"
 },
 {
+"insee": "77269",
+"nom": "Maincy",
+"site": "http://www.maincy.fr",
+"forme": "tribe"
+},
+{
 "insee": "77277",
 "nom": "Marles-en-Brie",
 "site": "https://marles-en-brie.fr",
 "forme": "tribe"
+},
+{
+"insee": "77285",
+"nom": "Le Mée-sur-Seine",
+"site": "https://www.lemeesurseine.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "77295",
@@ -8979,6 +13108,15 @@
 "site": "https://www.mairie-moisenay.com",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "77296",
+"nom": "Moissy-Cramayel",
+"site": "https://www.moissy-cramayel.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "date_debut_remontee_lumiplan"
 },
 {
 "insee": "77302",
@@ -9002,6 +13140,21 @@
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "77320",
+"nom": "Mouroux",
+"site": "https://www.ville-mouroux.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "77323",
+"nom": "Moussy-le-Vieux",
+"site": "http://www.moussy-le-vieux.fr",
+"forme": "tribe",
+"n": 2
 },
 {
 "insee": "77328",
@@ -9030,6 +13183,12 @@
 "n": 1
 },
 {
+"insee": "77354",
+"nom": "Pamfou",
+"site": "https://www.pamfou-mairie77.fr",
+"forme": "tribe"
+},
+{
 "insee": "77369",
 "nom": "Poincy",
 "site": "https://commune-de-poincy.neopse-site.com",
@@ -9049,10 +13208,26 @@
 "forme": "tribe"
 },
 {
+"insee": "77386",
+"nom": "Recloses",
+"site": "https://recloses.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
+},
+{
 "insee": "77392",
 "nom": "Rouvres",
 "site": "https://rouvres77.fr",
 "forme": "tribe"
+},
+{
+"insee": "77404",
+"nom": "Sainte-Colombe",
+"site": "https://www.mairie-sainte-colombe77.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "77409",
@@ -9067,6 +13242,14 @@
 "site": "https://www.saint-mesmes.fr",
 "forme": "neopse",
 "agenda": "https://www.saint-mesmes.fr/fr/ev/2078585/agenda-1379"
+},
+{
+"insee": "77432",
+"nom": "Saint-Rémy-de-la-Vanne",
+"site": "https://saintremydelavanne.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "77450",
@@ -9106,6 +13289,21 @@
 "site": "https://vauxsurlunain.fr",
 "forme": "neopse",
 "agenda": "https://vauxsurlunain.fr/fr/ev/2085813/agenda-1383"
+},
+{
+"insee": "77517",
+"nom": "Villevaudé",
+"site": "https://www.villevaude.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "77531",
+"nom": "Voulx",
+"site": "https://www.voulx.fr",
+"forme": "neopse",
+"agenda": "https://www.voulx.fr/fr/ev/1959726/agenda-1346"
 },
 {
 "insee": "77533",
@@ -9153,12 +13351,25 @@
 "n": 1
 },
 {
+"insee": "78152",
+"nom": "Chavenay",
+"site": "http://www.chavenay.fr",
+"forme": "tribe",
+"n": 8
+},
+{
 "insee": "78168",
 "nom": "Coignières",
 "site": "https://www.coignieres.fr",
 "forme": "ical",
 "agenda": "https://www.coignieres.fr/events.ics",
 "n": 23
+},
+{
+"insee": "78171",
+"nom": "Condé-sur-Vesgre",
+"site": "https://www.mairie-condesurvesgre.fr",
+"forme": "tribe"
 },
 {
 "insee": "78220",
@@ -9168,11 +13379,26 @@
 "n": 1
 },
 {
+"insee": "78245",
+"nom": "Fontenay-Mauvoisin",
+"site": "http://www.fontenay-mauvoisin.fr",
+"forme": "tribe"
+},
+{
 "insee": "78246",
 "nom": "Fontenay-Saint-Père",
 "site": "https://www.fontenay-saint-pere.fr",
 "forme": "tribe",
 "n": 4
+},
+{
+"insee": "78285",
+"nom": "Gressey",
+"site": "https://gressey.com",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://gressey.com/?feed=event_feed"
 },
 {
 "insee": "78299",
@@ -9185,6 +13411,15 @@
 "nom": "La Hauteville",
 "site": "https://www.lahauteville.fr",
 "forme": "tribe"
+},
+{
+"insee": "78334",
+"nom": "Lévis-Saint-Nom",
+"site": "http://www.levis-saint-nom.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "78354",
@@ -9201,6 +13436,14 @@
 "n": 6
 },
 {
+"insee": "78389",
+"nom": "Méré",
+"site": "https://www.mere-village.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "78407",
 "nom": "Mittainville",
 "site": "https://www.mairie-mittainville.fr",
@@ -9208,11 +13451,37 @@
 "agenda": "https://www.mairie-mittainville.fr/fr/ev/2373932/agenda-1538"
 },
 {
+"insee": "78431",
+"nom": "Morainvilliers",
+"site": "https://www.morainvilliers-bures.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "78481",
+"nom": "Le Pecq",
+"site": "https://www.ville-lepecq.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "flux"
+},
+{
 "insee": "78486",
 "nom": "Le Perray-en-Yvelines",
 "site": "https://leperray.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "78497",
+"nom": "Poigny-la-Forêt",
+"site": "https://www.poigny-la-foret.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "78517",
@@ -9231,6 +13500,30 @@
 "n": 9
 },
 {
+"insee": "78557",
+"nom": "Saint-Hilarion",
+"site": "https://www.saint-hilarion.fr",
+"forme": "neopse",
+"agenda": "https://www.saint-hilarion.fr/fr/ev/2234208/agenda-1449"
+},
+{
+"insee": "78569",
+"nom": "Sainte-Mesme",
+"site": "https://www.saintemesme.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "78576",
+"nom": "Saint-Rémy-l'Honoré",
+"site": "http://www.saintremylhonore.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "78601",
 "nom": "Sonchamp",
 "site": "https://www.sonchamp.fr",
@@ -9246,6 +13539,12 @@
 "n": 5
 },
 {
+"insee": "78647",
+"nom": "Vert",
+"site": "https://www.vert78930.fr",
+"forme": "tribe"
+},
+{
 "insee": "78683",
 "nom": "Villiers-Saint-Frédéric",
 "site": "https://www.mairie-villiers-saint-frederic.fr",
@@ -9253,11 +13552,31 @@
 "n": 1
 },
 {
+"insee": "79031",
+"nom": "Beauvoir-sur-Niort",
+"site": "https://www.beauvoir-sur-niort.fr",
+"forme": "tribe"
+},
+{
+"insee": "79032",
+"nom": "Béceleuf",
+"site": "https://mairiebeceleuf.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "79046",
 "nom": "Le Bourdet",
 "site": "https://www.lebourdet.fr",
 "forme": "neopse",
 "agenda": "https://www.lebourdet.fr/fr/ev/1454442/agenda-1010"
+},
+{
+"insee": "79064",
+"nom": "Fontivillié",
+"site": "https://www.fontivillie.fr",
+"forme": "tribe"
 },
 {
 "insee": "79066",
@@ -9274,11 +13593,25 @@
 "agenda": "https://www.lachapellesaintlaurent.fr/fr/ev/1310961/agenda-919"
 },
 {
+"insee": "79077",
+"nom": "Beugnon-Thireuil",
+"site": "https://www.beugnonthireuil.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "79079",
 "nom": "Mauléon",
 "site": "https://www.mauleon.fr",
 "forme": "tribe",
 "n": 27
+},
+{
+"insee": "79095",
+"nom": "Clussais-la-Pommeraie",
+"site": "https://www.clussaislapommeraie79.org",
+"forme": "tribe"
 },
 {
 "insee": "79100",
@@ -9288,11 +13621,63 @@
 "n": 2
 },
 {
+"insee": "79101",
+"nom": "Coulonges-sur-l'Autize",
+"site": "http://www.coulonges-sur-lautize.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "79112",
+"nom": "Épannes",
+"site": "https://www.epannes.fr",
+"forme": "tribe"
+},
+{
+"insee": "79135",
+"nom": "Gourgé",
+"site": "http://www.gourge.fr",
+"forme": "tribe"
+},
+{
+"insee": "79136",
+"nom": "Alloinay",
+"site": "https://www.alloinay.fr",
+"forme": "tribe"
+},
+{
+"insee": "79144",
+"nom": "Juscorps",
+"site": "https://www.juscorps.fr",
+"forme": "tribe"
+},
+{
 "insee": "79162",
 "nom": "Magné",
 "site": "https://www.ville-magne.fr",
 "forme": "tribe",
 "n": 5
+},
+{
+"insee": "79166",
+"nom": "Marigny",
+"site": "https://www.marigny79.fr",
+"forme": "tribe"
+},
+{
+"insee": "79170",
+"nom": "Mauzé-sur-le-Mignon",
+"site": "https://www.ville-mauze-mignon.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "79184",
+"nom": "La Mothe-Saint-Héray",
+"site": "https://www.la-mothe-saint-heray.fr",
+"forme": "tribe"
 },
 {
 "insee": "79185",
@@ -9329,6 +13714,42 @@
 "forme": "tribe"
 },
 {
+"insee": "79290",
+"nom": "Saint-Pompain",
+"site": "https://www.saint-pompain.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
+"insee": "79298",
+"nom": "Saint-Symphorien",
+"site": "http://www.saint-symphorien79.fr",
+"forme": "tribe"
+},
+{
+"insee": "79299",
+"nom": "Saint-Varent",
+"site": "https://saintvarent.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
+"insee": "79308",
+"nom": "Sciecq",
+"site": "https://www.sciecq.fr",
+"forme": "tribe"
+},
+{
+"insee": "79351",
+"nom": "Villiers-en-Plaine",
+"site": "https://www.villiersenplaine.fr",
+"forme": "ical",
+"agenda": "https://www.villiersenplaine.fr/?mec-ical-feed=1",
+"n": 221
+},
+{
 "insee": "80001",
 "nom": "Abbeville",
 "site": "https://www.abbeville.fr",
@@ -9361,6 +13782,20 @@
 "insee": "80585",
 "nom": "Nesle",
 "site": "https://www.ville-nesle.fr",
+"forme": "tribe"
+},
+{
+"insee": "80633",
+"nom": "Ponthoile",
+"site": "https://mairie-ponthoile.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "80774",
+"nom": "Vaire-sous-Corbie",
+"site": "http://www.vaire-sous-corbie.fr",
 "forme": "tribe"
 },
 {
@@ -9435,6 +13870,20 @@
 "agenda": "https://labastide-saint-georges.fr/fr/ev/447787/agenda-379"
 },
 {
+"insee": "81130",
+"nom": "Lagarrigue",
+"site": "https://lagarrigue81.fr",
+"forme": "tribe"
+},
+{
+"insee": "81138",
+"nom": "Lasgraisses",
+"site": "https://lasgraisses.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "81156",
 "nom": "Marssac-sur-Tarn",
 "site": "https://www.marssac-sur-tarn.fr",
@@ -9447,6 +13896,13 @@
 "nom": "Puygouzon",
 "site": "https://www.puygouzon.fr",
 "forme": "tribe"
+},
+{
+"insee": "81232",
+"nom": "Rouffiac",
+"site": "https://www.rouffiac81.fr",
+"forme": "neopse",
+"agenda": "https://www.rouffiac81.fr/fr/ev/1802634/agenda-80"
 },
 {
 "insee": "81274",
@@ -9469,6 +13925,14 @@
 "forme": "tribe"
 },
 {
+"insee": "81309",
+"nom": "Vaour",
+"site": "https://vaour.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "82112",
 "nom": "Moissac",
 "site": "https://www.moissac.fr",
@@ -9488,6 +13952,14 @@
 "site": "https://www.aiguines.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "83006",
+"nom": "Artigues",
+"site": "https://artiguesenprovence.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "83027",
@@ -9519,11 +13991,35 @@
 "n": 3
 },
 {
+"insee": "83054",
+"nom": "La Farlède",
+"site": "https://www.lafarlede.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
+"insee": "83061",
+"nom": "Fréjus",
+"site": "https://www.ville-frejus.fr",
+"forme": "wp",
+"type": "agenda",
+"voie": "fiches"
+},
+{
 "insee": "83070",
 "nom": "Le Lavandou",
 "site": "https://le-lavandou.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "83081",
+"nom": "Montauroux",
+"site": "https://www.montauroux.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "fiches"
 },
 {
 "insee": "83083",
@@ -9563,11 +14059,46 @@
 "n": 3
 },
 {
+"insee": "83104",
+"nom": "Rians",
+"site": "https://www.ville-rians.fr",
+"forme": "tribe"
+},
+{
+"insee": "83109",
+"nom": "La Roque-Esclapon",
+"site": "https://laroque-esclapon.fr",
+"forme": "tribe"
+},
+{
+"insee": "83124",
+"nom": "Seillans",
+"site": "https://www.seillans.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "83144",
 "nom": "La Valette-du-Var",
 "site": "https://www.lavalette83.fr",
 "forme": "tribe",
 "n": 14
+},
+{
+"insee": "84009",
+"nom": "La Bastide-des-Jourdans",
+"site": "https://bastidedesjourdans.com",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "84014",
+"nom": "Beaumont-de-Pertuis",
+"site": "https://beaumontdepertuis.fr",
+"forme": "tribe",
+"n": 4
 },
 {
 "insee": "84016",
@@ -9626,9 +14157,30 @@
 "n": 2
 },
 {
+"insee": "84068",
+"nom": "Lourmarin",
+"site": "https://lourmarin.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "84081",
+"nom": "Morières-lès-Avignon",
+"site": "https://www.ville-moriereslesavignon.fr",
+"forme": "tribe",
+"n": 3
+},
+{
 "insee": "84082",
 "nom": "Mormoiron",
 "site": "https://mormoiron.fr",
+"forme": "tribe"
+},
+{
+"insee": "84084",
+"nom": "La Motte-d'Aigues",
+"site": "https://www.lamottedaigues.fr",
 "forme": "tribe"
 },
 {
@@ -9640,11 +14192,34 @@
 "n": 1
 },
 {
+"insee": "84123",
+"nom": "Sault",
+"site": "https://mairie-sault-84.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://mairie-sault-84.fr/?feed=event_feed"
+},
+{
 "insee": "84131",
 "nom": "Taillades",
 "site": "https://www.lestaillades.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "84135",
+"nom": "Uchaux",
+"site": "https://uchaux.fr",
+"forme": "tribe"
+},
+{
+"insee": "84138",
+"nom": "Valréas",
+"site": "https://valreas.net",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "85001",
@@ -9672,6 +14247,13 @@
 "forme": "neopse",
 "agenda": "https://www.bazoges-en-pareds.fr/fr/ev/239839/agenda-216",
 "n": 2
+},
+{
+"insee": "85022",
+"nom": "Le Bernard",
+"site": "https://www.lebernard.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "85031",
@@ -9741,6 +14323,15 @@
 "n": 1
 },
 {
+"insee": "85119",
+"nom": "Les Landes-Genusson",
+"site": "https://www.leslandesgenusson.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://www.leslandesgenusson.fr/?feed=event_feed"
+},
+{
 "insee": "85127",
 "nom": "Longeville-sur-Mer",
 "site": "https://www.mairie-longevillesurmer.fr",
@@ -9751,6 +14342,13 @@
 "nom": "Luçon",
 "site": "https://www.lucon.fr",
 "forme": "creasit"
+},
+{
+"insee": "85138",
+"nom": "Martinet",
+"site": "https://www.communedemartinet.fr",
+"forme": "tribe",
+"n": 1
 },
 {
 "insee": "85152",
@@ -9780,6 +14378,21 @@
 "n": 4
 },
 {
+"insee": "85192",
+"nom": "Rochetrejoux",
+"site": "https://rochetrejoux.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "85198",
+"nom": "Saint-Aubin-des-Ormeaux",
+"site": "http://www.saintaubindesormeaux.fr",
+"forme": "tribe",
+"n": 3
+},
+{
 "insee": "85208",
 "nom": "Saint-Denis-la-Chevasse",
 "site": "https://www.saintdenislachevasse.fr",
@@ -9790,6 +14403,12 @@
 "nom": "Rives de l'Yon",
 "site": "https://www.rivesdelyon.fr",
 "forme": "creasit"
+},
+{
+"insee": "85214",
+"nom": "Sainte-Foy",
+"site": "https://www.saintefoy85.fr",
+"forme": "tribe"
 },
 {
 "insee": "85220",
@@ -9811,6 +14430,14 @@
 "site": "https://www.stjuliendeslandes.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "85240",
+"nom": "Saint-Malô-du-Bois",
+"site": "https://saintmalodubois.com",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
 },
 {
 "insee": "85246",
@@ -9846,11 +14473,32 @@
 "forme": "tribe"
 },
 {
+"insee": "86005",
+"nom": "Angliers",
+"site": "https://www.angliers86.fr",
+"forme": "tribe"
+},
+{
 "insee": "86019",
 "nom": "Beaumont Saint-Cyr",
 "site": "https://beaumontsaintcyr.fr",
 "forme": "neopse",
 "agenda": "https://beaumontsaintcyr.fr/fr/ev/1878164/agenda-1288"
+},
+{
+"insee": "86024",
+"nom": "Béruges",
+"site": "https://www.beruges.fr",
+"forme": "tribe",
+"n": 5
+},
+{
+"insee": "86041",
+"nom": "Buxerolles",
+"site": "http://www.buxerolles.fr",
+"forme": "ical",
+"agenda": "http://www.buxerolles.fr/?mec-ical-feed=1",
+"n": 1112
 },
 {
 "insee": "86044",
@@ -9873,9 +14521,37 @@
 "agenda": "https://www.chateau-garnier.fr/fr/ev/2206700/agenda-1433"
 },
 {
+"insee": "86074",
+"nom": "Chiré-en-Montreuil",
+"site": "https://www.chireenmontreuil.fr",
+"forme": "tribe"
+},
+{
+"insee": "86085",
+"nom": "Coussay",
+"site": "https://coussay.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
+"insee": "86100",
+"nom": "Fontaine-le-Comte",
+"site": "https://fontaine-le-comte.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "86104",
 "nom": "Genouillé",
 "site": "https://www.genouille86.fr",
+"forme": "tribe"
+},
+{
+"insee": "86141",
+"nom": "Magné",
+"site": "http://www.magne86.fr",
 "forme": "tribe"
 },
 {
@@ -9892,10 +14568,48 @@
 "forme": "creasit"
 },
 {
+"insee": "86161",
+"nom": "Moncontour",
+"site": "http://www.moncontour-de-poitou.fr",
+"forme": "tribe",
+"n": 3
+},
+{
 "insee": "86163",
 "nom": "Montamisé",
 "site": "https://www.montamise.fr",
 "forme": "creasit"
+},
+{
+"insee": "86204",
+"nom": "Quinçay",
+"site": "https://quincay.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "86226",
+"nom": "Saint-Julien-l'Ars",
+"site": "https://saintjulienlars.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
+"insee": "86252",
+"nom": "Sammarçolles",
+"site": "https://www.mairie-sammarcolles.fr",
+"forme": "tribe",
+"n": 3
+},
+{
+"insee": "86254",
+"nom": "Saulgé",
+"site": "https://www.saulge.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "86274",
@@ -9904,12 +14618,49 @@
 "forme": "tribe"
 },
 {
+"insee": "86275",
+"nom": "Usseau",
+"site": "http://www.usseau86.fr",
+"forme": "tribe",
+"n": 2
+},
+{
+"insee": "86276",
+"nom": "Usson-du-Poitou",
+"site": "https://ussondupoitou.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
+},
+{
 "insee": "86289",
 "nom": "Le Vigeant",
 "site": "https://levigeant.fr",
 "forme": "neopse",
 "agenda": "https://levigeant.fr/fr/ev/1525890/agenda-1058",
 "n": 2
+},
+{
+"insee": "87002",
+"nom": "Ambazac",
+"site": "https://mairie-ambazac.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "87009",
+"nom": "Beaumont-du-Lac",
+"site": "https://beaumontdulac.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "87011",
+"nom": "Bellac",
+"site": "https://www.bellac.fr",
+"forme": "tribe"
 },
 {
 "insee": "87016",
@@ -9926,9 +14677,27 @@
 "n": 4
 },
 {
+"insee": "87020",
+"nom": "Bonnac-la-Côte",
+"site": "https://www.bonnac-la-cote.fr",
+"forme": "tribe"
+},
+{
+"insee": "87022",
+"nom": "Breuilaufa",
+"site": "https://www.breuilaufa.fr",
+"forme": "tribe"
+},
+{
 "insee": "87027",
 "nom": "Bussière-Galant",
 "site": "https://bussiere-galant.fr",
+"forme": "tribe"
+},
+{
+"insee": "87033",
+"nom": "Chamboret",
+"site": "https://www.chamboret.fr",
 "forme": "tribe"
 },
 {
@@ -9951,6 +14720,14 @@
 "site": "https://commune-folles.fr",
 "forme": "neopse",
 "agenda": "https://commune-folles.fr/fr/ev/752754/agenda-580"
+},
+{
+"insee": "87103",
+"nom": "Nantiat",
+"site": "https://nantiat.com",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "87114",
@@ -10017,6 +14794,13 @@
 "forme": "tribe"
 },
 {
+"insee": "87205",
+"nom": "Le Vigen",
+"site": "https://www.le-vigen.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "88029",
 "nom": "La Vôge-les-Bains",
 "site": "https://www.lavogelesbains.fr",
@@ -10037,10 +14821,26 @@
 "forme": "tribe"
 },
 {
+"insee": "88292",
+"nom": "Mattaincourt",
+"site": "https://www.mairie-mattaincourt.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "88304",
 "nom": "Mirecourt",
 "site": "https://www.mirecourt.fr",
 "forme": "tribe"
+},
+{
+"insee": "88366",
+"nom": "Rainville",
+"site": "https://www.online.mairierainville.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "88486",
@@ -10051,10 +14851,26 @@
 "voie": "flux"
 },
 {
+"insee": "88500",
+"nom": "Ventron",
+"site": "https://ventron.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
+},
+{
 "insee": "88513",
 "nom": "Vincey",
 "site": "https://www.vincey.fr",
 "forme": "tribe"
+},
+{
+"insee": "89080",
+"nom": "La Chapelle-sur-Oreuse",
+"site": "https://lachapellesuroreuse.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "fiches"
 },
 {
 "insee": "89100",
@@ -10070,12 +14886,33 @@
 "agenda": "https://www.domecy-sur-cure.fr/fr/ev/1510277/agenda-1047"
 },
 {
+"insee": "89188",
+"nom": "Girolles",
+"site": "https://girolles.fr",
+"forme": "tribe"
+},
+{
+"insee": "89218",
+"nom": "Laroche-Saint-Cydroine",
+"site": "https://www.laroche-saint-cydroine.fr",
+"forme": "tribe",
+"n": 1
+},
+{
 "insee": "89237",
 "nom": "Mailly-la-Ville",
 "site": "https://www.maillylaville.fr",
 "forme": "neopse",
 "agenda": "https://www.maillylaville.fr/fr/ev/1818182/agenda-1245",
 "n": 1
+},
+{
+"insee": "89266",
+"nom": "Montillot",
+"site": "https://www.montillot.fr",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 },
 {
 "insee": "89359",
@@ -10085,11 +14922,29 @@
 "agenda": "https://stmaurice89.fr/fr/ev/1476789/agenda-82"
 },
 {
+"insee": "89420",
+"nom": "Treigny-Perreuse-Sainte-Colombe",
+"site": "https://www.treigny.fr",
+"forme": "wp",
+"type": "event_listing",
+"voie": "flux",
+"agenda": "https://www.treigny.fr/?feed=event_feed"
+},
+{
 "insee": "90008",
 "nom": "Bavilliers",
 "site": "https://bavilliers.fr",
 "forme": "tribe",
 "n": 3
+},
+{
+"insee": "91081",
+"nom": "Boissy-le-Sec",
+"site": "https://www.boissylesec.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
 },
 {
 "insee": "91207",
@@ -10105,6 +14960,15 @@
 "site": "https://www.ville-epinay-sur-orge.fr",
 "forme": "tribe",
 "n": 19
+},
+{
+"insee": "91223",
+"nom": "Étampes",
+"site": "https://www.mairie-etampes.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "_event_date_deb"
 },
 {
 "insee": "91240",
@@ -10136,6 +15000,13 @@
 "n": 19
 },
 {
+"insee": "91408",
+"nom": "Moigny-sur-École",
+"site": "https://www.moigny-sur-ecole.com",
+"forme": "tribe",
+"n": 7
+},
+{
 "insee": "91411",
 "nom": "Les Molières",
 "site": "https://www.lesmolieres.fr",
@@ -10149,6 +15020,12 @@
 "forme": "neopse",
 "agenda": "https://nozay91.fr/fr/ev/2297011/agenda-1488",
 "n": 5
+},
+{
+"insee": "91461",
+"nom": "Ollainville",
+"site": "https://www.mairie-ollainville91.fr",
+"forme": "tribe"
 },
 {
 "insee": "91514",
@@ -10166,11 +15043,42 @@
 "n": 3
 },
 {
+"insee": "91577",
+"nom": "Saintry-sur-Seine",
+"site": "https://www.saintry-sur-seine.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
+"insee": "91579",
+"nom": "Saint-Vrain",
+"site": "https://www.saint-vrain91.fr",
+"forme": "neopse",
+"agenda": "https://www.saint-vrain91.fr/fr/ev/1305696/agenda-916"
+},
+{
 "insee": "91599",
 "nom": "Soisy-sur-École",
 "site": "https://soisysurecole.fr",
 "forme": "neopse",
 "agenda": "https://soisysurecole.fr/fr/ev/197433/agenda-180"
+},
+{
+"insee": "91631",
+"nom": "Varennes-Jarcy",
+"site": "https://www.varennesjarcy.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
+},
+{
+"insee": "91657",
+"nom": "Vigneux-sur-Seine",
+"site": "https://www.vigneux91.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "flux"
 },
 {
 "insee": "91661",
@@ -10236,12 +15144,37 @@
 "n": 32
 },
 {
+"insee": "93014",
+"nom": "Clichy-sous-Bois",
+"site": "https://clichy-sous-bois.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
+"insee": "93032",
+"nom": "Gagny",
+"site": "https://www.gagny.fr",
+"forme": "wp",
+"type": "evenement",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "93033",
 "nom": "Gournay-sur-Marne",
 "site": "https://www.ville-gournay-sur-marne.fr",
 "forme": "neopse",
 "agenda": "https://www.ville-gournay-sur-marne.fr/fr/ev/285573/agenda-249",
 "n": 2
+},
+{
+"insee": "93062",
+"nom": "Le Raincy",
+"site": "https://villeduraincy.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "93064",
@@ -10349,6 +15282,14 @@
 "forme": "tribe"
 },
 {
+"insee": "95139",
+"nom": "La Chapelle-en-Vexin",
+"site": "https://www.mairie-la-chapelle-en-vexin.fr",
+"forme": "wp",
+"type": "lsvr_event",
+"voie": "fiches"
+},
+{
 "insee": "95169",
 "nom": "Commeny",
 "site": "https://commeny95.fr",
@@ -10379,6 +15320,14 @@
 "n": 2
 },
 {
+"insee": "95252",
+"nom": "Franconville",
+"site": "https://www.ville-franconville.fr",
+"forme": "wp",
+"type": "event",
+"voie": "flux"
+},
+{
 "insee": "95298",
 "nom": "Haravilliers",
 "site": "https://haravilliers.com",
@@ -10407,12 +15356,29 @@
 "forme": "tribe"
 },
 {
+"insee": "95436",
+"nom": "Mours",
+"site": "https://www.mours.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
 "insee": "95438",
 "nom": "Moussy",
 "site": "https://moussy.fr",
 "forme": "wp",
 "type": "mec-events",
 "voie": "flux"
+},
+{
+"insee": "95446",
+"nom": "Nesles-la-Vallée",
+"site": "https://nesleslavallee.fr",
+"forme": "wp",
+"type": "mec-events",
+"voie": "fiches"
 },
 {
 "insee": "95459",
@@ -10425,6 +15391,14 @@
 "nom": "Piscop",
 "site": "https://www.piscop.fr",
 "forme": "tribe"
+},
+{
+"insee": "95504",
+"nom": "Presles",
+"site": "https://www.ville-presles.fr",
+"forme": "neopse",
+"agenda": "https://www.ville-presles.fr/fr/ev/1691354/agenda-1159",
+"n": 2
 },
 {
 "insee": "95509",
@@ -10477,9 +15451,21 @@
 "n": 2
 },
 {
+"insee": "95658",
+"nom": "Vigny",
+"site": "https://www.vigny.fr",
+"forme": "tribe"
+},
+{
 "insee": "97109",
 "nom": "Gourbeyre",
 "site": "https://www.ville-gourbeyre.fr",
+"forme": "tribe"
+},
+{
+"insee": "97122",
+"nom": "Port-Louis",
+"site": "https://ville-portlouis.com",
 "forme": "tribe"
 },
 {
@@ -10505,6 +15491,21 @@
 "forme": "tribe"
 },
 {
+"insee": "97229",
+"nom": "Schœlcher",
+"site": "https://www.mairie-schoelcher.fr",
+"forme": "wp",
+"type": "event",
+"voie": "interface",
+"debut": "event_date_from"
+},
+{
+"insee": "97360",
+"nom": "Apatou",
+"site": "https://ville-apatou.fr",
+"forme": "tribe"
+},
+{
 "insee": "97407",
 "nom": "Le Port",
 "site": "https://www.ville-port.re",
@@ -10527,5 +15528,13 @@
 "nom": "Miquelon-Langlade",
 "site": "https://mairiedemiquelonlanglade.fr",
 "forme": "tribe"
+},
+{
+"insee": "98735",
+"nom": "Papeete",
+"site": "https://www.papeete.pf",
+"forme": "wp",
+"type": "ajde_events",
+"voie": "fiches"
 }
 ]

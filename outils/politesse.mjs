@@ -18,6 +18,21 @@ export async function adresse(site) {
   try { return (await dns.lookup(hote, 4)).address || ''; } catch { return ''; }
 }
 
+// Les hébergeurs qui ferment leur porte à un robot trop pressé, même poli par site (26 déc 2026) : o2switch (109.234.160 à 167)
+// a refusé d'un coup 136 mairies pendant un essai où quatre de ses sites étaient lus en même temps, une page par seconde chacun,
+// alors que chaque site répondait seul. Chez eux, le robot ne lit donc qu'UNE page à la fois pour tout l'hébergeur, avec une pause.
+// auRythme(url) attend son tour ; il ne fait rien pour les autres hébergeurs ni pour un site que reperer() n'a pas vu.
+const SENSIBLES = { '109.234': 1000, '46.18': 1000, '217.18': 1000, '84.16': 1000 }; // groupe de 65 536 adresses → pause en millisecondes
+const GROUPES = new Map(), TOUR = new Map();
+export async function auRythme(url) {
+  let g; try { g = GROUPES.get(new URL(url).hostname); } catch { return; }
+  const pause = SENSIBLES[g];
+  if (!pause) return;
+  const now = Date.now(), t = Math.max(now, TOUR.get(g) || 0);
+  TOUR.set(g, t + pause);
+  if (t > now) await sleep(t - now);
+}
+
 export async function reperer(sites, par = 80) {
   let i = 0;
   await Promise.all(Array.from({ length: par }, async () => {
@@ -25,6 +40,7 @@ export async function reperer(sites, par = 80) {
       const s = sites[i++]; s.ip = await adresse(s.site);
       const o = s.ip.split('.'), sans = `?${String(s.site).replace(/^https?:\/\/(?:www\.)?/, '')}`;
       s.r24 = s.ip ? o.slice(0, 3).join('.') : sans; s.r16 = s.ip ? o.slice(0, 2).join('.') : sans;
+      try { GROUPES.set(new URL(s.site).hostname, s.r16); } catch { /* adresse de site illisible */ }
     }
   }));
   return sites;

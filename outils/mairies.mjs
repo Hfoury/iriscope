@@ -9,7 +9,7 @@
 // Le flux ne donne pas de coordonnées : la sortie est posée au centre de la commune, le lieu écrit par la mairie va dans « a ».
 // Un lieu situé dans une AUTRE commune (code postal différent) est écarté : on ne devine pas une adresse.
 import fs from 'node:fs';
-import { reperer, passe, robotsPermet } from './politesse.mjs';
+import { reperer, passe, robotsPermet, auRythme } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 export const ent = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
@@ -27,7 +27,7 @@ const HORS = /conseils? municipa|permanence|r[ée]unions? publiques?|r[ée]union
 // Vie pratique : utile aux habitants, mais ce n'est pas une sortie. Essai du 26 déc 2026 sur 324 agendas de mairies : collecte des
 // sapins, coupure de courant, fermeture de la mairie, recensement, architecte conseil, bus France services, assemblées générales,
 // battues. Motifs lus sur le titre sans accents ni capitales.
-const PRATIQUE = /\bcollectes?\b|\bramassage|\bencombrants?\b|depot des? sapins?|\bbroyage|coupures? (?:de |d.)(?:courant|electricite|eau|gaz)|ferm\w*tures? (?:de |du |des |d.|exceptionnel|estival|annuel|hivernal)|^\W*horaires?\b|horaires? d.ouverture|\brecensement|architecte.conseil|\bconciliateur|france services|\bpmi\b|assemblees? generales?|\bbattues?\b|elections? (?:municipales?|presidentielles?|legislatives?|europeennes?|departementales?|regionales?)|bureaux? de vote|listes? electorales?|route barree|circulation (?:alternee|interdite)|stationnement interdit|^\W*travaux\b|travaux (?:de |d.)(?:voirie|assainissement|refection|renovation|reseaux?)|\bdechett?erie|ordures menageres|\bbalayage|\bderatisation|releves? des? compteurs|rencontres? (?:avec les |des |)elus/;
+const PRATIQUE = /\bcollectes?\b|\bramassage|\bencombrants?\b|depot des? sapins?|\bbroyage|coupures? (?:de |d.)(?:courant|electricite|eau|gaz)|ferm\w*tures? (?:de |du |des |d.|exceptionnel|estival|annuel|hivernal|(?:la |le |l.)?(?:mediatheque|bibliotheque|mairie|agence postale|poste|decheterie|dechetterie|piscine|secretariat|accueil|creche|ludotheque))|^\W*horaires?\b|horaires? d.ouverture|\brecensement|architecte.conseil|\bconciliateur|france services|\bpmi\b|assemblees? generales?|\bbattues?\b|elections? (?:municipales?|presidentielles?|legislatives?|europeennes?|departementales?|regionales?)|bureaux? de vote|listes? electorales?|route barree|circulation (?:alternee|interdite)|stationnement interdit|^\W*travaux\b|travaux (?:de |d.)(?:voirie|assainissement|refection|renovation|reseaux?)|\bdechett?erie|ordures menageres|\bbalayage|\bderatisation|releves? des? compteurs|rencontres? (?:avec les |des |)elus/;
 // Une sortie annulée ou reportée n'est pas annoncée : on n'envoie personne devant une porte close.
 const ANNULEE = /\bannul(?:ee?s?|ation)\b|\breportee?s?\b/;
 // Une seule règle pour tous les lecteurs : le motif d'écart d'un titre (et de ses catégories), ou '' quand rien ne s'y oppose.
@@ -36,6 +36,7 @@ export function horsSortie(titre, cats = []) {
   const t = norm(titre);
   if (ANNULEE.test(t)) return 'annulée ou reportée';
   if (PRATIQUE.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  if (/reprise des? (?:concessions?|sepultures?|tombes?)|(?:concessions?|sepultures?|tombes?) (?:a|en) l?.?etat d.abandon|concessions? (?:funeraires?|du cimetiere)/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
   if (/^\W*(?:la |le |l.)?(?:bibliotheque|mediatheque|mairie|dechett?erie|agence postale|ludotheque)(?: municipale| communale)?\W*$/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // Exemples livrés avec une extension d'agenda et jamais effacés (« Daily each 3 days », « Yearly on August 20th and 21st »)
@@ -107,11 +108,13 @@ async function page(url) {
     if (attente > 0) await sleep(attente);
     DERNIERE.set(o, Date.now());
   }
+  let cause = '';
   for (let k = 0; k < 3; k++) {
-    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return ''; if (r.ok) return await r.text(); } catch (e) { /* nouvel essai */ }
+    await auRythme(url); // un hébergeur sensible ne reçoit qu'une lecture à la fois (politesse.mjs)
+    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return ''; if (r.ok) return await r.text(); cause = String(r.status); } catch (e) { cause = String((e.cause && e.cause.code) || e.name || 'sans réponse'); }
     await sleep(3000 * (k + 1));
   }
-  throw new Error(`flux illisible ${url}`);
+  throw new Error(`flux illisible (${cause}) ${url}`);
 }
 
 // Lit toutes les pages du flux Créasit d'une mairie (30 au plus, une seconde entre deux pages). Renvoie { events, ecartes: { motif: n } }.
@@ -504,10 +507,13 @@ export function enSortieFiche(m, a, f, from, to, lettre = 'n') {
   if (cp && !m.cps.includes(cp)) return { motif: 'lieu dans une autre commune' };
   // « Adresse : Thônes » : quand la mairie n'a écrit que le nom de la commune, ce n'est pas une adresse.
   // « Ékinox - Bourg-en-Bresse » : le nom du lieu ne répète pas la commune, qui est déjà écrite à côté.
-  const lieu0 = (f && f.lieu) || '', coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(norm);
-  const rue0 = (f && f.adresse) || '', coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(norm(coupeRue[2])) ? coupeRue[1] : rue0;
-  const rue = communes.includes(norm(rue1)) ? '' : rue1;
-  const lieu1 = coupe && communes.includes(norm(coupe[2])) ? coupe[1] : lieu0, lieu = communes.includes(norm(lieu1)) ? '' : lieu1;
+  // « . » ou « - » saisi pour remplir une case obligatoire : pas un lieu
+  const vide = t => (/[\p{L}\d]/u.test(t || '') && !/^(?:aucun lieu|lieu (?:non|a) \w+|non (?:defini|precise|communique|renseigne)|a (?:definir|preciser|confirmer|venir))$/.test(norm(t)) ? t : ''); // « aucun lieu », « à définir »
+  const nc = t => norm(t).replace(/[^a-z0-9]+/g, ' ').trim(); // « Oloron Sainte-Marie » = « Oloron-Sainte-Marie »
+  const lieu0 = vide((f && f.lieu) || ''), coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(nc);
+  const rue0 = vide((f && f.adresse) || ''), coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(nc(coupeRue[2])) ? coupeRue[1] : rue0;
+  const rue = communes.includes(nc(rue1)) ? '' : rue1;
+  const lieu1 = coupe && communes.includes(nc(coupe[2])) ? coupe[1] : lieu0, lieu = communes.includes(nc(lieu1)) ? '' : lieu1;
   // Le point donné par la fiche est gardé s'il tombe à moins de 60 km de la commune (sinon c'est une erreur de saisie)
   const pt = f && f.lat != null && km(f.lat, f.lon, m.lat, m.lon) < 60 ? { lat: f.lat, lon: f.lon } : { lat: m.lat, lon: m.lon };
   return { ev: { id: `mairie-${m.cle || m.insee}-${lettre}${a.num}`, t: a.titre.slice(0, 140), ...pt, c: m.nom, a: (rue || lieu).slice(0, 80), ...(rue && lieu ? { n: lieu.slice(0, 80) } : {}),
@@ -726,7 +732,9 @@ const VOIE = /\b(?:rue|avenue|av\.?|boulevard|bd|place|chemin|all[ée]e|route|im
 
 // « Maison des Arts / Place Bichat / 01450 Poncin », « Hôtel de Ville - 1 rue de l'Hôtel de Ville - 38070 Saint-Quentin-Fallavier »,
 // « Médiathèque 32 rue Gabriel-Péri 92120 MONTROUGE » → { lieu, adresse, cp, commune }
-export function lieuLibre(lignes) {
+export function lieuLibre(lignes0) {
+  // « 8, rue de la Paix » coupé aux virgules : le numéro seul retrouve sa rue
+  const lignes = lignes0.reduce((acc, x) => { if (acc.length && /^\d{1,4}(?: ?(?:bis|ter))?$/i.test(acc[acc.length - 1])) acc[acc.length - 1] += ` ${x}`; else acc.push(x); return acc; }, []);
   // « Salle et horaire à préciser » : la mairie ne sait pas encore, ce n'est pas un lieu
   let l = lignes.filter(x => !/^(?:lieux?|adresse|o[uù] ?\??|se rendre .*|comment s.y rendre.*|acc[èe]s) ?:?$/i.test(x) && !/(?:^|\s)[àa] (?:pr[ée]ciser|d[ée]finir|confirmer|d[ée]terminer)\b/i.test(x)).map(x => x.replace(/^(?:lieux?|adresse|o[uù]) ?:? ?(?=\S)/i, '').replace(/\s*(?:comment s.y rendre|voir (?:sur )?(?:la|le) (?:carte|plan)|itin[ée]raire|plan d.acc[èe]s|afficher (?:la carte|le plan)).*$/i, '').trim()).filter(Boolean);
   if (l.length === 1) l = l[0].split(/\s+[-–|]\s+/).map(x => x.trim()).filter(Boolean);
@@ -917,7 +925,7 @@ export function heureWp(v) {
 // une fin à 23 h 59, ou avant le début le même jour, n'est pas une heure de fin.
 function heuresWp(st, et, memeJour) {
   const nuit = h => /^0[0-2]:00$/.test(h);
-  if (nuit(st) && (!et || et === st || nuit(et) || et === '23:59')) return { st: '', et: '' };
+  if (st === '00:00' || (nuit(st) && (!et || et === st || nuit(et) || et === '23:59'))) return { st: '', et: '' }; // « 00:00 → 19:00 » : début non saisi
   return { st, et: !st || et === '23:59' || (memeJour && et <= st) ? '' : et };
 }
 // Le lien d'un article est-il sur le site de la mairie (avec ou sans « www. ») ?
@@ -1017,12 +1025,28 @@ export async function lireWpInterface(m, from, to, lirePage = page, autorise = p
   return { events, ecartes, suivi: { voie: 'interface', pages, articles: lus, 'avec date': dates, champs, ...(riche ? {} : { 'sans les catégories': 1 }) } };
 }
 // Un article du flux → { titre, lien, num, cats, s, e, st, et, lieu } ; les balises de dates sont reconnues à leur nom
-export function lireFluxWp(xml, repere = '') {
-  return [...String(xml).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/g)].map(([, it]) => {
+// Quelques sites écrivent leurs dates en heure universelle (« Fri, 19 Feb 2027 23:00:00 +0000 » pour une journée du 20 février,
+// Saint-Jean-de-Braye) : lues telles quelles, toutes leurs sorties seraient décalées d'un jour. Le signe sûr : une sortie qui, ramenée
+// à l'heure de Paris, va de 0 h 00 à 23 h 59. Dès qu'un article du site le porte (« etat.univ », gardé d'une page du flux à l'autre),
+// toutes ses dates marquées +0000 sont ramenées à l'heure de Paris. Sans ce signe, rien ne change (« +0000 » posé sur une heure locale).
+const UNIV = /^(?:[A-Za-zéû]{2,4}\.?,? )?\d{1,2} [A-Za-z]{3} \d{4} \d{2}:\d{2}:\d{2} (?:\+0000|GMT|UTC|Z)$/;
+const PARIS = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' });
+export function aParis(v) {
+  const t = UNIV.test(String(v).trim()) ? Date.parse(String(v).trim().replace(/^[^\d]*/, '').replace(/ (?:GMT|UTC|Z)$/, ' +0000')) : NaN;
+  if (!Number.isFinite(t)) return null;
+  const x = PARIS.format(new Date(t)); // « 2027-02-20 00:00:00 »
+  return { j: x.slice(0, 10), h: x.slice(17, 19) === '00' ? x.slice(11, 16) : '', brut: x.slice(11, 19) };
+}
+export function lireFluxWp(xml, repere = '', etat = {}) {
+  const items = [...String(xml).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/g)].map(([, it]) => {
     const sans = it.replace(/<(description|content:encoded)\b[^>]*>[\s\S]*?<\/\1>/g, '');
     const bal = [...sans.matchAll(/<([A-Za-z_][\w:.-]*)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/g)].map(x => [x[1].replace(/^.*:/, '').toLowerCase(), ent(x[2])]);
-    const une = re => (bal.find(([k, v]) => re.test(k) && v) || [])[1] || '';
-    const d = dateWp(une(/^start_?date$/), repere), f = dateWp(une(/^end_?date$/), repere);
+    return { it, bal, une: re => (bal.find(([k, v]) => re.test(k) && v) || [])[1] || '' };
+  });
+  if (items.some(({ une }) => { const d = aParis(une(/^start_?date$/)), f = aParis(une(/^end_?date$/)); return d && f && d.brut === '00:00:00' && f.brut === '23:59:59'; })) etat.univ = true;
+  const quand = v => (etat.univ && aParis(v)) || dateWp(v, repere);
+  return items.map(({ it, une }) => {
+    const d = quand(une(/^start_?date$/)), f = quand(une(/^end_?date$/));
     const e = d && f && f.j >= d.j ? f.j : d ? d.j : '';
     const { st, et } = heuresWp(heureWp(une(/^start_?hour$/)) || (d && d.h) || '', heureWp(une(/^end_?hour$/)) || (f && f.h) || '', !!d && e === d.j);
     const lien = champ(it, 'link'), guid = ent((it.match(/<guid\b[^>]*>([\s\S]*?)<\/guid>/) || [])[1]);
@@ -1035,11 +1059,11 @@ export function lireFluxWp(xml, repere = '') {
 // par date, sous le même numéro : ses dates sont réunies en une seule sortie.
 export async function lireWpFlux(m, from, to, lirePage = page) {
   const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vues = new Set(), parNum = new Map(), doubles = new Set();
-  const flux = m.agenda || `${m.site}/feed/?post_type=${m.type}`;
+  const flux = m.agenda || `${m.site}/feed/?post_type=${m.type}`, etat = {};
   let lus = 0, dates = 0, pages = 0;
   for (let k = 1; k <= 5; k++) {
     let arts = [];
-    try { arts = lireFluxWp(await lirePage(k === 1 ? flux : `${flux}${flux.includes('?') ? '&' : '?'}paged=${k}`), from); } catch (e) { if (e.robots || k === 1) throw e; break; }
+    try { arts = lireFluxWp(await lirePage(k === 1 ? flux : `${flux}${flux.includes('?') ? '&' : '?'}paged=${k}`), from, etat); } catch (e) { if (e.robots || k === 1) throw e; break; }
     const neufs = arts.filter(a => !vues.has(`${a.num}|${a.s}|${a.st}`));
     if (!neufs.length) break;
     pages++;
@@ -1065,8 +1089,94 @@ export async function lireWpFlux(m, from, to, lirePage = page) {
   }
   return { events, ecartes, suivi: { voie: 'flux', pages, articles: lus, 'avec date': dates } };
 }
+// Voie « fiches » : le site ne donne la date ni dans ses champs ni dans son flux, mais la page de chaque sortie porte des données
+// d'événement écrites pour les moteurs de recherche (« application/ld+json », type Event : extensions Modern Events Calendar,
+// EventON, thème LSVR…). L'interface donne la liste des articles ; la page de chacun est lue une fois, puis gardée (FICHES).
+// Les données d'événement d'une page → { p: [{ s, e, st, et }], lieu, adresse, cp, commune, lat, lon } ; p vide quand il n'y en a pas
+export function lireFicheEvent(html, lien = '') {
+  const h = String(html), evs = [], propre = u => String(u || '').replace(/^https?:\/\/(?:www\.)?/, '').replace(/[?#].*$/, '').replace(/\/$/, '');
+  const visite = (x, prof = 0) => {
+    if (!x || typeof x !== 'object' || prof > 4) return;
+    if (Array.isArray(x)) { x.forEach(y => visite(y, prof + 1)); return; }
+    if (/Event$/.test([].concat(x['@type'] || '').join(' ')) && x.startDate) evs.push(x);
+    if (x['@graph']) visite(x['@graph'], prof + 1);
+  };
+  for (const m of h.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) { try { visite(JSON.parse(m[1])); } catch { /* données illisibles */ } }
+  // Une page peut annoncer d'autres sorties autour de la sienne : on garde celles qui portent son adresse, sinon la première
+  const miennes = evs.filter(x => x.url && propre(x.url) === propre(lien)), gardees = miennes.length ? miennes : evs.slice(0, 1);
+  const quand = v => { const m = String(v || '').trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})(?:[T ](\d{1,2}):(\d{2})(?::(\d{2}))?)?/); if (!m) return null; const j = iso(m[1], +m[2], +m[3]); return vraie(j) ? { j, h: m[4] && (!m[6] || m[6] === '00') && +m[5] % 5 === 0 ? hhmm(m[4], m[5]) : '' } : null; }; // « 08:53 » : une heure de saisie, pas celle de la sortie
+  const p = [];
+  for (const x of gardees) {
+    const d = quand(x.startDate), f = quand(x.endDate);
+    if (!d) continue;
+    const e = f && f.j >= d.j ? f.j : d.j, { st, et } = heuresWp(d.h, f ? f.h : '', e === d.j);
+    if (!p.some(y => y.s === d.j && y.e === e && y.st === st)) p.push({ s: d.j, e, st, et });
+  }
+  if (!p.length) { // les mêmes données, écrites dans la page elle-même (« itemprop »)
+    const prop = n => (h.match(new RegExp(`itemprop="${n}"[^>]*\\bcontent="([^"]+)"`, 'i')) || h.match(new RegExp(`\\bcontent="([^"]+)"[^>]*itemprop="${n}"`, 'i')) || [])[1];
+    const d = quand(prop('startDate')), f = quand(prop('endDate'));
+    if (d) { const e = f && f.j >= d.j ? f.j : d.j; p.push({ s: d.j, e, ...heuresWp(d.h, f ? f.h : '', e === d.j) }); }
+  }
+  const L = [].concat((gardees[0] || {}).location || [])[0], A = L && typeof L.address === 'object' && L.address ? L.address : {}, G = (L && L.geo) || {};
+  const nom = L && typeof L === 'object' ? ent(L.name) : ent(typeof L === 'string' ? L : ''), brute = L && typeof L.address === 'string' ? ent(L.address) : '';
+  const rangee = /\b\d{5}\b/.test(brute) ? lieuLibre(brute.split(/\s*,\s*/).filter(Boolean)) : null, lat = +G.latitude, lon = +G.longitude;
+  // « 18 rue Centrale38090 Vaulx-Milieu » : la rue s'arrête au code postal, qui sert s'il n'est pas donné à part
+  // (le nom du lieu est parfois lui-même cette adresse collée : même coupe)
+  const coupe = t => String(t || '').replace(/[\s,;-]*\d{5}(?!\d).*$/, ''), rue = ent(A.streetAddress), cpRue = (`${rue} ${nom} ${brute}`.match(/(?<!\d)(\d{5})(?!\d)/) || [])[1] || '';
+  return { p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)).slice(0, 12), lieu: coupe(nom).slice(0, 80),
+    adresse: coupe(coupe(rue) || (rangee ? rangee.adresse || '' : brute)).slice(0, 80), cp: (String(A.postalCode || '').match(/\d{5}/) || [cpRue || (rangee ? rangee.cp || '' : '')])[0],
+    commune: (ent(A.addressLocality) || (rangee ? rangee.commune || '' : '')).slice(0, 60), ...(Number.isFinite(lat) && Number.isFinite(lon) && lat && lon ? { lat, lon } : {}) };
+}
+// Les 200 derniers articles publiés (deux pages de cent). Une page de sortie est lue quand elle est nouvelle ou que son article a
+// changé (25 pages au plus par mairie et par passage : un site neuf se remplit en deux ou trois nuits). Une sortie passée ne se relit
+// pas : son numéro est gardé dans la mémoire du site (« insee-w », avec la date du dernier changement vu sur le site).
+export async function lireWpFiches(m, from, to, lirePage = page, autorise = permis) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, base = `${m.site}/wp-json/wp/v2/${m.type}`, doubles = new Set();
+  const tableau = txt => { try { const j = JSON.parse(txt); return Array.isArray(j) ? j : null; } catch { return null; } };
+  const cleSite = `${m.cle || m.insee}-w`, site = FICHES.lues[cleSite] || {}, passees = new Set(site.pass || []), vues = [];
+  const ancien = new Date(Date.parse(`${from}T12:00:00Z`) - 400 * 86400000).toISOString().slice(0, 10);
+  let lus = 0, lues = 0, connues = 0, pages = 0, sans = 0, attente = 0, mod = site.mod || '';
+  for (let k = 1; k <= 2; k++) {
+    let url = `${base}?per_page=100&page=${k}&_fields=id,link,title,date,modified`, j = null;
+    if (!(await autorise(url)).ok) { if (k > 1) break; url = base; }
+    try { j = tableau(await lirePage(url)); } catch (e) { if (e.robots || k === 1) throw e; break; }
+    if (!j && k === 1) throw new Error(`interface vide ou illisible ${base}`);
+    if (!j || !j.length) break;
+    pages++;
+    for (const a of j) {
+      const titre = ent(a.title && a.title.rendered), lien = String(a.link || ''), change = String(a.modified || a.date || '');
+      if (!titre || !a.id || !surLeSite(lien, m.site)) { non('sans titre ou lien hors du site'); continue; }
+      lus++; vues.push(a.id);
+      if (change > mod) mod = change;
+      const cle = `${cleSite}${a.id}`;
+      let f = FICHES.lues[cle];
+      // Déjà lue et passée, et l'article n'a pas changé depuis : rien à relire
+      if (!f && passees.has(a.id) && change <= (site.mod || '')) { connues++; non('hors période'); continue; }
+      if (!f && String(a.date || '').slice(0, 10) < ancien && !passees.has(a.id)) { passees.add(a.id); non('publiée il y a plus de 13 mois'); continue; }
+      if (!f || f.mod !== change) {
+        if (FICHES.reste <= 0 || lues >= 25) { if (!f) { attente++; non('page pas encore lue (25 par passage)'); continue; } } else {
+          await sleep(1000); FICHES.reste--; lues++;
+          try { const x = lireFicheEvent(await lirePage(lien), lien); f = { ...x, mod: change, vu: from, fin: x.p.reduce((y, q) => (q.e > y ? q.e : y), '') }; } catch (e) { if (e.robots) throw e; if (!f) { non('page illisible'); continue; } }
+          if (!f.p.length) { passees.add(a.id); delete FICHES.lues[cle]; sans++; non('sans date'); continue; }
+          FICHES.lues[cle] = f;
+        }
+      }
+      if (f.fin < from) passees.add(a.id); else passees.delete(a.id);
+      const cles = f.p.map(q => `${norm(titre)}|${q.s}|${q.st}`); // même titre, même jour, même heure = doublon du site
+      if (cles.every(c => doubles.has(c))) { non('doublon'); continue; }
+      cles.forEach(c => doubles.add(c));
+      const r = enSortieFiche(m, { num: a.id, titre, ps: f.p, lien }, f, from, to, 'w');
+      if (r.ev) events.push(r.ev); else non(r.motif);
+    }
+    if (j.length < 100 || url === base) break;
+    await sleep(1000);
+  }
+  // La mémoire du site : les numéros des sorties passées encore listées, et la date du dernier changement vu
+  if (vues.length) FICHES.lues[cleSite] = { vu: from, mod, pass: vues.filter(id => passees.has(id)) };
+  return { events, ecartes, suivi: { voie: 'fiches', pages, articles: lus, 'pages lues': lues, 'déjà connues comme passées': connues, ...(sans ? { 'pages sans date': sans } : {}), ...(attente ? { 'pages en attente': attente } : {}) } };
+}
 // La forme « wp » de mairies-liste.json : « voie » dit par où le site se lit, « type » le nom de son type d'articles
-export const lireWp = (m, from, to) => (m.voie === 'flux' ? lireWpFlux(m, from, to) : lireWpInterface(m, from, to));
+export const lireWp = (m, from, to) => (m.voie === 'flux' ? lireWpFlux(m, from, to) : m.voie === 'fiches' ? lireWpFiches(m, from, to) : lireWpInterface(m, from, to));
 
 // Le site déclaré dans l'annuaire n'est pas toujours celui de la commune : un village renvoie parfois au site du bourg voisin ou de
 // son intercommunalité. Avant de ranger un agenda sous une mairie, les relevés vérifient donc que le nom de la commune se lit dans le

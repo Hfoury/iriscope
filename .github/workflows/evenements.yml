@@ -18,7 +18,7 @@ concurrency:
 jobs:
   evenements:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,6 +27,9 @@ jobs:
       - name: Collecte
         env:
           DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
+          # Pages de sorties que le robot des mairies peut lire par passage, toutes mairies confondues (1 500 sans ce réglage).
+          # Les premiers passages après le 26 décembre 2026 en lisent environ 2 750 (agendas WordPress lus page par page).
+          FICHES_MAX: '4000'
         run: node outils/evenements.mjs sortie
       - name: Publication sur la branche donnees
         run: |
