@@ -5,16 +5,19 @@
 // d'écrire leur lecteur, ce relevé regarde, site par site, où se lisent la date et le lieu d'une sortie.
 // Il part de outils/essais/wordpress-types-candidats.txt (une ligne par site : genre|code|population|nom|site|types ; types =
 // « type→adresse dans l'interface », séparés par des virgules). Pour chaque site et chacun de ses types d'agenda (deux au plus),
-// quatre lectures espacées :
+// cinq lectures espacées :
 //   INTERFACE : /wp-json/wp/v2/<adresse>?per_page=5 → les champs du premier article qui ressemblent à une date ou à un lieu
 //   FLUX      : /feed/?post_type=<type> → les balises propres au site dans le premier article (comme le flux Créasit)
 //   ICAL      : le calendrier que l'extension publie, quand son adresse est connue (Events Manager : /events.ics…)
 //   FICHE     : la page du premier article, lue par lireFicheLibre (mairies.mjs) → dates et lieu trouvés ou non
-// Lignes : W2|genre|code|population|nom|site|type|adresse|INTERFACE …|FLUX …|ICAL …|FICHE …
+//   LISTE     : la page qui range les articles du type (le dossier de la fiche) → nombre de fiches qu'elle annonce
+// Lignes : W2|genre|code|population|nom|site|type|adresse|INTERFACE …|FLUX …|ICAL …|FICHE …|LISTE …
+// Le relevé lit d'abord le fichier robots.txt du site et ne lit aucune page que ce fichier ferme aux robots (robotsPermet,
+// politesse.mjs) : la ligne dit alors « interdit par robots.txt ».
 // Un site déclaré par plusieurs communes n'est visité qu'une fois. Politesse par hébergeur (politesse.mjs).
 import fs from 'node:fs';
 import { ent, lireFicheLibre } from './mairies.mjs';
-import { reperer, passe } from './politesse.mjs';
+import { reperer, passe, robotsPermet } from './politesse.mjs';
 
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -64,7 +67,7 @@ const STD = /^(?:date|date_gmt|modified|modified_gmt)$/;
 const CLES_STD = new Set(['id', 'date', 'date_gmt', 'guid', 'modified', 'modified_gmt', 'slug', 'status', 'type', 'link', 'title', 'content', 'excerpt', 'author', 'featured_media', 'comment_status', 'ping_status', 'template', 'meta', 'class_list', 'acf', '_links', 'parent', 'menu_order', 'format', 'sticky', 'categories', 'tags', 'yoast_head', 'yoast_head_json']);
 function lireInterface(r) {
   let j = null; try { j = JSON.parse(r.texte); } catch { /* pas du JSON */ }
-  if (!Array.isArray(j)) return { dit: `INTERFACE ${r.code} fermée`, ok: false };
+  if (!Array.isArray(j)) return { dit: `INTERFACE ${r.code}${typeof r.code === 'number' ? ' fermée' : ''}`, ok: false };
   if (!j.length) return { dit: `INTERFACE ${r.code} vide`, ok: false };
   const a = j[0], f = feuilles(a);
   const dates = f.filter(([c, v]) => !STD.test(c) && enDate(v)).slice(0, 8).map(([c, v]) => `${c}=${String(v).slice(0, 25)}`);
@@ -79,7 +82,7 @@ function lireInterface(r) {
 const BAL_STD = /^(?:title|link|comments|pubDate|dc:creator|category|guid|description|content:encoded|wfw:commentRss|slash:comments|post-id|enclosure|source|media:[a-z]+|atom:[a-z]+)$/i;
 function lireFlux(r) {
   const it = (r.texte.match(/<item\b[^>]*>([\s\S]*?)<\/item>/) || [])[1];
-  if (!it) return { dit: `FLUX ${r.code} ${/<rss|<feed/.test(r.texte) ? 'vide' : 'fermé'}`, ok: false, dates: 0 };
+  if (!it) return { dit: `FLUX ${r.code}${typeof r.code !== 'number' ? '' : /<rss|<feed/.test(r.texte) ? ' vide' : ' fermé'}`, ok: false, dates: 0 };
   const sans = it.replace(/<(description|content:encoded)\b[^>]*>[\s\S]*?<\/\1>/g, '');
   const propres = [...sans.matchAll(/<([A-Za-z_][\w:.-]*)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/g)].filter(m => !BAL_STD.test(m[1])).map(m => [m[1], ent(m[2])]);
   const lien = ent((it.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '');
@@ -95,9 +98,23 @@ function lireFiche(lien, r) {
   if (!r.texte) return { ok: false, dit: `FICHE ${r.code} illisible ${lien}` };
   const f = lireFicheLibre(r.texte, lien, from), ld = /"@type"\s*:\s*\[?\s*"[A-Za-z]*Event"/.test(r.texte), tm = (r.texte.match(/<time\b[^>]*datetime="([^"]+)"/) || [])[1] || '';
   return {
-    ok: f.p.length > 0, ld, lieu: !!(f.lieu || f.adresse || f.cp),
+    ok: f.p.length > 0, ld,
     dit: `FICHE ${lien} ; titre: ${f.titre.slice(0, 50)} ; dates lues: ${f.p.length}${f.p[0] ? ` (${f.p[0].s}${f.p[0].e !== f.p[0].s ? `→${f.p[0].e}` : ''} ${f.p[0].st})` : ''} ; lieu: ${[f.lieu, f.adresse, f.cp, f.commune].filter(Boolean).join(', ').slice(0, 70) || 'aucun'}${f.lat ? ' ; point' : ''} ; données Event: ${ld ? 'oui' : 'non'} ; time: ${tm.slice(0, 25) || 'non'} ; startDate: ${/itemprop="startDate"/.test(r.texte) ? 'oui' : 'non'}`,
   };
+}
+
+// La page qui range les articles d'un type : combien de fiches annonce-t-elle ? (liens rangés dans son dossier, hors pages suivantes et flux)
+const hote = u => u.hostname.replace(/^www\./, '');
+function lireListe(url, r) {
+  if (!r.texte) return { n: 0, premier: '', dit: `LISTE ${url} ${r.code}` };
+  const dossier = new URL(url).pathname, vus = new Set();
+  for (const m of r.texte.matchAll(/href="([^"#]+)"/g)) {
+    let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), url); } catch { continue; }
+    if (hote(u) !== hote(new URL(url)) || !u.pathname.startsWith(dossier) || u.pathname === dossier) continue;
+    if (/^(?:page|feed)\//.test(u.pathname.slice(dossier.length)) || /\.(?:jpe?g|png|pdf|ics|xml|css|js)$/i.test(u.pathname)) continue;
+    vus.add(u.origin + u.pathname);
+  }
+  return { n: vus.size, premier: [...vus][0] || '', dit: `LISTE ${url} ${r.code} ${vus.size} fiches annoncées` };
 }
 
 await reperer(sites);
@@ -105,19 +122,32 @@ console.log(`Sites WordPress à agenda pas encore lu : ${sites.length} (déclar�
 const bilan = {};
 const reste = await passe(sites, { par: 24, max24: 2, max16: 4, ecart: 300 }, async s => {
   const types = [...s.types.entries()].sort((a, b) => rang(a[0]) - rang(b[0])).slice(0, 2);
+  // Ce que le site demande aux robots : une page fermée n'est pas lue
+  const rb = await get(`${s.site}/robots.txt`, 300000), regles = rb.code === 200 ? rb.texte : '';
+  const lit = async (url, max) => {
+    const u = new URL(url);
+    if (!robotsPermet(regles, u.pathname + u.search).ok) return { code: 'interdit par robots.txt', total: '', texte: '' };
+    await sleep(700); return get(url, max);
+  };
   for (const [type, base] of types) {
-    const i = lireInterface(await get(`${s.site}/wp-json/wp/v2/${base}?per_page=5`));
-    await sleep(700);
-    const x = lireFlux(await get(`${s.site}/feed/?post_type=${type}`));
+    // Beaucoup de sites ferment aux robots toute adresse à paramètres (« Disallow: /*? ») : l'interface se lit alors sans paramètre
+    const avec = `/wp-json/wp/v2/${base}?per_page=5`, nue = `/wp-json/wp/v2/${base}`, sansParam = !robotsPermet(regles, avec).ok && robotsPermet(regles, nue).ok;
+    const i = lireInterface(await lit(`${s.site}${sansParam ? nue : avec}`));
+    if (sansParam) i.dit = i.dit.replace('INTERFACE', 'INTERFACE sans paramètre');
+    const x = lireFlux(await lit(`${s.site}/feed/?post_type=${type}`));
     let c = { ok: false, dit: 'ICAL -' };
-    for (const chemin of ICAL[type] || []) { await sleep(700); c = lireIcal(chemin, await get(`${s.site}${chemin}`)); if (c.ok) break; }
-    const lien = i.lien || x.lien;
+    for (const chemin of ICAL[type] || []) { c = lireIcal(chemin, await lit(`${s.site}${chemin}`)); if (c.ok) break; }
+    // La liste : le dossier de la fiche (« /agenda/loto/ » → « /agenda/ ») ; sans fiche connue, le dossier au nom du type
+    let lien = [i.lien, x.lien].find(l => l && l.startsWith('http')) || '', l = { n: 0, premier: '', dit: 'LISTE -' };
+    const dossier = lien ? new URL('.', lien.replace(/\/$/, '')).href : `${s.site}/${type}/`;
+    if (new URL(dossier).pathname !== '/') l = lireListe(dossier, await lit(dossier));
+    lien = lien || l.premier;
     let f = { ok: false, dit: 'FICHE -' };
-    if (lien && lien.startsWith('http')) { await sleep(700); f = lireFiche(lien, await get(lien)); }
-    for (const q of s.qui) console.log(['W2', q.genre, q.id, q.pop, net(q.nom), s.site, type, base, net(i.dit), net(x.dit), net(c.dit), net(f.dit)].join('|'));
-    const voie = i.ok && i.dates ? 'dates dans l’interface' : c.ok ? 'calendrier de l’extension' : x.ok && x.dates ? 'dates dans le flux' : f.ok ? `fiche lisible${f.ld ? ' (données Event)' : ''}` : i.ok || x.ok ? 'articles sans date lisible' : 'fermé';
+    if (lien) f = lireFiche(lien, await lit(lien));
+    for (const q of s.qui) console.log(['W2', q.genre, q.id, q.pop, net(q.nom), s.site, type, base, net(i.dit), net(x.dit), net(c.dit), net(f.dit), net(l.dit)].join('|'));
+    const voie = i.ok && i.dates ? 'dates dans l’interface' : c.ok ? 'calendrier de l’extension' : x.ok && x.dates ? 'dates dans le flux' : f.ok ? `fiche lisible${f.ld ? ' (données Event)' : ''}${l.n > 1 ? '' : ', sans liste'}` : i.ok || x.ok || l.n ? 'articles sans date lisible' : 'fermé';
     compte(bilan, `${type} : ${voie}`); compte(bilan, `TOUS : ${voie}`);
-    await sleep(700);
+    for (const [k, d] of [['interface', i.dit], ['flux', x.dit], ['fiche', f.dit], ['liste', l.dit]]) if (/interdit par robots/.test(d)) compte(bilan, `ROBOTS : ${k} interdit`);
   }
 }, { finAvant: Date.now() + TEMPS_MIN * 60000, suivi: (f, n) => { if (f % 200 === 0) console.log(`… ${f}/${n}`); } });
 if (reste) console.log(`ARRÊT AU BOUT DE ${TEMPS_MIN} MINUTES : ${reste} sites non visités sur ${sites.length}`);
