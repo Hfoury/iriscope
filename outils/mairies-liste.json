@@ -907,6 +907,16 @@
 {
 "insee": "29232",
 "nom": "Quimper",
+"cle": "epci-quimper-bretagne-occidentale",
+"source": "Quimper Bretagne Occidentale",
+"site": "https://www.quimper-bretagne-occidentale.bzh",
+"forme": "eolas",
+"agenda": "https://www.quimper-bretagne-occidentale.bzh/164-agenda-des-evenements.htm",
+"territoire": true
+},
+{
+"insee": "29232",
+"nom": "Quimper",
 "site": "https://www.quimper.bzh",
 "forme": "eolas",
 "agenda": "https://www.quimper.bzh/151-agenda-des-evenements.htm",

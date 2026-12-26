@@ -35,6 +35,8 @@ export function horsSortie(titre, cats = []) {
   const t = norm(titre);
   if (ANNULEE.test(t)) return 'annulée ou reportée';
   if (PRATIQUE.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  // « Plats à emporter pour les fêtes », huîtres vendues par le club : on passe chercher une commande, ce n'est pas une sortie.
+  if (/\bplats? a emporter\b|\bvente a emporter\b/.test(t) || cats.some(c => /vente a emporter/.test(norm(c)))) return 'vente à emporter';
   return '';
 }
 
@@ -228,11 +230,26 @@ export function enSortieEolas(m, a, f, from, to) {
 export async function lireEolas(m, from, to, lirePage = page) {
   const base = `${m.agenda}?Find=1&AGD_PERIODE=PERIODE_DUAU&AGD_DATEDEBUT=${encodeURIComponent(jjmmaaaa(from))}&AGD_DATEFIN=${encodeURIComponent(jjmmaaaa(to))}&mp=100`;
   const origine = new URL(m.site).origin, vus = new Set(), arts = [], events = [], ecartes = {}, non = motif => { ecartes[motif] = (ecartes[motif] || 0) + 1; };
-  for (let n = 1; n <= 10; n++) {
-    const l = lireListeEolas(await lirePage(`${base}&ip=${n}`));
-    for (const a of l.arts) if (!vus.has(a.num)) { vus.add(a.num); arts.push(a); }
-    if (!l.arts.length || n >= l.pages) break;
-    await sleep(1000);
+  // Une intercommunalité (territoire) : son agenda couvre toutes ses communes, la ville du siège comprise. Celle-ci a déjà son propre
+  // agenda dans la liste : on ne lit ici que les AUTRES communes, une à une (filtre « Où ? » du site), chacune avec son centre.
+  let zones = [{ filtre: '', ici: m }];
+  if (m.territoire) {
+    const choix = ((await lirePage(m.agenda)).match(/<select[^>]*name="ID_COMMUNE"[^>]*>([\s\S]*?)<\/select>/) || [])[1] || '';
+    zones = [];
+    for (const [, id, nom] of choix.matchAll(/<option value="(\d+)"[^>]*>([^<]+)<\/option>/g)) {
+      if (norm(ent(nom)) === norm(m.nom)) continue;
+      const ou = await communeDuLieu('', ent(nom).trim(), m.dep);
+      if (ou) zones.push({ filtre: `&ID_COMMUNE=${id}`, ici: { ...m, ...ou } }); else non('commune du territoire non reconnue');
+    }
+  }
+  for (const z of zones) {
+    if (m.territoire) await sleep(1000);
+    for (let n = 1; n <= 10; n++) {
+      const l = lireListeEolas(await lirePage(`${base}${z.filtre}&ip=${n}`));
+      for (const a of l.arts) if (!vus.has(a.num)) { vus.add(a.num); arts.push({ ...a, ici: z.ici }); }
+      if (!l.arts.length || n >= l.pages) break;
+      await sleep(1000);
+    }
   }
   let lues = 0;
   for (const a of arts) {
@@ -242,10 +259,13 @@ export async function lireEolas(m, from, to, lirePage = page) {
     if (lues >= 400) { non('au-delà de 400 fiches'); continue; }
     await sleep(1000); lues++;
     let f; try { f = lireFicheEolas(await lirePage(a.lien)); } catch { non('fiche illisible'); continue; }
-    const r = enSortieEolas(m, a, f, from, to);
+    // Hors de la ville du siège, le point par défaut du site (le centre de cette ville) ne vaut rien : un point plus proche du siège
+    // que de sa propre commune, et à plus de 6 km de celle-ci, est laissé de côté (la sortie est posée au centre de sa commune).
+    if (a.ici !== m) f = { ...f, commune: a.ici.nom, ...(f.lat != null && km(f.lat, f.lon, a.ici.lat, a.ici.lon) > 6 && km(f.lat, f.lon, m.lat, m.lon) < km(f.lat, f.lon, a.ici.lat, a.ici.lon) ? { lat: null, lon: null } : {}) };
+    const r = enSortieEolas(a.ici, a, f, from, to);
     if (r.ev) events.push(r.ev); else non(r.motif);
   }
-  return { events, ecartes };
+  return { events, ecartes, ...(m.territoire ? { suivi: { communes: zones.length, fiches: arts.length, lues } } : {}) };
 }
 
 // ——— Modèle « Neopse » (26 déc 2026) : la plateforme de sites de mairies la plus répandue après WordPress ———
@@ -323,9 +343,10 @@ export function enSortieFiche(m, a, f, from, to, lettre = 'n') {
   if (cp && !m.cps.includes(cp)) return { motif: 'lieu dans une autre commune' };
   // « Adresse : Thônes » : quand la mairie n'a écrit que le nom de la commune, ce n'est pas une adresse.
   // « Ékinox - Bourg-en-Bresse » : le nom du lieu ne répète pas la commune, qui est déjà écrite à côté.
-  const lieu0 = (f && f.lieu) || '', coupe = lieu0.match(/^(.*\S)\s+[-–]\s+([^-–]+)$/);
-  const rue = f && f.adresse && norm(f.adresse) !== norm(f.commune || m.nom) && norm(f.adresse) !== norm(m.nom) ? f.adresse : '';
-  const lieu = coupe && [f.commune, m.nom].some(x => x && norm(x) === norm(coupe[2])) ? coupe[1] : lieu0;
+  const lieu0 = (f && f.lieu) || '', coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(norm);
+  const rue0 = (f && f.adresse) || '', coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(norm(coupeRue[2])) ? coupeRue[1] : rue0;
+  const rue = communes.includes(norm(rue1)) ? '' : rue1;
+  const lieu1 = coupe && communes.includes(norm(coupe[2])) ? coupe[1] : lieu0, lieu = communes.includes(norm(lieu1)) ? '' : lieu1;
   // Le point donné par la fiche est gardé s'il tombe à moins de 60 km de la commune (sinon c'est une erreur de saisie)
   const pt = f && f.lat != null && km(f.lat, f.lon, m.lat, m.lon) < 60 ? { lat: f.lat, lon: f.lon } : { lat: m.lat, lon: m.lon };
   return { ev: { id: `mairie-${m.cle || m.insee}-${lettre}${a.num}`, t: a.titre.slice(0, 140), ...pt, c: m.nom, a: (rue || lieu).slice(0, 80), ...(rue && lieu ? { n: lieu.slice(0, 80) } : {}),
@@ -378,9 +399,9 @@ export async function lireFiches(m, from, to, lirePage = page) {
   const j2 = d => encodeURIComponent(jjmmaaaa(d)), vieux = new Date(Date.parse(`${from}T12:00:00Z`) - 3 * 86400000).toISOString().slice(0, 10);
   let url = m.filtre ? `${m.agenda}${m.agenda.includes('?') ? '&' : '?'}${m.filtre.replace('{d}', j2(from)).replace('{f}', j2(to))}` : m.agenda;
   // Une intercommunalité a plus de sorties qu'une commune : son plafond est plus haut, elle reste lue en moins de trois minutes
-  const plafond = m.territoire ? 150 : 60;
+  const plafond = m.territoire ? 150 : 60, pagesMax = m.territoire ? 40 : 15, perdus = [];
   let lues = 0, apres = 0, n = 0;
-  pages: while (url && n < 15) {
+  pages: while (url && n < pagesMax) {
     const h = await lirePage(url), liens = [];
     n++;
     for (const [, lien, num] of h.matchAll(/href="([^"]*\/(?:agenda|evenement)\/(\d+)\/[^"]*)"/g)) {
@@ -403,8 +424,8 @@ export async function lireFiches(m, from, to, lirePage = page) {
       let ici = m;
       // Intercommunalité : la sortie va dans la commune de son lieu. Un code postal sert souvent plusieurs communes : c'est le nom qui décide.
       if (m.territoire && !(f.commune && norm(f.commune) === norm(m.nom))) {
-        const ou = await communeDuLieu(f.cp, f.commune || (f.cp ? '' : f.lieu), m.dep);
-        if (!ou) { if (f.p.some(x => x.e >= from && x.s <= to)) non('lieu sans commune reconnue'); continue; }
+        const ou = await communeDuLieu(f.cp, f.commune || (f.cp ? '' : f.lieu), m.dep, f.lat, f.lon);
+        if (!ou) { if (f.p.some(x => x.e >= from && x.s <= to)) { non('lieu sans commune reconnue'); if (perdus.length < 12) perdus.push(`${f.cp} ${f.commune} | ${f.lieu} | ${f.adresse}`.slice(0, 90)); } continue; }
         ici = { ...m, ...ou };
       }
       const r = enSortieFiche(ici, { num: a.num, titre: f.titre, lien: a.lien.split('?')[0], ps: f.p, cp: '' }, f, from, to, 'f');
@@ -418,7 +439,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
     if (liens.length && suite) { try { url = new URL(suite, m.agenda).href; } catch { /* lien illisible */ } }
     if (url) await sleep(1000);
   }
-  return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues } };
+  return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues, ...(perdus.length ? { 'lieux sans commune reconnue': perdus } : {}) } };
 }
 
 // Centre et codes postaux de chaque commune (geo.api.gouv.fr), lus une fois par passage.
@@ -431,18 +452,22 @@ async function commune(insee) {
 // Une intercommunalité annonce des sorties dans toutes ses communes : chacune est posée dans SA commune, retrouvée par son code postal
 // et son nom (ou, sans code postal, par son nom dans le département). Sans commune reconnue, la sortie est écartée : on ne devine pas.
 const LIEUX = new Map();
-async function communeDuLieu(cp, nom, dep) {
-  const cle = `${cp}|${norm(nom)}|${dep}`;
-  if (!LIEUX.has(cle)) LIEUX.set(cle, (async () => {
-    if (!cp && !nom) return null;
+async function communeDuLieu(cp, nom, dep, lat = null, lon = null) {
+  const geo = async q => {
     try {
-      const q = cp ? `codePostal=${cp}` : `nom=${encodeURIComponent(nom)}&codeDepartement=${dep}&boost=population&limit=5`;
       const r = await fetch(`https://geo.api.gouv.fr/communes?${q}&fields=nom,centre,codesPostaux`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
-      const l = r.ok ? await r.json() : [], c = l.find(x => norm(x.nom) === norm(nom)) || l.find(x => nom && nommeLaCommune(x.nom, nom)) || (cp && l.length === 1 ? l[0] : null);
-      return c && c.centre ? { nom: c.nom, lat: c.centre.coordinates[1], lon: c.centre.coordinates[0], cps: c.codesPostaux || [] } : null;
-    } catch { return null; }
-  })());
-  return LIEUX.get(cle);
+      return r.ok ? await r.json() : [];
+    } catch { return []; }
+  };
+  const forme = c => (c && c.centre ? { nom: c.nom, lat: c.centre.coordinates[1], lon: c.centre.coordinates[0], cps: c.codesPostaux || [] } : null);
+  const une = (cle, lire) => { if (!LIEUX.has(cle)) LIEUX.set(cle, lire()); return LIEUX.get(cle); };
+  const parNom = !cp && !nom ? null : await une(`${cp}|${norm(nom)}|${dep}`, async () => {
+    const l = await geo(cp ? `codePostal=${cp}` : `nom=${encodeURIComponent(nom)}&codeDepartement=${dep}&boost=population&limit=5`);
+    return forme(l.find(x => norm(x.nom) === norm(nom)) || l.find(x => nom && nommeLaCommune(x.nom, nom)) || (cp && l.length === 1 ? l[0] : null));
+  });
+  // Le nom écrit n'est pas celui d'une commune d'aujourd'hui (station de ski, ancienne commune fusionnée…) : le point de la fiche décide.
+  if (parNom || lat == null) return parNom;
+  return une(`${lat.toFixed(3)},${lon.toFixed(3)}`, async () => forme((await geo(`lat=${lat}&lon=${lon}`))[0]));
 }
 
 // ——— Fiches « libres » (26 déc 2026) : agendas dessinés sur mesure, ville par ville ———
@@ -630,7 +655,7 @@ export function nomMairie(nom) {
 export const AGENDAS_MAIRIES = [{
   id: 'mairies', s: 'Agendas des mairies (informations publiques)',
   async lire(from, to, garde = () => true) {
-    const tout = [], bilan = {}, ecartes = {}, suivi = {}, file = LISTE.filter(garde);
+    const tout = [], autres = [], bilan = {}, ecartes = {}, suivi = {}, file = LISTE.filter(garde);
     if (file.some(l => l.forme === 'neopse' || l.forme === 'fiches')) console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
     // Politesse par HÉBERGEUR, pas par site (politesse.mjs) : douze mairies à la fois, chacune à son rythme (une page par seconde),
     // mais jamais plus de deux à la fois sur un même groupe de 256 adresses, ni plus de quatre sur un même groupe de 65 536.
@@ -641,11 +666,14 @@ export const AGENDAS_MAIRIES = [{
       try {
         const m = { ...l, ...(await commune(l.insee)), nomSource: l.source || nomMairie(l.nom) };
         const r = await (LECTEURS[l.forme] || lireMairie)(m, from, to);
-        tout.push(...r.events); bilan[cle] = r.events.length;
+        (l.cle ? autres : tout).push(...r.events); bilan[cle] = r.events.length;
         if (r.suivi) suivi[cle] = r.suivi;
         for (const [k, n] of Object.entries(r.ecartes || {})) ecartes[k] = (ecartes[k] || 0) + n;
       } catch (e) { bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`; }
     });
+    // Une intercommunalité partage parfois l'agenda d'une de ses villes : la même fiche n'est gardée qu'une fois, sous le nom de la ville.
+    const ids = new Set(tout.map(e => e.id));
+    for (const e of autres) if (!ids.has(e.id)) { ids.add(e.id); tout.push(e); }
     const nul = Object.values(bilan).filter(v => v === 0).length, err = Object.values(bilan).filter(v => typeof v === 'string').length;
     console.log('Mairies', file.length, 'sorties', tout.length, `· ${nul} à zéro, ${err} en erreur`, JSON.stringify(bilan));
     console.log('Mairies, écartées', JSON.stringify(ecartes));
