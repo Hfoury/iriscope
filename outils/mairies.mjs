@@ -4,12 +4,12 @@
 // Repris même si les mentions légales du site l'interdisent, mais FAITS SEULS : titre, date, heure, lieu, nom de la source, lien.
 // Ni texte (d vide), ni photo, ni affiche (droits des tiers, L. 321-2). Retrait dès que la mairie ou l'office le demande : on enlève sa ligne.
 // Offices de tourisme en ASSOCIATION et sources privées : jamais ici, accord écrit obligatoire (accords-ecrits-sources).
-// Un lecteur par modèle de site (voir LECTEURS, en bas) : flux Créasit, The Events Calendar, Eolas (Quimper).
+// Un lecteur par modèle de site (voir LECTEURS, en bas) : Créasit (flux, ou pages ouvertes), The Events Calendar, Eolas (Quimper), Neopse…
 // Premier lecteur : sites WordPress qui exposent leur agenda en flux (« /feed/?post_type=agenda&paged=N »), comme Saint-Gilles-Croix-de-Vie.
 // Le flux ne donne pas de coordonnées : la sortie est posée au centre de la commune, le lieu écrit par la mairie va dans « a ».
 // Un lieu situé dans une AUTRE commune (code postal différent) est écarté : on ne devine pas une adresse.
 import fs from 'node:fs';
-import { reperer, passe } from './politesse.mjs';
+import { reperer, passe, robotsPermet } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 export const ent = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
@@ -73,7 +73,34 @@ export function enSortie(m, a, from, to) {
   return { ev };
 }
 
+// Fichiers robots.txt. Aujourd'hui le robot ne les lit pas (choix d'Hervé en attente au 26 déc 2026, réglé sur « Plus tard »).
+// Avec ROBOTS=1, chaque site est lu comme son fichier le demande : le fichier est lu une fois par passage, aucune adresse qu'il ferme
+// aux robots n'est lue (la mairie compte alors comme « fermée aux robots », sans erreur) et le délai qu'il demande entre deux lectures
+// est tenu (20 secondes au plus). Pas de fichier (réponse 4xx) : tout est permis. Fichier injoignable : rien n'est lu (RFC 9309).
+const FICHIERS_ROBOTS = new Map(), DERNIERE = new Map();
+async function fichierRobots(origine) {
+  if (!FICHIERS_ROBOTS.has(origine)) FICHIERS_ROBOTS.set(origine, (async () => {
+    try {
+      const r = await fetch(`${origine}/robots.txt`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
+      return r.ok ? await r.text() : r.status >= 500 ? null : '';
+    } catch { return null; }
+  })());
+  return FICHIERS_ROBOTS.get(origine);
+}
+export async function permis(url, lireFichier = fichierRobots) {
+  if (process.env.ROBOTS !== '1') return { ok: true, regle: '', delai: 0 };
+  const u = new URL(url), texte = await lireFichier(u.origin);
+  return texte === null ? { ok: false, regle: 'fichier robots.txt injoignable', delai: 0 } : robotsPermet(texte, u.pathname + u.search);
+}
+
 async function page(url) {
+  const r = await permis(url);
+  if (!r.ok) { const e = new Error(`fermé aux robots (${r.regle})`); e.robots = true; throw e; }
+  if (r.delai > 1) {
+    const o = new URL(url).origin, attente = (DERNIERE.get(o) || 0) + Math.min(r.delai, 20) * 1000 - Date.now();
+    if (attente > 0) await sleep(attente);
+    DERNIERE.set(o, Date.now());
+  }
   for (let k = 0; k < 3; k++) {
     try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return ''; if (r.ok) return await r.text(); } catch (e) { /* nouvel essai */ }
     await sleep(3000 * (k + 1));
@@ -82,10 +109,13 @@ async function page(url) {
 }
 
 // Lit toutes les pages du flux Créasit d'une mairie (30 au plus, une seconde entre deux pages). Renvoie { events, ecartes: { motif: n } }.
-export async function lireMairie(m, from, to) {
+// Quand le fichier robots.txt du site ferme le flux aux robots et que le robot respecte ces fichiers (ROBOTS=1), l'agenda est lu par
+// ses pages ouvertes (lireCreasitPages) ; CREASIT=pages force cette voie, pour les essais.
+export async function lireMairie(m, from, to, lirePage = page) {
   const flux = `${m.site}/feed/?post_type=agenda`, vus = new Set(), events = [], ecartes = {};
+  if (process.env.CREASIT === 'pages' || !(await permis(flux)).ok) return lireCreasitPages(m, from, to, lirePage);
   for (let n = 1; n <= 30; n++) {
-    const arts = lireFlux(await page(n === 1 ? flux : `${flux}&paged=${n}`));
+    const arts = lireFlux(await lirePage(n === 1 ? flux : `${flux}&paged=${n}`));
     if (!arts.length) break;
     for (const a of arts) {
       const cle = `${norm(a.titre)}|${a.s}|${a.st}`; // même titre, même jour, même heure = doublon du site
@@ -97,6 +127,77 @@ export async function lireMairie(m, from, to) {
     await sleep(1000);
   }
   return { events, ecartes };
+}
+
+// ——— Créasit par ses pages ouvertes (26 déc 2026) ———
+// Le fichier robots.txt que l'éditeur pose sur ses sites écarte les robots du flux (« Disallow: */feed ») et de toute adresse à
+// paramètres (« Disallow: /*? ») ; la page de l'agenda et la page de chaque sortie restent ouvertes.
+// LISTE : <site>/agenda/ : les sorties en cours et à venir, de la plus proche à la plus lointaine, 30 par page. Chaque carte donne
+//   le lien, le titre, les dates (« 07 janvier 2027 », « Du 06 janvier au 27 mars 2027 »), le lieu et les catégories. Les pages
+//   suivantes (« ?&pages=2 ») portent un paramètre : elles ne sont lues que si le fichier robots.txt du site le permet.
+// FICHE : le numéro de la sortie (le même que dans le flux : la sortie garde son identité par les deux voies), ses heures
+//   (« de 09h00 à 12h00 »), son lieu et son adresse. Elle est lue une fois, puis gardée d'une nuit à l'autre (FICHES).
+export function lireListeCreasit(html, base) {
+  const h = String(html), arts = [];
+  for (const [, liste] of h.matchAll(/<ul class="liste-publication">([\s\S]*?)<\/ul>/g)) for (const [, c] of liste.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)) {
+    const href = (c.match(/<a\s[^>]*?href="([^"]+)"/) || [])[1];
+    let lien = ''; try { lien = new URL(String(href).replace(/&amp;/g, '&'), base).href; } catch { /* lien illisible */ }
+    if (!/\/agenda\/[^/?#]+\/?$/.test(lien)) continue;
+    arts.push({ lien, titre: ent((c.match(/<span class="title">([\s\S]*?)<\/span>/) || [])[1] || (c.match(/<a\s[^>]*?title="([^"]*)"/) || [])[1]),
+      quand: ent((c.match(/<span class="date">([\s\S]*?)<\/span>/) || [])[1]),
+      lieu: ent((c.match(/<span class="lieu">\s*(?:<span class="txt-lieu">[^<]*<\/span>)?([^<]*)/) || [])[1]),
+      cats: [...((c.match(/<div class="categories-publications[^"]*">([\s\S]*?)<\/div>/) || [])[1] || '').matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)].map(x => ent(x[1])).filter(Boolean) });
+  }
+  const suite = (h.match(/<a class="next page-numbers" href="([^"]+)"/) || [])[1] || '';
+  return { arts, suite: suite.replace(/&amp;/g, '&') };
+}
+export function lireFicheCreasit(html) {
+  const h = String(html), etiquette = nom => ent((h.match(new RegExp(`<span class="label">\\s*${nom}\\s*:\\s*</span>([^<]*)`)) || [])[1]);
+  return { num: (h.match(/<body\b[^>]*\bpostid-(\d+)/) || h.match(/\/wp-json\/wp\/v2\/agenda\/(\d+)/) || [])[1] || '',
+    quand: lignesDe((h.match(/<div class="date-evenement">([\s\S]*?)<\/div>/) || [])[1] || '').join(' '),
+    titre: ent((h.match(/<h1 class="entry-title">([\s\S]*?)<\/h1>/) || [])[1]), lieu: etiquette('Lieu'), adresse: etiquette('Adresse') };
+}
+// Lit l'agenda d'un site Créasit par ses pages : la liste (3 pages au plus, celles que le site laisse lire), puis la fiche de chaque
+// sortie gardée, si elle n'a pas déjà été lue (40 fiches au plus par mairie et par passage ; une fiche est relue quand la liste
+// annonce d'autres dates, et au bout d'une semaine). Même conversion que le flux (enSortie) : mêmes tris, mêmes identifiants.
+export async function lireCreasitPages(m, from, to, lirePage = page) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), doubles = new Set();
+  const vieux = new Date(Date.parse(`${from}T12:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
+  let url = `${m.site}/agenda/`, n = 0, cartes = 0, lues = 0;
+  while (url && n < 3) {
+    const l = lireListeCreasit(await lirePage(url), url);
+    let apres = 0; n++;
+    for (const c of l.arts) {
+      if (vus.has(c.lien)) continue;
+      vus.add(c.lien); cartes++;
+      const p = periodeFr(c.quand, from);
+      if (!p) { non('date illisible'); continue; }
+      if (p.s > to) apres++;
+      // Écartée sans lire sa fiche quand la liste suffit à le dire
+      const avant = enSortie(m, { ...c, s: p.s, e: p.e, st: '', et: '', num: '0' }, from, to);
+      if (!avant.ev) { non(avant.motif); continue; }
+      const cle = `${m.insee}-c${new URL(c.lien).pathname.replace(/^.*\/agenda\/|\/$/g, '')}`;
+      let f = FICHES.lues[cle];
+      if ((!f || f.q !== c.quand || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < 40) {
+        await sleep(1000); FICHES.reste--; lues++;
+        try {
+          const x = lireFicheCreasit(await lirePage(c.lien)), h = periodeFr(x.quand, from) || {};
+          if (x.num) f = FICHES.lues[cle] = { num: x.num, st: h.st || '', et: h.et || '', lieu: x.lieu, adresse: x.adresse, q: c.quand, vu: from };
+        } catch (e) { if (e.robots) throw e; /* fiche illisible : on garde l'ancienne lecture */ }
+      }
+      if (!f) { non(lues >= 40 ? 'fiche pas encore lue (40 par passage)' : 'fiche illisible'); continue; }
+      f.fin = p.e;
+      const double = `${norm(c.titre)}|${p.s}|${f.st}`; // même titre, même jour, même heure = doublon du site
+      if (doubles.has(double)) { non('doublon'); continue; }
+      doubles.add(double);
+      const r = enSortie(m, { titre: c.titre, lien: c.lien, cats: c.cats, s: p.s, e: p.e, st: f.st, et: f.et, lieu: c.lieu || f.lieu || f.adresse || '', num: f.num }, from, to);
+      if (r.ev) events.push(r.ev); else non(r.motif);
+    }
+    let suite = ''; try { suite = l.suite ? new URL(l.suite, url).href : ''; } catch { /* lien illisible */ }
+    url = suite && l.arts.length && apres < l.arts.length && (await permis(suite)).ok ? suite : '';
+    if (url) await sleep(1000);
+  }
+  return { events, ecartes, suivi: { pages: n, fiches: cartes, lues } };
 }
 
 // Extension WordPress « The Events Calendar » : API publique /wp-json/tribe/events/v1/events (faits seuls, même règle).
@@ -742,7 +843,7 @@ export const AGENDAS_MAIRIES = [{
   id: 'mairies', s: 'Agendas des mairies (informations publiques)',
   async lire(from, to, garde = () => true) {
     const tout = [], autres = [], bilan = {}, ecartes = {}, suivi = {}, file = LISTE.filter(garde);
-    if (file.some(l => l.forme === 'neopse' || l.forme === 'fiches')) console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
+    if (file.some(l => ['neopse', 'fiches', 'creasit'].includes(l.forme || 'creasit'))) console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
     // Politesse par HÉBERGEUR, pas par site (politesse.mjs) : douze mairies à la fois, chacune à son rythme (une page par seconde),
     // mais jamais plus de deux à la fois sur un même groupe de 256 adresses, ni plus de quatre sur un même groupe de 65 536.
     // Les plus gros hébergeurs passent en premier, pour que le passage ne s'allonge pas en les attendant à la fin.
@@ -755,7 +856,11 @@ export const AGENDAS_MAIRIES = [{
         (l.cle ? autres : tout).push(...r.events); bilan[cle] = r.events.length;
         if (r.suivi) suivi[cle] = r.suivi;
         for (const [k, n] of Object.entries(r.ecartes || {})) ecartes[k] = (ecartes[k] || 0) + n;
-      } catch (e) { bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`; }
+      } catch (e) {
+        // Un site que son fichier robots.txt ferme aux robots n'est pas une erreur : il compte à zéro, et il est compté à part
+        if (e.robots) { bilan[cle] = 0; ecartes['site fermé aux robots (robots.txt)'] = (ecartes['site fermé aux robots (robots.txt)'] || 0) + 1; }
+        else bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`;
+      }
     });
     // Une intercommunalité partage parfois l'agenda d'une de ses villes : la même fiche n'est gardée qu'une fois, sous le nom de la ville.
     const ids = new Set(tout.map(e => e.id));

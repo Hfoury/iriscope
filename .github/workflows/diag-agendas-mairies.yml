@@ -10,7 +10,7 @@ on:
         description: Branche à essayer
         default: main
       essai:
-        description: '1 = essai du lecteur des mairies au lieu du relevé'
+        description: '1 = essai du lecteur des mairies au lieu du relevé ; 2 = le même essai en respectant les fichiers robots.txt'
         default: '0'
       forme:
         description: "Essai d'un seul modèle (creasit, tribe, eolas, neopse, fiches), vide = tous ; fiches:38229,epci-thonon = ces communes seules"
@@ -49,6 +49,8 @@ jobs:
       - env:
           # Les noms de sites se cherchent sur plus de fils à la fois : un nom lent à répondre ne retient plus les autres visites
           UV_THREADPOOL_SIZE: 64
+          # Essai « 2 » : le lecteur lit le fichier robots.txt de chaque site et ne lit aucune adresse qu'il ferme aux robots
+          ROBOTS: ${{ inputs.essai == '2' && '1' || '' }}
           POP_MIN: ${{ inputs.pop_min }}
           FORME: ${{ inputs.forme }}
           DETAIL: ${{ inputs.detail }}
@@ -59,5 +61,5 @@ jobs:
           MAX: ${{ inputs.max }}
         run: |
           if [ -n "$OUTIL" ]; then node "outils/$OUTIL"
-          elif [ "${{ inputs.essai }}" = "1" ]; then node outils/essai-mairies.mjs
+          elif [ "${{ inputs.essai }}" = "1" ] || [ "${{ inputs.essai }}" = "2" ]; then node outils/essai-mairies.mjs
           else node outils/diag-agendas-mairies.mjs; fi
