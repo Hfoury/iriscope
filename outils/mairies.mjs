@@ -507,10 +507,11 @@ export function enSortieFiche(m, a, f, from, to, lettre = 'n') {
   // « Ékinox - Bourg-en-Bresse » : le nom du lieu ne répète pas la commune, qui est déjà écrite à côté.
   // « . » ou « - » saisi pour remplir une case obligatoire : pas un lieu
   const vide = t => (/[\p{L}\d]/u.test(t || '') && !/^(?:aucun lieu|lieu (?:non|a) \w+|non (?:defini|precise|communique|renseigne)|a (?:definir|preciser|confirmer|venir))$/.test(norm(t)) ? t : ''); // « aucun lieu », « à définir »
-  const lieu0 = vide((f && f.lieu) || ''), coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(norm);
-  const rue0 = vide((f && f.adresse) || ''), coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(norm(coupeRue[2])) ? coupeRue[1] : rue0;
-  const rue = communes.includes(norm(rue1)) ? '' : rue1;
-  const lieu1 = coupe && communes.includes(norm(coupe[2])) ? coupe[1] : lieu0, lieu = communes.includes(norm(lieu1)) ? '' : lieu1;
+  const nc = t => norm(t).replace(/[^a-z0-9]+/g, ' ').trim(); // « Oloron Sainte-Marie » = « Oloron-Sainte-Marie »
+  const lieu0 = vide((f && f.lieu) || ''), coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(nc);
+  const rue0 = vide((f && f.adresse) || ''), coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(nc(coupeRue[2])) ? coupeRue[1] : rue0;
+  const rue = communes.includes(nc(rue1)) ? '' : rue1;
+  const lieu1 = coupe && communes.includes(nc(coupe[2])) ? coupe[1] : lieu0, lieu = communes.includes(nc(lieu1)) ? '' : lieu1;
   // Le point donné par la fiche est gardé s'il tombe à moins de 60 km de la commune (sinon c'est une erreur de saisie)
   const pt = f && f.lat != null && km(f.lat, f.lon, m.lat, m.lon) < 60 ? { lat: f.lat, lon: f.lon } : { lat: m.lat, lon: m.lon };
   return { ev: { id: `mairie-${m.cle || m.insee}-${lettre}${a.num}`, t: a.titre.slice(0, 140), ...pt, c: m.nom, a: (rue || lieu).slice(0, 80), ...(rue && lieu ? { n: lieu.slice(0, 80) } : {}),
