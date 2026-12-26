@@ -400,8 +400,26 @@ export async function lireFiches(m, from, to, lirePage = page) {
   const j2 = d => encodeURIComponent(jjmmaaaa(d)), vieux = new Date(Date.parse(`${from}T12:00:00Z`) - 3 * 86400000).toISOString().slice(0, 10);
   let url = m.filtre ? `${m.agenda}${m.agenda.includes('?') ? '&' : '?'}${m.filtre.replace('{d}', j2(from)).replace('{f}', j2(to))}` : m.agenda;
   // Une intercommunalité a plus de sorties qu'une commune : son plafond est plus haut, elle reste lue en moins de trois minutes
-  const plafond = m.territoire ? 150 : 60, pagesMax = m.territoire ? 40 : 15, perdus = [];
-  let lues = 0, apres = 0, n = 0;
+  const plafond = m.territoire ? 150 : 60, pagesMax = m.territoire ? 40 : 15, perdus = [], prefixe = `${m.cle || m.insee}-f`;
+  let lues = 0, apres = 0, n = 0, reprises = 0;
+  // Une fiche lue → sa sortie, posée dans sa commune ; rend vrai quand toutes ses dates tombent après la période
+  const garder = async (num, lien, f) => {
+    if (!f.p.length) { non('sans date lisible'); return false; }
+    f.fin = f.p.reduce((x, y) => (y.e > x ? y.e : x), '');
+    let ici = m;
+    // Intercommunalité : la sortie va dans la commune de son lieu. Un code postal sert souvent plusieurs communes : c'est le nom qui décide.
+    if (m.territoire && !(f.commune && norm(f.commune) === norm(m.nom))) {
+      const ou = await communeDuLieu(f.cp, f.commune || (f.cp ? '' : f.lieu), m.dep, f.lat, f.lon);
+      if (!ou) {
+        if (f.p.some(x => x.e >= from && x.s <= to)) { non('lieu sans commune reconnue'); if (perdus.length < 12) perdus.push(`${f.cp} ${f.commune} | ${f.lieu} | ${f.adresse}`.slice(0, 90)); }
+        return false;
+      }
+      ici = { ...m, ...ou };
+    }
+    const r = enSortieFiche(ici, { num, titre: f.titre, lien, ps: f.p, cp: '' }, f, from, to, 'f');
+    if (r.ev) events.push(r.ev); else non(r.motif);
+    return f.p.every(x => x.s > to);
+  };
   pages: while (url && n < pagesMax) {
     const h = await lirePage(url), liens = [];
     n++;
@@ -412,25 +430,14 @@ export async function lireFiches(m, from, to, lirePage = page) {
     }
     for (const a of liens) {
       if (!a.lien.startsWith(new URL(m.agenda).origin)) { non('lien hors du site'); continue; }
-      const cle = `${m.cle || m.insee}-f${a.num}`;
+      const cle = prefixe + a.num;
       let f = FICHES.lues[cle];
       if ((!f || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < plafond) {
         await sleep(1000); FICHES.reste--; lues++;
-        try { const x = lireFicheLibre(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
+        try { const x = lireFicheLibre(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: a.lien.split('?')[0] }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
       if (!f) { non(lues >= plafond ? `fiche pas encore lue (${plafond} par passage)` : 'fiche illisible'); continue; }
-      if (!f.p.length) { non('sans date lisible'); continue; }
-      f.fin = f.p.reduce((x, y) => (y.e > x ? y.e : x), '');
-      apres = f.p.every(x => x.s > to) ? apres + 1 : 0;
-      let ici = m;
-      // Intercommunalité : la sortie va dans la commune de son lieu. Un code postal sert souvent plusieurs communes : c'est le nom qui décide.
-      if (m.territoire && !(f.commune && norm(f.commune) === norm(m.nom))) {
-        const ou = await communeDuLieu(f.cp, f.commune || (f.cp ? '' : f.lieu), m.dep, f.lat, f.lon);
-        if (!ou) { if (f.p.some(x => x.e >= from && x.s <= to)) { non('lieu sans commune reconnue'); if (perdus.length < 12) perdus.push(`${f.cp} ${f.commune} | ${f.lieu} | ${f.adresse}`.slice(0, 90)); } continue; }
-        ici = { ...m, ...ou };
-      }
-      const r = enSortieFiche(ici, { num: a.num, titre: f.titre, lien: a.lien.split('?')[0], ps: f.p, cp: '' }, f, from, to, 'f');
-      if (r.ev) events.push(r.ev); else non(r.motif);
+      apres = (await garder(a.num, a.lien.split('?')[0], f)) ? apres + 1 : 0;
       if (apres >= 8) break pages;
     }
     // La page suivante : le bouton « Plus de résultats » (indicePage=1, puis 2…), sinon le lien de la page n + 1 (ip=2, puis 3…)
@@ -440,26 +447,36 @@ export async function lireFiches(m, from, to, lirePage = page) {
     if (liens.length && suite) { try { url = new URL(suite, m.agenda).href; } catch { /* lien illisible */ } }
     if (url) await sleep(1000);
   }
-  return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues, ...(perdus.length ? { 'lieux sans commune reconnue': perdus } : {}) } };
+  // Une liste vide alors qu'on y a lu des fiches ces trois derniers jours : le site est en panne ou se met à jour (vu à 1 h 30 du matin,
+  // pendant dix minutes, sur un agenda de 221 sorties). Les fiches connues restent annoncées, plutôt que de vider tout un territoire.
+  if (!vus.size) for (const [k, f] of Object.entries(FICHES.lues)) if (k.startsWith(prefixe) && f.u && (f.vu || '') >= vieux) { reprises++; await garder(k.slice(prefixe.length), f.u, f); }
+  return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues, ...(reprises ? { 'liste vide, fiches reprises des nuits passées': reprises } : {}), ...(perdus.length ? { 'lieux sans commune reconnue': perdus } : {}) } };
 }
 
 // Centre et codes postaux de chaque commune (geo.api.gouv.fr), lus une fois par passage.
+// L'annuaire des communes répond parfois lentement quand on l'interroge mille fois de suite : trois essais, espacés.
+async function annuaire(chemin) {
+  let erreur;
+  for (let k = 0; k < 3; k++) {
+    try {
+      const r = await fetch(`https://geo.api.gouv.fr/${chemin}`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+      if (r.ok) return await r.json();
+      erreur = new Error(`annuaire des communes HTTP ${r.status}`);
+      if (r.status === 404) break;
+    } catch (e) { erreur = e; }
+    await sleep(2000 * (k + 1));
+  }
+  throw erreur;
+}
 async function commune(insee) {
-  const r = await fetch(`https://geo.api.gouv.fr/communes/${insee}?fields=centre,codesPostaux,codeDepartement`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error(`commune ${insee} HTTP ${r.status}`);
-  const j = await r.json();
+  const j = await annuaire(`communes/${insee}?fields=centre,codesPostaux,codeDepartement`);
   return { lat: j.centre.coordinates[1], lon: j.centre.coordinates[0], cps: j.codesPostaux || [], dep: j.codeDepartement || '' };
 }
 // Une intercommunalité annonce des sorties dans toutes ses communes : chacune est posée dans SA commune, retrouvée par son code postal
 // et son nom (ou, sans code postal, par son nom dans le département). Sans commune reconnue, la sortie est écartée : on ne devine pas.
 const LIEUX = new Map();
 async function communeDuLieu(cp, nom, dep, lat = null, lon = null) {
-  const geo = async q => {
-    try {
-      const r = await fetch(`https://geo.api.gouv.fr/communes?${q}&fields=nom,centre,codesPostaux`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
-      return r.ok ? await r.json() : [];
-    } catch { return []; }
-  };
+  const geo = async q => { try { return await annuaire(`communes?${q}&fields=nom,centre,codesPostaux`); } catch { return []; } };
   const forme = c => (c && c.centre ? { nom: c.nom, lat: c.centre.coordinates[1], lon: c.centre.coordinates[0], cps: c.codesPostaux || [] } : null);
   const une = (cle, lire) => { if (!LIEUX.has(cle)) LIEUX.set(cle, lire()); return LIEUX.get(cle); };
   const parNom = !cp && !nom ? null : await une(`${cp}|${norm(nom)}|${dep}`, async () => {

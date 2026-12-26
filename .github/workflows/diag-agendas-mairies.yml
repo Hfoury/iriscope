@@ -13,7 +13,7 @@ on:
         description: '1 = essai du lecteur des mairies au lieu du relevé'
         default: '0'
       forme:
-        description: "Essai d'un seul modèle de site (creasit, tribe, eolas), vide = tous"
+        description: "Essai d'un seul modèle (creasit, tribe, eolas, neopse, fiches), vide = tous ; fiches:38229,epci-thonon = ces communes seules"
         default: ''
       detail:
         description: "1 = l'essai écrit chaque sortie lue"
