@@ -23140,6 +23140,139 @@
   }
  },
  {
+  "i": "iri-v4-ch-q68308-1",
+  "lat": 46.619097,
+  "lon": 7.058115,
+  "t": {
+   "name": "Marché du samedi de Bulle",
+   "addr:city": "Bulle",
+   "opening_hours": "Le samedi",
+   "iri:oh": "Sa",
+   "website": "https://www.bulle.ch",
+   "iri:src": "Ville de Bulle",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
+  "i": "iri-v4-ch-q67103-1",
+  "lat": 46.692027,
+  "lon": 6.915529,
+  "t": {
+   "name": "Marché hebdomadaire de Romont",
+   "addr:city": "Romont",
+   "opening_hours": "Le mardi",
+   "iri:oh": "Tu",
+   "website": "https://www.romont.ch",
+   "iri:src": "Commune de Romont",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
+  "i": "iri-v4-ch-q11935-1",
+  "lat": 46.169218,
+  "lon": 8.79497,
+  "t": {
+   "name": "Marché de Locarno",
+   "addr:city": "Locarno",
+   "addr:street": "Piazza Grande",
+   "opening_hours": "Le jeudi toute l'année, et aussi le mercredi d'avril à octobre",
+   "iri:oh": "Th; Apr-Oct We",
+   "website": "https://www.locarno.ch/mercato",
+   "iri:src": "Città di Locarno",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
+  "i": "iri-v4-ch-q7024-1",
+  "lat": 46.00445,
+  "lon": 8.9527,
+  "t": {
+   "name": "Marché de Lugano",
+   "addr:city": "Lugano",
+   "addr:street": "Piazza San Rocco",
+   "opening_hours": "Le mardi et le vendredi, de 7 h 30 à 14 h 30 (via Carducci, piazza San Rocco, via Canova)",
+   "iri:oh": "Tu,Fr 07:30-14:30",
+   "website": "https://www.lugano.ch/vivere-lugano/cultura-e-tempo-libero/mercati-mercatini.html",
+   "iri:src": "Città di Lugano",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
+  "i": "iri-v4-ch-q64044-1",
+  "lat": 46.19174,
+  "lon": 9.023362,
+  "t": {
+   "name": "Marché du samedi de Bellinzone",
+   "addr:city": "Bellinzona",
+   "addr:street": "Piazza Collegiata",
+   "opening_hours": "Le samedi matin",
+   "iri:oh": "Sa",
+   "website": "https://www.bellinzona.ch/Attivita-e-tempo-libero",
+   "iri:src": "Città di Bellinzona",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
+  "i": "iri-v4-ch-q68136-1",
+  "lat": 46.234415,
+  "lon": 7.360442,
+  "t": {
+   "name": "Marché de la vieille ville de Sion",
+   "addr:city": "Sion",
+   "addr:street": "Rue du Grand-Pont",
+   "opening_hours": "Le vendredi, de 8 h à 14 h",
+   "iri:oh": "Fr 08:00-14:00",
+   "website": "https://www.valais.ch/fr/savourer/activites/experiences-autour-du-terroir/marches-locaux/marche-de-la-vieille-ville",
+   "iri:src": "Valais/Wallis Promotion",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
+  "i": "iri-v4-ch-q36378-1",
+  "lat": 46.804731,
+  "lon": 7.156105,
+  "t": {
+   "name": "Marché du centre-ville de Fribourg",
+   "addr:city": "Fribourg",
+   "addr:street": "Place Georges-Python",
+   "opening_hours": "Le mercredi, de 6 h 30 à 12 h",
+   "iri:oh": "We 06:30-12:00",
+   "website": "https://www.ville-fribourg.ch/marches-fribourg",
+   "iri:src": "Ville de Fribourg",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
+  "i": "iri-v4-ch-q36378-2",
+  "lat": 46.805613,
+  "lon": 7.161212,
+  "t": {
+   "name": "Marché du Bourg de Fribourg",
+   "addr:city": "Fribourg",
+   "addr:street": "Place de l'Hôtel-de-Ville",
+   "opening_hours": "Le samedi, de 6 h 30 à 12 h (et Grand-Rue)",
+   "iri:oh": "Sa 06:30-12:00",
+   "website": "https://www.ville-fribourg.ch/marches-fribourg",
+   "iri:src": "Ville de Fribourg",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
+  "i": "iri-v4-ch-q36378-3",
+  "lat": 46.799219,
+  "lon": 7.151097,
+  "t": {
+   "name": "Marché de Pérolles",
+   "addr:city": "Fribourg",
+   "addr:street": "Rue du Simplon",
+   "opening_hours": "Le mercredi et le samedi, de 6 h 30 à 12 h",
+   "iri:oh": "We,Sa 06:30-12:00",
+   "website": "https://www.ville-fribourg.ch/marches-fribourg",
+   "iri:src": "Ville de Fribourg",
+   "iri:vu": "2026-12-26"
+  }
+ },
+ {
   "i": "iri-dt-000587b1",
   "lat": 47.90873,
   "lon": 6.97433,
