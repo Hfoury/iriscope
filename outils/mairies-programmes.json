@@ -1,0 +1,17 @@
+[
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-projections",
+    "t": "Quimper & Merveilles : projections sur la façade du musée des Beaux-Arts",
+    "lieu": "Musée des Beaux-Arts, place Saint-Corentin",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": ["animations"],
+    "seances": [
+      ["2026-12-27", "21:30", "22:00"],
+      ["2026-12-28", "19:00", "21:00"],
+      ["2026-12-29", "19:00", "21:00"],
+      ["2026-12-30", "19:00", "21:00"],
+      ["2026-12-31", "19:00", "21:00"]
+    ]
+  }
+]
