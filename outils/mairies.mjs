@@ -36,7 +36,7 @@ export function horsSortie(titre, cats = []) {
   const t = norm(titre);
   if (ANNULEE.test(t)) return 'annulée ou reportée';
   if (PRATIQUE.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
-  if (/reprise des? concessions?|concessions? (?:a l.etat d.abandon|funeraires?|du cimetiere)/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  if (/reprise des? (?:concessions?|sepultures?|tombes?)|(?:concessions?|sepultures?|tombes?) (?:a|en) l?.?etat d.abandon|concessions? (?:funeraires?|du cimetiere)/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
   if (/^\W*(?:la |le |l.)?(?:bibliotheque|mediatheque|mairie|dechett?erie|agence postale|ludotheque)(?: municipale| communale)?\W*$/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // Exemples livrés avec une extension d'agenda et jamais effacés (« Daily each 3 days », « Yearly on August 20th and 21st »)
@@ -1098,9 +1098,10 @@ export function lireFicheEvent(html, lien = '') {
   const nom = L && typeof L === 'object' ? ent(L.name) : ent(typeof L === 'string' ? L : ''), brute = L && typeof L.address === 'string' ? ent(L.address) : '';
   const rangee = /\b\d{5}\b/.test(brute) ? lieuLibre(brute.split(/\s*,\s*/).filter(Boolean)) : null, lat = +G.latitude, lon = +G.longitude;
   // « 18 rue Centrale38090 Vaulx-Milieu » : la rue s'arrête au code postal, qui sert s'il n'est pas donné à part
-  const rue = ent(A.streetAddress), cpRue = (rue.match(/(\d{5})(?!\d)/) || [])[1] || '';
-  return { p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)).slice(0, 12), lieu: nom.slice(0, 80),
-    adresse: (rue.replace(/[\s,;-]*\d{5}(?!\d).*$/, '') || (rangee ? rangee.adresse || '' : brute)).slice(0, 80), cp: (String(A.postalCode || '').match(/\d{5}/) || [cpRue || (rangee ? rangee.cp || '' : '')])[0],
+  // (le nom du lieu est parfois lui-même cette adresse collée : même coupe)
+  const coupe = t => String(t || '').replace(/[\s,;-]*\d{5}(?!\d).*$/, ''), rue = ent(A.streetAddress), cpRue = (`${rue} ${nom} ${brute}`.match(/(?<!\d)(\d{5})(?!\d)/) || [])[1] || '';
+  return { p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)).slice(0, 12), lieu: coupe(nom).slice(0, 80),
+    adresse: coupe(coupe(rue) || (rangee ? rangee.adresse || '' : brute)).slice(0, 80), cp: (String(A.postalCode || '').match(/\d{5}/) || [cpRue || (rangee ? rangee.cp || '' : '')])[0],
     commune: (ent(A.addressLocality) || (rangee ? rangee.commune || '' : '')).slice(0, 60), ...(Number.isFinite(lat) && Number.isFinite(lon) && lat && lon ? { lat, lon } : {}) };
 }
 // Les 200 derniers articles publiés (deux pages de cent). Une page de sortie est lue quand elle est nouvelle ou que son article a
