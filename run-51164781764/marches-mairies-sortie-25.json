@@ -1,0 +1,194 @@
+{
+ "BE-Q318418": {
+  "site": "https://www.vilvoorde.be/",
+  "pages": []
+ },
+ "BE-Q648509": {
+  "site": "https://www.lierde.be/",
+  "pages": []
+ },
+ "BE-Q819164": {
+  "site": "https://www.hechtel-eksel.be",
+  "pages": [
+   {
+    "url": "https://www.hechtel-eksel.be/dinsdagmarkt-eksel",
+    "lignes": [
+     "Dinsdagmarkt Eksel | Hechtel-Eksel",
+     "Dinsdagmarkt Eksel"
+    ]
+   },
+   {
+    "url": "https://www.hechtel-eksel.be/donderdagmarkt-hechtel",
+    "lignes": [
+     "Donderdagmarkt Hechtel | Hechtel-Eksel",
+     "Donderdagmarkt Hechtel"
+    ]
+   }
+  ]
+ },
+ "CH-Q107342348": {
+  "site": "https://schwende-ruete.ch/",
+  "pages": []
+ },
+ "CH-Q517870": {
+  "site": "https://renan.ch",
+  "pages": []
+ },
+ "CH-Q64359": {
+  "site": "https://www.gemeinde-andeer.ch",
+  "pages": []
+ },
+ "CH-Q64735": {
+  "site": "http://www.bennwil.ch",
+  "pages": []
+ },
+ "CH-Q65037": {
+  "site": "http://www.trimbach.ch",
+  "pages": []
+ },
+ "CH-Q65366": {
+  "site": "http://www.rothenbrunnen.ch",
+  "pages": []
+ },
+ "CH-Q65649": {
+  "site": "https://www.courtelary.ch",
+  "pages": [
+   {
+    "url": "https://www.courtelary.ch/ca-me-dit-marche/",
+    "lignes": [
+     "Le programme «ça me dit marche!» propose des randonnées le samedi matin dans différentes régions du canton de Berne. Les parcours durent deux heures et permettent de découvrir une commune ou une région ."
+    ]
+   }
+  ]
+ },
+ "CH-Q659408": {
+  "site": "http://www.castaneda.ch",
+  "pages": []
+ },
+ "CH-Q66228": {
+  "site": "http://www.quarten.ch",
+  "pages": []
+ },
+ "CH-Q66532": {
+  "site": "https://www.bubendorf.swiss",
+  "pages": []
+ },
+ "CH-Q66750": {
+  "site": "http://www.reutigen.ch",
+  "pages": []
+ },
+ "CH-Q67042": {
+  "site": "https://www.niederhasli.ch/",
+  "pages": []
+ },
+ "CH-Q67318": {
+  "site": "https://www.bergsg.ch",
+  "pages": []
+ },
+ "CH-Q67770": {
+  "site": "http://www.oeschenbach.ch",
+  "pages": []
+ },
+ "CH-Q68220": {
+  "site": "http://www.oftringen.ch",
+  "pages": [
+   {
+    "url": "https://www.oftringen.ch/news/Freizeitzentrum%5FObristhof%5F%2D%5FMartinimarkt%5F2021?rub=200037&amp;id=205890",
+    "lignes": [
+     "Der traditionelle Martinimarkt im Freizeitzentrum Obristhof in Oftringen findet am Samstag, 13. November 2021 statt.",
+     "Das bunte Markttreiben mit verschiedenen Ständen und Attraktionen für Jung und Alt findet im und rund um den ganzen Obristhof zwischen 09.00 bis 16.00 Uhr statt. Der Markt wird mit einem Schutzkonzept für alle zugänglich sein."
+    ]
+   }
+  ]
+ },
+ "CH-Q69148": {
+  "site": "https://www.schlieren.ch/",
+  "pages": []
+ },
+ "CH-Q69627": {
+  "site": "https://www.lauerz.ch",
+  "pages": []
+ },
+ "CH-Q70088": {
+  "site": "https://www.weiach.ch",
+  "pages": []
+ },
+ "CH-Q72": {
+  "site": "https://www.stadt-zuerich.ch/",
+  "pages": []
+ },
+ "NL-Q1309": {
+  "site": "https://www.gemeentemaastricht.nl/",
+  "pages": [
+   {
+    "url": "https://www.gemeentemaastricht.nl/stad/markten-maastricht",
+    "lignes": [
+     "Elke woensdag (waren- en foodmarkt) van 09.00 tot 15.00 uur op de Markt in Maastricht",
+     "Elke donderdag (biomarkt) van 13.00 tot 18.00 uur aan de Ruiterij. Let op: donderdag 24 december gaat de biomarkt door van 12.00 tot 17.00 uur. Donderdag 31 december gaat de biomarkt niet door.",
+     "Elke vrijdag (waren-, stoffen, food- en vismarkt) van 09.00 tot 15.00 uur op de Markt in Maastricht. Let op: vrijdag 25 december en vrijdag 1 januari zijn er geen vrijdagmarkten.",
+     "Elke zaterdag curiosa-, brocante- en antiekmarkt van 10.00 tot 17.00 uur op de Markt.",
+     "Elke zondag vanaf maart tot en met december van 12.00 tot 17.00 uur curiosa-, brocante- en antiekmarkt op de Markt. Let op: zaterdag 26 december is er geen antiekmarkt. Die van zondag 27 december gaat wel door.",
+     "Het bezoekadres is Markt 36 in Maastricht. U kunt op afspraak langskomen van dinsdag tot en met zondag.",
+     "Alle bussen van Arriva en de Lijn stoppen op de Wilhelminakade of de Boschstraat. Dit is 2 minuten lopen van de Markt: het plein waar woensdag, vrijdag, zaterdag en zondag markt is."
+    ]
+   },
+   {
+    "url": "https://www.gemeentemaastricht.nl/stad/markten-maastricht",
+    "lignes": [
+     "Elke woensdag (waren- en foodmarkt) van 09.00 tot 15.00 uur op de Markt in Maastricht",
+     "Elke donderdag (biomarkt) van 13.00 tot 18.00 uur aan de Ruiterij. Let op: donderdag 24 december gaat de biomarkt door van 12.00 tot 17.00 uur. Donderdag 31 december gaat de biomarkt niet door.",
+     "Elke vrijdag (waren-, stoffen, food- en vismarkt) van 09.00 tot 15.00 uur op de Markt in Maastricht. Let op: vrijdag 25 december en vrijdag 1 januari zijn er geen vrijdagmarkten.",
+     "Elke zaterdag curiosa-, brocante- en antiekmarkt van 10.00 tot 17.00 uur op de Markt.",
+     "Elke zondag vanaf maart tot en met december van 12.00 tot 17.00 uur curiosa-, brocante- en antiekmarkt op de Markt. Let op: zaterdag 26 december is er geen antiekmarkt. Die van zondag 27 december gaat wel door.",
+     "Het bezoekadres is Markt 36 in Maastricht. U kunt op afspraak langskomen van dinsdag tot en met zondag.",
+     "Alle bussen van Arriva en de Lijn stoppen op de Wilhelminakade of de Boschstraat. Dit is 2 minuten lopen van de Markt: het plein waar woensdag, vrijdag, zaterdag en zondag markt is."
+    ]
+   }
+  ]
+ },
+ "NL-Q2536628": {
+  "site": "https://www.harlingen.nl/",
+  "pages": [
+   {
+    "url": "https://www.harlingen.nl/warenmarkt-harlingen",
+    "lignes": [
+     "De gemeente Harlingen heeft de organisatie en beheer van de warenmarkt op de woensdag (van 8.00 - 12.00 uur) en de zaterdag (van 9.00 - 18.00 uur) aan de Voorstraat te Harlingen overgedragen aan Stichting Warenmarkt."
+    ]
+   },
+   {
+    "url": "https://www.harlingen.nl/marktplaats-aanvragen",
+    "lignes": [
+     "De gemeente Harlingen heeft de organisatie en beheer van de warenmarkt op de woensdag (van 8.00 - 12.00 uur) en de zaterdag (van 9.00 - 18.00 uur) aan de Voorstraat te Harlingen overgedragen aan Stichting Warenmarkt. Overige dagen, waaronder de woensdagmiddag, blijven standplaatsvergunningen."
+    ]
+   }
+  ]
+ },
+ "NL-Q72974": {
+  "site": "https://www.winterswijk.nl/",
+  "pages": [
+   {
+    "url": "https://www.winterswijk.nl/marktvergunning",
+    "lignes": [
+     "Wilt u op een van de warenmarkten in Winterswijk producten gaan verkopen? Dan heeft u een marktvergunning nodig. De markten zijn op woensdag en zaterdag.",
+     "De warenmarkt op woensdag en zaterdag is te vinden rondom de Jacobskerk.",
+     "Markt woensdag",
+     "Markt zaterdag"
+    ]
+   },
+   {
+    "url": "https://www.winterswijk.nl/terugkoppeling-omgevingsvisiemarkt-winterswijk",
+    "lignes": [
+     "Op donderdag 29 september konden inwoners, ondernemers en andere belangstellenden deelnemen aan de omgevingsvisiemarkt over de ontwerp-omgevingsvisie voor de kom van Winterswijk. Tijdens de markt was er ruimte om vragen te stellen en in gesprek te gaan met de projectgroep. We kijken terug op een geslaagde avond met een mooie opkomst."
+    ]
+   }
+  ]
+ },
+ "NL-Q9791": {
+  "site": "https://www.mookenmiddelaar.nl/",
+  "pages": []
+ },
+ "NL-Q9897": {
+  "site": "https://www.aalsmeer.nl/",
+  "pages": []
+ }
+}

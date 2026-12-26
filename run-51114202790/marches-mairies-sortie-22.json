@@ -1,0 +1,487 @@
+{
+ "BE-Q12997": {
+  "site": "https://www.evergem.be/",
+  "pages": []
+ },
+ "BE-Q242407": {
+  "site": "http://www.beringen.be",
+  "pages": [
+   {
+    "url": "https://www.beringen.be/marktbezoeker",
+    "lignes": [
+     "Woensdagmarkt Vrijdagmarkt Zondagmarkt",
+     "In Beringen worden 3 wekelijkse markten georganiseerd: woensdagvoormiddag te Beringen-centrum vrijdagvoormiddag te Beverlo zondagvoormiddag te Paal Wanneer de wekelijkse markt op een feestdag valt, gaat deze gewoon door. Indien de markt valt op kerstdag (25-12) of nieuwjaarsdag (01-01), wordt deze markt afgeschaft. Woensdagmarkt",
+     "Elke woensdag voormiddag (uitgezonderd 25/12 of 1/1) kan je naar de markt in Beringen-centrum.",
+     "Maak gebruik van de overdekte parking (Graaf van Loonstraat, ingang tussen nr. 28 en 12). Vrijdagmarkt",
+     "Elke vrijdag voormiddag (uitgezonderd 25/12 of 1/1) kan je naar de markt in Beverlo.",
+     "Bekijk hier het plan van de markt. Parkeren doe je aan de Kardijk of aan de Kerk (Beverlo-Dorp). Zondagmarkt",
+     "Elke zondag voormiddag (uitgezonderd 25/12 of 1/1) kan je naar de markt in Paal."
+    ]
+   }
+  ]
+ },
+ "BE-Q391294": {
+  "site": "https://www.hamme.be/",
+  "pages": [
+   {
+    "url": "https://www.hamme.be/zaterdagmarkt",
+    "lignes": [
+     "Zaterdagmarkt - Hamme { \"profileLinkSelector\": \"#my-profile-link2\", \"isAuthenticated\": false, \"integratedLogin\": true, \"isLoggedInWithACM\": false, \"firstName\": \"\", \"lastName\": \"\" }",
+     "Zaterdagmarkt",
+     "Zaterdagmarkt",
+     "Elke zaterdag - tussen 8.00 u. en 13.00 u. - verandert het centrum van Hamme in een levendige ontmoetingsplek. Je vindt er een gezellige mix van geuren, kleuren en smaken. Van verse producten tot leuke hebbedingen: op onze markt is er voor elk wat wils. Kom langs, geniet van de sfeer en ontdek het aanbod van onze marktkramers!",
+     "Marktkramers zonder abonnement kunnen zich 'op risico' aanmelden bij de marktleider, vóór 8.00 u .",
+     "Er is momenteel plaats voor nieuwe kramen op de zaterdagmarkt in Hamme."
+    ]
+   }
+  ]
+ },
+ "BE-Q501748": {
+  "site": "https://www.ranst.be/",
+  "pages": []
+ },
+ "BE-Q651811": {
+  "site": "https://www.tielt.be/",
+  "pages": []
+ },
+ "BE-Q724131": {
+  "site": "https://www.brecht.be/",
+  "pages": []
+ },
+ "BE-Q742892": {
+  "site": "https://www.oostkamp.be/",
+  "pages": [
+   {
+    "url": "https://www.oostkamp.be/marktplan-wekelijkse-markt",
+    "lignes": [
+     "Wekelijkse markt op donderdag van 7 tot 13 uur op het Gemeenteplein en rond de Sint-Pieterskerk in het centrum van Oostkamp.",
+     "Wekelijkse markt op donderdag in centrum Oostkamp"
+    ]
+   },
+   {
+    "url": "https://www.oostkamp.be/markten-en-ambulante-handel",
+    "lignes": [
+     "Wekelijkse markt op donderdag in centrum Oostkamp"
+    ]
+   }
+  ]
+ },
+ "BE-Q839044": {
+  "site": "https://www.olen.be/",
+  "pages": [
+   {
+    "url": "https://www.olen.be/jaarlijkse-markten",
+    "lignes": [
+     "Olen-Jaarmarkt vindt elk jaar plaats op de zondag van of na 11 november.",
+     "Op pinksterzondag kan je naar de Keizersmarkt, een organisatie van de middenstand. In de straten rond O.-L.-V.-Olen zijn er dan tal van attracties en optredens. Traditiegetrouw volgt er op pinkstermaandag een vogelpikwedstrijd per fiets die de plaatselijke café-uitbaters organiseren. Wil je aanwezig zijn met een stand op deze markt? Neem dan contact op met de organisatie."
+    ]
+   }
+  ]
+ },
+ "BE-Q929397": {
+  "site": "http://www.putte.be/",
+  "pages": []
+ },
+ "CH-Q11737": {
+  "site": "https://www.ruetibeibueren.ch",
+  "pages": []
+ },
+ "CH-Q14586": {
+  "site": "https://www.altishofen.ch",
+  "pages": []
+ },
+ "CH-Q18229597": {
+  "site": "http://www.comunedicalanca.ch",
+  "pages": []
+ },
+ "CH-Q63986": {
+  "site": "https://www.zofingen.ch",
+  "pages": []
+ },
+ "CH-Q64232": {
+  "site": "https://www.villmergen.ch",
+  "pages": []
+ },
+ "CH-Q64376": {
+  "site": "https://www.uerkheim.ch",
+  "pages": []
+ },
+ "CH-Q64520764": {
+  "site": "https://www.boeztal.ch",
+  "pages": []
+ },
+ "CH-Q64656": {
+  "site": "https://www.brunegg.ch",
+  "pages": []
+ },
+ "CH-Q64800": {
+  "site": "http://www.flerden.ch",
+  "pages": []
+ },
+ "CH-Q64957": {
+  "site": "https://www.jonen.ch",
+  "pages": []
+ },
+ "CH-Q65046": {
+  "site": "https://www.diegten.ch",
+  "pages": []
+ },
+ "CH-Q65161": {
+  "site": "https://www.wohlenschwil.ch",
+  "pages": []
+ },
+ "CH-Q65291": {
+  "site": "https://hallwil.ch/",
+  "pages": []
+ },
+ "CH-Q65443": {
+  "site": "https://www.zihlschlacht-sitterdorf.ch",
+  "pages": []
+ },
+ "CH-Q65554": {
+  "site": "https://www.teuffenthal.ch",
+  "pages": []
+ },
+ "CH-Q65671": {
+  "site": "http://www.huettikon.ch",
+  "pages": []
+ },
+ "CH-Q65797": {
+  "site": "http://www.sirnach.ch",
+  "pages": []
+ },
+ "CH-Q65889": {
+  "site": "https://www.wegenstetten.ch",
+  "pages": []
+ },
+ "CH-Q65981": {
+  "site": "https://www.krauchthal.ch",
+  "pages": []
+ },
+ "CH-Q66104": {
+  "site": "http://www.oekingen.ch",
+  "pages": []
+ },
+ "CH-Q66237": {
+  "site": "https://www.ebnat-kappel.ch",
+  "pages": []
+ },
+ "CH-Q66330": {
+  "site": "http://www.ingenbohl.ch",
+  "pages": []
+ },
+ "CH-Q66438": {
+  "site": "https://www.bargen-be.ch",
+  "pages": []
+ },
+ "CH-Q66572": {
+  "site": "http://www.hersberg.ch",
+  "pages": []
+ },
+ "CH-Q66672": {
+  "site": "http://www.breitenbach.ch",
+  "pages": []
+ },
+ "CH-Q66757": {
+  "site": "http://www.flurlingen.ch",
+  "pages": []
+ },
+ "CH-Q66846": {
+  "site": "https://www.lotzwil.ch",
+  "pages": []
+ },
+ "CH-Q66984": {
+  "site": "https://www.langendorf-so.ch",
+  "pages": []
+ },
+ "CH-Q67106": {
+  "site": "http://www.uznach.ch",
+  "pages": []
+ },
+ "CH-Q67211": {
+  "site": "http://www.zell.ch",
+  "pages": []
+ },
+ "CH-Q67343": {
+  "site": "http://www.horriwil.ch",
+  "pages": []
+ },
+ "CH-Q67507": {
+  "site": "https://www.reinach.ch/page/1",
+  "pages": []
+ },
+ "CH-Q67621": {
+  "site": "http://www.mirchel.ch",
+  "pages": []
+ },
+ "CH-Q67832": {
+  "site": "https://www.deisswil.ch",
+  "pages": []
+ },
+ "CH-Q67942": {
+  "site": "http://www.rickenbach-bl.ch",
+  "pages": []
+ },
+ "CH-Q68244": {
+  "site": "https://www.wohlen.ch",
+  "pages": []
+ },
+ "CH-Q68413": {
+  "site": "http://www.kleinandelfingen.ch",
+  "pages": [
+   {
+    "url": "https://www.kleinandelfingen.ch/bildung-kultur-freizeit/freizeit/fruehlingsmarkt.html/95/l/de",
+    "lignes": [
+     "Seit 1986 findet der Frühlingsmarkt im zwei-Jahres-Rhythmus immer am Samstag vor dem Muttertag (2. Samstag im Mai) in den geraden Jahren statt, ein fixes Datum in der Gemeindeagenda."
+    ]
+   },
+   {
+    "url": "https://www.kleinandelfingen.ch/bildung-kultur-freizeit/freizeit/fruehlingsmarkt.html/95",
+    "lignes": [
+     "Seit 1986 findet der Frühlingsmarkt im zwei-Jahres-Rhythmus immer am Samstag vor dem Muttertag (2. Samstag im Mai) in den geraden Jahren statt, ein fixes Datum in der Gemeindeagenda."
+    ]
+   }
+  ]
+ },
+ "CH-Q69085": {
+  "site": "http://www.samedan.ch",
+  "pages": []
+ },
+ "CH-Q69196": {
+  "site": "https://gemeindeavers.ch",
+  "pages": []
+ },
+ "CH-Q69417": {
+  "site": "https://www.zweisimmen.ch",
+  "pages": []
+ },
+ "CH-Q69639": {
+  "site": "https://www.goeschenen.ch",
+  "pages": []
+ },
+ "CH-Q69765": {
+  "site": "http://www.muri-guemligen.ch",
+  "pages": []
+ },
+ "CH-Q70": {
+  "site": "https://www.bern.ch/",
+  "pages": []
+ },
+ "CH-Q70283": {
+  "site": "http://www.dorf.ch",
+  "pages": []
+ },
+ "CH-Q7107": {
+  "site": "https://www.rain.ch",
+  "pages": []
+ },
+ "CH-Q9009": {
+  "site": "https://www.stadt-schaffhausen.ch/",
+  "pages": []
+ },
+ "NL-Q10036": {
+  "site": "https://www.derondevenen.nl/",
+  "pages": [
+   {
+    "url": "https://www.derondevenen.nl/",
+    "lignes": [
+     "Zuster den Hertoglaan , oude marktplein, van 13.00 - 13.30 uur."
+    ]
+   }
+  ]
+ },
+ "NL-Q101918": {
+  "site": "https://www.apeldoorn.nl/",
+  "pages": [
+   {
+    "url": "https://www.apeldoorn.nl/",
+    "lignes": [
+     "Van leukste winkelhotspots tot koopzondag en warenmarkten"
+    ]
+   },
+   {
+    "url": "https://www.apeldoorn.nl/cultuur-en-erfgoed/cultuur/markten-in-apeldoorn",
+    "lignes": [
+     "Marktplein van 09.00-14.00 uur",
+     "Marktplein van 08.30-17.00 uur"
+    ]
+   },
+   {
+    "url": "https://www.apeldoorn.nl/gemeenteraad/meepraten-op-de-politieke-markt",
+    "lignes": [
+     "Tijdens Politieke Markt-vergaderingen op donderdagavond kunt u meestal inspreken. U krijgt dan als inwoner van Apeldoorn aan het begin van de vergadering de gelegenheid om uw mening te geven over de kwestie waarover de gemeenteraadsleden vergaderen."
+    ]
+   },
+   {
+    "url": "https://www.apeldoorn.nl/cultuur-en-erfgoed/cultuur/markten-in-apeldoorn",
+    "lignes": [
+     "Marktplein van 09.00-14.00 uur",
+     "Marktplein van 08.30-17.00 uur"
+    ]
+   }
+  ]
+ },
+ "NL-Q15858232": {
+  "site": "https://www.zutphen.nl",
+  "pages": [
+   {
+    "url": "https://www.zutphen.nl/markt",
+    "lignes": [
+     "In de gemeente Zutphen zijn drie warenmarkten: op woensdag in Warnsveld en op donderdag en zaterdag in Zutphen."
+    ]
+   },
+   {
+    "url": "https://www.zutphen.nl/markt/markten",
+    "lignes": [
+     "In de gemeente Zutphen zijn drie warenmarkten: op woensdag in Warnsveld en op donderdag en zaterdag in Zutphen.",
+     "Woensdagmarkt",
+     "De woensdagmarkt staat in winkelcentrum De Dreiumme in Warnsveld. De kramen staan grotendeels in het voetgangersgebied, tussen de winkels. De markt is van 07.30 tot 13.00 uur.",
+     "Donderdagmarkt",
+     "De donderdagmarkt staat op de Zaadmarkt, Houtmarkt en Groenmarkt. Onderdeel van de donderdagmarkt is de biologische markt; deze kramen staan aan de Groenmarkt (achteraan). De markt is van 08.00 tot 13.00 uur.",
+     "Zaterdagmarkt",
+     "Op zaterdag staat de markt op de Zaadmarkt en een gedeelte van de Houtmarkt. Deze markt is van 08.00 tot 17.00 uur."
+    ]
+   }
+  ]
+ },
+ "NL-Q208012": {
+  "site": "https://www.hoogeveen.nl/",
+  "pages": [
+   {
+    "url": "https://www.hoogeveen.nl/",
+    "lignes": [
+     "Sporten, koopzondagen, weekmarkten, Zwembad De Dolfijn"
+    ]
+   }
+  ]
+ },
+ "NL-Q2594212": {
+  "site": "http://www.twenterand.nl",
+  "pages": [
+   {
+    "url": "https://www.twenterand.nl/groene-kraam-op-de-boerenmarkt",
+    "lignes": [
+     "Wil je graag verduurzamen maar weet je niet goed hoe? Kom dan naar de ‘groene’ kraam van gemeente Twenterand tijdens de Boerenmarkt op woensdag 13 augustus in Vriezenveen. Onze collega’s staan van 10.00 tot 14.00 uur voor je klaar om uitleg te geven over allerlei duurzame onderwerpen. Denk aan de subsidie voor isoleren en groene maatregelen. Of aan de uitleg over een comfortabel en gezond binnenkl"
+    ]
+   },
+   {
+    "url": "https://www.twenterand.nl/praat-samen-over-later-op-de-markt-in-vriezenveen",
+    "lignes": [
+     "Op woensdag 2 juli 2025 staat de campagne Praat Samen Over Later op de markt in Vriezenveen. Van 9.00 tot 11.00 uur kunnen bezoekers meedoen aan leuke en leerzame activiteiten over gezond en prettig ouder worden. De campagne is een samenwerking tussen zorgorganisaties, welzijnspartners en gemeenten en moedigt inwoners aan om op tijd na te denken over hun toekomst. Wethouder Mark Paters is aanwezig"
+    ]
+   }
+  ]
+ },
+ "NL-Q341024": {
+  "site": "https://www.achtkarspelen.nl/",
+  "pages": []
+ },
+ "NL-Q58931": {
+  "site": "https://www.harderwijk.nl/",
+  "pages": []
+ },
+ "NL-Q739449": {
+  "site": "https://krimpenaandenijssel.nl/",
+  "pages": [
+   {
+    "url": "https://krimpenaandenijssel.nl/dossiers/markten-en-venten/",
+    "lignes": [
+     "De markt in Krimpen aan den IJssel is elke week op dinsdag van 08.00 tot 15.30 uur aan de Nachtegaalstraat. De markt telt ongeveer 100 kramen. Op dit moment zijn alle marktstandplaatsen bezet. Dat betekent dat er geen plek is voor een nieuwe standplaats. Voor marktkooplieden die interesse hebben in een plaats op de markt, is er daarom een wachtlijst. Om op de wachtlijst te komen, kunt u dit formul",
+     "Marktstandplaats zaterdagmarkt onder Algerabrug",
+     "De markt onder de Algerabrug is iedere zaterdag van 08.00 tot 15.30 uur. Deze markt is kleiner dan de weekmarkt en heeft 3 standplaatsen. Op dit moment zijn deze standplaatsen bezet. Dat betekent dat er geen plek is voor een nieuwe standplaats. Om op de wachtlijst te komen, kunt u mailen naar gemeente@krimpenaandenijssel.nl t.a.v. team Duurzaam Wonen en Werken.",
+     "Wachtlijst zaterdagmarkt",
+     "Om op de wachtlijst van de zaterdagmarkt te komen, kunt u mailen naar gemeente@krimpenaandenijssel.nl t.a.v. team Duurzaam Wonen en Werken."
+    ]
+   },
+   {
+    "url": "https://krimpenaandenijssel.nl/dossiers/markten-en-venten/",
+    "lignes": [
+     "De markt in Krimpen aan den IJssel is elke week op dinsdag van 08.00 tot 15.30 uur aan de Nachtegaalstraat. De markt telt ongeveer 100 kramen. Op dit moment zijn alle marktstandplaatsen bezet. Dat betekent dat er geen plek is voor een nieuwe standplaats. Voor marktkooplieden die interesse hebben in een plaats op de markt, is er daarom een wachtlijst. Om op de wachtlijst te komen, kunt u dit formul",
+     "Marktstandplaats zaterdagmarkt onder Algerabrug",
+     "De markt onder de Algerabrug is iedere zaterdag van 08.00 tot 15.30 uur. Deze markt is kleiner dan de weekmarkt en heeft 3 standplaatsen. Op dit moment zijn deze standplaatsen bezet. Dat betekent dat er geen plek is voor een nieuwe standplaats. Om op de wachtlijst te komen, kunt u mailen naar gemeente@krimpenaandenijssel.nl t.a.v. team Duurzaam Wonen en Werken.",
+     "Wachtlijst zaterdagmarkt",
+     "Om op de wachtlijst van de zaterdagmarkt te komen, kunt u mailen naar gemeente@krimpenaandenijssel.nl t.a.v. team Duurzaam Wonen en Werken."
+    ]
+   },
+   {
+    "url": "https://krimpenaandenijssel.nl/bloemenmarkt/",
+    "lignes": [
+     "Op tweede Pinksterdag, maandag 25 mei, vindt voor de 114e keer de Bloemenmarkt plaats. Zoals gebruikelijk is dat op het parkeerterrein bij het Raadhuisplein. Deze traditionele Bloemenmarkt is tussen 07.00 uur en 13.00 uur toegankelijk voor publiek. Jaarlijks trekt deze gezellige markt honderden bezoekers.",
+     "Wilt u een standplaats tijdens de Bloemenmarkt op maandag 25 mei? Meld u dan vóór 9 april 2026 aan via onderstaand formulier."
+    ]
+   },
+   {
+    "url": "https://krimpenaandenijssel.nl/dossiers/markten-en-venten/",
+    "lignes": [
+     "De markt in Krimpen aan den IJssel is elke week op dinsdag van 08.00 tot 15.30 uur aan de Nachtegaalstraat. De markt telt ongeveer 100 kramen. Op dit moment zijn alle marktstandplaatsen bezet. Dat betekent dat er geen plek is voor een nieuwe standplaats. Voor marktkooplieden die interesse hebben in een plaats op de markt, is er daarom een wachtlijst. Om op de wachtlijst te komen, kunt u dit formul",
+     "Marktstandplaats zaterdagmarkt onder Algerabrug",
+     "De markt onder de Algerabrug is iedere zaterdag van 08.00 tot 15.30 uur. Deze markt is kleiner dan de weekmarkt en heeft 3 standplaatsen. Op dit moment zijn deze standplaatsen bezet. Dat betekent dat er geen plek is voor een nieuwe standplaats. Om op de wachtlijst te komen, kunt u mailen naar gemeente@krimpenaandenijssel.nl t.a.v. team Duurzaam Wonen en Werken.",
+     "Wachtlijst zaterdagmarkt",
+     "Om op de wachtlijst van de zaterdagmarkt te komen, kunt u mailen naar gemeente@krimpenaandenijssel.nl t.a.v. team Duurzaam Wonen en Werken."
+    ]
+   },
+   {
+    "url": "https://krimpenaandenijssel.nl/producten/marktstandplaats/",
+    "lignes": [
+     "De markt in Krimpen aan den IJssel wordt iedere dinsdag gehouden en bestaat uit circa 50 kramen. Op dit moment zijn alle kramen bezet. Voor marktkooplieden die belangstelling hebben voor een plaats op de markt, werkt de gemeente met een wachtlijst. We werken met een vaste lijst van branches. Aan de hand van deze lijst beoordelen we de aanvraag van de marktstandplaats.",
+     "De markt in Krimpen aan den IJssel wordt iedere dinsdag gehouden van 8.00 tot 15.30 uur."
+    ]
+   }
+  ]
+ },
+ "NL-Q84125": {
+  "site": "https://www.gouda.nl/",
+  "pages": []
+ },
+ "NL-Q934932": {
+  "site": "http://www.norgonline.nl/",
+  "pages": []
+ },
+ "NL-Q9781": {
+  "site": "https://www.sittard-geleen.nl/",
+  "pages": [
+   {
+    "url": "https://sittard-geleen.nl/ondernemen/markten/weekmarkten/",
+    "lignes": [
+     "Elke donderdag (april t/m oktober): antiek- en brocantemarkt, 10:00 – 17:00 uur"
+    ]
+   },
+   {
+    "url": "https://sittard-geleen.nl/bezoeken/markten/",
+    "lignes": [
+     "Elke donderdag (april t/m oktober): antiek- en brocantemarkt, 10.00 – 17.00 uur",
+     "Sittard-Geleen heeft meerdere gezellige jaarmarkten. Dit jaar op maandag 21 april de Paasmarkt in Born. En ieder jaar op 19 maart de Sint Joepmarkt in Sittard."
+    ]
+   },
+   {
+    "url": "https://sittard-geleen.nl/ondernemen/markten/weekmarkten/",
+    "lignes": [
+     "Elke donderdag (april t/m oktober): antiek- en brocantemarkt, 10:00 – 17:00 uur"
+    ]
+   }
+  ]
+ },
+ "NL-Q9821": {
+  "site": "https://www.boxtel.nl/",
+  "pages": [
+   {
+    "url": "https://www.boxtel.nl/persberichten/college-gaat-in-gesprek-over-autovrije-markt",
+    "lignes": [
+     "Vorige week donderdag heeft de gemeenteraad de motie “Op weg naar een autovrije Markt” aangenomen. Het college van burgemeester en wethouders heeft hier afgelopen dinsdag op gereageerd en de gemeenteraad geïnformeerd over het vervolg."
+    ]
+   }
+  ]
+ },
+ "NL-Q9857": {
+  "site": "https://www.oisterwijk.nl/",
+  "pages": []
+ },
+ "NL-Q9913": {
+  "site": "https://www.diemen.nl/",
+  "pages": []
+ },
+ "NL-Q9969": {
+  "site": "https://www.uithoorn.nl/",
+  "pages": []
+ }
+}

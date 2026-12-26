@@ -1,0 +1,284 @@
+{
+ "BE-Q159838": {
+  "site": "https://www.malmedy.be/",
+  "pages": []
+ },
+ "BE-Q211033": {
+  "site": "http://www.herstal.be/",
+  "pages": []
+ },
+ "BE-Q276266": {
+  "site": "https://www.beauvechain.be/",
+  "pages": []
+ },
+ "BE-Q429794": {
+  "site": "https://www.nassogne.be",
+  "pages": []
+ },
+ "BE-Q531456": {
+  "site": "https://www.ramillies.be",
+  "pages": []
+ },
+ "BE-Q65062": {
+  "site": "https://saint-nicolas.be",
+  "pages": []
+ },
+ "BE-Q667158": {
+  "site": "http://www.lens.be/",
+  "pages": [
+   {
+    "url": "https://www.lens.be/vivre-a/economie/marche-hebdomadaire",
+    "lignes": [
+     "La marché hebdomadaire a lieu tous les vendredis sur la Grand Place de Lens."
+    ]
+   }
+  ]
+ },
+ "BE-Q669136": {
+  "site": "https://www.sivry-rance.be/",
+  "pages": []
+ },
+ "BE-Q681109": {
+  "site": "http://www.blegny.be",
+  "pages": []
+ },
+ "BE-Q692243": {
+  "site": "https://www.messancy.be",
+  "pages": []
+ },
+ "BE-Q711046": {
+  "site": "http://www.stoumont.be",
+  "pages": []
+ },
+ "BE-Q713404": {
+  "site": "http://www.communeleglise.be",
+  "pages": []
+ },
+ "BE-Q720478": {
+  "site": "http://www.fosses-la-ville.be",
+  "pages": [
+   {
+    "url": "https://www.fosses-la-ville.be/bouger-decouvrir/grands-evenements/marche-septennale-st-feuillen",
+    "lignes": [
+     "La marche septennale de Saint Feuillen est une des plus anciennes et des plus prestigieuses marche militaire de l’ Entre-Sambre et Meuse. Elle se déroule sur trois dimanches. Le dernier dimanche de septembre est le grand jour de la procession. Plus de 3000 soldats de Fosses et de ses hameaux, mais aussi de communes voisines, escortent le buste et la châsse de saint-Feuillen, au son des fifres et d"
+    ]
+   }
+  ]
+ },
+ "BE-Q95126": {
+  "site": "https://www.boussu.be",
+  "pages": []
+ },
+ "CH-Q19843359": {
+  "site": "http://mont-vully.ch/",
+  "pages": []
+ },
+ "CH-Q43195": {
+  "site": "https://www.aigle.ch",
+  "pages": []
+ },
+ "CH-Q52261": {
+  "site": "https://www.bex.ch",
+  "pages": [
+   {
+    "url": "https://www.bex.ch",
+    "lignes": [
+     "Dès janvier 2027, le marché hebdomadaire fait son retour sur la Place du Marché, les lundis et jeudis."
+    ]
+   },
+   {
+    "url": "https://www.bex.ch/N24169/marche-hebdomadaire.html",
+    "lignes": [
+     "Dès janvier 2027, le marché hebdomadaire fait son retour sur la Place du Marché, les lundis et jeudis."
+    ]
+   }
+  ]
+ },
+ "CH-Q52299": {
+  "site": "https://www.burtigny.ch",
+  "pages": []
+ },
+ "CH-Q52773": {
+  "site": "http://www.cheseaux.ch",
+  "pages": []
+ },
+ "CH-Q57111": {
+  "site": "https://www.cossonay.ch",
+  "pages": []
+ },
+ "CH-Q65280": {
+  "site": "http://www.aire-la-ville.ch",
+  "pages": []
+ },
+ "CH-Q66476": {
+  "site": "https://www.giffers.ch",
+  "pages": []
+ },
+ "CH-Q67060": {
+  "site": "http://www.granges-paccot.ch",
+  "pages": []
+ },
+ "CH-Q67374": {
+  "site": "https://www.plasselb.ch",
+  "pages": []
+ },
+ "CH-Q67694": {
+  "site": "https://rossiniere.ch",
+  "pages": []
+ },
+ "CH-Q68033": {
+  "site": "https://www.ferden.ch",
+  "pages": []
+ },
+ "CH-Q68160": {
+  "site": "http://www.vevey.ch",
+  "pages": []
+ },
+ "CH-Q68464": {
+  "site": "https://st-niklaus.ch/de",
+  "pages": []
+ },
+ "CH-Q68526": {
+  "site": "http://www.lacote-aux-fees.ch",
+  "pages": []
+ },
+ "CH-Q68630": {
+  "site": "http://www.echandens.ch",
+  "pages": [
+   {
+    "url": "https://echandens.ch/agenda/marche-de-noel-2026-11-28",
+    "lignes": [
+     "Marché de Noël, le samedi 28 novembre 2026 à la Salle des Utins. Une manifestation de la vie communale d’Echandens."
+    ]
+   },
+   {
+    "url": "https://echandens.ch/agenda/marche-de-noel-2026-11-29",
+    "lignes": [
+     "Marché de Noël, le dimanche 29 novembre 2026 à la Salle des Utins. Une manifestation de la vie communale d’Echandens."
+    ]
+   }
+  ]
+ },
+ "CH-Q68706": {
+  "site": "https://www.lignieres.ch",
+  "pages": []
+ },
+ "CH-Q68762": {
+  "site": "https://www.mont-sur-rolle.ch",
+  "pages": []
+ },
+ "CH-Q68873": {
+  "site": "http://www.commune-henniez.ch",
+  "pages": []
+ },
+ "CH-Q68946": {
+  "site": "http://www.saint-oyens.ch",
+  "pages": []
+ },
+ "CH-Q69324": {
+  "site": "http://www.signy-avenex.ch",
+  "pages": []
+ },
+ "CH-Q69520": {
+  "site": "https://www.labbaye.ch",
+  "pages": []
+ },
+ "CH-Q69590": {
+  "site": "https://leuk.ch",
+  "pages": []
+ },
+ "CH-Q69836": {
+  "site": "http://www.mairie-bellevue.ch",
+  "pages": []
+ },
+ "CH-Q69988": {
+  "site": "https://www.guttet-feschel.ch",
+  "pages": []
+ },
+ "CH-Q70137": {
+  "site": "https://www.fully.ch",
+  "pages": []
+ },
+ "CH-Q70204": {
+  "site": "https://www.landeron.ch/",
+  "pages": []
+ },
+ "CH-Q70302": {
+  "site": "https://cugy-fr.ch",
+  "pages": []
+ },
+ "CH-Q70395": {
+  "site": "http://www.saint-martin.ch",
+  "pages": []
+ },
+ "CH-Q70498": {
+  "site": "http://www.vuiteboeuf.ch",
+  "pages": []
+ },
+ "CH-Q70555": {
+  "site": "https://www.sergey.ch",
+  "pages": []
+ },
+ "CH-Q70614": {
+  "site": "https://gemeinde.obergoms.ch",
+  "pages": []
+ },
+ "CH-Q70673": {
+  "site": "https://www.treytorrens.ch",
+  "pages": []
+ },
+ "CH-Q88464491": {
+  "site": "https://www.bois-damont.ch",
+  "pages": []
+ },
+ "LU-Q16010": {
+  "site": "http://www.esch.lu",
+  "pages": [
+   {
+    "url": "https://administration.esch.lu/2025/04/28/marche-et-services-communaux-horaires-modifies-ce-vendredi/",
+    "lignes": [
+     "Marché et services communaux : horaires modifiés ce vendredi - Esch Administration",
+     "Marché et services communaux : horaires modifiés ce vendredi",
+     "La Ville d’Esch informe les citoyennes et citoyens que, en raison des travaux de préparation et de montage d’une manifestation sur la Place de l’Hôtel de Ville, le marché bihebdomadaire fermera exceptionnellement à 11h00 ce vendredi 2 mai.",
+     "Les bureaux, situés en face des caisses du supermarché Delhaize, sont ouverts du lundi au vendredi de 9h00 à 17h00."
+    ]
+   },
+   {
+    "url": "https://administration.esch.lu/2026/09/18/la-rentree-des-marches-a-esch/",
+    "lignes": [
+     "Ce vendredi 18 septembre, la Ville d’Esch a officiellement marqué la rentrée du marché bi-hebdomadaire, en présence de représentants du Lëtzebuerger Maarteverband.",
+     "Comme les années précédentes, le marché se tient les mardis et vendredis, de 8h00 à 12h30, sur la place de l’Hôtel de Ville ."
+    ]
+   }
+  ]
+ },
+ "LU-Q596040": {
+  "site": "https://contern.lu/",
+  "pages": []
+ },
+ "LU-Q813593": {
+  "site": "http://www.bech.lu/",
+  "pages": []
+ },
+ "LU-Q985382": {
+  "site": "http://www.leudelange.lu",
+  "pages": [
+   {
+    "url": "https://www.leudelange.lu/fr/marche-groumande-2026/",
+    "lignes": [
+     "Ce dimanche 5 juillet, 109 participants ont profité d’une magnifique journée pour parcourir les 8 km de notre marche gourmande à travers Leudelange."
+    ]
+   },
+   {
+    "url": "https://www.leudelange.lu/fr/marche-aux-puces-13-06/",
+    "lignes": [
+     "Samedi, Leudelange a accueilli son marché aux puces."
+    ]
+   }
+  ]
+ },
+ "LU-Q986400": {
+  "site": "http://www.strassen.lu/",
+  "pages": []
+ }
+}

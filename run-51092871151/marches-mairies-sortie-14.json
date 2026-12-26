@@ -1,0 +1,326 @@
+{
+ "BE-Q159961": {
+  "site": "https://www.waimes.be/",
+  "pages": []
+ },
+ "BE-Q219244": {
+  "site": "https://www.koekelberg.be/",
+  "pages": []
+ },
+ "BE-Q288872": {
+  "site": "https://etalle.be",
+  "pages": []
+ },
+ "BE-Q462985": {
+  "site": "http://www.soignies.be",
+  "pages": []
+ },
+ "BE-Q578583": {
+  "site": "http://www.floreffe.be/",
+  "pages": []
+ },
+ "BE-Q665938": {
+  "site": "http://www.communedour.be/",
+  "pages": []
+ },
+ "BE-Q667987": {
+  "site": "https://www.manage-commune.be/",
+  "pages": [
+   {
+    "url": "https://www.manage-commune.be/economie/manage-et-son-economie/marche-de-la-hestre",
+    "lignes": [
+     "Le marché hebdomadaire a lieu à la place de La Hestre, à La Hestre tous les jeudis de 12h à 17h30."
+    ]
+   }
+  ]
+ },
+ "BE-Q670310": {
+  "site": "https://www.grez-doiceau.be",
+  "pages": [
+   {
+    "url": "https://www.grez-doiceau.be/loisirs/culture/marche-de-noel",
+    "lignes": [
+     "L’Association des Commerçants de Grez-Doiceau (ACGD), en partenariat avec la Commune de Grez-Doiceau, vous invite à vivre un moment magique lors de son Marché de Noël, qui se tiendra du vendredi 11 au dimanche 13 décembre 2026 dans et autour de la Maison rurale (4, chaussée de Jodoigne)."
+    ]
+   }
+  ]
+ },
+ "BE-Q681909": {
+  "site": "http://www.comblainaupont.be",
+  "pages": [
+   {
+    "url": "https://www.comblainaupont.be/",
+    "lignes": [
+     "Marché hebdomadaire du jeudi matin sur la place Leblanc"
+    ]
+   },
+   {
+    "url": "https://www.comblainaupont.be/vivre-a/commerce/marche-de-comblain",
+    "lignes": [
+     "Marché traditionnel d'Ourthe-Vesdre-Amblève, tous les jeudis matins, de 8h à 13h sur la Place Leblanc à Comblain-au-Pont.",
+     "Le Grand Marché de l’Ascension à Comblain-au-Pont aura lieu le jeudi 29 mai 2025 dans le centre du village."
+    ]
+   },
+   {
+    "url": "https://www.comblainaupont.be/vivre-a/commerce/marche-de-comblain",
+    "lignes": [
+     "Marché traditionnel d'Ourthe-Vesdre-Amblève, tous les jeudis matins, de 8h à 13h sur la Place Leblanc à Comblain-au-Pont.",
+     "Le Grand Marché de l’Ascension à Comblain-au-Pont aura lieu le jeudi 29 mai 2025 dans le centre du village."
+    ]
+   }
+  ]
+ },
+ "BE-Q696104": {
+  "site": "https://www.fernelmont.be/",
+  "pages": [
+   {
+    "url": "https://www.fernelmont.be/economie/marche-et-brocantes/petit-marche-de-noville-les-bois",
+    "lignes": [
+     "Chaque jeudi de 9h à 13h, Place Communale à Noville-les-Bois, les marchands ambulants vous accueillent chaleureusement sur le Petit Marché."
+    ]
+   }
+  ]
+ },
+ "BE-Q711183": {
+  "site": "http://www.troisponts.be",
+  "pages": []
+ },
+ "BE-Q713538": {
+  "site": "https://www.musson.be",
+  "pages": []
+ },
+ "BE-Q721342": {
+  "site": "http://www.somme-leuze.be/",
+  "pages": []
+ },
+ "BE-Q95136": {
+  "site": "http://www.celles.be",
+  "pages": [
+   {
+    "url": "https://www.celles.be/",
+    "lignes": [
+     "HOME SAINT-JOSEPH - Un marché de Noël ouvert tous les jours, jusqu'à dimanche !"
+    ]
+   },
+   {
+    "url": "https://www.celles.be/au-quotidien/marche-hebdomadaire",
+    "lignes": [
+     "Le mercredi, c'est le jour du marché à Celles",
+     "Venez à la rencontre des commerçants et ambulants, et découvrez leurs échoppes lors du marché hebdomadaire tous les mercredis après-midi sur la Place de Celles de 14h à 18h."
+    ]
+   }
+  ]
+ },
+ "CH-Q2363869": {
+  "site": "https://www.turtmann-unterems.ch",
+  "pages": []
+ },
+ "CH-Q43218": {
+  "site": "http://www.arzier.ch",
+  "pages": []
+ },
+ "CH-Q52268": {
+  "site": "http://www.bogis-bossey.ch",
+  "pages": []
+ },
+ "CH-Q52685": {
+  "site": "https://www.champagne.ch",
+  "pages": []
+ },
+ "CH-Q52803": {
+  "site": "http://www.chevroux.ch",
+  "pages": []
+ },
+ "CH-Q57122": {
+  "site": "https://www.cronay.ch",
+  "pages": []
+ },
+ "CH-Q65535": {
+  "site": "https://www.soral.ch",
+  "pages": []
+ },
+ "CH-Q66504": {
+  "site": "http://www.mairie-gy.ch",
+  "pages": []
+ },
+ "CH-Q67081": {
+  "site": "http://www.morlon.ch",
+  "pages": []
+ },
+ "CH-Q67448": {
+  "site": "https://www.treyvaux.ch",
+  "pages": []
+ },
+ "CH-Q67714": {
+  "site": "https://www.cottens-fr.ch",
+  "pages": [
+   {
+    "url": "https://cottens-fr.ch/actualites/marche-de-printemps-autigny-10-mai-2025/",
+    "lignes": [
+     "Les Z’animés du Bocal ont le plaisir de vous inviter à leur traditionnel Marché de Printemps à la salle polyvalente d’Autigny le 9 mai 2026 de 10h00 à 18h00"
+    ]
+   },
+   {
+    "url": "https://cottens-fr.ch/manifestations/programme-des-marches-davril-a-aout-2026/",
+    "lignes": [
+     "PROGRAMME DES MARCHES JEUDISTE.pdf août - décembre 2026"
+    ]
+   },
+   {
+    "url": "https://cottens-fr.ch/manifestations/programme-des-marches-de-janvier-a-mai-2027/",
+    "lignes": [
+     "PROGRAMME DES MARCHES 2027 JEUDISTE"
+    ]
+   }
+  ]
+ },
+ "CH-Q68048": {
+  "site": "https://torny.ch",
+  "pages": []
+ },
+ "CH-Q68201": {
+  "site": "http://www.thonex.ch",
+  "pages": [
+   {
+    "url": "https://www.thonex.ch/agenda/accompagnement-a-lutilisation-des-e-demarches/",
+    "lignes": [
+     "Cette année, gérez votre déclaration fiscale en ligne! En collaboration avec le Canton de Genève, la Ville de Thônex organise une journée d’accompagnement à l’utilisation des démarches administratives en ligne, le mercredi 23 février de 10h à 19h."
+    ]
+   }
+  ]
+ },
+ "CH-Q68480": {
+  "site": "http://www.le-chatelard.ch",
+  "pages": []
+ },
+ "CH-Q68540": {
+  "site": "https://www.les-planchettes.ch",
+  "pages": []
+ },
+ "CH-Q68640": {
+  "site": "https://www.maracon.ch",
+  "pages": []
+ },
+ "CH-Q68718": {
+  "site": "http://treycovagnes.ch/",
+  "pages": []
+ },
+ "CH-Q68819": {
+  "site": "https://www.cornol.ch",
+  "pages": []
+ },
+ "CH-Q68883": {
+  "site": "http://www.villars-sainte-croix.ch",
+  "pages": []
+ },
+ "CH-Q69037": {
+  "site": "https://www.collonge-bellerive.ch",
+  "pages": []
+ },
+ "CH-Q69335": {
+  "site": "https://www.st-cergue.ch/",
+  "pages": []
+ },
+ "CH-Q69535": {
+  "site": "http://www.icogne.ch",
+  "pages": []
+ },
+ "CH-Q69693": {
+  "site": "https://www.3906.ch",
+  "pages": []
+ },
+ "CH-Q69848": {
+  "site": "http://www.laconnex.ch",
+  "pages": [
+   {
+    "url": "https://www.laconnex.ch/rendez-vous/marche/",
+    "lignes": [
+     "Chaque 3 ème samedi du mois, de 8h00 à 14h00, marché local avec les produits de saison, les producteurs locaux, à l’échelle de notre village…"
+    ]
+   },
+   {
+    "url": "https://www.laconnex.ch/vie-locale/marche/",
+    "lignes": [
+     "Un groupe d’habitants organise un marché sur la place en face de la mairie tous les 3 èmes dimanches du mois, excepté en janvier, février, juillet et août."
+    ]
+   },
+   {
+    "url": "https://www.laconnex.ch/rendez-vous/marche/",
+    "lignes": [
+     "Chaque 3 ème samedi du mois, de 8h00 à 14h00, marché local avec les produits de saison, les producteurs locaux, à l’échelle de notre village…"
+    ]
+   }
+  ]
+ },
+ "CH-Q70032": {
+  "site": "http://www.saas-grund.ch",
+  "pages": []
+ },
+ "CH-Q70154": {
+  "site": "http://www.baltschieder.ch",
+  "pages": []
+ },
+ "CH-Q70216": {
+  "site": "https://www.etoy.ch",
+  "pages": []
+ },
+ "CH-Q70317": {
+  "site": "https://www.salgesch.ch",
+  "pages": [
+   {
+    "url": "https://salgesch.ch/fr/evenements/marche-de-lavent-2/",
+    "lignes": [
+     "11h00 – 18h00 : Stands du marché – Créations artisanales",
+     "10h00 – 18h00 : Stands du marché – Créations artisanales"
+    ]
+   },
+   {
+    "url": "https://salgesch.ch/fr/evenements/marche-de-lavent-2/",
+    "lignes": [
+     "11h00 – 18h00 : Stands du marché – Créations artisanales",
+     "10h00 – 18h00 : Stands du marché – Créations artisanales"
+    ]
+   }
+  ]
+ },
+ "CH-Q70414": {
+  "site": "https://www.soyhieres.ch",
+  "pages": []
+ },
+ "CH-Q70515": {
+  "site": "https://www.rivaz.ch",
+  "pages": []
+ },
+ "CH-Q70565": {
+  "site": "http://www.forel.ch",
+  "pages": []
+ },
+ "CH-Q70637": {
+  "site": "https://www.mezieres-fr.ch",
+  "pages": []
+ },
+ "CH-Q70687": {
+  "site": "http://www.grandevent.ch",
+  "pages": []
+ },
+ "LU-Q1017400": {
+  "site": "https://www.stadtbredimus.lu/",
+  "pages": []
+ },
+ "LU-Q183841": {
+  "site": "https://www.schengen.lu/",
+  "pages": []
+ },
+ "LU-Q660217": {
+  "site": "http://www.consdorf.lu/",
+  "pages": []
+ },
+ "LU-Q832382": {
+  "site": "http://www.bettendorf.lu/",
+  "pages": []
+ },
+ "LU-Q985390": {
+  "site": "https://weiler-la-tour.lu/",
+  "pages": []
+ }
+}

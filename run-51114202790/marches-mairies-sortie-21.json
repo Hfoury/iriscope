@@ -1,0 +1,391 @@
+{
+ "BE-Q12996": {
+  "site": "https://www.oostende.be",
+  "pages": [
+   {
+    "url": "https://www.oostende.be/markten",
+    "lignes": [
+     "Donderdagmarkt",
+     "Zaterdagmarkt",
+     "Bloemenmarkt op zondag"
+    ]
+   },
+   {
+    "url": "https://www.oostende.be/boerenmarkt",
+    "lignes": [
+     "Deze markt wordt om de twee weken georganiseerd op woensdag van 14.00 en 18.00 uur op het Mariakerkeplein (wijk Mariakerke)."
+    ]
+   },
+   {
+    "url": "https://www.oostende.be/zaterdagmarkt",
+    "lignes": [
+     "Zaterdagmarkt - Stad Oostende { \"profileLinkSelector\": \"#my-profile-link2\", \"isAuthenticated\": false, \"integratedLogin\": true, \"isLoggedInWithACM\": false, \"firstName\": \"\", \"lastName\": \"\" }",
+     "Zaterdagmarkt",
+     "Zaterdagmarkt",
+     "Elke zaterdag is er markt op het Wapenplein en op de Groentemarkt.",
+     "De markt start om 06.00 uur en loopt tot 13.00 uur. Van 01 oktober tot het begin van de paasvakantie start de markt een uurtje later, namelijk om 07.00 uur."
+    ]
+   }
+  ]
+ },
+ "BE-Q231568": {
+  "site": "https://www.zwalm.be/",
+  "pages": [
+   {
+    "url": "https://zwalm.be/bestuur/nieuws/sint-op-de-markt",
+    "lignes": [
+     "Op zaterdag 5 december krijgt de wekelijkse markt hoog bezoek! Op uitnodiging van de marktkramers komt Sinterklaas langs om alle kleine bezoekers te ontmoeten. Tussen 10 en 11.30 u. maakt de Sint graag tijd voor een gezellige babbel.",
+     "Bezorg je ingekleurde tekening uiterlijk op zaterdag 5 december om 11 u. in de voorziene ton op de markt. Sinterklaas trekt vervolgens drie winnaars uit alle inzendingen."
+    ]
+   }
+  ]
+ },
+ "BE-Q388115": {
+  "site": "https://www.zele.be/",
+  "pages": [
+   {
+    "url": "https://www.zele.be/markten",
+    "lignes": [
+     "Dinsdagmarkt"
+    ]
+   }
+  ]
+ },
+ "BE-Q499604": {
+  "site": "https://www.alken.be/",
+  "pages": []
+ },
+ "BE-Q651724": {
+  "site": "https://www.pittem.be",
+  "pages": []
+ },
+ "BE-Q724025": {
+  "site": "https://www.bornem.be/",
+  "pages": [
+   {
+    "url": "https://www.bornem.be/markten",
+    "lignes": [
+     "De gemeente Bornem organiseert de wekelijkse markt op maandag van 8 tot 13.30 uur. Op de wekelijkse markt bieden de marktkramers producten aan zoals groenten en fruit, vlees, vis, textiel, kruiden, snoepgoed... Je vindt de markt op het Kardinaal Cardijnplein en in de Boomstraat.",
+     "De jaarmarkt organiseren we op woensdag na Bornem grote kermis. Dit is meestal de eerste of tweede woensdag van oktober. De markt staat in de Boomstraat opgesteld en op het Kardinaal Cardijnplein kan je naar de kermis."
+    ]
+   },
+   {
+    "url": "https://www.bornem.be/jaarmarkt",
+    "lignes": [
+     "Elk jaar organiseren wij een jaarmarkt op woensdag, na de grote kermis in Bornem. Die kermis is op zondag na 29 september (als 29 september een zondag is, is de kermis erna). Dit jaar valt de jaarmarkt op woensdag 7 oktober 2026.",
+     "Wanneer je je engageert om een standplaats in te nemen op de jaarmarkt, verwachten wij dat deze ook effectief wordt ingenomen en dit voor 9.00 uur 's morgens. Na 9.00 uur wordt de jou toegewezen standplaats opnieuw verpacht."
+    ]
+   }
+  ]
+ },
+ "BE-Q742876": {
+  "site": "https://www.staden.be/",
+  "pages": []
+ },
+ "BE-Q839037": {
+  "site": "https://www.wommelgem.be/",
+  "pages": []
+ },
+ "BE-Q926139": {
+  "site": "http://www.rotselaar.be/",
+  "pages": []
+ },
+ "CH-Q11729": {
+  "site": "http://www.arch-be.ch",
+  "pages": []
+ },
+ "CH-Q14585": {
+  "site": "https://www.altbueron.ch",
+  "pages": []
+ },
+ "CH-Q17834": {
+  "site": "https://www.rebstein.ch",
+  "pages": []
+ },
+ "CH-Q63970": {
+  "site": "https://www.herisau.ch",
+  "pages": []
+ },
+ "CH-Q64224": {
+  "site": "http://www.opfikon.ch",
+  "pages": []
+ },
+ "CH-Q64372": {
+  "site": "https://www.sins.ch",
+  "pages": []
+ },
+ "CH-Q64516": {
+  "site": "https://www.muehlau.ch/",
+  "pages": []
+ },
+ "CH-Q64647": {
+  "site": "http://www.vazobervaz.ch",
+  "pages": []
+ },
+ "CH-Q64792": {
+  "site": "http://www.buttwil.ch",
+  "pages": []
+ },
+ "CH-Q64951": {
+  "site": "https://www.trun.ch",
+  "pages": []
+ },
+ "CH-Q65044": {
+  "site": "http://www.furna.ch",
+  "pages": []
+ },
+ "CH-Q65158": {
+  "site": "http://www.stetten-ag.ch",
+  "pages": []
+ },
+ "CH-Q65288": {
+  "site": "https://www.schlossrued.ch",
+  "pages": []
+ },
+ "CH-Q65439": {
+  "site": "http://www.erlen.ch",
+  "pages": []
+ },
+ "CH-Q65552": {
+  "site": "https://www.s-chanf.ch",
+  "pages": []
+ },
+ "CH-Q65660": {
+  "site": "https://www.niederwil.ch/",
+  "pages": []
+ },
+ "CH-Q65795": {
+  "site": "https://www.dinhard.ch",
+  "pages": []
+ },
+ "CH-Q65886": {
+  "site": "https://www.ferenbalm.ch",
+  "pages": []
+ },
+ "CH-Q659790": {
+  "site": "https://www.muenchenwiler.ch",
+  "pages": []
+ },
+ "CH-Q66101": {
+  "site": "https://www.full-reuenthal.ch",
+  "pages": []
+ },
+ "CH-Q66234": {
+  "site": "https://www.innerthal.ch",
+  "pages": []
+ },
+ "CH-Q66328": {
+  "site": "http://www.knonau.ch",
+  "pages": []
+ },
+ "CH-Q66433": {
+  "site": "http://www.eiken.ch",
+  "pages": []
+ },
+ "CH-Q66570": {
+  "site": "http://www.buckten.ch",
+  "pages": []
+ },
+ "CH-Q66670": {
+  "site": "http://www.oberbueren.ch",
+  "pages": []
+ },
+ "CH-Q66755": {
+  "site": "https://www.daellikon.ch/",
+  "pages": []
+ },
+ "CH-Q66841": {
+  "site": "https://www.bannwil.ch",
+  "pages": []
+ },
+ "CH-Q66982": {
+  "site": "http://www.hubersdorf.ch",
+  "pages": []
+ },
+ "CH-Q67100": {
+  "site": "https://www.lachen.ch",
+  "pages": []
+ },
+ "CH-Q67209": {
+  "site": "https://www.teufen.ch/",
+  "pages": []
+ },
+ "CH-Q67340": {
+  "site": "http://www.schwaderloch.ch",
+  "pages": []
+ },
+ "CH-Q67503": {
+  "site": "https://www.oberthal.ch/",
+  "pages": []
+ },
+ "CH-Q67618": {
+  "site": "https://www.kernenried.ch",
+  "pages": []
+ },
+ "CH-Q67826": {
+  "site": "https://www.luetzelflueh.ch",
+  "pages": []
+ },
+ "CH-Q67935": {
+  "site": "https://www.selzach.ch",
+  "pages": []
+ },
+ "CH-Q68236": {
+  "site": "https://www.gemeindeklosters.ch",
+  "pages": []
+ },
+ "CH-Q68410": {
+  "site": "http://www.hochfelden.ch",
+  "pages": []
+ },
+ "CH-Q69079": {
+  "site": "https://www.scuol.net/",
+  "pages": []
+ },
+ "CH-Q69191": {
+  "site": "https://www.laufenburg.ch",
+  "pages": []
+ },
+ "CH-Q69413": {
+  "site": "https://www.kesswil.ch",
+  "pages": []
+ },
+ "CH-Q69635": {
+  "site": "https://www.wassen.ch",
+  "pages": []
+ },
+ "CH-Q69754": {
+  "site": "http://www.volketswil.ch",
+  "pages": []
+ },
+ "CH-Q69983": {
+  "site": "https://www.buehl.ch",
+  "pages": []
+ },
+ "CH-Q70281": {
+  "site": "http://www.romont-jb.ch",
+  "pages": [
+   {
+    "url": "https://www.romont-jb.ch/marche-hivernale/",
+    "lignes": [
+     "Marche hivernale le 5.2.2018 | Commune municipale Romont",
+     "Marche hivernale le 5.2.2018"
+    ]
+   }
+  ]
+ },
+ "CH-Q7102": {
+  "site": "https://www.hochdorf.ch",
+  "pages": []
+ },
+ "CH-Q7912633": {
+  "site": "https://www.valsot.ch",
+  "pages": []
+ },
+ "NL-Q10035": {
+  "site": "https://www.debilt.nl/",
+  "pages": []
+ },
+ "NL-Q10084": {
+  "site": "https://www.vlissingen.nl/",
+  "pages": [
+   {
+    "url": "https://www.vlissingen.nl/grote-markt-evenementen-2026",
+    "lignes": [
+     "Midzomer jaarmarkt/nachtmarkt, 1e vrijdag in augustus 2026.",
+     "De Ruyter Jaarmarkt, de vrijdag na Hemelvaart in 2026.",
+     "Voor de Midzomernachtmarkt (1e vrijdag in augustus 2026) geldt dat het vereist is een vuurwerkshow te organiseren. De kosten van het vuurwerk worden evenredig gedeeld tussen de organisatie van de 5 markten en de gemeente Vlissingen."
+    ]
+   },
+   {
+    "url": "https://www.vlissingen.nl/grote-markt-evenementen-2027",
+    "lignes": [
+     "Op 14 juli 2026 hebben het college van burgemeester en wethouders en de burgemeester de Beleidsregel Grote Markt Evenementen Vlissingen 2027 vastgesteld. In deze beleidsregel staan de voorwaarden voor de selectie van één organisator voor de 5 grote marktevenementen in 2027.",
+     "Zomermarkt, op de zondag in het 1e weekend van juli;",
+     "Midzomer jaarmarkt/nachtmarkt, op de 1e vrijdag in augustus.",
+     "De Ruyter jaarmarkt, op de vrijdag na Hemelvaart."
+    ]
+   }
+  ]
+ },
+ "NL-Q1532373": {
+  "site": "https://www.zaltbommel.nl/",
+  "pages": [
+   {
+    "url": "https://www.zaltbommel.nl/inwoner-en-ondernemer/ondernemen/marktstandplaats-binnenstad-zaltbommel",
+    "lignes": [
+     "U kunt het aanvraagformulier vergunning marktstandplaats (PDF, 159.8 kB) downloaden. Vervolgens stuurt u dit formulier naar de Burgemeester en wethouders van Zaltbommel, Postbus 10.002, 5300 DA Zaltbommel."
+    ]
+   }
+  ]
+ },
+ "NL-Q208011": {
+  "site": "https://www.schiermonnikoog.nl/",
+  "pages": []
+ },
+ "NL-Q259205": {
+  "site": "https://www.ooststellingwerf.nl/",
+  "pages": [
+   {
+    "url": "https://www.ooststellingwerf.nl/duurzaamheidsmarkt",
+    "lignes": [
+     "Oldeberkoop werkt al geruime tijd actief mee aan een toekomst zonder aardgas en zoekt daarvoor andere (duurzame) energiebronnen. Samen met Plaatselijk Belang onderzocht het dorp in 2024 welke stappen nodig zijn. De uitkomsten werden in oktober 2024 tijdens het najaars­overleg gedeeld met de inwoners. Op donderdag 5 juni praten we u graag verder bij tijdens de Duurzaamheids­markt 'Samen doen geeft "
+    ]
+   }
+  ]
+ },
+ "NL-Q332730": {
+  "site": "https://www.lisse.nl/",
+  "pages": []
+ },
+ "NL-Q588544": {
+  "site": "http://www.zuidplas.nl",
+  "pages": [
+   {
+    "url": "https://www.zuidplas.nl/schetsontwerp-informatiemarkt",
+    "lignes": [
+     "Donderdag 25 september 2025 was er een informatiemarkt voor direct omwonenden van de Regionale Opvang Locatie (ROL). Op deze avond is het schetsontwerp nader toegelicht. Op deze website vindt u de getoonde informatie."
+    ]
+   }
+  ]
+ },
+ "NL-Q737366": {
+  "site": "http://www.niedorp.nl",
+  "pages": []
+ },
+ "NL-Q840663": {
+  "site": "http://www.demarne.nl/",
+  "pages": []
+ },
+ "NL-Q934525": {
+  "site": "https://www.albrandswaard.nl/",
+  "pages": []
+ },
+ "NL-Q9780": {
+  "site": "https://www.gemeentestein.nl/",
+  "pages": []
+ },
+ "NL-Q9819": {
+  "site": "http://www.boxmeer.nl",
+  "pages": [
+   {
+    "url": "https://www.gemeentelandvancuijk.nl/weekmarkt-marktvergunning",
+    "lignes": [
+     "Mill: Woensdag 09:00 – 12:00 (Markt)"
+    ]
+   }
+  ]
+ },
+ "NL-Q985664": {
+  "site": "http://www.reeuwijk.nl",
+  "pages": []
+ },
+ "NL-Q9911": {
+  "site": "https://www.denhelder.nl/",
+  "pages": []
+ },
+ "NL-Q9967": {
+  "site": "https://www.uitgeest.nl/",
+  "pages": []
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "CH-Q64044": {
+  "site": "https://www.bellinzona.ch",
+  "pages": []
+ },
+ "CH-Q66952": {
+  "site": "https://www.bruenisried.ch",
+  "pages": []
+ },
+ "CH-Q67379": {
+  "site": "https://www.boesingen.ch",
+  "pages": []
+ },
+ "CH-Q67733": {
+  "site": "https://www.pontecapriasca.ch",
+  "pages": []
+ },
+ "CH-Q68048": {
+  "site": "https://torny.ch",
+  "pages": []
+ },
+ "CH-Q68487": {
+  "site": "http://www.dorenaz.ch",
+  "pages": []
+ },
+ "CH-Q68846": {
+  "site": "https://www.collonges.ch",
+  "pages": []
+ },
+ "CH-Q69556": {
+  "site": "https://www.ardon.ch",
+  "pages": []
+ },
+ "CH-Q69995": {
+  "site": "https://www.sorengo.ch",
+  "pages": [
+   {
+    "url": "https://www.sorengo.ch/Cascina-2026-orto-nuovo-1b419b00",
+    "lignes": [
+     "Tutti i giovedì (escluse le festività) dalle 8:30 alle 12:00 negli spazi de La cascina troverete: l’Associazione Orto col proprio mercato orticolo con verdura di stagione a km zero vendita di olio direttamente dalla grecia una volta al mese, formaggi - 2"
+    ]
+   }
+  ]
+ },
+ "CH-Q70178": {
+  "site": "https://www.chamoson.net",
+  "pages": []
+ },
+ "CH-Q70427": {
+  "site": "http://www.massonnens.ch",
+  "pages": []
+ }
+}

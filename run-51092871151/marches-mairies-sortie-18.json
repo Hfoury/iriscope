@@ -1,0 +1,317 @@
+{
+ "BE-Q160709": {
+  "site": "https://www.hotton.be",
+  "pages": []
+ },
+ "BE-Q237674": {
+  "site": "https://stgillis.brussels/",
+  "pages": []
+ },
+ "BE-Q326771": {
+  "site": "https://www.couvin.be",
+  "pages": []
+ },
+ "BE-Q497558": {
+  "site": "https://www.braine-le-chateau.be/",
+  "pages": []
+ },
+ "BE-Q630478": {
+  "site": "https://www.rixensart.be/",
+  "pages": []
+ },
+ "BE-Q666393": {
+  "site": "http://www.estaimpuis.be",
+  "pages": []
+ },
+ "BE-Q668437": {
+  "site": "http://www.montigny-le-tilleul.be",
+  "pages": [
+   {
+    "url": "https://www.montigny-le-tilleul.be/ma-commune/services-communaux/animation/events/copy_of_marche-hebdomadaire-saison-2024",
+    "lignes": [
+     "📣 Le marché hebdomadaire a lieu tous les lundis (sauf jours fériés) !"
+    ]
+   }
+  ]
+ },
+ "BE-Q670500": {
+  "site": "https://www.jodoigne.be",
+  "pages": []
+ },
+ "BE-Q682271": {
+  "site": "http://www.esneux.be",
+  "pages": []
+ },
+ "BE-Q696940": {
+  "site": "http://www.profondeville.be",
+  "pages": [
+   {
+    "url": "https://www.profondeville.be/au-quotidien/marche-hebdomadaire",
+    "lignes": [
+     "Le marché hebdomadaire se déroule tous les mercredis, de 8h00 à 13h00, sur la place de l’église de Profondeville."
+    ]
+   },
+   {
+    "url": "https://www.profondeville.be/a-voir-a-faire/commerces-services/marche-hebdomadaire",
+    "lignes": [
+     "Le marché hebdomadaire se déroule tous les mercredis, de 8h00 à 13h00, sur la place de l’église de Profondeville."
+    ]
+   }
+  ]
+ },
+ "BE-Q711443": {
+  "site": "https://www.wanze.be/",
+  "pages": []
+ },
+ "BE-Q713740": {
+  "site": "https://www.saint-hubert.be",
+  "pages": []
+ },
+ "BE-Q846182": {
+  "site": "http://www.dalhem.be",
+  "pages": []
+ },
+ "BE-Q95380": {
+  "site": "https://www.ville-de-chimay.be",
+  "pages": []
+ },
+ "CH-Q251727": {
+  "site": "http://www.milvignes.ch",
+  "pages": []
+ },
+ "CH-Q43239": {
+  "site": "http://www.ballaigues.ch",
+  "pages": []
+ },
+ "CH-Q52272": {
+  "site": "https://www.bougy-villars.ch",
+  "pages": []
+ },
+ "CH-Q52699": {
+  "site": "https://www.chateaudoex-admin.ch",
+  "pages": []
+ },
+ "CH-Q57088": {
+  "site": "http://www.clarmont.ch",
+  "pages": [
+   {
+    "url": "https://www.clarmont.ch/events/marche-paysan-05-10-2024/",
+    "lignes": [
+     "Comme chaque année, le marché des saveurs paysannes va vous régaler de 9h à 17h."
+    ]
+   }
+  ]
+ },
+ "CH-Q63896": {
+  "site": "https://www.delemont.ch",
+  "pages": [
+   {
+    "url": "https://www.delemont.ch",
+    "lignes": [
+     "En remplacement, deux marchés exceptionnels auront lieu les jeudis 24 et 31 décembre 2026 ..."
+    ]
+   },
+   {
+    "url": "https://www.delemont.ch/fr/Vivre-a-Delemont/Actualites/Agenda/Marche-aux-puces-du-SAS-2.html",
+    "lignes": [
+     "Le Marché aux puces du SAS, en collaboration avec Caritas, vit sa 11ème édition cette année, samedi 7 juin, de 8h00 à 15h30. Avec l'économie circulaire, tu fais forcément des affaires. Tu peux acquérir des trucs et des bidules à tous les prix et tu peux sauver des merveilles d'une funeste fin dans l'gros chnis."
+    ]
+   },
+   {
+    "url": "https://www.delemont.ch/fr/Vivre-a-Delemont/Actualites/Agenda/Marche-aux-puces-Broc-SAS.html",
+    "lignes": [
+     "Le Marché aux puces du SAS vit sa 12ème édition cette année, samedi 13 juin, de 8h30 à 15h30 . Avec l'économie circulaire, tu fais forcément des affaires. Tu peux acquérir des trucs et des bidules à tous les prix et tu peux sauver des merveilles d'une funeste fin dans l'gros chnis. En plus, on a prévu d'animer le pavé avec la présence d'Aaronik et ses bulles géantes. De quoi se nourrir et se désal",
+     "Tu peux le faire jusqu'au vendredi 5 juin 2026 et si t'as besoin de plus de détails, écris-nous une tendre missive ici : marcheauxpuces.sas@gmail.com"
+    ]
+   }
+  ]
+ },
+ "CH-Q65880": {
+  "site": "http://www.belfaux.ch",
+  "pages": []
+ },
+ "CH-Q66873": {
+  "site": "https://echarlens.ch",
+  "pages": []
+ },
+ "CH-Q67151": {
+  "site": "https://www.termen.ch",
+  "pages": []
+ },
+ "CH-Q67480": {
+  "site": "https://www.soubey.ch/",
+  "pages": []
+ },
+ "CH-Q67736": {
+  "site": "http://www.sales.ch",
+  "pages": []
+ },
+ "CH-Q68068": {
+  "site": "http://www.lonay.ch",
+  "pages": []
+ },
+ "CH-Q68230": {
+  "site": "http://www.meyrin.ch",
+  "pages": [
+   {
+    "url": "http://www.meyrin.ch/fr/marche-village",
+    "lignes": [
+     "Le Marché-Village, à Meyrin Village les mercredis, est suspendu à compter du 27 juillet 2022 et pour une durée indéterminée."
+    ]
+   },
+   {
+    "url": "http://www.meyrin.ch/fr/vie-pratique-vie-pratique-marches/marches-de-meyrin",
+    "lignes": [
+     "Le marché du mercredi matin a été supprimé."
+    ]
+   }
+  ]
+ },
+ "CH-Q68492": {
+  "site": "https://www.yvonand.ch",
+  "pages": []
+ },
+ "CH-Q68562": {
+  "site": "https://www.fraeschels.ch",
+  "pages": []
+ },
+ "CH-Q68649": {
+  "site": "http://www.servion.ch",
+  "pages": []
+ },
+ "CH-Q68735": {
+  "site": "https://essertines-sur-yverdon.ch",
+  "pages": []
+ },
+ "CH-Q68834": {
+  "site": "http://www.cuarny.ch",
+  "pages": []
+ },
+ "CH-Q68899": {
+  "site": "https://www.liddes.ch",
+  "pages": []
+ },
+ "CH-Q69252": {
+  "site": "http://www.epalinges.ch",
+  "pages": []
+ },
+ "CH-Q69364": {
+  "site": "https://www.carouge.ch",
+  "pages": [
+   {
+    "url": "https://www.carouge.ch/vie-pratique/commerces-et-entreprises/marches-de-carouge",
+    "lignes": [
+     "À Carouge, les marchés rythment la semaine avec deux rendez-vous hebdomadaires toute l’année et un marché festif le jeudi soir de mars à novembre.",
+     "Les produits aux marchés du mercredi et du samedi",
+     "Les marchés du mercredi et du samedi accueillent une grande variété de producteurs et productrices qui proposent des produits locaux et artisanaux ainsi que diverses spécialités.",
+     "Les stands au marché festif du jeudi soir",
+     "Chaque semaine, les mercredis et samedis, toute l'année, la place du marché est animée par des productrices et producteurs passionnés qui vous proposent saveurs, couleurs et produits frais pour bien manger et se faire plaisir."
+    ]
+   },
+   {
+    "url": "https://www.carouge.ch/vie-pratique/commerces-et-entreprises/marches-de-carouge",
+    "lignes": [
+     "À Carouge, les marchés rythment la semaine avec deux rendez-vous hebdomadaires toute l’année et un marché festif le jeudi soir de mars à novembre.",
+     "Les produits aux marchés du mercredi et du samedi",
+     "Les marchés du mercredi et du samedi accueillent une grande variété de producteurs et productrices qui proposent des produits locaux et artisanaux ainsi que diverses spécialités.",
+     "Les stands au marché festif du jeudi soir",
+     "Chaque semaine, les mercredis et samedis, toute l'année, la place du marché est animée par des productrices et producteurs passionnés qui vous proposent saveurs, couleurs et produits frais pour bien manger et se faire plaisir."
+    ]
+   }
+  ]
+ },
+ "CH-Q69549": {
+  "site": "https://www.vionnaz.ch",
+  "pages": []
+ },
+ "CH-Q69721": {
+  "site": "https://www.la-tour-de-peilz.ch",
+  "pages": []
+ },
+ "CH-Q69885": {
+  "site": "http://www.greng.ch",
+  "pages": []
+ },
+ "CH-Q70063": {
+  "site": "http://www.bourrignon.ch",
+  "pages": []
+ },
+ "CH-Q70165": {
+  "site": "http://www.collombey-muraz.ch",
+  "pages": []
+ },
+ "CH-Q70227": {
+  "site": "https://www.ormont-dessous.ch",
+  "pages": [
+   {
+    "url": "https://www.ormont-dessous.ch",
+    "lignes": [
+     "Le village des Mosses, station touristique, propose des activités variées tout au long de l’année. Il abrite la maison de l’Espace Nordique des Alpes vaudoises et accueil, tous les dimanches de juin à septembre, le plus haut marché et brocante de romandie."
+    ]
+   }
+  ]
+ },
+ "CH-Q70336": {
+  "site": "https://www.anniviers.org",
+  "pages": []
+ },
+ "CH-Q70432": {
+  "site": "https://hauterive.ne.ch",
+  "pages": []
+ },
+ "CH-Q70528": {
+  "site": "https://st-gingolph.ch",
+  "pages": []
+ },
+ "CH-Q70574": {
+  "site": "http://www.premier.ch",
+  "pages": []
+ },
+ "CH-Q70645": {
+  "site": "http://www.penthereaz.ch",
+  "pages": []
+ },
+ "CH-Q70706": {
+  "site": "https://www.vully-les-lacs.ch",
+  "pages": []
+ },
+ "LU-Q1017412": {
+  "site": "https://waldbillig.lu/",
+  "pages": []
+ },
+ "LU-Q215826": {
+  "site": "https://grevenmacher.lu/",
+  "pages": [
+   {
+    "url": "https://grevenmacher.lu/shopping/marches-mensuels/",
+    "lignes": [
+     "Chaque 1er lundi du mois sur la place du marché et chaque 3ème vendredi du mois sur la « Schiltzenplatz »"
+    ]
+   },
+   {
+    "url": "https://grevenmacher.lu/shopping/marches-mensuels/",
+    "lignes": [
+     "Chaque 1er lundi du mois sur la place du marché et chaque 3ème vendredi du mois sur la « Schiltzenplatz »"
+    ]
+   },
+   {
+    "url": "https://grevenmacher.lu/shopping/marches-mensuels/",
+    "lignes": [
+     "Chaque 1er lundi du mois sur la place du marché et chaque 3ème vendredi du mois sur la « Schiltzenplatz »"
+    ]
+   }
+  ]
+ },
+ "LU-Q683922": {
+  "site": "https://www.roeser.lu/",
+  "pages": []
+ },
+ "LU-Q866692": {
+  "site": "http://www.bissen.lu",
+  "pages": []
+ },
+ "LU-Q985397": {
+  "site": "http://www.larochette.lu/",
+  "pages": []
+ }
+}

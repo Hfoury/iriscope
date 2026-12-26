@@ -1,0 +1,57 @@
+{
+ "CH-Q20012496": {
+  "site": "https://grolley-ponthaux.ch/",
+  "pages": []
+ },
+ "CH-Q66480": {
+  "site": "http://www.le-mouret.ch",
+  "pages": []
+ },
+ "CH-Q67130": {
+  "site": "https://www.rivasanvitale.ch",
+  "pages": []
+ },
+ "CH-Q67668": {
+  "site": "http://www.savosa.ch",
+  "pages": []
+ },
+ "CH-Q67876": {
+  "site": "http://www.manno.ch",
+  "pages": []
+ },
+ "CH-Q68336": {
+  "site": "http://www.ronco-s-ascona.ch",
+  "pages": []
+ },
+ "CH-Q68709": {
+  "site": "http://www.menieres.ch",
+  "pages": []
+ },
+ "CH-Q69101": {
+  "site": "http://www4.ti.ch/index.php?id=55634&user_comuni_pi1%5Bstate%5D=map&user_comuni_pi1%5Bcomid%5D=346",
+  "pages": []
+ },
+ "CH-Q69786": {
+  "site": "https://www.raron.ch",
+  "pages": [
+   {
+    "url": "https://raron.ch/gofferlimaert-haus-der-generationen/",
+    "lignes": [
+     "Am Samstag, 6. Mai 2023 findet von 10.30 – 16.30 Uhr ein Gofferlimärt statt. Verschiedene private Aussteller präsentieren und verkaufen ihre Ware."
+    ]
+   }
+  ]
+ },
+ "CH-Q70137": {
+  "site": "https://www.fully.ch",
+  "pages": []
+ },
+ "CH-Q70334": {
+  "site": "https://www.origlio.ch",
+  "pages": []
+ },
+ "CH-Q70639": {
+  "site": "http://www.gampel-bratsch.ch",
+  "pages": []
+ }
+}

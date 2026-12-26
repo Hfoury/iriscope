@@ -1,0 +1,65 @@
+{
+ "CH-Q11935": {
+  "site": "https://www.locarno.ch/",
+  "pages": [
+   {
+    "url": "https://www.locarno.ch/mercato",
+    "lignes": [
+     "Il mercato di Locarno è molto più di un semplice luogo di scambio: è un appuntamento settimanale che unisce tradizione, socialità e sapori locali. Ogni giovedì, la splendida cornice della Piazza Grande si anima di colori, profumi e voci, creando un’atmosfera unica che attira residenti, turisti e curiosi da tutta la regione.",
+     "Da aprile a ottobre, il mercato raddoppia l’appuntamento: oltre al giovedì, si tiene anche ogni mercoledì, offrendo così un’occasione in più per vivere il centro di Locarno in modo vivace e autentico."
+    ]
+   }
+  ]
+ },
+ "CH-Q66020": {
+  "site": "https://www.bas-intyamon.ch",
+  "pages": []
+ },
+ "CH-Q67060": {
+  "site": "http://www.granges-paccot.ch",
+  "pages": []
+ },
+ "CH-Q67482": {
+  "site": "http://www.varen.ch",
+  "pages": []
+ },
+ "CH-Q67750": {
+  "site": "https://www.pollegio.ch/",
+  "pages": []
+ },
+ "CH-Q68136": {
+  "site": "https://www.sion.ch",
+  "pages": []
+ },
+ "CH-Q68562": {
+  "site": "https://www.fraeschels.ch",
+  "pages": []
+ },
+ "CH-Q68889": {
+  "site": "https://www.vouvry.ch",
+  "pages": []
+ },
+ "CH-Q69590": {
+  "site": "https://leuk.ch",
+  "pages": []
+ },
+ "CH-Q70099": {
+  "site": "https://www.admin-champery.ch",
+  "pages": []
+ },
+ "CH-Q7024": {
+  "site": "https://www.lugano.ch/",
+  "pages": [
+   {
+    "url": "https://www.lugano.ch/vivere-lugano/cultura-e-tempo-libero/mercati-mercatini.html",
+    "lignes": [
+     "Il mercato si tiene in centro città tra Via Carducci, Piazza San Rocco e Via Canova il martedì e il venerdì dalle dalle 7:30 alle 14:30."
+    ]
+   }
+  ]
+ },
+ "CH-Q70493": {
+  "site": "http://www.lully-fr.ch",
+  "pages": []
+ }
+}

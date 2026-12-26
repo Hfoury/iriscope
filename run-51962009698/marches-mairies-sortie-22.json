@@ -1,0 +1,62 @@
+{
+ "CH-Q36378": {
+  "site": "http://www.ville-fribourg.ch",
+  "pages": []
+ },
+ "CH-Q66911": {
+  "site": "https://www.jaun.ch",
+  "pages": []
+ },
+ "CH-Q67332": {
+  "site": "https://www.grengiols.ch",
+  "pages": []
+ },
+ "CH-Q67714": {
+  "site": "https://www.cottens-fr.ch",
+  "pages": [
+   {
+    "url": "https://cottens-fr.ch/actualites/marche-de-printemps-autigny-10-mai-2025/",
+    "lignes": [
+     "Les Z’animés du Bocal ont le plaisir de vous inviter à leur traditionnel Marché de Printemps à la salle polyvalente d’Autigny le 9 mai 2026 de 10h00 à 18h00"
+    ]
+   }
+  ]
+ },
+ "CH-Q68033": {
+  "site": "https://www.ferden.ch",
+  "pages": []
+ },
+ "CH-Q68469": {
+  "site": "https://www.toerbel.ch",
+  "pages": [
+   {
+    "url": "https://www.toerbel.ch/home",
+    "lignes": [
+     "Tourismus: Moosalp Markt 09.08.2026",
+     "Geissiler: Bockmarkt Naters 11.04.2026",
+     "Schäfer: Widdermarkt Visp 14.03.2026"
+    ]
+   }
+  ]
+ },
+ "CH-Q68813": {
+  "site": "http://www.orselina.ch",
+  "pages": []
+ },
+ "CH-Q69545": {
+  "site": "https://www.saint-maurice.ch",
+  "pages": []
+ },
+ "CH-Q69961": {
+  "site": "https://www.muralto.ch/",
+  "pages": []
+ },
+ "CH-Q70165": {
+  "site": "http://www.collombey-muraz.ch",
+  "pages": []
+ },
+ "CH-Q70395": {
+  "site": "http://www.saint-martin.ch",
+  "pages": []
+ }
+}

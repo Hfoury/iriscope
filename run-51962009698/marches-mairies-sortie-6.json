@@ -1,0 +1,70 @@
+{
+ "CH-Q15583": {
+  "site": "http://www.brig-glis.ch",
+  "pages": []
+ },
+ "CH-Q66444": {
+  "site": "https://www.vaulruz.ch",
+  "pages": [
+   {
+    "url": "https://www.vaulruz.ch/news/marches-aux-etangs-de-maules-reportee/",
+    "lignes": [
+     "Pour des raisons particulières, la marche aux étangs de Maules prévue ce lundi 24 août 2026, est reportée à une date ultérieure."
+    ]
+   },
+   {
+    "url": "https://www.vaulruz.ch/news/marches-aux-etangs-de-maules-reportee/",
+    "lignes": [
+     "Pour des raisons particulières, la marche aux étangs de Maules prévue ce lundi 24 août 2026, est reportée à une date ultérieure."
+    ]
+   }
+  ]
+ },
+ "CH-Q67081": {
+  "site": "http://www.morlon.ch",
+  "pages": []
+ },
+ "CH-Q67501": {
+  "site": "https://www.tiquinto.ch",
+  "pages": []
+ },
+ "CH-Q67789": {
+  "site": "https://www.inden.ch",
+  "pages": []
+ },
+ "CH-Q68222": {
+  "site": "http://www.st-leonard.ch",
+  "pages": []
+ },
+ "CH-Q68609": {
+  "site": "https://www.ergisch.ch",
+  "pages": []
+ },
+ "CH-Q68956": {
+  "site": "http://www.martigny.ch",
+  "pages": [
+   {
+    "url": "https://www.martigny.ch/",
+    "lignes": [
+     "Les parkings souterrains du Manoir, des Morasses et du Semblanet seront gratuits durant les heures des nocturnes, tous les samedis de décembre ainsi que le dimanche 20 décembre 2026 durant l’ouverture des magasins. Le Marché de Noël revient sur la Place centrale du 11 au 23 décembre 2026."
+    ]
+   }
+  ]
+ },
+ "CH-Q69673": {
+  "site": "https://www.faido.ch",
+  "pages": []
+ },
+ "CH-Q70118": {
+  "site": "https://www.vicomorcote.ch",
+  "pages": []
+ },
+ "CH-Q70311": {
+  "site": "https://www.fetigny.ch",
+  "pages": []
+ },
+ "CH-Q70614": {
+  "site": "https://gemeinde.obergoms.ch",
+  "pages": []
+ }
+}

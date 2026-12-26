@@ -1,0 +1,543 @@
+{
+ "BE-Q12437": {
+  "site": "https://www.kaprijke.be/",
+  "pages": [
+   {
+    "url": "https://www.kaprijke.be/markten",
+    "lignes": [
+     "In het hart van Kaprijke ben je elke zaterdagochtend welkom op de Boerenmarkt. Je vindt er heerlijk brood, verse groenten en fruit, verse zuivel, verse vis, eieren, bereide maaltijden, lokale biertjes, koffie, en nog veel meer artisanale producten. De plezante sfeer, leuke babbels, ontmoetingen en beleving krijg je er bovenop."
+    ]
+   }
+  ]
+ },
+ "BE-Q184287": {
+  "site": "https://www.zedelgem.be/",
+  "pages": []
+ },
+ "BE-Q300970": {
+  "site": "https://www.aalter.be/",
+  "pages": [
+   {
+    "url": "https://www.aalter.be/markten",
+    "lignes": [
+     "Elke zaterdagnamiddag is er een gezellige boerenmarkt op parking Aard. Boeren uit de omgeving bieden er hun verste producten aan.",
+     "Wekelijkse markt (op woensdag)",
+     "Wekelijkse markt (op woensdag)",
+     "Elke woensdagochtend is er de wekelijkse marktdag op parking Sint-Cornelius (achter de kerk in Aalter-centrum)."
+    ]
+   },
+   {
+    "url": "https://www.aalter.be/markten",
+    "lignes": [
+     "Elke zaterdagnamiddag is er een gezellige boerenmarkt op parking Aard. Boeren uit de omgeving bieden er hun verste producten aan.",
+     "Wekelijkse markt (op woensdag)",
+     "Wekelijkse markt (op woensdag)",
+     "Elke woensdagochtend is er de wekelijkse marktdag op parking Sint-Cornelius (achter de kerk in Aalter-centrum)."
+    ]
+   },
+   {
+    "url": "https://www.aalter.be/boerenmarkt",
+    "lignes": [
+     "Elke zaterdagnamiddag van 13.30 u tot 16.00 u is er een gezellige boerenmarkt op parking Aard. Boeren uit de omgeving bieden er hun verste producten aan."
+    ]
+   },
+   {
+    "url": "https://www.aalter.be/rommel-markten",
+    "lignes": [
+     "Vrijdag 26 juni : avondmarkt in Aalter-centrum (Stationsstraat, Markt, Lostraat)",
+     "Zaterdag 27 juni : avondmarkt in Knesselare (Kloosterstraat, De Plaats, Veldstraat)",
+     "Zondag 23 augustus : ambachtenmarkt in Poeke (kasteel van Poeke)",
+     "Woensdag 23 september : jaarmarkt in Aalter-centrum (Stationsstraat, Markt)",
+     "Wekelijkse markt (op woensdag)",
+     "Woensdagmarkt",
+     "Woensdagmarkt"
+    ]
+   },
+   {
+    "url": "https://www.aalter.be/wekelijkse-markt",
+    "lignes": [
+     "Wekelijkse markt (op woensdag) - Aalter { \"profileLinkSelector\": \"#my-profile-link2\", \"isAuthenticated\": false, \"integratedLogin\": true, \"isLoggedInWithACM\": false, \"firstName\": \"\", \"lastName\": \"\" }",
+     "Wekelijkse markt (op woensdag)",
+     "Wekelijkse markt (op woensdag)",
+     "Woensdag marktdag",
+     "Elke woensdag is er markt op parking Sint-Cornelius (achter de kerk). Je kan er terecht van 8.00 u tot 12.00 u .",
+     "Ben je marktkramer en wil je graag deelnemen aan de wekelijkse markt in Aalter? Vanaf 6.00 u wordt het marktplein afgesloten en kan je je kraam opbouwen.",
+     "Heb je geen vast abonnement? Dan krijg je vanaf 8.00 u een risicoplaats toegewezen door de marktleider. Dat is een standplaats die niet elke week dezelfde plek garandeert.",
+     "Woensdagmarkt",
+     "Woensdagmarkt"
+    ]
+   }
+  ]
+ },
+ "BE-Q464454": {
+  "site": "https://www.geel.be/",
+  "pages": [
+   {
+    "url": "https://www.geel.be/markten",
+    "lignes": [
+     "Geel heeft verschillende markten: een dinsdagmarkt, een zaterdagmarkt en een jaarmarkt.",
+     "Dinsdagmarkt",
+     "De dinsdagmarkt vindt wekelijks plaats op het marktplein en de Havermarkt van 8 tot 12.30 uur. Op deze markt vindt u een ruim aanbod producten (voeding, kleding, huishoudelijke producten …).",
+     "Wanneer Kerstmis en Nieuwjaar op een dinsdag vallen, gaat de markt niet door. Tijdens Palmenmarkt verhuist de dinsdagmarkt naar de Diestseweg en Kollegestraat. Tijdens het winterevenement ‘Geel wintert!’ (december en de eerste week van januari) is het marktplein niet beschikbaar en worden de standplaatsen herschikt op Havermarkt en Werft.",
+     "Het volledige retributiereglement van de dinsdagmarkt vindt u terug op deze websitepagina .",
+     "De invulling van de dinsdagmarkt gebeurt hoofdzakelijk met abonnementsplaatsen. Handelaars die interesse hebben in een abonnementsplaats, kunnen zich inschrijven op het register van de kandidaturen .",
+     "Er zijn enkele risicoplaatsen beschikbaar. Hiervoor kan u zich elke dinsdagochtend om 7.30 uur aanmelden bij de marktleider op het markterrein. U herkent de marktleider aan zijn fluoblauwe hesje.",
+     "Zaterdagmarkt",
+     "De zaterdagmarkt focust op groenten, fruit en tuinproducten (Werft). Op de Havermarkt en het marktplein bieden particulieren tweedehandsspullen aan. Openingsuren: 7.30 tot 13 uur.",
+     "Bereikbaarheid: Tijdens de zaterdagmarkt is de straat Werft (vanaf het interimbureau op de hoek aan de kerk tot het kruispunt Werft-Patronaatstraat) afgesloten van 7 tot 13.30 uur. De parking voor het stadhuis is dan ook niet beschikbaar.",
+     "Wanneer Kerstmis en Nieuwjaar op een zaterdag vallen, gaat de markt niet door. Indien er evenementen gepland zijn op het marktplein, wordt de zaterdagmarkt enkel opgesteld op Havermarkt en Werft. Tijdens Palmenmarkt vervangt de Jaarmarkt de zaterdagmarkt, en die vindt plaats in Diestseweg en Kollegestraat. Tijdens het winterevenement ‘Geel wintert!’ (december) is het marktplein niet beschikbaar en",
+     "Het volledige retributiereglement van de zaterdagmarkt vindt u terug op deze websitepagina .",
+     "Op de zaterdagmarkt zijn er enkel abonnementsplaatsen. Handelaars die interesse hebben in een standplaats, kunnen zich inschrijven op het register van de kandidaturen .",
+     "Geelse verenigingen kunnen één keer per jaar gratis gebruik maken van een standplaats op de zaterdagmarkt. Meer informatie over deze standplaats vindt u hier . Indien u als Geelse vereniging de standplaats wil aanvragen, dan kan dat via dit e-formulier .",
+     "Tijdens Palmenmarkt (kermis) is er geen gewone zaterdagmarkt. Op zaterdag 20 maart 2027 is het Jaarmarkt van 8 tot 13 uur in Diestseweg en Kollegestraat. Op dinsdag gaat de dinsdagmarkt door op dezelfde plaats.",
+     "Standhouders voor de jaarmarkt moeten zich op voorhand inschrijven via dit e-formulier vóór zondag 14 februari 2027. Geïnteresseerden die ons later contacteren, zullen op een wachtlijst geregistreerd worden.",
+     "Aanvraagformulier standplaats voor Geelse verenigingen - Zaterdagmarkt"
+    ]
+   }
+  ]
+ },
+ "BE-Q595654": {
+  "site": "https://www.stabroek.be/",
+  "pages": []
+ },
+ "BE-Q695278": {
+  "site": "https://www.willebroek.be",
+  "pages": [
+   {
+    "url": "https://www.willebroek.be/nl",
+    "lignes": [
+     "Winterse gezelligheid op de woensdagmarkt Gepost op 03/12/2026"
+    ]
+   },
+   {
+    "url": "https://www.willebroek.be/nl/wonen-werken/markten-en-kermissen/woensdagmarkt",
+    "lignes": [
+     "Woensdagmarkt | Willebroek",
+     "Woensdagmarkt",
+     "Woensdagmarkt",
+     "Naar goede Willebroekse traditie is woensdagvoormiddag marktdag! De Willebroekse woensdagmarkt gaat wekelijks op woensdag van 8.00 tot 12.30 uur door in het centrum van Willebroek. Onze enthousiaste marktkramers staan verspreid in volgende straten:",
+     "Indien je interesse hebt om een vaste standplaats in te nemen op onze markt, kan je daar steeds een aanvraag voor doen. Ook voor losse ambulante handelaars voorzien wij graag een plaatsje. Op onze woensdagmarkt kan je ook voor een beperkte periode als pop-up kraam een plekje krijgen."
+    ]
+   },
+   {
+    "url": "https://www.willebroek.be/nl/wonen-werken/markten-en-kermissen/woensdagmarkt",
+    "lignes": [
+     "Woensdagmarkt | Willebroek",
+     "Woensdagmarkt",
+     "Woensdagmarkt",
+     "Naar goede Willebroekse traditie is woensdagvoormiddag marktdag! De Willebroekse woensdagmarkt gaat wekelijks op woensdag van 8.00 tot 12.30 uur door in het centrum van Willebroek. Onze enthousiaste marktkramers staan verspreid in volgende straten:",
+     "Indien je interesse hebt om een vaste standplaats in te nemen op onze markt, kan je daar steeds een aanvraag voor doen. Ook voor losse ambulante handelaars voorzien wij graag een plaatsje. Op onze woensdagmarkt kan je ook voor een beperkte periode als pop-up kraam een plekje krijgen."
+    ]
+   }
+  ]
+ },
+ "BE-Q725268": {
+  "site": "https://www.lint.be/",
+  "pages": [
+   {
+    "url": "https://www.lint.be/Meimarkt",
+    "lignes": [
+     "De Meimarkt vindt naar jaarlijkse gewoonte plaats op de eerste vrijdag (brugdag) na O.L.H. Hemelvaart."
+    ]
+   },
+   {
+    "url": "https://www.lint.be/thema/detail/68/kermissen-en-jaarmarkten",
+    "lignes": [
+     "Op vrijdag na O.L.H-Hemelvaart wordt de Meimarkt door het lokaal bestuur georganiseerd.",
+     "De dinsdag na de kermis is het jaarmarkt, een organisatie van de Lintse zelfstandigen."
+    ]
+   }
+  ]
+ },
+ "BE-Q818787": {
+  "site": "https://www.lokaalbestuurhoegaarden.be/home",
+  "pages": [
+   {
+    "url": "https://www.lokaalbestuurhoegaarden.be/dienstverlening-inwoners/werk-en-economie/openbare-markt",
+    "lignes": [
+     "De Hoegaardse markt is wekelijks op zaterdagvoormiddag van 8u tot 13u op het Gemeenteplein van Hoegaarden."
+    ]
+   }
+  ]
+ },
+ "BE-Q911974": {
+  "site": "https://www.haaltert.be/",
+  "pages": []
+ },
+ "BE-Q943555": {
+  "site": "https://www.oud-turnhout.be/",
+  "pages": [
+   {
+    "url": "https://www.oud-turnhout.be/",
+    "lignes": [
+     "Markt in deel van Dorp op enkele dinsdagnamiddagen"
+    ]
+   },
+   {
+    "url": "https://www.oud-turnhout.be/markten-kermissen",
+    "lignes": [
+     "De wekelijkse markt gaat door op het dorpsplein aan het gemeentehuis, dinsdagnamiddag van 14 tot 17.30 uur.",
+     "Markt in deel van Dorp op enkele dinsdagnamiddagen"
+    ]
+   }
+  ]
+ },
+ "CH-Q14565": {
+  "site": "https://www.dierikon.ch",
+  "pages": []
+ },
+ "CH-Q14618": {
+  "site": "http://www.schoetz.ch",
+  "pages": []
+ },
+ "CH-Q27576": {
+  "site": "https://www.wettingen.ch",
+  "pages": []
+ },
+ "CH-Q64123": {
+  "site": "https://www.meiringen.ch",
+  "pages": [
+   {
+    "url": "https://www.meiringen.ch/markt/26422",
+    "lignes": [
+     "Samstagsmarkt",
+     "Samstagsmarkt",
+     "Unter den Rubriken \"Warenmärkte\" und \"Samstagsmarkt\" finden Sie weitere Informationen zu unseren Märkten in Meiringen."
+    ]
+   },
+   {
+    "url": "https://www.meiringen.ch/samstagsmarkt",
+    "lignes": [
+     "Meiringen - Samstagsmarkt Casinoplatz",
+     "Samstagsmarkt (ausgewählt)",
+     "Samstagsmarkt (ausgewählt)",
+     "Samstagsmarkt (ausgewählt)",
+     "Samstagsmarkt Casinoplatz",
+     "Der Samstagsmarkt auf dem Casinoplatz findet jeweils von Mitte Juni bis Ende September jeden Samstag von 08:00 Uhr bis 12:00 Uhr statt. Hier werden frische Produkte aus der Region von lokalen Anbietern verkauft.",
+     "Kontakt Samstagsmarkt Casinoplatz"
+    ]
+   }
+  ]
+ },
+ "CH-Q64269": {
+  "site": "https://www.untersiggenthal.ch",
+  "pages": []
+ },
+ "CH-Q64443": {
+  "site": "http://www.cazis.ch",
+  "pages": [
+   {
+    "url": "https://cazis.ch/kultursport-und-freizeit/cazner-markt/",
+    "lignes": [
+     "Das Areal Konsum – Bahnhofstrasse – Rizzi AG wird jeweils am letzten Samstag im Oktober (31. Oktober 2026), mit einem herbstlichen Warenmarkt und diversen schönen Ideen belebt. Der Markt ist für Besucher zwischen 09:00 und 16:00 Uhr geöffnet."
+    ]
+   }
+  ]
+ },
+ "CH-Q64575": {
+  "site": "https://www.dallenwil.ch",
+  "pages": []
+ },
+ "CH-Q64724": {
+  "site": "http://www.lampenberg.ch",
+  "pages": []
+ },
+ "CH-Q64857": {
+  "site": "http://www.maur.ch",
+  "pages": []
+ },
+ "CH-Q64994": {
+  "site": "http://www.matzingen.ch",
+  "pages": []
+ },
+ "CH-Q65117": {
+  "site": "https://www.lauwil.ch/",
+  "pages": []
+ },
+ "CH-Q65211": {
+  "site": "https://www.brienzwiler.ch",
+  "pages": []
+ },
+ "CH-Q65343": {
+  "site": "http://www.zeglingen.ch",
+  "pages": []
+ },
+ "CH-Q65490": {
+  "site": "http://www.schattenhalb.ch",
+  "pages": []
+ },
+ "CH-Q65599": {
+  "site": "https://www.buerglen-tg.ch",
+  "pages": []
+ },
+ "CH-Q65741": {
+  "site": "https://www.roethenbach.ch",
+  "pages": []
+ },
+ "CH-Q65830": {
+  "site": "https://www.kradolf-schoenenberg.ch",
+  "pages": []
+ },
+ "CH-Q65936": {
+  "site": "https://www.gelterkinden.ch",
+  "pages": [
+   {
+    "url": "https://www.gelterkinden.ch/de/kultur-und-freizeit/kultur/fruehlings-und-herbsmarkt/",
+    "lignes": [
+     "Mittwoch, 5. Mai 2027 - Frühlingsmarkt",
+     "Mittwoch, 13. Oktober 2027 - Herbstmarkt",
+     "Es stehen 76 Plätze (je 1/2 Marktstand) zur Verfügung. Die Platzmiete beträgt CHF 35.00."
+    ]
+   }
+  ]
+ },
+ "CH-Q66047": {
+  "site": "https://www.mellikon.ch",
+  "pages": []
+ },
+ "CH-Q66154": {
+  "site": "https://www.starrkirch-wil.ch",
+  "pages": []
+ },
+ "CH-Q66281": {
+  "site": "http://www.stuesslingen.ch",
+  "pages": []
+ },
+ "CH-Q66378": {
+  "site": "https://www.reichenbach.ch",
+  "pages": []
+ },
+ "CH-Q66515": {
+  "site": "https://kanton.baselland.ch/gemeinden/augst",
+  "pages": []
+ },
+ "CH-Q66611": {
+  "site": "https://www.oberhofen.ch",
+  "pages": []
+ },
+ "CH-Q66711": {
+  "site": "http://www.basadingen.ch",
+  "pages": []
+ },
+ "CH-Q66798": {
+  "site": "http://www.ststephan.ch",
+  "pages": []
+ },
+ "CH-Q66917": {
+  "site": "https://www.corgemont.ch",
+  "pages": []
+ },
+ "CH-Q67024": {
+  "site": "https://www.wenslingen.ch",
+  "pages": []
+ },
+ "CH-Q67154": {
+  "site": "http://www.oberdorf-nw.ch",
+  "pages": []
+ },
+ "CH-Q67260": {
+  "site": "http://www.bruettelen.ch",
+  "pages": []
+ },
+ "CH-Q67387": {
+  "site": "https://www.gampelen.ch",
+  "pages": []
+ },
+ "CH-Q67564": {
+  "site": "https://www.hindelbank.ch",
+  "pages": []
+ },
+ "CH-Q67659": {
+  "site": "http://www.oppligen.ch",
+  "pages": []
+ },
+ "CH-Q67884": {
+  "site": "http://www.schleinikon.ch",
+  "pages": []
+ },
+ "CH-Q68108": {
+  "site": "https://www.beatenberg.ch",
+  "pages": []
+ },
+ "CH-Q68305": {
+  "site": "https://www.wetzikon.ch",
+  "pages": []
+ },
+ "CH-Q68950": {
+  "site": "https://www.einsiedeln.ch",
+  "pages": []
+ },
+ "CH-Q69135": {
+  "site": "https://www.silenen.ch",
+  "pages": []
+ },
+ "CH-Q69248": {
+  "site": "http://www.giswil.ch",
+  "pages": []
+ },
+ "CH-Q69476": {
+  "site": "https://www.laneuveville.ch",
+  "pages": []
+ },
+ "CH-Q69678": {
+  "site": "https://www.belp.ch",
+  "pages": [
+   {
+    "url": "https://www.belp.ch",
+    "lignes": [
+     "Belper Samstagsmarkt"
+    ]
+   }
+  ]
+ },
+ "CH-Q69879": {
+  "site": "https://www.laferriere.ch",
+  "pages": []
+ },
+ "CH-Q70067": {
+  "site": "http://www.biel-benken.ch",
+  "pages": []
+ },
+ "CH-Q70513": {
+  "site": "http://www.muenstertal.ch",
+  "pages": []
+ },
+ "CH-Q7133": {
+  "site": "https://www.grosswangen.ch",
+  "pages": []
+ },
+ "NL-Q1000817": {
+  "site": "https://www.leiderdorp.nl/",
+  "pages": []
+ },
+ "NL-Q10051": {
+  "site": "https://www.oudewater.nl/",
+  "pages": []
+ },
+ "NL-Q1147580": {
+  "site": "https://www.oostgelre.nl/",
+  "pages": []
+ },
+ "NL-Q18335889": {
+  "site": "https://gooisemeren.nl/",
+  "pages": []
+ },
+ "NL-Q2223679": {
+  "site": "http://www.uithuizen.net/",
+  "pages": []
+ },
+ "NL-Q27768267": {
+  "site": "https://www.westerwolde.nl/",
+  "pages": [
+   {
+    "url": "https://www.westerwolde.nl/weekmarkten",
+    "lignes": [
+     "Donderdag de 24 e is er dus wel markt in Ter Apel.",
+     "Heeft u vragen over de weekmarkt Ter Apel of Vlagtwedde, neem dan contact met ons op. Telefoonnummer 0599 32 02 20 . Weekmarkt Ter Apel (Marktplein) is op donderdag van 10.30 tot 18.00 uur. Weekmarkt Vlagtwedde (Ekkelkamp) is op vrijdag van 13.00 tot 18.00 uur",
+     "Als u een plek wilt op de markt in Sellingen (dorpsstraat), dan kunt u contact opnemen met Hof van Sellingen via (0599) 31 23 68 . Deze markt is op dinsdag van 12.00 tot 17.00 uur."
+    ]
+   },
+   {
+    "url": "https://www.westerwolde.nl/weekmarkten",
+    "lignes": [
+     "Donderdag de 24 e is er dus wel markt in Ter Apel.",
+     "Heeft u vragen over de weekmarkt Ter Apel of Vlagtwedde, neem dan contact met ons op. Telefoonnummer 0599 32 02 20 . Weekmarkt Ter Apel (Marktplein) is op donderdag van 10.30 tot 18.00 uur. Weekmarkt Vlagtwedde (Ekkelkamp) is op vrijdag van 13.00 tot 18.00 uur",
+     "Als u een plek wilt op de markt in Sellingen (dorpsstraat), dan kunt u contact opnemen met Hof van Sellingen via (0599) 31 23 68 . Deze markt is op dinsdag van 12.00 tot 17.00 uur."
+    ]
+   }
+  ]
+ },
+ "NL-Q47104": {
+  "site": "https://www.gemeenteberkelland.nl/",
+  "pages": [
+   {
+    "url": "https://www.gemeenteberkelland.nl/direct-regelen/ondernemen/winkeliers/markten/",
+    "lignes": [
+     "Berkelland heeft 4 grote weekmarkten: dinsdagmorgen in Eibergen en Neede, woensdagmorgen in Borculo en vrijdagmorgen in Ruurlo. Markthandel valt onder de ambulante handel. Ondernemers moeten ingeschreven zijn bij de Kamer van Koophandel (KvK).",
+     "Op donderdagmorgen is er in Beltrum een minimarkt. Dan staan er meerdere standplaatshouders bij elkaar. Heeft u belangstelling voor een minimarkt? Dan vraagt u een standplaatsvergunning aan."
+    ]
+   }
+  ]
+ },
+ "NL-Q691725": {
+  "site": "https://www.renkum.nl/",
+  "pages": []
+ },
+ "NL-Q810795": {
+  "site": "http://www.bathmen.nl",
+  "pages": []
+ },
+ "NL-Q904544": {
+  "site": "https://www.maasdriel.nl/",
+  "pages": []
+ },
+ "NL-Q952948": {
+  "site": "http://www.lingewaal.nl/",
+  "pages": []
+ },
+ "NL-Q9800": {
+  "site": "https://www.gennep.nl/",
+  "pages": [
+   {
+    "url": "https://www.gennep.nl/arbeidsmarktvisie",
+    "lignes": [
+     "In 2020 heeft de gemeente Gennep haar arbeidsmarktvisie opgesteld. De titel van deze visie is: Iedereen en ieder werk is van waarde. We willen samen met ondernemers, onderwijs en andere partners werken aan een sterk netwerk. Zo zorgen we voor een gemeente waar wonen, werken en leven goed samengaan."
+    ]
+   },
+   {
+    "url": "https://www.gennep.nl/sinterklaas-komt-naar-de-markt",
+    "lignes": [
+     "Sinterklaas en zijn pieten komen op zaterdag 21 november naar Gennep. Om 12.00 uur arriveert het gezelschap op de Markt bij het oude stadhuis. De burgemeester en bezoekers heten Sinterklaas daar van harte welkom. Iedereen is welkom!"
+    ]
+   }
+  ]
+ },
+ "NL-Q9837": {
+  "site": "https://www.gilzerijen.nl",
+  "pages": []
+ },
+ "NL-Q9875": {
+  "site": "https://www.veldhoven.nl/",
+  "pages": [
+   {
+    "url": "https://www.veldhoven.nl/standplaats-weekmarkt",
+    "lignes": [
+     "Wilt u met een kraam op de weekmarkt in Veldhoven staan? Dan heeft u daarvoor een vergunning nodig. De weekmarkt is elke maandag van 10.30 tot 16.30 uur op het Meiveld."
+    ]
+   }
+  ]
+ },
+ "NL-Q9936": {
+  "site": "https://www.hollandskroon.nl/",
+  "pages": [
+   {
+    "url": "https://www.hollandskroon.nl/serie/weekmarkt-in-anna-paulowna-elke-woensdag/",
+    "lignes": [
+     "Weekmarkt in Anna Paulowna – elke woensdag – Gemeente Hollands Kroon",
+     "Weekmarkt in Anna Paulowna – elke woensdag",
+     "Weekmarkt in Anna Paulowna – elke woensdag"
+    ]
+   }
+  ]
+ },
+ "NL-Q9999": {
+  "site": "https://www.dinkelland.nl",
+  "pages": [
+   {
+    "url": "https://www.dinkelland.nl/bezoek-op-zaterdag-28-september-de-energiemarkt",
+    "lignes": [
+     "Bezoek op zaterdag 28 september de Energiemarkt | Gemeente Dinkelland",
+     "Bezoek op zaterdag 28 september de Energiemarkt",
+     "Bezoek op zaterdag 28 september de Energiemarkt",
+     "Bezoek op zaterdag 28 september de Energiemarkt"
+    ]
+   },
+   {
+    "url": "https://www.dinkelland.nl/het-mobiel-energieloket-staat-op-de-hugomarkt-denekamp",
+    "lignes": [
+     "Wilt u energie besparen en uw woning klaar maken voor de toekomst? Bezoek dan het mobiel energieloket tijdens de Hugomarkt op 12 augustus! U kunt tussen 10.00 en 17.00 uur gewoon binnenlopen. Een afspraak maken is niet nodig."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "BE-Q173219": {
+  "site": "https://www.tournai.be/",
+  "pages": [
+   {
+    "url": "https://www.tournai.be/marches-hebdomadaires",
+    "lignes": [
+     "vendredi : place P.E Janson (marché fermier) de 16 h à 20 h ;"
+    ]
+   },
+   {
+    "url": "https://www.tournai.be/agenda/le-marche-de-noel-des-crearteurs",
+    "lignes": [
+     "Chaque jour, de 18h à 20h, des animations musicales et des concerts viennent également rythmer le marché dans une ambiance de Noël."
+    ]
+   }
+  ]
+ },
+ "BE-Q239": {
+  "site": "https://www.bruxelles.be/",
+  "pages": []
+ },
+ "BE-Q329621": {
+  "site": "https://www.beauraing.be/",
+  "pages": []
+ },
+ "BE-Q497565": {
+  "site": "https://www.walcourt.be",
+  "pages": []
+ },
+ "BE-Q650135": {
+  "site": "https://www.neufchateau.be",
+  "pages": []
+ },
+ "BE-Q666446": {
+  "site": "https://www.estinnes.be/",
+  "pages": []
+ },
+ "BE-Q668493": {
+  "site": "https://www.morlanwelz.be",
+  "pages": [
+   {
+    "url": "https://www.morlanwelz.be/economie/marches-hebdomadaires",
+    "lignes": [
+     "le mardi à Morlanwelz (Grand-place, place du Marché et bas de la Grand-rue),"
+    ]
+   }
+  ]
+ },
+ "BE-Q675960": {
+  "site": "https://www.arlon.be",
+  "pages": [
+   {
+    "url": "https://www.arlon.be",
+    "lignes": [
+     "Retrouvez votre marché hebdomadaire chaque jeudi en centre-ville, le marché bio le vendredi sur la place Léopold et le marché au puces tous les premiers dimanches du mois de mars à octobre dans le vieux quartier"
+    ]
+   },
+   {
+    "url": "https://www.arlon.be/economie/commerces/marches-et-brocante",
+    "lignes": [
+     "Retrouvez votre marché hebdomadaire chaque jeudi en centre-ville, le marché bio le vendredi sur la place Léopold et le marché au puces tous les premiers dimanches du mois de mars à octobre dans le vieux quartier",
+     "Retrouvez votre marché hebdomadaire chaque jeudi en centre-ville, le marché bio le vendredi sur la place Léopold et le marché au puces tous les premiers dimanches du mois de mars à octobre dans le vieux quartier"
+    ]
+   }
+  ]
+ },
+ "BE-Q682441": {
+  "site": "https://www.faimes.be/",
+  "pages": []
+ },
+ "BE-Q710022": {
+  "site": "https://lierneux.be",
+  "pages": [
+   {
+    "url": "https://lierneux.be/events/marche-artisanal/",
+    "lignes": [
+     "04 JUI 14 h i min 19 h i min Marché artisanal Arbrefontaine"
+    ]
+   },
+   {
+    "url": "https://lierneux.be/events/marche-local-a-bra/",
+    "lignes": [
+     "26 JUIN 11 h i min 11 h i min Marché local à Bra"
+    ]
+   },
+   {
+    "url": "https://lierneux.be/events/les-marches-de-lete/",
+    "lignes": [
+     "25 SEP 16 h i min 20 h i min Les marchés de l'été"
+    ]
+   },
+   {
+    "url": "https://lierneux.be/events/petit-marche-artisanal/",
+    "lignes": [
+     "21 AOUT 14 h i min 20 h i min Petit marché artisanal"
+    ]
+   }
+  ]
+ },
+ "BE-Q711474": {
+  "site": "https://www.waremme.be/",
+  "pages": []
+ },
+ "BE-Q713786": {
+  "site": "https://www.saint-leger.be/",
+  "pages": []
+ },
+ "BE-Q914102": {
+  "site": "https://www.juprelle.be/",
+  "pages": []
+ },
+ "CH-Q104776665": {
+  "site": "https://www.hautemorges.ch/",
+  "pages": []
+ },
+ "CH-Q25333": {
+  "site": "https://www.alle.ch",
+  "pages": [
+   {
+    "url": "https://www.alle.ch/marche-a-alle/",
+    "lignes": [
+     "Des citoyens ont émis l’idée de mettre sur pied un marché le samedi matin sur la Place Roland Béguelin, destiné aux commerçants et aux sociétés d’Alle."
+    ]
+   },
+   {
+    "url": "https://www.alle.ch/marche-a-alle/",
+    "lignes": [
+     "Des citoyens ont émis l’idée de mettre sur pied un marché le samedi matin sur la Place Roland Béguelin, destiné aux commerçants et aux sociétés d’Alle."
+    ]
+   }
+  ]
+ },
+ "CH-Q43240": {
+  "site": "http://www.ballens.ch",
+  "pages": []
+ },
+ "CH-Q52273": {
+  "site": "http://www.boulens.ch",
+  "pages": []
+ },
+ "CH-Q52701": {
+  "site": "https://www.lachaux.ch",
+  "pages": []
+ },
+ "CH-Q57090": {
+  "site": "https://www.lesclees.ch",
+  "pages": []
+ },
+ "CH-Q63922": {
+  "site": "https://www.vernier.ch",
+  "pages": []
+ },
+ "CH-Q65891": {
+  "site": "http://www.marly.ch",
+  "pages": []
+ },
+ "CH-Q66876": {
+  "site": "http://www.haut-intyamon.ch",
+  "pages": []
+ },
+ "CH-Q67157": {
+  "site": "https://moutier.ch/",
+  "pages": []
+ },
+ "CH-Q67482": {
+  "site": "http://www.varen.ch",
+  "pages": []
+ },
+ "CH-Q67741": {
+  "site": "http://www.riaz.ch",
+  "pages": [
+   {
+    "url": "https://riaz.ch/manifestation/marche-de-noel-de-riaz/",
+    "lignes": [
+     "Le traditionnel marché de Noël de Riaz aura lieu le dimanche 13 décembre 2026 de 10 h 00 à 18 h 30 à la salle paroissiale, sur deux étages."
+    ]
+   }
+  ]
+ },
+ "CH-Q68071": {
+  "site": "https://www.veytaux.ch",
+  "pages": []
+ },
+ "CH-Q68240": {
+  "site": "https://www.onex.ch",
+  "pages": [
+   {
+    "url": "https://www.onex.ch/mon-quotidien/economie-emploi/marches-donex-585",
+    "lignes": [
+     "Tous les dimanches, de 8h30 à 14h, sur la Place des Deux-Eglises , plongez dans un univers de saveurs internationales. Les Marchés du Monde vous proposent une vaste sélection de produits provenant des quatre coins du globe. Que vous soyez à la recherche de spécialités exotiques, de produits artisanaux ou de délices locaux, vous y trouverez votre bonheur. Installez-vous confortablement sur les terr",
+     "Le Marché d’Onex-Cité vous accueille les mercredis , excepté les jours fériés, pour vous offrir le meilleur des produits frais et locaux. Situé sur la Place du marché, à l’Avenue des Grandes-Communes, ce marché se déroule aux horaires suivants :",
+     "Les Marchés du Monde : tous les dimanches de 8h30 à 14h sur la place des Deux-Eglises.",
+     "Le Marché d’Onex-Cité : les mercredis et samedis, de 7h à 13h (1er avril - 30 septembre)"
+    ]
+   },
+   {
+    "url": "https://www.onex.ch/mon-quotidien/economie-emploi/marches-donex-585",
+    "lignes": [
+     "Tous les dimanches, de 8h30 à 14h, sur la Place des Deux-Eglises , plongez dans un univers de saveurs internationales. Les Marchés du Monde vous proposent une vaste sélection de produits provenant des quatre coins du globe. Que vous soyez à la recherche de spécialités exotiques, de produits artisanaux ou de délices locaux, vous y trouverez votre bonheur. Installez-vous confortablement sur les terr",
+     "Le Marché d’Onex-Cité vous accueille les mercredis , excepté les jours fériés, pour vous offrir le meilleur des produits frais et locaux. Situé sur la Place du marché, à l’Avenue des Grandes-Communes, ce marché se déroule aux horaires suivants :",
+     "Les Marchés du Monde : tous les dimanches de 8h30 à 14h sur la place des Deux-Eglises.",
+     "Le Marché d’Onex-Cité : les mercredis et samedis, de 7h à 13h (1er avril - 30 septembre)"
+    ]
+   },
+   {
+    "url": "https://www.onex.ch/mon-quotidien/economie-emploi/marches-donex-585",
+    "lignes": [
+     "Tous les dimanches, de 8h30 à 14h, sur la Place des Deux-Eglises , plongez dans un univers de saveurs internationales. Les Marchés du Monde vous proposent une vaste sélection de produits provenant des quatre coins du globe. Que vous soyez à la recherche de spécialités exotiques, de produits artisanaux ou de délices locaux, vous y trouverez votre bonheur. Installez-vous confortablement sur les terr",
+     "Le Marché d’Onex-Cité vous accueille les mercredis , excepté les jours fériés, pour vous offrir le meilleur des produits frais et locaux. Situé sur la Place du marché, à l’Avenue des Grandes-Communes, ce marché se déroule aux horaires suivants :",
+     "Les Marchés du Monde : tous les dimanches de 8h30 à 14h sur la place des Deux-Eglises.",
+     "Le Marché d’Onex-Cité : les mercredis et samedis, de 7h à 13h (1er avril - 30 septembre)"
+    ]
+   }
+  ]
+ },
+ "CH-Q68500": {
+  "site": "http://www.ferreyres.ch",
+  "pages": []
+ },
+ "CH-Q68573": {
+  "site": "https://www.gletterens.ch",
+  "pages": []
+ },
+ "CH-Q68651": {
+  "site": "http://www.vinzel.ch",
+  "pages": []
+ },
+ "CH-Q68737": {
+  "site": "http://www.lussy-sur-morges.ch",
+  "pages": []
+ },
+ "CH-Q68836": {
+  "site": "http://www.vaux-sur-morges.ch",
+  "pages": []
+ },
+ "CH-Q68902": {
+  "site": "http://www.dizy.ch",
+  "pages": []
+ },
+ "CH-Q69282": {
+  "site": "https://www.vich.ch",
+  "pages": []
+ },
+ "CH-Q69398": {
+  "site": "http://www.tolochenaz.ch",
+  "pages": []
+ },
+ "CH-Q69551": {
+  "site": "https://www.commune-evolene.ch",
+  "pages": []
+ },
+ "CH-Q69738": {
+  "site": "http://www.pully.ch",
+  "pages": []
+ },
+ "CH-Q69889": {
+  "site": "https://www.albinen.ch",
+  "pages": []
+ },
+ "CH-Q70065": {
+  "site": "https://www.tartegnin.ch",
+  "pages": []
+ },
+ "CH-Q70167": {
+  "site": "http://www.ayent.ch",
+  "pages": []
+ },
+ "CH-Q70232": {
+  "site": "https://www.lesbois.ch",
+  "pages": []
+ },
+ "CH-Q70343": {
+  "site": "http://www.vallon.ch",
+  "pages": []
+ },
+ "CH-Q70434": {
+  "site": "http://www.saint-martin-fr.ch",
+  "pages": []
+ },
+ "CH-Q70531": {
+  "site": "http://www.basse-allaine.ch",
+  "pages": []
+ },
+ "CH-Q70578": {
+  "site": "http://www.poliez-pittet.ch",
+  "pages": []
+ },
+ "CH-Q70647": {
+  "site": "https://www.savigny.ch",
+  "pages": []
+ },
+ "CH-Q70710": {
+  "site": "https://www.saillon.ch",
+  "pages": []
+ },
+ "LU-Q1017421": {
+  "site": "http://www.saeul.lu/",
+  "pages": [
+   {
+    "url": "https://saeul.lu/events/marche-de-noel-a-saeul-%e2%86%92-13-et-14-decembre-a-partir-de-17h00/",
+    "lignes": [
+     "Marché de Noël à Saeul → 13 et 14 décembre à partir de 17h00 - Saeul",
+     "Marché de Noël à Saeul → 13 et 14 décembre à partir de 17h00"
+    ]
+   }
+  ]
+ },
+ "LU-Q24454": {
+  "site": "https://www.troisvierges.lu/",
+  "pages": []
+ },
+ "LU-Q685611": {
+  "site": "https://www.mertzig.lu/",
+  "pages": []
+ },
+ "LU-Q914847": {
+  "site": "https://rumelange.lu/",
+  "pages": []
+ },
+ "LU-Q985399": {
+  "site": "https://wormeldange.lu/",
+  "pages": []
+ }
+}

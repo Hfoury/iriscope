@@ -1,0 +1,144 @@
+{
+ "BE-Q13127": {
+  "site": "https://www.sint-niklaas.be/",
+  "pages": [
+   {
+    "url": "https://www.sint-niklaas.be/markten",
+    "lignes": [
+     "Standhouders donderdagse markt",
+     "Grondplan donderdagse markt"
+    ]
+   }
+  ]
+ },
+ "BE-Q478797": {
+  "site": "https://www.harelbeke.be/",
+  "pages": []
+ },
+ "BE-Q724638": {
+  "site": "https://www.hoogstraten.be/",
+  "pages": []
+ },
+ "BE-Q912091": {
+  "site": "https://www.wezembeek-oppem.be/",
+  "pages": []
+ },
+ "CH-Q14603": {
+  "site": "https://www.hergiswil-lu.ch",
+  "pages": []
+ },
+ "CH-Q64186": {
+  "site": "https://www.zurzach.ch/gemeinde",
+  "pages": []
+ },
+ "CH-Q64541": {
+  "site": "https://www.obersiggenthal.ch",
+  "pages": []
+ },
+ "CH-Q64912": {
+  "site": "https://www.roveredo.ch",
+  "pages": []
+ },
+ "CH-Q65190": {
+  "site": "http://www.taegerig.ch",
+  "pages": []
+ },
+ "CH-Q65510": {
+  "site": "http://www.bonstetten.ch",
+  "pages": []
+ },
+ "CH-Q65812": {
+  "site": "http://www.bruetten.ch",
+  "pages": []
+ },
+ "CH-Q66074": {
+  "site": "https://www.mandach.ch",
+  "pages": []
+ },
+ "CH-Q66354": {
+  "site": "http://www.grindel.ch",
+  "pages": []
+ },
+ "CH-Q66641": {
+  "site": "https://www.sommeri.ch",
+  "pages": []
+ },
+ "CH-Q66862": {
+  "site": "http://www.sisikon.ch",
+  "pages": []
+ },
+ "CH-Q67182": {
+  "site": "https://www.rehetobel.ch",
+  "pages": []
+ },
+ "CH-Q67539": {
+  "site": "http://www.buchs-zh.ch",
+  "pages": []
+ },
+ "CH-Q67909": {
+  "site": "https://www.rorbas.ch",
+  "pages": []
+ },
+ "CH-Q68451": {
+  "site": "http://www.buchamirchel.ch",
+  "pages": []
+ },
+ "CH-Q69367": {
+  "site": "https://www.huentwangen.ch/",
+  "pages": []
+ },
+ "CH-Q69814": {
+  "site": "http://www.seedorf-uri.ch",
+  "pages": []
+ },
+ "CH-Q70695": {
+  "site": "http://www.glarus-sued.ch",
+  "pages": [
+   {
+    "url": "https://www.glarus-sued.ch/portraet/traditionen-und-braeuche/chaesmaert-elm.html/5140",
+    "lignes": [
+     "Der Chäsmärt Elm findet jeweils am ersten Sonntag im Oktober statt. An den Chäs-Ständen der verschiedenen Glarner Alpen bieten Älpler und Älplerinnen nach dem Alpsommer ihre Alpkäse-Laibe zum Verkauf an. An den schön geschmückten Ständen kann degustiert, philosophiert und gepostnet werden."
+    ]
+   }
+  ]
+ },
+ "NL-Q10043": {
+  "site": "https://www.heuvelrug.nl/",
+  "pages": []
+ },
+ "NL-Q1915794": {
+  "site": "http://www.stinze-stiens.nl/",
+  "pages": []
+ },
+ "NL-Q3916626": {
+  "site": "https://www.hardenberg.nl/",
+  "pages": [
+   {
+    "url": "https://www.hardenberg.nl/ondernemers/markten-winkels-en-horeca",
+    "lignes": [
+     "Iedere maandag en woensdag van 08.00 tot 13.00 uur is er weekmarkt in de gemeente Hardenberg."
+    ]
+   }
+  ]
+ },
+ "NL-Q939964": {
+  "site": "https://www.scherpenzeel.nl/",
+  "pages": [
+   {
+    "url": "https://www.scherpenzeel.nl/week-feestmarkt",
+    "lignes": [
+     "Scherpenzeel heeft een weekmarkt op elke woensdag van 8.00 tot 13.00 uur op het parkeerterrein van Kulturhus De Breehoek aan de Marktstraat.",
+     "De jaarlijkse feestmarkt is op de laatste woensdag van mei van 15.00 tot 21.00 uur."
+    ]
+   }
+  ]
+ },
+ "NL-Q9844": {
+  "site": "https://www.helmond.nl/",
+  "pages": []
+ },
+ "NL-Q9975": {
+  "site": "https://www.wijdemeren.nl/",
+  "pages": []
+ }
+}

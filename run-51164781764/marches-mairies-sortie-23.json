@@ -1,0 +1,145 @@
+{
+ "BE-Q270633": {
+  "site": "https://www.torhout.be/",
+  "pages": [
+   {
+    "url": "https://www.torhout.be/paardenmarkt-2026",
+    "lignes": [
+     "Paardenmarkt Light zaterdag 12 september"
+    ]
+   }
+  ]
+ },
+ "BE-Q639974": {
+  "site": "http://www.ardooie.be",
+  "pages": [
+   {
+    "url": "https://ardooie.be/leven/werken-en-ondernemen/voor-ondernemers/standplaats-markt",
+    "lignes": [
+     "Belastingreglement op openbare markt op zondag te Ardooie (439 KB)"
+    ]
+   }
+  ]
+ },
+ "BE-Q752115": {
+  "site": "https://www.machelen.be/",
+  "pages": []
+ },
+ "BE-Q984894": {
+  "site": "https://www.keerbergen.be/",
+  "pages": []
+ },
+ "CH-Q218691": {
+  "site": "http://www.zollikon.ch",
+  "pages": [
+   {
+    "url": "https://www.zollikon.ch/maerkte",
+    "lignes": [
+     "Jeden Samstagmorgen von 8 bis 13 Uhr findet unser Wochenmarkt statt.",
+     "Jeden Samstagmorgen von 8 bis 13 Uhr findet unser Wochenmarkt statt."
+    ]
+   },
+   {
+    "url": "https://www.zollikon.ch/maerkte/63142",
+    "lignes": [
+     "Jeden Samstagmorgen findet auf dem Dorfplatz von 08.00 bis 13.00 Uhr ein Wochenmarkt statt. Angeboten werden Frischprodukte wie Gemüse, Früchte, Fleisch, Fisch, Blumen, Pflanzen etc."
+    ]
+   }
+  ]
+ },
+ "CH-Q64306": {
+  "site": "http://www.rudolfstetten.ch",
+  "pages": []
+ },
+ "CH-Q64694": {
+  "site": "https://www.dornach.ch",
+  "pages": []
+ },
+ "CH-Q65017": {
+  "site": "http://www.oberaegeri.ch",
+  "pages": []
+ },
+ "CH-Q65312": {
+  "site": "http://www.fulenbach.ch",
+  "pages": []
+ },
+ "CH-Q65623": {
+  "site": "https://www.schuebelbach.ch",
+  "pages": []
+ },
+ "CH-Q65914": {
+  "site": "http://www.gemeinde-stein.ch",
+  "pages": []
+ },
+ "CH-Q66191": {
+  "site": "https://www.muttenz.ch",
+  "pages": []
+ },
+ "CH-Q66471": {
+  "site": "http://www.sonvilier.ch",
+  "pages": []
+ },
+ "CH-Q66733": {
+  "site": "https://www.lausen.ch",
+  "pages": []
+ },
+ "CH-Q67004": {
+  "site": "http://www.biezwil.ch",
+  "pages": []
+ },
+ "CH-Q67289": {
+  "site": "http://www.signau.ch",
+  "pages": []
+ },
+ "CH-Q67636": {
+  "site": "https://www.ersigen.ch",
+  "pages": []
+ },
+ "CH-Q68170": {
+  "site": "http://www.unterlangenegg.ch",
+  "pages": []
+ },
+ "CH-Q69111": {
+  "site": "https://www.schleitheim.ch",
+  "pages": []
+ },
+ "CH-Q69606": {
+  "site": "http://www.laax-gr.ch",
+  "pages": []
+ },
+ "CH-Q70027": {
+  "site": "http://www.baettwil.ch",
+  "pages": []
+ },
+ "CH-Q7143": {
+  "site": "http://www.schenkon.ch",
+  "pages": []
+ },
+ "NL-Q107242476": {
+  "site": "https://gemeentelandvancuijk.nl/",
+  "pages": [
+   {
+    "url": "https://www.gemeentelandvancuijk.nl/weekmarkt-marktvergunning",
+    "lignes": [
+     "Mill: Woensdag 09:00 – 12:00 (Markt)"
+    ]
+   }
+  ]
+ },
+ "NL-Q2372321": {
+  "site": "http://www.grosthuizen.nl",
+  "pages": []
+ },
+ "NL-Q611277": {
+  "site": "http://www.holwerdonline.nl/",
+  "pages": []
+ },
+ "NL-Q9786": {
+  "site": "http://www.onderbanken.nl/",
+  "pages": []
+ },
+ "NL-Q9882": {
+  "site": "http://www.woudrichem.nl/",
+  "pages": []
+ }
+}

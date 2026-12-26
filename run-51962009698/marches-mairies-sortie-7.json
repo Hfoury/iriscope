@@ -1,0 +1,72 @@
+{
+ "CH-Q1684937": {
+  "site": "https://www.verzasca.swiss",
+  "pages": []
+ },
+ "CH-Q66453": {
+  "site": "http://www.stursen.ch",
+  "pages": []
+ },
+ "CH-Q67088": {
+  "site": "https://www.eisten.ch",
+  "pages": []
+ },
+ "CH-Q67510": {
+  "site": "http://www.pont-la-ville.ch",
+  "pages": []
+ },
+ "CH-Q67798": {
+  "site": "https://www.plaffeien.ch",
+  "pages": []
+ },
+ "CH-Q68224": {
+  "site": "https://www.morcote.ch",
+  "pages": []
+ },
+ "CH-Q68619": {
+  "site": "http://www.siviriez.ch",
+  "pages": []
+ },
+ "CH-Q69041": {
+  "site": "https://mendrisio.ch/",
+  "pages": [
+   {
+    "url": "https://mendrisio.ch/home/vivere-e-visitare/eventi/agenda-della-citta/2026/dicembre/2026-11-26-Auguri-in-piazza.html",
+    "lignes": [
+     "Viste le previsioni meteorologiche avverse, lo scambio degli auguri della Città di Mendrisio, previsto per sabato 19 dicembre 2026 alle ore 16.30 in Piazza del Ponte, si terrà al Centro Manifestazioni Mercato Coperto."
+    ]
+   }
+  ]
+ },
+ "CH-Q69684": {
+  "site": "http://www.lavertezzo.ch",
+  "pages": []
+ },
+ "CH-Q70120": {
+  "site": "https://www.brusinoarsizio.ch",
+  "pages": []
+ },
+ "CH-Q70317": {
+  "site": "https://www.salgesch.ch",
+  "pages": [
+   {
+    "url": "https://salgesch.ch/fr/evenements/marche-de-lavent-2/",
+    "lignes": [
+     "11h00 – 18h00 : Stands du marché – Créations artisanales",
+     "10h00 – 18h00 : Stands du marché – Créations artisanales"
+    ]
+   },
+   {
+    "url": "https://salgesch.ch/events/adventsmarkt-2/",
+    "lignes": [
+     "11:00 – 18:00 Uhr : Marktstände – Herz- und Handgemachtes",
+     "10:00 – 18:00 Uhr : Marktstände – Herz- und Handgemachtes"
+    ]
+   }
+  ]
+ },
+ "CH-Q70624": {
+  "site": "https://www.steg-hohtenn.ch",
+  "pages": []
+ }
+}

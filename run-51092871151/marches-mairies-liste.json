@@ -1,0 +1,7373 @@
+{
+ "BE-Q321718": {
+  "commune": "Evere",
+  "site": "https://evere.brussels/",
+  "lat": 50.871944444,
+  "lon": 4.403333333,
+  "pays": "BE"
+ },
+ "BE-Q366552": {
+  "commune": "Ganshoren",
+  "site": "http://www.ganshoren.be/",
+  "lat": 50.870277777,
+  "lon": 4.307777777,
+  "pays": "BE"
+ },
+ "BE-Q72946": {
+  "commune": "Forest",
+  "site": "https://vorst.brussels/",
+  "lat": 50.811666666,
+  "lon": 4.318055555,
+  "pays": "BE"
+ },
+ "BE-Q180775": {
+  "commune": "Molenbeek-Saint-Jean",
+  "site": "https://www.molenbeek.irisnet.be/",
+  "lat": 50.854722222,
+  "lon": 4.338611111,
+  "pays": "BE"
+ },
+ "BE-Q192859": {
+  "commune": "Etterbeek",
+  "site": "https://etterbeek.brussels/",
+  "lat": 50.836111111,
+  "lon": 4.386111111,
+  "pays": "BE"
+ },
+ "BE-Q203312": {
+  "commune": "Uccle",
+  "site": "https://www.uccle.be/",
+  "lat": 50.803611111,
+  "lon": 4.333888888,
+  "pays": "BE"
+ },
+ "BE-Q208713": {
+  "commune": "Ixelles",
+  "site": "https://www.ixelles.be/",
+  "lat": 50.833055555,
+  "lon": 4.366944444,
+  "pays": "BE"
+ },
+ "BE-Q211764": {
+  "commune": "Woluwe-Saint-Lambert",
+  "site": "http://www.woluwe1200.be",
+  "lat": 50.843721984,
+  "lon": 4.426008559,
+  "pays": "BE"
+ },
+ "BE-Q219244": {
+  "commune": "Koekelberg",
+  "site": "https://www.koekelberg.be/",
+  "lat": 50.860555555,
+  "lon": 4.331666666,
+  "pays": "BE"
+ },
+ "BE-Q237674": {
+  "commune": "Saint-Gilles",
+  "site": "https://stgillis.brussels/",
+  "lat": 50.826666666,
+  "lon": 4.345555555,
+  "pays": "BE"
+ },
+ "BE-Q241918": {
+  "commune": "Jette",
+  "site": "https://www.jette.irisnet.be/",
+  "lat": 50.875833333,
+  "lon": 4.324444444,
+  "pays": "BE"
+ },
+ "BE-Q242393": {
+  "commune": "Woluwe-Saint-Pierre",
+  "site": "https://www.woluwe1150.be/",
+  "lat": 50.836944444,
+  "lon": 4.4275,
+  "pays": "BE"
+ },
+ "BE-Q272228": {
+  "commune": "Auderghem",
+  "site": "https://www.auderghem.be",
+  "lat": 50.817222222,
+  "lon": 4.426944444,
+  "pays": "BE"
+ },
+ "BE-Q272243": {
+  "commune": "Saint-Josse-ten-Noode",
+  "site": "https://sjtn.brussels/",
+  "lat": 50.850833333,
+  "lon": 4.369166666,
+  "pays": "BE"
+ },
+ "BE-Q272262": {
+  "commune": "Watermael-Boitsfort",
+  "site": "https://www.watermaal-bosvoorde.be",
+  "lat": 50.798055555,
+  "lon": 4.417777777,
+  "pays": "BE"
+ },
+ "BE-Q272272": {
+  "commune": "Berchem-Sainte-Agathe",
+  "site": "https://berchem.brussels/",
+  "lat": 50.865,
+  "lon": 4.294722222,
+  "pays": "BE"
+ },
+ "BE-Q81046": {
+  "commune": "Q81046",
+  "site": "http://www.charleroi.be",
+  "lat": 50.416666666,
+  "lon": 4.444166666,
+  "pays": "BE"
+ },
+ "BE-Q95004": {
+  "commune": "Aiseau-Presles",
+  "site": "https://www.aiseau-presles.be/",
+  "lat": 50.416666666,
+  "lon": 4.566666666,
+  "pays": "BE"
+ },
+ "BE-Q95005": {
+  "commune": "Anderlues",
+  "site": "http://www.anderlues.be",
+  "lat": 50.4079969,
+  "lon": 4.2696102,
+  "pays": "BE"
+ },
+ "BE-Q95011": {
+  "commune": "Antoing",
+  "site": "https://www.antoing.net/",
+  "lat": 50.5669,
+  "lon": 3.4494,
+  "pays": "BE"
+ },
+ "BE-Q95096": {
+  "commune": "Ath",
+  "site": "https://www.ath.be/",
+  "lat": 50.631139,
+  "lon": 3.776941,
+  "pays": "BE"
+ },
+ "BE-Q95100": {
+  "commune": "Beaumont",
+  "site": "https://beaumont.be/",
+  "lat": 50.2355294,
+  "lon": 4.2383115,
+  "pays": "BE"
+ },
+ "BE-Q95105": {
+  "commune": "Belœil",
+  "site": "https://www.beloeil.be",
+  "lat": 50.533333333,
+  "lon": 3.716666666,
+  "pays": "BE"
+ },
+ "BE-Q95112": {
+  "commune": "Bernissart",
+  "site": "http://www.bernissart.be/",
+  "lat": 50.483333333,
+  "lon": 3.65,
+  "pays": "BE"
+ },
+ "BE-Q95121": {
+  "commune": "Q95121",
+  "site": "https://www.binche.be/",
+  "lat": 50.4103004,
+  "lon": 4.165163,
+  "pays": "BE"
+ },
+ "BE-Q95123": {
+  "commune": "Les Bons Villers",
+  "site": "http://www.les-bons-villers.be",
+  "lat": 50.536666666,
+  "lon": 4.45,
+  "pays": "BE"
+ },
+ "BE-Q95126": {
+  "commune": "Boussu",
+  "site": "https://www.boussu.be",
+  "lat": 50.4331253,
+  "lon": 3.7960902,
+  "pays": "BE"
+ },
+ "BE-Q95129": {
+  "commune": "Braine-le-Comte",
+  "site": "https://www.braine-le-comte.be/",
+  "lat": 50.609722222,
+  "lon": 4.136111111,
+  "pays": "BE"
+ },
+ "BE-Q95130": {
+  "commune": "Brugelette",
+  "site": "https://www.brugelette.be/",
+  "lat": 50.6,
+  "lon": 3.85,
+  "pays": "BE"
+ },
+ "BE-Q95132": {
+  "commune": "Brunehaut",
+  "site": "http://www.brunehaut.be/",
+  "lat": 50.516666666,
+  "lon": 3.416666666,
+  "pays": "BE"
+ },
+ "BE-Q95136": {
+  "commune": "Celles",
+  "site": "http://www.celles.be",
+  "lat": 50.7117,
+  "lon": 3.4569,
+  "pays": "BE"
+ },
+ "BE-Q95140": {
+  "commune": "Chapelle-lez-Herlaimont",
+  "site": "https://chapelle-lez-herlaimont.be/",
+  "lat": 50.466666666,
+  "lon": 4.283333333,
+  "pays": "BE"
+ },
+ "BE-Q95144": {
+  "commune": "Châtelet",
+  "site": "https://www.chatelet.be",
+  "lat": 50.403888888,
+  "lon": 4.525277777,
+  "pays": "BE"
+ },
+ "BE-Q95318": {
+  "commune": "Chièvres",
+  "site": "https://www.chievres.be",
+  "lat": 50.583333333,
+  "lon": 3.8,
+  "pays": "BE"
+ },
+ "BE-Q95380": {
+  "commune": "Chimay",
+  "site": "https://www.ville-de-chimay.be",
+  "lat": 50.0479266,
+  "lon": 4.3173338,
+  "pays": "BE"
+ },
+ "BE-Q108247": {
+  "commune": "Dinant",
+  "site": "http://www.dinant.be",
+  "lat": 50.256388888,
+  "lon": 4.913611111,
+  "pays": "BE"
+ },
+ "BE-Q118769": {
+  "commune": "Mettet",
+  "site": "https://www.mettet.be",
+  "lat": 50.3192,
+  "lon": 4.6569,
+  "pays": "BE"
+ },
+ "BE-Q134121": {
+  "commune": "Namur",
+  "site": "https://www.namur.be/",
+  "lat": 50.466666666,
+  "lon": 4.866666666,
+  "pays": "BE"
+ },
+ "BE-Q151831": {
+  "commune": "Eupen",
+  "site": "https://www.eupen.be/",
+  "lat": 50.633333333,
+  "lon": 6.033333333,
+  "pays": "BE"
+ },
+ "BE-Q152734": {
+  "commune": "Raeren",
+  "site": "https://www.raeren.be",
+  "lat": 50.683333333,
+  "lon": 6.116666666,
+  "pays": "BE"
+ },
+ "BE-Q152737": {
+  "commune": "Bullange",
+  "site": "https://buellingen.be",
+  "lat": 50.4,
+  "lon": 6.25,
+  "pays": "BE"
+ },
+ "BE-Q152743": {
+  "commune": "Welkenraedt",
+  "site": "https://www.welkenraedt.be/",
+  "lat": 50.6606,
+  "lon": 5.9714,
+  "pays": "BE"
+ },
+ "BE-Q152748": {
+  "commune": "Saint-Vith",
+  "site": "https://www.st.vith.be",
+  "lat": 50.283333333,
+  "lon": 6.133333333,
+  "pays": "BE"
+ },
+ "BE-Q159838": {
+  "commune": "Malmünd",
+  "site": "https://www.malmedy.be/",
+  "lat": 50.423888888,
+  "lon": 6.025833333,
+  "pays": "BE"
+ },
+ "BE-Q159864": {
+  "commune": "La Calamine",
+  "site": "https://www.kelmis.be",
+  "lat": 50.7,
+  "lon": 6.0,
+  "pays": "BE"
+ },
+ "BE-Q159868": {
+  "commune": "Amblève",
+  "site": "https://www.amel.be/",
+  "lat": 50.3539,
+  "lon": 6.1692,
+  "pays": "BE"
+ },
+ "BE-Q159958": {
+  "commune": "Lontzen",
+  "site": "https://www.lontzen.be",
+  "lat": 50.683333333,
+  "lon": 6.0,
+  "pays": "BE"
+ },
+ "BE-Q159961": {
+  "commune": "Waimes",
+  "site": "https://www.waimes.be/",
+  "lat": 50.416666666,
+  "lon": 6.116666666,
+  "pays": "BE"
+ },
+ "BE-Q159974": {
+  "commune": "La Roche-en-Ardenne",
+  "site": "https://www.la-roche-en-ardenne.be",
+  "lat": 50.181666666,
+  "lon": 5.575,
+  "pays": "BE"
+ },
+ "BE-Q159981": {
+  "commune": "Burg-Reuland",
+  "site": "https://www.burg-reuland.be/",
+  "lat": 50.1964,
+  "lon": 6.1344,
+  "pays": "BE"
+ },
+ "BE-Q160005": {
+  "commune": "Butgenbach",
+  "site": "https://butgenbach.be/",
+  "lat": 50.4262,
+  "lon": 6.2041,
+  "pays": "BE"
+ },
+ "BE-Q160709": {
+  "commune": "Hotton",
+  "site": "https://www.hotton.be",
+  "lat": 50.268333333,
+  "lon": 5.446666666,
+  "pays": "BE"
+ },
+ "BE-Q173219": {
+  "commune": "Tournai",
+  "site": "https://www.tournai.be/",
+  "lat": 50.605555555,
+  "lon": 3.388055555,
+  "pays": "BE"
+ },
+ "BE-Q175322": {
+  "commune": "Flémalle",
+  "site": "https://www.flemalle.be/",
+  "lat": 50.6011,
+  "lon": 5.4628,
+  "pays": "BE"
+ },
+ "BE-Q179034": {
+  "commune": "Waterloo",
+  "site": "https://waterloo-tourisme.be/",
+  "lat": 50.716666666,
+  "lon": 4.383333333,
+  "pays": "BE"
+ },
+ "BE-Q462985": {
+  "commune": "Soignies",
+  "site": "http://www.soignies.be",
+  "lat": 50.566666666,
+  "lon": 4.066666666,
+  "pays": "BE"
+ },
+ "BE-Q468920": {
+  "commune": "Stablo",
+  "site": "https://www.stavelot.be",
+  "lat": 50.394444444,
+  "lon": 5.931111111,
+  "pays": "BE"
+ },
+ "BE-Q497549": {
+  "commune": "Tubize",
+  "site": "https://www.tubize.be",
+  "lat": 50.692833333,
+  "lon": 4.205,
+  "pays": "BE"
+ },
+ "BE-Q497558": {
+  "commune": "Braine-le-Château",
+  "site": "https://www.braine-le-chateau.be/",
+  "lat": 50.683333333,
+  "lon": 4.266666666,
+  "pays": "BE"
+ },
+ "BE-Q497565": {
+  "commune": "Walcourt",
+  "site": "https://www.walcourt.be",
+  "lat": 50.2519,
+  "lon": 4.4322,
+  "pays": "BE"
+ },
+ "BE-Q497572": {
+  "commune": "Braine-l'Alleud",
+  "site": "https://www.braine-lalleud.be",
+  "lat": 50.6806,
+  "lon": 4.3717,
+  "pays": "BE"
+ },
+ "BE-Q497697": {
+  "commune": "Durbuy",
+  "site": "https://durbuy.be",
+  "lat": 50.3522,
+  "lon": 5.4564,
+  "pays": "BE"
+ },
+ "BE-Q497764": {
+  "commune": "Rochefort",
+  "site": "https://www.rochefort.be",
+  "lat": 50.159044,
+  "lon": 5.22185,
+  "pays": "BE"
+ },
+ "BE-Q499594": {
+  "commune": "Ans",
+  "site": "https://www.ans-ville.be/",
+  "lat": 50.6625,
+  "lon": 5.52,
+  "pays": "BE"
+ },
+ "BE-Q503363": {
+  "commune": "Chaudfontaine",
+  "site": "https://www.chaudfontaine.be/",
+  "lat": 50.583333333,
+  "lon": 5.633333333,
+  "pays": "BE"
+ },
+ "BE-Q506739": {
+  "commune": "Limbourg",
+  "site": "http://www.ville-limbourg.be",
+  "lat": 50.6122,
+  "lon": 5.9403,
+  "pays": "BE"
+ },
+ "BE-Q509457": {
+  "commune": "Lincent",
+  "site": "http://lincent.be",
+  "lat": 50.716666666,
+  "lon": 5.033333333,
+  "pays": "BE"
+ },
+ "BE-Q511239": {
+  "commune": "Tenneville",
+  "site": "https://www.tenneville.be/",
+  "lat": 50.091944444,
+  "lon": 5.524444444,
+  "pays": "BE"
+ },
+ "BE-Q514641": {
+  "commune": "Hastière",
+  "site": "https://www.hastiere.be",
+  "lat": 50.216666666,
+  "lon": 4.833333333,
+  "pays": "BE"
+ },
+ "BE-Q517899": {
+  "commune": "Genappe",
+  "site": "https://www.genappe.be",
+  "lat": 50.6103,
+  "lon": 4.4497,
+  "pays": "BE"
+ },
+ "BE-Q531456": {
+  "commune": "Ramillies",
+  "site": "https://www.ramillies.be",
+  "lat": 50.636666666,
+  "lon": 4.914722222,
+  "pays": "BE"
+ },
+ "BE-Q538735": {
+  "commune": "Quaregnon",
+  "site": "https://www.quaregnon.be",
+  "lat": 50.433333333,
+  "lon": 3.866666666,
+  "pays": "BE"
+ },
+ "BE-Q545889": {
+  "commune": "Anhée",
+  "site": "http://www.anhee.be/",
+  "lat": 50.30984,
+  "lon": 4.87715,
+  "pays": "BE"
+ },
+ "BE-Q572472": {
+  "commune": "Anthisnes",
+  "site": "http://www.anthisnes.be",
+  "lat": 50.4814,
+  "lon": 5.5217,
+  "pays": "BE"
+ },
+ "BE-Q578583": {
+  "commune": "Floreffe",
+  "site": "http://www.floreffe.be/",
+  "lat": 50.436666666,
+  "lon": 4.76,
+  "pays": "BE"
+ },
+ "BE-Q181314": {
+  "commune": "Wavre",
+  "site": "https://www.wavre.be/",
+  "lat": 50.716666666,
+  "lon": 4.6,
+  "pays": "BE"
+ },
+ "BE-Q194037": {
+  "commune": "Seraing",
+  "site": "http://www.seraing.be",
+  "lat": 50.5986,
+  "lon": 5.5122,
+  "pays": "BE"
+ },
+ "BE-Q202954": {
+  "commune": "Verviers",
+  "site": "https://www.verviers.be/",
+  "lat": 50.583333333,
+  "lon": 5.85,
+  "pays": "BE"
+ },
+ "BE-Q207095": {
+  "commune": "Huy",
+  "site": "http://www.huy.be",
+  "lat": 50.516666666,
+  "lon": 5.233333333,
+  "pays": "BE"
+ },
+ "BE-Q211033": {
+  "commune": "Herstal",
+  "site": "http://www.herstal.be/",
+  "lat": 50.6644,
+  "lon": 5.63,
+  "pays": "BE"
+ },
+ "BE-Q211572": {
+  "commune": "La Louvière",
+  "site": "https://www.lalouviere.be/",
+  "lat": 50.477777777,
+  "lon": 4.188055555,
+  "pays": "BE"
+ },
+ "BE-Q217216": {
+  "commune": "Q217216",
+  "site": "https://www.bouillon.be",
+  "lat": 49.795555555,
+  "lon": 5.068055555,
+  "pays": "BE"
+ },
+ "BE-Q220145": {
+  "commune": "Mouscron",
+  "site": "https://www.mouscron.be/",
+  "lat": 50.7444,
+  "lon": 3.2156,
+  "pays": "BE"
+ },
+ "BE-Q222233": {
+  "commune": "Ouffet",
+  "site": "https://www.ouffet.be/",
+  "lat": 50.433333333,
+  "lon": 5.466666666,
+  "pays": "BE"
+ },
+ "BE-Q223927": {
+  "commune": "Gembloux",
+  "site": "https://www.gembloux.be",
+  "lat": 50.5594,
+  "lon": 4.6922,
+  "pays": "BE"
+ },
+ "BE-Q241069": {
+  "commune": "Gedinne",
+  "site": "https://actugedinne.be/",
+  "lat": 49.980555555,
+  "lon": 4.936944444,
+  "pays": "BE"
+ },
+ "BE-Q269908": {
+  "commune": "Marche-en-Famenne",
+  "site": "https://www.marche.be",
+  "lat": 50.2275,
+  "lon": 5.344444444,
+  "pays": "BE"
+ },
+ "BE-Q273316": {
+  "commune": "Écaussinnes",
+  "site": "http://www.ecaussinnes.be",
+  "lat": 50.566666666,
+  "lon": 4.183333333,
+  "pays": "BE"
+ },
+ "BE-Q274522": {
+  "commune": "Éghezée",
+  "site": "https://www.eghezee.be/",
+  "lat": 50.583333333,
+  "lon": 4.916666666,
+  "pays": "BE"
+ },
+ "BE-Q276266": {
+  "commune": "Beauvechain",
+  "site": "https://www.beauvechain.be/",
+  "lat": 50.783333333,
+  "lon": 4.766666666,
+  "pays": "BE"
+ },
+ "BE-Q281080": {
+  "commune": "Ittre",
+  "site": "https://www.ittre.be",
+  "lat": 50.65,
+  "lon": 4.266666666,
+  "pays": "BE"
+ },
+ "BE-Q286215": {
+  "commune": "Oupeye",
+  "site": "http://www.oupeye.be",
+  "lat": 50.7083,
+  "lon": 5.6431,
+  "pays": "BE"
+ },
+ "BE-Q287813": {
+  "commune": "Érezée",
+  "site": "https://www.erezee.be",
+  "lat": 50.291666666,
+  "lon": 5.558333333,
+  "pays": "BE"
+ },
+ "BE-Q288872": {
+  "commune": "Étalle",
+  "site": "https://etalle.be",
+  "lat": 49.673888888,
+  "lon": 5.601944444,
+  "pays": "BE"
+ },
+ "BE-Q314922": {
+  "commune": "Fleurus",
+  "site": "https://www.fleurus.be",
+  "lat": 50.483333333,
+  "lon": 4.533333333,
+  "pays": "BE"
+ },
+ "BE-Q319463": {
+  "commune": "Nivelles",
+  "site": "https://nivelles.be",
+  "lat": 50.5964,
+  "lon": 4.3236,
+  "pays": "BE"
+ },
+ "BE-Q326771": {
+  "commune": "Couvin",
+  "site": "https://www.couvin.be",
+  "lat": 50.0519,
+  "lon": 4.4961,
+  "pays": "BE"
+ },
+ "BE-Q329621": {
+  "commune": "Beauraing",
+  "site": "https://www.beauraing.be/",
+  "lat": 50.1089,
+  "lon": 4.9561,
+  "pays": "BE"
+ },
+ "BE-Q329642": {
+  "commune": "Ottignies-Louvain-la-Neuve",
+  "site": "https://www.olln.be",
+  "lat": 50.666961111,
+  "lon": 4.589247222,
+  "pays": "BE"
+ },
+ "BE-Q333466": {
+  "commune": "Andenne",
+  "site": "https://www.andenne.be/",
+  "lat": 50.483333333,
+  "lon": 5.1,
+  "pays": "BE"
+ },
+ "BE-Q374861": {
+  "commune": "Rebecq",
+  "site": "https://www.rebecq.be",
+  "lat": 50.65,
+  "lon": 4.133333333,
+  "pays": "BE"
+ },
+ "BE-Q377152": {
+  "commune": "Jurbise",
+  "site": "https://www.jurbise.be/",
+  "lat": 50.533333333,
+  "lon": 3.933333333,
+  "pays": "BE"
+ },
+ "BE-Q379113": {
+  "commune": "Fexhe-le-Haut-Clocher",
+  "site": "http://www.fexhe-le-haut-clocher.be",
+  "lat": 50.666666666,
+  "lon": 5.4,
+  "pays": "BE"
+ },
+ "BE-Q388879": {
+  "commune": "Gesves",
+  "site": "http://www.gesves.be",
+  "lat": 50.4017,
+  "lon": 5.0767,
+  "pays": "BE"
+ },
+ "BE-Q429794": {
+  "commune": "Nassogne",
+  "site": "https://www.nassogne.be",
+  "lat": 50.128611111,
+  "lon": 5.341944444,
+  "pays": "BE"
+ },
+ "BE-Q455969": {
+  "commune": "Amay",
+  "site": "https://www.amay.be",
+  "lat": 50.5478,
+  "lon": 5.3192,
+  "pays": "BE"
+ },
+ "BE-Q456490": {
+  "commune": "Ciney",
+  "site": "https://www.ciney.be/",
+  "lat": 50.2964,
+  "lon": 5.1003,
+  "pays": "BE"
+ },
+ "BE-Q456495": {
+  "commune": "Virton",
+  "site": "https://www.virton.be",
+  "lat": 49.5675,
+  "lon": 5.5325,
+  "pays": "BE"
+ },
+ "BE-Q607182": {
+  "commune": "Pont-à-Celles",
+  "site": "https://www.pontacelles.be/",
+  "lat": 50.51,
+  "lon": 4.363333333,
+  "pays": "BE"
+ },
+ "BE-Q612267": {
+  "commune": "Libramont-Chevigny",
+  "site": "https://www.libramontchevigny.be/",
+  "lat": 49.918055555,
+  "lon": 5.376111111,
+  "pays": "BE"
+ },
+ "BE-Q618054": {
+  "commune": "Chastre",
+  "site": "https://www.chastre.be/",
+  "lat": 50.6,
+  "lon": 4.633333333,
+  "pays": "BE"
+ },
+ "BE-Q630478": {
+  "commune": "Rixensart",
+  "site": "https://www.rixensart.be/",
+  "lat": 50.716666666,
+  "lon": 4.533333333,
+  "pays": "BE"
+ },
+ "BE-Q650135": {
+  "commune": "Neufchâteau",
+  "site": "https://www.neufchateau.be",
+  "lat": 49.841111111,
+  "lon": 5.435277777,
+  "pays": "BE"
+ },
+ "BE-Q650152": {
+  "commune": "Mont-Saint-Guibert",
+  "site": "https://www.mont-saint-guibert.be",
+  "lat": 50.633333333,
+  "lon": 4.616666666,
+  "pays": "BE"
+ },
+ "BE-Q650163": {
+  "commune": "Yvoir",
+  "site": "https://www.yvoir.be",
+  "lat": 50.3258,
+  "lon": 4.8779,
+  "pays": "BE"
+ },
+ "BE-Q650172": {
+  "commune": "Vielsalm",
+  "site": "https://www.vielsalm.be",
+  "lat": 50.286111111,
+  "lon": 5.918055555,
+  "pays": "BE"
+ },
+ "BE-Q650185": {
+  "commune": "Sambreville",
+  "site": "https://www.sambreville.be/",
+  "lat": 50.45,
+  "lon": 4.6,
+  "pays": "BE"
+ },
+ "BE-Q650206": {
+  "commune": "Vresse-sur-Semois",
+  "site": "https://www.vresse-sur-semois.be",
+  "lat": 49.872166666,
+  "lon": 4.931666666,
+  "pays": "BE"
+ },
+ "BE-Q650216": {
+  "commune": "Walhain",
+  "site": "https://www.walhain.be",
+  "lat": 50.641111111,
+  "lon": 4.668055555,
+  "pays": "BE"
+ },
+ "BE-Q650226": {
+  "commune": "Sombreffe",
+  "site": "http://www.sombreffe.be",
+  "lat": 50.516666666,
+  "lon": 4.6,
+  "pays": "BE"
+ },
+ "BE-Q650239": {
+  "commune": "Philippeville",
+  "site": "https://www.philippeville.be",
+  "lat": 50.1958,
+  "lon": 4.5431,
+  "pays": "BE"
+ },
+ "BE-Q650261": {
+  "commune": "Viroinval",
+  "site": "https://www.viroinval.be",
+  "lat": 50.073888888,
+  "lon": 4.553888888,
+  "pays": "BE"
+ },
+ "BE-Q650274": {
+  "commune": "Houffalize",
+  "site": "https://www.houffalize.be",
+  "lat": 50.13202,
+  "lon": 5.78936,
+  "pays": "BE"
+ },
+ "BE-Q665573": {
+  "commune": "Colfontaine",
+  "site": "http://www.colfontaine.be",
+  "lat": 50.4056635,
+  "lon": 3.8513958,
+  "pays": "BE"
+ },
+ "BE-Q665761": {
+  "commune": "Comines-Warneton",
+  "site": "https://www.villedecomines-warneton.be/",
+  "lat": 50.766666666,
+  "lon": 3.0,
+  "pays": "BE"
+ },
+ "BE-Q665860": {
+  "commune": "Courcelles",
+  "site": "https://www.courcelles.eu/",
+  "lat": 50.4578,
+  "lon": 4.37562,
+  "pays": "BE"
+ },
+ "BE-Q665938": {
+  "commune": "Dour",
+  "site": "http://www.communedour.be/",
+  "lat": 50.3978815,
+  "lon": 3.7806897,
+  "pays": "BE"
+ },
+ "BE-Q665992": {
+  "commune": "Ellezelles",
+  "site": "https://www.ellezelles.be/fr",
+  "lat": 50.733333333,
+  "lon": 3.683333333,
+  "pays": "BE"
+ },
+ "BE-Q666238": {
+  "commune": "Enghien",
+  "site": "https://www.enghien-edingen.be",
+  "lat": 50.695555555,
+  "lon": 4.041111111,
+  "pays": "BE"
+ },
+ "BE-Q666335": {
+  "commune": "Erquelinnes",
+  "site": "https://www.erquelinnes.be/",
+  "lat": 50.3101002,
+  "lon": 4.1218718,
+  "pays": "BE"
+ },
+ "BE-Q666393": {
+  "commune": "Estaimpuis",
+  "site": "http://www.estaimpuis.be",
+  "lat": 50.7063,
+  "lon": 3.2639,
+  "pays": "BE"
+ },
+ "BE-Q666446": {
+  "commune": "Estinnes",
+  "site": "https://www.estinnes.be/",
+  "lat": 50.3976702,
+  "lon": 4.0975758,
+  "pays": "BE"
+ },
+ "BE-Q666503": {
+  "commune": "Farciennes",
+  "site": "https://www.farciennes.be/",
+  "lat": 50.431388888,
+  "lon": 4.5475,
+  "pays": "BE"
+ },
+ "BE-Q666559": {
+  "commune": "Flobecq",
+  "site": "https://www.flobecq.be/",
+  "lat": 50.733333333,
+  "lon": 3.733333333,
+  "pays": "BE"
+ },
+ "BE-Q666696": {
+  "commune": "Fontaine-l'Évêque",
+  "site": "https://www.villedefontaine.be",
+  "lat": 50.416666666,
+  "lon": 4.316666666,
+  "pays": "BE"
+ },
+ "BE-Q666751": {
+  "commune": "Frameries",
+  "site": "https://www.frameries.be/",
+  "lat": 50.4087571,
+  "lon": 3.8905656,
+  "pays": "BE"
+ },
+ "BE-Q666813": {
+  "commune": "Frasnes-lez-Anvaing",
+  "site": "https://www.frasnes-lez-anvaing.be",
+  "lat": 50.666666666,
+  "lon": 3.616666666,
+  "pays": "BE"
+ },
+ "BE-Q666853": {
+  "commune": "Froidchapelle",
+  "site": "http://www.froidchapelle.be",
+  "lat": 50.150143,
+  "lon": 4.328302,
+  "pays": "BE"
+ },
+ "BE-Q666902": {
+  "commune": "Gerpinnes",
+  "site": "https://www.gerpinnes.be/",
+  "lat": 50.3369,
+  "lon": 4.5283,
+  "pays": "BE"
+ },
+ "BE-Q666952": {
+  "commune": "Ham-sur-Heure-Nalinnes",
+  "site": "http://www.ham-sur-heure-nalinnes.be/",
+  "lat": 50.3171621,
+  "lon": 4.3803219,
+  "pays": "BE"
+ },
+ "BE-Q666983": {
+  "commune": "Hensies",
+  "site": "http://www.hensies.be/",
+  "lat": 50.4328388,
+  "lon": 3.6847215,
+  "pays": "BE"
+ },
+ "BE-Q667091": {
+  "commune": "Honnelles",
+  "site": "https://www.honnelles.be/",
+  "lat": 50.352089,
+  "lon": 3.731019,
+  "pays": "BE"
+ },
+ "BE-Q667158": {
+  "commune": "Lens",
+  "site": "http://www.lens.be/",
+  "lat": 50.55,
+  "lon": 3.9,
+  "pays": "BE"
+ },
+ "BE-Q667790": {
+  "commune": "Lessines",
+  "site": "https://www.lessines.be/",
+  "lat": 50.7117,
+  "lon": 3.83,
+  "pays": "BE"
+ },
+ "BE-Q667862": {
+  "commune": "Leuze-en-Hainaut",
+  "site": "https://www.leuze-en-hainaut.be",
+  "lat": 50.6,
+  "lon": 3.616666666,
+  "pays": "BE"
+ },
+ "BE-Q667936": {
+  "commune": "Lobbes",
+  "site": "https://www.lobbes.be",
+  "lat": 50.3460194,
+  "lon": 4.2654874,
+  "pays": "BE"
+ },
+ "BE-Q667987": {
+  "commune": "Manage",
+  "site": "https://www.manage-commune.be/",
+  "lat": 50.5,
+  "lon": 4.233333333,
+  "pays": "BE"
+ },
+ "BE-Q668139": {
+  "commune": "Merbes-le-Château",
+  "site": "https://www.merbeslechateau.be/",
+  "lat": 50.3234035,
+  "lon": 4.1644816,
+  "pays": "BE"
+ },
+ "BE-Q668187": {
+  "commune": "Momignies",
+  "site": "https://www.momignies.be",
+  "lat": 50.029444,
+  "lon": 4.166667,
+  "pays": "BE"
+ },
+ "BE-Q668295": {
+  "commune": "Mont-de-l'Enclus",
+  "site": "https://montdelenclus.be",
+  "lat": 50.7369,
+  "lon": 3.5039,
+  "pays": "BE"
+ },
+ "BE-Q668437": {
+  "commune": "Montigny-le-Tilleul",
+  "site": "http://www.montigny-le-tilleul.be",
+  "lat": 50.38,
+  "lon": 4.38,
+  "pays": "BE"
+ },
+ "BE-Q668493": {
+  "commune": "Morlanwelz",
+  "site": "https://www.morlanwelz.be",
+  "lat": 50.45,
+  "lon": 4.233333333,
+  "pays": "BE"
+ },
+ "BE-Q668540": {
+  "commune": "Pecq",
+  "site": "https://www.pecq.be",
+  "lat": 50.685789,
+  "lon": 3.3351804,
+  "pays": "BE"
+ },
+ "BE-Q668630": {
+  "commune": "Péruwelz",
+  "site": "https://peruwelz.be",
+  "lat": 50.5117549,
+  "lon": 3.5889334,
+  "pays": "BE"
+ },
+ "BE-Q668702": {
+  "commune": "Quévy",
+  "site": "https://www.quevy.be/",
+  "lat": 50.3667226,
+  "lon": 3.9439033,
+  "pays": "BE"
+ },
+ "BE-Q668815": {
+  "commune": "Quiévrain",
+  "site": "http://www.quievrain.be/",
+  "lat": 50.4048739,
+  "lon": 3.6829049,
+  "pays": "BE"
+ },
+ "BE-Q668861": {
+  "commune": "Le Rœulx",
+  "site": "https://www.leroeulx.be/",
+  "lat": 50.5,
+  "lon": 4.1,
+  "pays": "BE"
+ },
+ "BE-Q668903": {
+  "commune": "Rumes",
+  "site": "http://www.rumes-online.be",
+  "lat": 50.5561,
+  "lon": 3.3039,
+  "pays": "BE"
+ },
+ "BE-Q668950": {
+  "commune": "Q668950",
+  "site": "https://www.saint-ghislain.be",
+  "lat": 50.45,
+  "lon": 3.816666666,
+  "pays": "BE"
+ },
+ "BE-Q669051": {
+  "commune": "Seneffe",
+  "site": "http://www.seneffe.be",
+  "lat": 50.533333333,
+  "lon": 4.25,
+  "pays": "BE"
+ },
+ "BE-Q669088": {
+  "commune": "Silly",
+  "site": "https://www.silly.be/",
+  "lat": 50.65,
+  "lon": 3.916666666,
+  "pays": "BE"
+ },
+ "BE-Q669134": {
+  "commune": "Meix-devant-Virton",
+  "site": "https://www.meix-devant-virton.be",
+  "lat": 49.605,
+  "lon": 5.48,
+  "pays": "BE"
+ },
+ "BE-Q669136": {
+  "commune": "Sivry-Rance",
+  "site": "https://www.sivry-rance.be/",
+  "lat": 50.167781,
+  "lon": 4.180831,
+  "pays": "BE"
+ },
+ "BE-Q669186": {
+  "commune": "Thuin",
+  "site": "http://www.thuin.be",
+  "lat": 50.3397445,
+  "lon": 4.2870475,
+  "pays": "BE"
+ },
+ "BE-Q670141": {
+  "commune": "Chaumont-Gistoux",
+  "site": "https://www.chaumont-gistoux.be/",
+  "lat": 50.683861111,
+  "lon": 4.694725,
+  "pays": "BE"
+ },
+ "BE-Q670210": {
+  "commune": "Court-Saint-Étienne",
+  "site": "https://www.court-st-etienne.be",
+  "lat": 50.633333333,
+  "lon": 4.566666666,
+  "pays": "BE"
+ },
+ "BE-Q670310": {
+  "commune": "Grez-Doiceau",
+  "site": "https://www.grez-doiceau.be",
+  "lat": 50.733333333,
+  "lon": 4.7,
+  "pays": "BE"
+ },
+ "BE-Q670355": {
+  "commune": "Heilissem",
+  "site": "https://www.helecine.be",
+  "lat": 50.75,
+  "lon": 4.983333333,
+  "pays": "BE"
+ },
+ "BE-Q670407": {
+  "commune": "La Hulpe",
+  "site": "https://www.lahulpe.be",
+  "lat": 50.733333333,
+  "lon": 4.483333333,
+  "pays": "BE"
+ },
+ "BE-Q670455": {
+  "commune": "Incourt",
+  "site": "https://www.incourt.be/",
+  "lat": 50.7,
+  "lon": 4.783333333,
+  "pays": "BE"
+ },
+ "BE-Q670500": {
+  "commune": "Jodoigne",
+  "site": "https://www.jodoigne.be",
+  "lat": 50.716666666,
+  "lon": 4.866666666,
+  "pays": "BE"
+ },
+ "BE-Q675960": {
+  "commune": "Arlon",
+  "site": "https://www.arlon.be",
+  "lat": 49.683611111,
+  "lon": 5.816666666,
+  "pays": "BE"
+ },
+ "BE-Q678158": {
+  "commune": "Lasne",
+  "site": "https://www.lasne.be/",
+  "lat": 50.683333333,
+  "lon": 4.483333333,
+  "pays": "BE"
+ },
+ "BE-Q678218": {
+  "commune": "Orp-Jauche",
+  "site": "https://www.orp-jauche.be",
+  "lat": 50.683333333,
+  "lon": 4.95,
+  "pays": "BE"
+ },
+ "BE-Q678458": {
+  "commune": "Perwez",
+  "site": "https://www.perwez.be",
+  "lat": 50.62414393,
+  "lon": 4.814955526,
+  "pays": "BE"
+ },
+ "BE-Q678612": {
+  "commune": "Villers-la-Ville",
+  "site": "https://www.villers-la-ville.be",
+  "lat": 50.583333333,
+  "lon": 4.533333333,
+  "pays": "BE"
+ },
+ "BE-Q678920": {
+  "commune": "Aubel",
+  "site": "http://www.aubel.be",
+  "lat": 50.7019,
+  "lon": 5.8583,
+  "pays": "BE"
+ },
+ "BE-Q680564": {
+  "commune": "Awans",
+  "site": "http://www.awans.be/",
+  "lat": 50.6669,
+  "lon": 5.4633,
+  "pays": "BE"
+ },
+ "BE-Q680845": {
+  "commune": "Baelen",
+  "site": "https://www.baelen.be/",
+  "lat": 50.63,
+  "lon": 5.9714,
+  "pays": "BE"
+ },
+ "BE-Q680918": {
+  "commune": "Bassenge",
+  "site": "http://www.bassenge.be",
+  "lat": 50.7586,
+  "lon": 5.6086,
+  "pays": "BE"
+ },
+ "BE-Q680978": {
+  "commune": "Berloz",
+  "site": "http://www.berloz.be",
+  "lat": 50.6978,
+  "lon": 5.2114,
+  "pays": "BE"
+ },
+ "BE-Q681039": {
+  "commune": "Beyne-Heusay",
+  "site": "http://www.beyne-heusay.be",
+  "lat": 50.616666666,
+  "lon": 5.65,
+  "pays": "BE"
+ },
+ "BE-Q681109": {
+  "commune": "Blegny",
+  "site": "http://www.blegny.be",
+  "lat": 50.666666666,
+  "lon": 5.733333333,
+  "pays": "BE"
+ },
+ "BE-Q681153": {
+  "commune": "Braives",
+  "site": "https://www.braives.be/",
+  "lat": 50.633333333,
+  "lon": 5.15,
+  "pays": "BE"
+ },
+ "BE-Q681368": {
+  "commune": "Burdinne",
+  "site": "http://www.burdinne.be",
+  "lat": 50.583333333,
+  "lon": 5.066666666,
+  "pays": "BE"
+ },
+ "BE-Q681854": {
+  "commune": "Clavier",
+  "site": "https://www.clavier.be/",
+  "lat": 50.416666666,
+  "lon": 5.366666666,
+  "pays": "BE"
+ },
+ "BE-Q681909": {
+  "commune": "Comblain-au-Pont",
+  "site": "http://www.comblainaupont.be",
+  "lat": 50.466666666,
+  "lon": 5.583333333,
+  "pays": "BE"
+ },
+ "BE-Q682105": {
+  "commune": "Dison",
+  "site": "https://www.dison.be",
+  "lat": 50.616666666,
+  "lon": 5.85,
+  "pays": "BE"
+ },
+ "BE-Q682163": {
+  "commune": "Donceel",
+  "site": "http://www.donceel.be",
+  "lat": 50.65,
+  "lon": 5.316666666,
+  "pays": "BE"
+ },
+ "BE-Q682223": {
+  "commune": "Engis",
+  "site": "http://www.engis.be",
+  "lat": 50.583333333,
+  "lon": 5.416666666,
+  "pays": "BE"
+ },
+ "BE-Q682271": {
+  "commune": "Esneux",
+  "site": "http://www.esneux.be",
+  "lat": 50.533333333,
+  "lon": 5.566666666,
+  "pays": "BE"
+ },
+ "BE-Q682441": {
+  "commune": "Faimes",
+  "site": "https://www.faimes.be/",
+  "lat": 50.666666666,
+  "lon": 5.266666666,
+  "pays": "BE"
+ },
+ "BE-Q682570": {
+  "commune": "Ferrières",
+  "site": "https://www.ferrieres.be",
+  "lat": 50.400277777,
+  "lon": 5.606944444,
+  "pays": "BE"
+ },
+ "BE-Q682811": {
+  "commune": "Fléron",
+  "site": "http://www.fleron.be",
+  "lat": 50.616666666,
+  "lon": 5.683333333,
+  "pays": "BE"
+ },
+ "BE-Q682982": {
+  "commune": "Geer",
+  "site": "http://www.geer.be",
+  "lat": 50.666666666,
+  "lon": 5.166666666,
+  "pays": "BE"
+ },
+ "BE-Q683034": {
+  "commune": "Grâce-Hollogne",
+  "site": "http://www.grace-hollogne.be/",
+  "lat": 50.6325,
+  "lon": 5.476944444,
+  "pays": "BE"
+ },
+ "BE-Q683083": {
+  "commune": "Hamoir",
+  "site": "http://www.hamoir.be",
+  "lat": 50.433333333,
+  "lon": 5.533333333,
+  "pays": "BE"
+ },
+ "BE-Q683141": {
+  "commune": "Hannut",
+  "site": "https://www.hannut.be/",
+  "lat": 50.67247,
+  "lon": 5.078,
+  "pays": "BE"
+ },
+ "BE-Q683321": {
+  "commune": "Héron",
+  "site": "http://www.heron.be",
+  "lat": 50.55,
+  "lon": 5.083333333,
+  "pays": "BE"
+ },
+ "BE-Q683465": {
+  "commune": "Herve",
+  "site": "https://www.herve.be",
+  "lat": 50.633333333,
+  "lon": 5.8,
+  "pays": "BE"
+ },
+ "BE-Q683634": {
+  "commune": "Jalhay",
+  "site": "http://www.jalhay.be",
+  "lat": 50.5572,
+  "lon": 5.9642,
+  "pays": "BE"
+ },
+ "BE-Q690926": {
+  "commune": "Attert",
+  "site": "https://www.attert.be/",
+  "lat": 49.75,
+  "lon": 5.786666944,
+  "pays": "BE"
+ },
+ "BE-Q692243": {
+  "commune": "Messancy",
+  "site": "https://www.messancy.be",
+  "lat": 49.595,
+  "lon": 5.818333333,
+  "pays": "BE"
+ },
+ "BE-Q695349": {
+  "commune": "Onhaye",
+  "site": "http://www.onhaye.be",
+  "lat": 50.25,
+  "lon": 4.833333333,
+  "pays": "BE"
+ },
+ "BE-Q695390": {
+  "commune": "Houyet",
+  "site": "https://houyet.be",
+  "lat": 50.1844,
+  "lon": 5.0086,
+  "pays": "BE"
+ },
+ "BE-Q696099": {
+  "commune": "Soumagne",
+  "site": "https://www.soumagne.be",
+  "lat": 50.616666666,
+  "lon": 5.75,
+  "pays": "BE"
+ },
+ "BE-Q696104": {
+  "commune": "Fernelmont",
+  "site": "https://www.fernelmont.be/",
+  "lat": 50.5536,
+  "lon": 4.9856,
+  "pays": "BE"
+ },
+ "BE-Q696110": {
+  "commune": "Sprimont",
+  "site": "https://www.sprimont.be",
+  "lat": 50.5,
+  "lon": 5.666666666,
+  "pays": "BE"
+ },
+ "BE-Q696127": {
+  "commune": "Paliseul",
+  "site": "https://www.paliseul.be",
+  "lat": 49.904166666,
+  "lon": 5.135555555,
+  "pays": "BE"
+ },
+ "BE-Q696133": {
+  "commune": "Hamois",
+  "site": "https://www.hamois.be/",
+  "lat": 50.333333333,
+  "lon": 5.133333333,
+  "pays": "BE"
+ },
+ "BE-Q696940": {
+  "commune": "Profondeville",
+  "site": "http://www.profondeville.be",
+  "lat": 50.3769,
+  "lon": 4.87,
+  "pays": "BE"
+ },
+ "BE-Q710022": {
+  "commune": "Lierneux",
+  "site": "https://lierneux.be",
+  "lat": 50.285,
+  "lon": 5.7925,
+  "pays": "BE"
+ },
+ "BE-Q710190": {
+  "commune": "Marchin",
+  "site": "http://www.marchin.be",
+  "lat": 50.466666666,
+  "lon": 5.233333333,
+  "pays": "BE"
+ },
+ "BE-Q710237": {
+  "commune": "Modave",
+  "site": "http://www.modave.be",
+  "lat": 50.442257551,
+  "lon": 5.300581454,
+  "pays": "BE"
+ },
+ "BE-Q710280": {
+  "commune": "Nandrin",
+  "site": "https://www.nandrin.be/",
+  "lat": 50.5,
+  "lon": 5.416666666,
+  "pays": "BE"
+ },
+ "BE-Q710316": {
+  "commune": "Neupré",
+  "site": "https://www.neupre.be",
+  "lat": 50.533333333,
+  "lon": 5.483333333,
+  "pays": "BE"
+ },
+ "BE-Q710358": {
+  "commune": "Olne",
+  "site": "https://www.olne.be/",
+  "lat": 50.583333333,
+  "lon": 5.75,
+  "pays": "BE"
+ },
+ "BE-Q710409": {
+  "commune": "Oreye",
+  "site": "http://www.oreye.be",
+  "lat": 50.733333333,
+  "lon": 5.366666666,
+  "pays": "BE"
+ },
+ "BE-Q710522": {
+  "commune": "Pepinster",
+  "site": "http://www.pepinster.be",
+  "lat": 50.566666666,
+  "lon": 5.816666666,
+  "pays": "BE"
+ },
+ "BE-Q710606": {
+  "commune": "Plombières",
+  "site": "https://www.plombieres.be/",
+  "lat": 50.733333333,
+  "lon": 5.95,
+  "pays": "BE"
+ },
+ "BE-Q710690": {
+  "commune": "Remicourt",
+  "site": "https://www.remicourt.be/",
+  "lat": 50.683333333,
+  "lon": 5.333333333,
+  "pays": "BE"
+ },
+ "BE-Q710718": {
+  "commune": "Saint-Georges-sur-Meuse",
+  "site": "https://www.saint-georges-sur-meuse.be/",
+  "lat": 50.6,
+  "lon": 5.35,
+  "pays": "BE"
+ },
+ "BE-Q711046": {
+  "commune": "Stoumont",
+  "site": "http://www.stoumont.be",
+  "lat": 50.4081,
+  "lon": 5.8078,
+  "pays": "BE"
+ },
+ "BE-Q711079": {
+  "commune": "Theux",
+  "site": "http://www.theux.be",
+  "lat": 50.53494,
+  "lon": 5.81342,
+  "pays": "BE"
+ },
+ "BE-Q711115": {
+  "commune": "Thimister-Clermont",
+  "site": "https://www.thimister-clermont.be/",
+  "lat": 50.65,
+  "lon": 5.85,
+  "pays": "BE"
+ },
+ "BE-Q711152": {
+  "commune": "Tinlot",
+  "site": "https://www.tinlot.be/",
+  "lat": 50.483333333,
+  "lon": 5.366666666,
+  "pays": "BE"
+ },
+ "BE-Q711183": {
+  "commune": "Trois-Ponts",
+  "site": "http://www.troisponts.be",
+  "lat": 50.3717,
+  "lon": 5.8706,
+  "pays": "BE"
+ },
+ "BE-Q711205": {
+  "commune": "Trooz",
+  "site": "http://www.trooz.be",
+  "lat": 50.573611111,
+  "lon": 5.687222222,
+  "pays": "BE"
+ },
+ "BE-Q711292": {
+  "commune": "Verlaine",
+  "site": "http://www.verlaine.be",
+  "lat": 50.6,
+  "lon": 5.316666666,
+  "pays": "BE"
+ },
+ "BE-Q711373": {
+  "commune": "Villers-le-Bouillet",
+  "site": "http://www.villers-le-bouillet.be",
+  "lat": 50.583333333,
+  "lon": 5.266666666,
+  "pays": "BE"
+ },
+ "BE-Q711443": {
+  "commune": "Wanze",
+  "site": "https://www.wanze.be/",
+  "lat": 50.5353,
+  "lon": 5.2133,
+  "pays": "BE"
+ },
+ "BE-Q711474": {
+  "commune": "Waremme",
+  "site": "https://www.waremme.be/",
+  "lat": 50.7,
+  "lon": 5.25,
+  "pays": "BE"
+ },
+ "BE-Q711502": {
+  "commune": "Wasseiges",
+  "site": "https://www.wasseiges.be/",
+  "lat": 50.616666666,
+  "lon": 5.0,
+  "pays": "BE"
+ },
+ "BE-Q713088": {
+  "commune": "Aubange",
+  "site": "https://www.aubange.be",
+  "lat": 49.566666666,
+  "lon": 5.805,
+  "pays": "BE"
+ },
+ "BE-Q713135": {
+  "commune": "Bertrix",
+  "site": "https://www.bertrix.be",
+  "lat": 49.854166666,
+  "lon": 5.253333333,
+  "pays": "BE"
+ },
+ "BE-Q713170": {
+  "commune": "Chiny",
+  "site": "https://chiny.be",
+  "lat": 49.738333333,
+  "lon": 5.343333333,
+  "pays": "BE"
+ },
+ "BE-Q713189": {
+  "commune": "Daverdisse",
+  "site": "https://www.daverdisse.be",
+  "lat": 50.021666666,
+  "lon": 5.118055555,
+  "pays": "BE"
+ },
+ "BE-Q713282": {
+  "commune": "Fauvillers",
+  "site": "https://www.fauvillers.be",
+  "lat": 49.85107,
+  "lon": 5.66564,
+  "pays": "BE"
+ },
+ "BE-Q713300": {
+  "commune": "Florenville",
+  "site": "https://www.florenville.be",
+  "lat": 49.698333333,
+  "lon": 5.31,
+  "pays": "BE"
+ },
+ "BE-Q713319": {
+  "commune": "Gouvy",
+  "site": "https://www.gouvy.be",
+  "lat": 50.18737,
+  "lon": 5.94489,
+  "pays": "BE"
+ },
+ "BE-Q713334": {
+  "commune": "Habay",
+  "site": "https://www.habay.be",
+  "lat": 49.730277777,
+  "lon": 5.646388888,
+  "pays": "BE"
+ },
+ "BE-Q713353": {
+  "commune": "Herbeumont",
+  "site": "https://www.herbeumont.be",
+  "lat": 49.780833333,
+  "lon": 5.2375,
+  "pays": "BE"
+ },
+ "BE-Q713404": {
+  "commune": "Léglise",
+  "site": "http://www.communeleglise.be",
+  "lat": 49.8,
+  "lon": 5.5375,
+  "pays": "BE"
+ },
+ "BE-Q713433": {
+  "commune": "Libin",
+  "site": "https://www.libin.be",
+  "lat": 49.982777777,
+  "lon": 5.257777777,
+  "pays": "BE"
+ },
+ "BE-Q713458": {
+  "commune": "Manhay",
+  "site": "https://www.manhay.be",
+  "lat": 50.291388888,
+  "lon": 5.659166666,
+  "pays": "BE"
+ },
+ "BE-Q713498": {
+  "commune": "Martelange",
+  "site": "https://www.martelange.be",
+  "lat": 49.831111111,
+  "lon": 5.737222222,
+  "pays": "BE"
+ },
+ "BE-Q713538": {
+  "commune": "Musson",
+  "site": "https://www.musson.be",
+  "lat": 49.558333333,
+  "lon": 5.705,
+  "pays": "BE"
+ },
+ "BE-Q713615": {
+  "commune": "Rendeux",
+  "site": "https://www.rendeux.be",
+  "lat": 50.234166666,
+  "lon": 5.503888888,
+  "pays": "BE"
+ },
+ "BE-Q713677": {
+  "commune": "Rouvroy",
+  "site": "https://rouvroy.be",
+  "lat": 49.538333333,
+  "lon": 5.490833333,
+  "pays": "BE"
+ },
+ "BE-Q713708": {
+  "commune": "Sainte-Ode",
+  "site": "https://www.sainte-ode.be",
+  "lat": 50.02696,
+  "lon": 5.52387,
+  "pays": "BE"
+ },
+ "BE-Q713740": {
+  "commune": "Saint-Hubert",
+  "site": "https://www.saint-hubert.be",
+  "lat": 50.025555555,
+  "lon": 5.374166666,
+  "pays": "BE"
+ },
+ "BE-Q713786": {
+  "commune": "Saint-Léger",
+  "site": "https://www.saint-leger.be/",
+  "lat": 49.612777777,
+  "lon": 5.657222222,
+  "pays": "BE"
+ },
+ "BE-Q713812": {
+  "commune": "Tellin",
+  "site": "https://www.tellin.be",
+  "lat": 50.081666666,
+  "lon": 5.218333333,
+  "pays": "BE"
+ },
+ "BE-Q713845": {
+  "commune": "Tintigny",
+  "site": "https://www.tintigny.be/",
+  "lat": 49.682777777,
+  "lon": 5.514444444,
+  "pays": "BE"
+ },
+ "BE-Q713864": {
+  "commune": "Vaux-sur-Sûre",
+  "site": "https://www.vaux-sur-sure.be",
+  "lat": 49.91093,
+  "lon": 5.56629,
+  "pays": "BE"
+ },
+ "BE-Q713911": {
+  "commune": "Wellin",
+  "site": "https://www.wellin.be",
+  "lat": 50.081666666,
+  "lon": 5.113333333,
+  "pays": "BE"
+ },
+ "BE-Q715246": {
+  "commune": "Assesse",
+  "site": "http://www.assesse.be/",
+  "lat": 50.3711,
+  "lon": 5.0231,
+  "pays": "BE"
+ },
+ "BE-Q715371": {
+  "commune": "Bièvre",
+  "site": "https://www.bievre.be",
+  "lat": 49.941111111,
+  "lon": 5.016388888,
+  "pays": "BE"
+ },
+ "BE-Q715422": {
+  "commune": "La Bruyère",
+  "site": "https://labruyere.be/",
+  "lat": 50.5,
+  "lon": 4.8,
+  "pays": "BE"
+ },
+ "BE-Q715474": {
+  "commune": "Cerfontaine",
+  "site": "https://www.cerfontaine.be",
+  "lat": 50.166666666,
+  "lon": 4.416666666,
+  "pays": "BE"
+ },
+ "BE-Q720275": {
+  "commune": "Doische",
+  "site": "http://www.doische.be/",
+  "lat": 50.133333333,
+  "lon": 4.75,
+  "pays": "BE"
+ },
+ "BE-Q720429": {
+  "commune": "Florennes",
+  "site": "https://www.florennes.be/",
+  "lat": 50.2514,
+  "lon": 4.6044,
+  "pays": "BE"
+ },
+ "BE-Q720478": {
+  "commune": "Fosses-la-Ville",
+  "site": "http://www.fosses-la-ville.be",
+  "lat": 50.4,
+  "lon": 4.7,
+  "pays": "BE"
+ },
+ "BE-Q720709": {
+  "commune": "Havelange",
+  "site": "https://www.havelange.be",
+  "lat": 50.383333333,
+  "lon": 5.25,
+  "pays": "BE"
+ },
+ "BE-Q720791": {
+  "commune": "Jemeppe-sur-Sambre",
+  "site": "https://www.jemeppe-sur-sambre.be/",
+  "lat": 50.466666666,
+  "lon": 4.666666666,
+  "pays": "BE"
+ },
+ "BE-Q721090": {
+  "commune": "Ohey",
+  "site": "https://www.ohey.be/",
+  "lat": 50.4353,
+  "lon": 5.1217,
+  "pays": "BE"
+ },
+ "BE-Q721342": {
+  "commune": "Somme-Leuze",
+  "site": "http://www.somme-leuze.be/",
+  "lat": 50.333333333,
+  "lon": 5.366666666,
+  "pays": "BE"
+ },
+ "BE-Q793396": {
+  "commune": "Aywaille",
+  "site": "http://www.aywaille.be",
+  "lat": 50.4733,
+  "lon": 5.6739,
+  "pays": "BE"
+ },
+ "BE-Q846182": {
+  "commune": "Dalhem",
+  "site": "http://www.dalhem.be",
+  "lat": 50.716666666,
+  "lon": 5.716666666,
+  "pays": "BE"
+ },
+ "BE-Q914102": {
+  "commune": "Juprelle",
+  "site": "https://www.juprelle.be/",
+  "lat": 50.716666666,
+  "lon": 5.533333333,
+  "pays": "BE"
+ },
+ "BE-Q929415": {
+  "commune": "Crisnée",
+  "site": "https://www.crisnee.be/",
+  "lat": 50.716666666,
+  "lon": 5.4,
+  "pays": "BE"
+ },
+ "BE-Q12886": {
+  "commune": "Anderlecht",
+  "site": "https://www.anderlecht.be/",
+  "lat": 50.839166666,
+  "lon": 4.329722222,
+  "pays": "BE"
+ },
+ "BE-Q12887": {
+  "commune": "Schaerbeek",
+  "site": "https://www.1030.be/",
+  "lat": 50.8675,
+  "lon": 4.373611111,
+  "pays": "BE"
+ },
+ "BE-Q3992": {
+  "commune": "Liège",
+  "site": "https://www.liege.be",
+  "lat": 50.639722222,
+  "lon": 5.570555555,
+  "pays": "BE"
+ },
+ "BE-Q239": {
+  "commune": "Bruxelles",
+  "site": "https://www.bruxelles.be/",
+  "lat": 50.846666666,
+  "lon": 4.351666666,
+  "pays": "BE"
+ },
+ "BE-Q34021": {
+  "commune": "Bastogne",
+  "site": "https://www.bastogne.be",
+  "lat": 50.004166666,
+  "lon": 5.72,
+  "pays": "BE"
+ },
+ "BE-Q39865": {
+  "commune": "Spa",
+  "site": "https://www.villedespa.be/",
+  "lat": 50.492277196,
+  "lon": 5.862210536,
+  "pays": "BE"
+ },
+ "BE-Q49743": {
+  "commune": "Visé",
+  "site": "https://www.vise.be",
+  "lat": 50.733333333,
+  "lon": 5.683333333,
+  "pays": "BE"
+ },
+ "BE-Q65062": {
+  "commune": "Saint-Nicolas",
+  "site": "https://saint-nicolas.be",
+  "lat": 50.633333333,
+  "lon": 5.533333333,
+  "pays": "BE"
+ },
+ "LU-Q1842": {
+  "commune": "Luxembourg",
+  "site": "https://www.vdl.lu/",
+  "lat": 49.611388888,
+  "lon": 6.13,
+  "pays": "LU"
+ },
+ "LU-Q16010": {
+  "commune": "Esch-sur-Alzette",
+  "site": "http://www.esch.lu",
+  "lat": 49.496944444,
+  "lon": 5.980555555,
+  "pays": "LU"
+ },
+ "LU-Q16012": {
+  "commune": "Differdange",
+  "site": "https://differdange.lu/",
+  "lat": 49.5222,
+  "lon": 5.8917,
+  "pays": "LU"
+ },
+ "LU-Q16014": {
+  "commune": "Dudelange",
+  "site": "https://www.dudelange.lu/",
+  "lat": 49.483333333,
+  "lon": 6.083333333,
+  "pays": "LU"
+ },
+ "LU-Q16050": {
+  "commune": "Diekirch",
+  "site": "https://diekirch.lu",
+  "lat": 49.868055555,
+  "lon": 6.156666666,
+  "pays": "LU"
+ },
+ "LU-Q24454": {
+  "commune": "Troisvierges",
+  "site": "https://www.troisvierges.lu/",
+  "lat": 50.116666666,
+  "lon": 6.0,
+  "pays": "LU"
+ },
+ "LU-Q145727": {
+  "commune": "Ell",
+  "site": "http://www.ell.lu/",
+  "lat": 49.766666666,
+  "lon": 5.85,
+  "pays": "LU"
+ },
+ "LU-Q183841": {
+  "commune": "Schengen",
+  "site": "https://www.schengen.lu/",
+  "lat": 49.47,
+  "lon": 6.36,
+  "pays": "LU"
+ },
+ "LU-Q204317": {
+  "commune": "Echternach",
+  "site": "https://echternach.lu",
+  "lat": 49.811666666,
+  "lon": 6.421666666,
+  "pays": "LU"
+ },
+ "LU-Q215826": {
+  "commune": "Grevenmacher",
+  "site": "https://grevenmacher.lu/",
+  "lat": 49.680555555,
+  "lon": 6.441666666,
+  "pays": "LU"
+ },
+ "LU-Q256978": {
+  "commune": "Lorentzweiler",
+  "site": "http://www.lorentzweiler.lu/",
+  "lat": 49.7,
+  "lon": 6.15,
+  "pays": "LU"
+ },
+ "LU-Q284855": {
+  "commune": "Mersch",
+  "site": "https://www.mersch.lu/",
+  "lat": 49.75,
+  "lon": 6.1,
+  "pays": "LU"
+ },
+ "LU-Q371757": {
+  "commune": "Schieren",
+  "site": "https://www.schieren.lu/",
+  "lat": 49.833333333,
+  "lon": 6.1,
+  "pays": "LU"
+ },
+ "LU-Q376454": {
+  "commune": "Biwer",
+  "site": "http://www.biwer.lu",
+  "lat": 49.706944444,
+  "lon": 6.372222222,
+  "pays": "LU"
+ },
+ "LU-Q377847": {
+  "commune": "Weiswampach",
+  "site": "https://www.weiswampach.lu/",
+  "lat": 50.133333333,
+  "lon": 6.066666666,
+  "pays": "LU"
+ },
+ "LU-Q426998": {
+  "commune": "Dippach",
+  "site": "https://www.dippach.lu/",
+  "lat": 49.5875,
+  "lon": 5.983333333,
+  "pays": "LU"
+ },
+ "LU-Q432495": {
+  "commune": "Kehlen",
+  "site": "https://www.kehlen.lu/",
+  "lat": 49.666666666,
+  "lon": 6.033333333,
+  "pays": "LU"
+ },
+ "LU-Q513740": {
+  "commune": "Putscheid",
+  "site": "https://putscheid.lu/",
+  "lat": 49.959443888,
+  "lon": 6.141388888,
+  "pays": "LU"
+ },
+ "LU-Q596040": {
+  "commune": "Contern",
+  "site": "https://contern.lu/",
+  "lat": 49.584722222,
+  "lon": 6.226388888,
+  "pays": "LU"
+ },
+ "LU-Q602441": {
+  "commune": "Pétange",
+  "site": "https://petange.lu/",
+  "lat": 49.556388888,
+  "lon": 5.876944444,
+  "pays": "LU"
+ },
+ "LU-Q641381": {
+  "commune": "Bourscheid",
+  "site": "http://www.bourscheid.lu",
+  "lat": 49.909167,
+  "lon": 6.062778,
+  "pays": "LU"
+ },
+ "LU-Q659351": {
+  "commune": "Ettelbruck",
+  "site": "https://ettelbruck.lu/",
+  "lat": 49.846388888,
+  "lon": 6.099166666,
+  "pays": "LU"
+ },
+ "LU-Q660217": {
+  "commune": "Consdorf",
+  "site": "http://www.consdorf.lu/",
+  "lat": 49.779166666,
+  "lon": 6.3375,
+  "pays": "LU"
+ },
+ "LU-Q669155": {
+  "commune": "Schifflange",
+  "site": "https://schifflange.lu/",
+  "lat": 49.505555555,
+  "lon": 6.0125,
+  "pays": "LU"
+ },
+ "LU-Q676957": {
+  "commune": "Colmar-Berg",
+  "site": "https://colmar-berg.lu/",
+  "lat": 49.811111111,
+  "lon": 6.097222222,
+  "pays": "LU"
+ },
+ "LU-Q677804": {
+  "commune": "Sanem",
+  "site": "http://www.sanem.lu/",
+  "lat": 49.547222222,
+  "lon": 5.927777777,
+  "pays": "LU"
+ },
+ "LU-Q683922": {
+  "commune": "Roeser",
+  "site": "https://www.roeser.lu/",
+  "lat": 49.536111111,
+  "lon": 6.145833333,
+  "pays": "LU"
+ },
+ "LU-Q685611": {
+  "commune": "Mertzig",
+  "site": "https://www.mertzig.lu/",
+  "lat": 49.83109,
+  "lon": 6.00366,
+  "pays": "LU"
+ },
+ "LU-Q687100": {
+  "commune": "Redange sur Attert",
+  "site": "https://www.redange.lu",
+  "lat": 49.765203,
+  "lon": 5.889355,
+  "pays": "LU"
+ },
+ "LU-Q734284": {
+  "commune": "Remich",
+  "site": "https://remich.lu/",
+  "lat": 49.544444444,
+  "lon": 6.366666666,
+  "pays": "LU"
+ },
+ "LU-Q741589": {
+  "commune": "Wiltz",
+  "site": "https://www.wiltz.lu",
+  "lat": 49.966111111,
+  "lon": 5.9325,
+  "pays": "LU"
+ },
+ "LU-Q742927": {
+  "commune": "Heffingen",
+  "site": "http://www.heffingen.lu",
+  "lat": 49.766666666,
+  "lon": 6.233333333,
+  "pays": "LU"
+ },
+ "LU-Q743393": {
+  "commune": "Parc Hosingen",
+  "site": "https://hosingen.lu/",
+  "lat": 50.01470833,
+  "lon": 6.09128611,
+  "pays": "LU"
+ },
+ "LU-Q776642": {
+  "commune": "Käerjeng",
+  "site": "https://www.kaerjeng.lu/",
+  "lat": 49.583611111,
+  "lon": 5.9,
+  "pays": "LU"
+ },
+ "LU-Q783026": {
+  "commune": "Reckange-sur-Mess",
+  "site": "https://reckange.lu/",
+  "lat": 49.561111111,
+  "lon": 6.006944444,
+  "pays": "LU"
+ },
+ "LU-Q798747": {
+  "commune": "Mondorf-les-Bains",
+  "site": "https://www.mondorf-les-bains.lu/",
+  "lat": 49.506944444,
+  "lon": 6.280555555,
+  "pays": "LU"
+ },
+ "LU-Q809603": {
+  "commune": "Bertrange",
+  "site": "https://www.bertrange.lu/",
+  "lat": 49.611111111,
+  "lon": 6.05,
+  "pays": "LU"
+ },
+ "LU-Q811880": {
+  "commune": "Boulaide",
+  "site": "https://www.boulaide.lu",
+  "lat": 49.886666666,
+  "lon": 5.814444444,
+  "pays": "LU"
+ },
+ "LU-Q813593": {
+  "commune": "Bech",
+  "site": "http://www.bech.lu/",
+  "lat": 49.752777777,
+  "lon": 6.361111111,
+  "pays": "LU"
+ },
+ "LU-Q813727": {
+  "commune": "Beckerich",
+  "site": "https://beckerich.lu",
+  "lat": 49.730555555,
+  "lon": 5.883333333,
+  "pays": "LU"
+ },
+ "LU-Q818891": {
+  "commune": "Berdorf",
+  "site": "https://www.berdorf.lu/",
+  "lat": 49.820833333,
+  "lon": 6.348611111,
+  "pays": "LU"
+ },
+ "LU-Q832342": {
+  "commune": "Bettembourg",
+  "site": "https://bettembourg.lu/",
+  "lat": 49.516666666,
+  "lon": 6.1,
+  "pays": "LU"
+ },
+ "LU-Q832382": {
+  "commune": "Bettendorf",
+  "site": "http://www.bettendorf.lu/",
+  "lat": 49.883333333,
+  "lon": 6.216666666,
+  "pays": "LU"
+ },
+ "LU-Q836075": {
+  "commune": "Clervaux",
+  "site": "https://www.clervaux.lu/",
+  "lat": 50.05,
+  "lon": 6.033333333,
+  "pays": "LU"
+ },
+ "LU-Q836082": {
+  "commune": "Vianden",
+  "site": "https://vianden.lu/",
+  "lat": 49.933611111,
+  "lon": 6.2075,
+  "pays": "LU"
+ },
+ "LU-Q850734": {
+  "commune": "Betzdorf",
+  "site": "https://betzdorf.lu/",
+  "lat": 49.6875,
+  "lon": 6.35,
+  "pays": "LU"
+ },
+ "LU-Q866692": {
+  "commune": "Bissen",
+  "site": "http://www.bissen.lu",
+  "lat": 49.783333333,
+  "lon": 6.066666666,
+  "pays": "LU"
+ },
+ "LU-Q914847": {
+  "commune": "Rumelange",
+  "site": "https://rumelange.lu/",
+  "lat": 49.459722222,
+  "lon": 6.030555555,
+  "pays": "LU"
+ },
+ "LU-Q917508": {
+  "commune": "Walferdange",
+  "site": "http://www.walferdange.lu/",
+  "lat": 49.662777777,
+  "lon": 6.133333333,
+  "pays": "LU"
+ },
+ "LU-Q921291": {
+  "commune": "Mamer",
+  "site": "http://www.mamer.lu/",
+  "lat": 49.628333333,
+  "lon": 6.026111111,
+  "pays": "LU"
+ },
+ "LU-Q921321": {
+  "commune": "Hesperange",
+  "site": "http://www.hesperange.lu/",
+  "lat": 49.570833333,
+  "lon": 6.151388888,
+  "pays": "LU"
+ },
+ "LU-Q939598": {
+  "commune": "Mondercange",
+  "site": "https://www.mondercange.lu/",
+  "lat": 49.531944444,
+  "lon": 5.988888888,
+  "pays": "LU"
+ },
+ "LU-Q939625": {
+  "commune": "Kayl",
+  "site": "http://www.kayl.lu",
+  "lat": 49.486111111,
+  "lon": 6.038888888,
+  "pays": "LU"
+ },
+ "LU-Q956489": {
+  "commune": "Schuttrange",
+  "site": "https://www.schuttrange.lu/",
+  "lat": 49.620833333,
+  "lon": 6.272222222,
+  "pays": "LU"
+ },
+ "LU-Q958682": {
+  "commune": "Habscht",
+  "site": "http://www.habscht.lu",
+  "lat": 49.6875,
+  "lon": 5.914444,
+  "pays": "LU"
+ },
+ "LU-Q985149": {
+  "commune": "Steinsel",
+  "site": "http://www.steinsel.lu/",
+  "lat": 49.676388888,
+  "lon": 6.123611111,
+  "pays": "LU"
+ },
+ "LU-Q985196": {
+  "commune": "Reisdorf",
+  "site": "http://www.reisdorf.lu/",
+  "lat": 49.866666666,
+  "lon": 6.266666666,
+  "pays": "LU"
+ },
+ "LU-Q985333": {
+  "commune": "Useldange",
+  "site": "https://useldeng.lu/",
+  "lat": 49.768888888,
+  "lon": 5.980833333,
+  "pays": "LU"
+ },
+ "LU-Q985382": {
+  "commune": "Leudelange",
+  "site": "http://www.leudelange.lu",
+  "lat": 49.566666666,
+  "lon": 6.066666666,
+  "pays": "LU"
+ },
+ "LU-Q985385": {
+  "commune": "Winseler",
+  "site": "https://winseler.lu",
+  "lat": 49.967222222,
+  "lon": 5.89,
+  "pays": "LU"
+ },
+ "LU-Q985387": {
+  "commune": "Mertert",
+  "site": "http://www.mertert.lu",
+  "lat": 49.701388888,
+  "lon": 6.480555555,
+  "pays": "LU"
+ },
+ "LU-Q985388": {
+  "commune": "Garnich",
+  "site": "https://garnich.lu",
+  "lat": 49.615,
+  "lon": 5.950555555,
+  "pays": "LU"
+ },
+ "LU-Q985390": {
+  "commune": "Weiler-la-Tour",
+  "site": "https://weiler-la-tour.lu/",
+  "lat": 49.5425,
+  "lon": 6.199722222,
+  "pays": "LU"
+ },
+ "LU-Q985392": {
+  "commune": "Goesdorf",
+  "site": "https://goesdorf.lu/",
+  "lat": 49.916666666,
+  "lon": 5.966666666,
+  "pays": "LU"
+ },
+ "LU-Q985393": {
+  "commune": "Nommern",
+  "site": "https://nommern.lu/",
+  "lat": 49.794167,
+  "lon": 6.173611,
+  "pays": "LU"
+ },
+ "LU-Q985395": {
+  "commune": "Lintgen",
+  "site": "http://www.lintgen.lu/",
+  "lat": 49.716666666,
+  "lon": 6.133333333,
+  "pays": "LU"
+ },
+ "LU-Q985397": {
+  "commune": "Larochette",
+  "site": "http://www.larochette.lu/",
+  "lat": 49.783611,
+  "lon": 6.219444,
+  "pays": "LU"
+ },
+ "LU-Q985399": {
+  "commune": "Wormeldange",
+  "site": "https://wormeldange.lu/",
+  "lat": 49.611111111,
+  "lon": 6.405555555,
+  "pays": "LU"
+ },
+ "LU-Q985402": {
+  "commune": "Niederanven",
+  "site": "https://www.niederanven.lu/",
+  "lat": 49.651388888,
+  "lon": 6.255555555,
+  "pays": "LU"
+ },
+ "LU-Q985404": {
+  "commune": "Wincrange",
+  "site": "https://wincrange.lu",
+  "lat": 50.053333333,
+  "lon": 5.914444444,
+  "pays": "LU"
+ },
+ "LU-Q985471": {
+  "commune": "Koerich",
+  "site": "https://www.koerich.lu/",
+  "lat": 49.666666666,
+  "lon": 5.95,
+  "pays": "LU"
+ },
+ "LU-Q985473": {
+  "commune": "Vichten",
+  "site": "https://vichten.lu/",
+  "lat": 49.8,
+  "lon": 6.0,
+  "pays": "LU"
+ },
+ "LU-Q985476": {
+  "commune": "Sandweiler",
+  "site": "https://www.sandweiler.lu/",
+  "lat": 49.616666666,
+  "lon": 6.216666666,
+  "pays": "LU"
+ },
+ "LU-Q985477": {
+  "commune": "Kopstal",
+  "site": "https://www.kopstal.lu/",
+  "lat": 49.664167,
+  "lon": 6.071944,
+  "pays": "LU"
+ },
+ "LU-Q985478": {
+  "commune": "Steinfort",
+  "site": "https://www.steinfort.lu/",
+  "lat": 49.66,
+  "lon": 5.915555555,
+  "pays": "LU"
+ },
+ "LU-Q985479": {
+  "commune": "Manternach",
+  "site": "https://manternach.lu/",
+  "lat": 49.706944444,
+  "lon": 6.423611111,
+  "pays": "LU"
+ },
+ "LU-Q986392": {
+  "commune": "Esch-sur-Sûre",
+  "site": "https://esch-sur-sure.lu",
+  "lat": 49.911,
+  "lon": 5.93467,
+  "pays": "LU"
+ },
+ "LU-Q986396": {
+  "commune": "Rambrouch",
+  "site": "http://www.rambrouch.lu",
+  "lat": 49.829875,
+  "lon": 5.849780555,
+  "pays": "LU"
+ },
+ "LU-Q986400": {
+  "commune": "Strassen",
+  "site": "http://www.strassen.lu/",
+  "lat": 49.619166666,
+  "lon": 6.071944444,
+  "pays": "LU"
+ },
+ "LU-Q986403": {
+  "commune": "Erpeldange-sur-Sûre",
+  "site": "https://www.erpeldange.lu",
+  "lat": 49.863888888,
+  "lon": 6.113888888,
+  "pays": "LU"
+ },
+ "LU-Q986412": {
+  "commune": "Dalheim",
+  "site": "http://www.dalheim.lu/",
+  "lat": 49.543055555,
+  "lon": 6.258333333,
+  "pays": "LU"
+ },
+ "LU-Q1016233": {
+  "commune": "Fischbach",
+  "site": "https://acfischbach.lu/",
+  "lat": 49.733333333,
+  "lon": 6.183333333,
+  "pays": "LU"
+ },
+ "LU-Q1017400": {
+  "commune": "Stadtbredimus",
+  "site": "https://www.stadtbredimus.lu/",
+  "lat": 49.563888888,
+  "lon": 6.363888888,
+  "pays": "LU"
+ },
+ "LU-Q1017402": {
+  "commune": "Frisange",
+  "site": "https://frisange.lu/",
+  "lat": 49.515,
+  "lon": 6.19167,
+  "pays": "LU"
+ },
+ "LU-Q1017404": {
+  "commune": "Junglinster",
+  "site": "https://www.junglinster.lu/",
+  "lat": 49.711111111,
+  "lon": 6.251388888,
+  "pays": "LU"
+ },
+ "LU-Q1017410": {
+  "commune": "Lenningen",
+  "site": "https://lenningen.lu/",
+  "lat": 49.6,
+  "lon": 6.366666666,
+  "pays": "LU"
+ },
+ "LU-Q1017412": {
+  "commune": "Waldbillig",
+  "site": "https://waldbillig.lu/",
+  "lat": 49.795833333,
+  "lon": 6.286111111,
+  "pays": "LU"
+ },
+ "LU-Q1017421": {
+  "commune": "Saeul",
+  "site": "http://www.saeul.lu/",
+  "lat": 49.733333333,
+  "lon": 5.983333333,
+  "pays": "LU"
+ },
+ "LU-Q1017425": {
+  "commune": "Flaxweiler",
+  "site": "https://www.flaxweiler.lu/",
+  "lat": 49.665277777,
+  "lon": 6.343055555,
+  "pays": "LU"
+ },
+ "LU-Q1133688": {
+  "commune": "Lac de la Haute-Sûre",
+  "site": "https://lac-haute-sure.lu",
+  "lat": 49.92,
+  "lon": 5.846944444,
+  "pays": "LU"
+ },
+ "LU-Q1134542": {
+  "commune": "Préizerdaul",
+  "site": "https://preizerdaul.lu/",
+  "lat": 49.794166666,
+  "lon": 5.9375,
+  "pays": "LU"
+ },
+ "LU-Q1143707": {
+  "commune": "Feulen",
+  "site": "http://www.feulen.lu/",
+  "lat": 49.85,
+  "lon": 6.05,
+  "pays": "LU"
+ },
+ "LU-Q1143742": {
+  "commune": "Kiischpelt",
+  "site": "https://kiischpelt.lu/",
+  "lat": 49.991944444,
+  "lon": 6.006111111,
+  "pays": "LU"
+ },
+ "LU-Q1313580": {
+  "commune": "Vallée de l'Ernz",
+  "site": "https://aerenzdall.lu/",
+  "lat": 49.816666666,
+  "lon": 6.216666666,
+  "pays": "LU"
+ },
+ "LU-Q1365356": {
+  "commune": "Tandel",
+  "site": "http://www.tandel.lu",
+  "lat": 49.896666666,
+  "lon": 6.181944444,
+  "pays": "LU"
+ },
+ "LU-Q18693153": {
+  "commune": "Beaufort",
+  "site": "http://www.beaufort.lu/",
+  "lat": 49.833333333,
+  "lon": 6.283333333,
+  "pays": "LU"
+ },
+ "LU-Q25583657": {
+  "commune": "Helperknapp",
+  "site": "https://helperknapp.lu/",
+  "lat": 49.717222,
+  "lon": 6.010556,
+  "pays": "LU"
+ },
+ "LU-Q31734921": {
+  "commune": "Rosport-Mompach",
+  "site": "https://rosportmompach.lu",
+  "lat": 49.8056,
+  "lon": 6.5028,
+  "pays": "LU"
+ },
+ "LU-Q116453518": {
+  "commune": "Groussbus-Wal",
+  "site": "https://g-w.lu/",
+  "lat": 49.840277777,
+  "lon": 5.931944444,
+  "pays": "LU"
+ },
+ "LU-Q116460013": {
+  "commune": "Bous-Waldbredimus",
+  "site": "https://bouswaldbredimus.lu/",
+  "lat": 49.558333333,
+  "lon": 6.308333333,
+  "pays": "LU"
+ },
+ "CH-Q65538": {
+  "commune": "Jussy",
+  "site": "https://www.jussy.ch",
+  "lat": 46.23712,
+  "lon": 6.27913,
+  "pays": "CH"
+ },
+ "CH-Q65643": {
+  "commune": "Corsier",
+  "site": "http://www.corsier.ch",
+  "lat": 46.26213,
+  "lon": 6.2283,
+  "pays": "CH"
+ },
+ "CH-Q65691": {
+  "commune": "Collex-Bossy",
+  "site": "http://www.collex-bossy.ch",
+  "lat": 46.266666666,
+  "lon": 6.116666666,
+  "pays": "CH"
+ },
+ "CH-Q65880": {
+  "commune": "Belfaux",
+  "site": "http://www.belfaux.ch",
+  "lat": 46.82873,
+  "lon": 7.09504,
+  "pays": "CH"
+ },
+ "CH-Q65891": {
+  "commune": "Marly",
+  "site": "http://www.marly.ch",
+  "lat": 46.783333333,
+  "lon": 7.166666666,
+  "pays": "CH"
+ },
+ "CH-Q66020": {
+  "commune": "Bas-Intyamon",
+  "site": "https://www.bas-intyamon.ch",
+  "lat": 46.566666666,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q66419": {
+  "commune": "Matran",
+  "site": "https://www.matran.ch",
+  "lat": 46.78391,
+  "lon": 7.09101,
+  "pays": "CH"
+ },
+ "CH-Q66422": {
+  "commune": "Ferpicloz",
+  "site": "https://www.ferpicloz.ch",
+  "lat": 46.75,
+  "lon": 7.166666666,
+  "pays": "CH"
+ },
+ "CH-Q66444": {
+  "commune": "Vaulruz",
+  "site": "https://www.vaulruz.ch",
+  "lat": 46.616666666,
+  "lon": 6.983333333,
+  "pays": "CH"
+ },
+ "CH-Q66763": {
+  "commune": "Rechthalten",
+  "site": "http://www.rechthalten.ch",
+  "lat": 46.76336,
+  "lon": 7.24597,
+  "pays": "CH"
+ },
+ "CH-Q66200": {
+  "commune": "Hermance",
+  "site": "https://www.hermance.ch",
+  "lat": 46.29355,
+  "lon": 6.24472,
+  "pays": "CH"
+ },
+ "CH-Q66453": {
+  "commune": "Saint-Ours",
+  "site": "http://www.stursen.ch",
+  "lat": 46.78687,
+  "lon": 7.22433,
+  "pays": "CH"
+ },
+ "CH-Q66461": {
+  "commune": "Givisiez",
+  "site": "https://www.givisiez.ch",
+  "lat": 46.816666666,
+  "lon": 7.133333333,
+  "pays": "CH"
+ },
+ "CH-Q66476": {
+  "commune": "Giffers",
+  "site": "https://www.giffers.ch",
+  "lat": 46.761394444,
+  "lon": 7.210283333,
+  "pays": "CH"
+ },
+ "CH-Q66498": {
+  "commune": "Sorens",
+  "site": "https://www.sorens.ch",
+  "lat": 46.666666666,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q66504": {
+  "commune": "Gy",
+  "site": "http://www.mairie-gy.ch",
+  "lat": 46.25,
+  "lon": 6.25,
+  "pays": "CH"
+ },
+ "CH-Q66903": {
+  "commune": "Pont-en-Ogoz",
+  "site": "http://www.pont-en-ogoz.ch",
+  "lat": 46.683333333,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q66911": {
+  "commune": "Jaun",
+  "site": "https://www.jaun.ch",
+  "lat": 46.616666666,
+  "lon": 7.266666666,
+  "pays": "CH"
+ },
+ "CH-Q66913": {
+  "commune": "Agarn",
+  "site": "http://www.agarn.ch",
+  "lat": 46.283333333,
+  "lon": 7.65,
+  "pays": "CH"
+ },
+ "CH-Q66935": {
+  "commune": "La Brillaz",
+  "site": "https://labrillaz.ch",
+  "lat": 46.766666666,
+  "lon": 7.0,
+  "pays": "CH"
+ },
+ "CH-Q66941": {
+  "commune": "Cormondes",
+  "site": "https://www.gurmels.ch",
+  "lat": 46.9,
+  "lon": 7.166666666,
+  "pays": "CH"
+ },
+ "CH-Q66952": {
+  "commune": "Brünisried",
+  "site": "https://www.bruenisried.ch",
+  "lat": 46.766666666,
+  "lon": 7.283333333,
+  "pays": "CH"
+ },
+ "CH-Q66980": {
+  "commune": "Boncourt",
+  "site": "http://www.boncourt.ch",
+  "lat": 47.5,
+  "lon": 7.016666666,
+  "pays": "CH"
+ },
+ "CH-Q67300": {
+  "commune": "Hauterive",
+  "site": "https://www.hauterivefr.ch",
+  "lat": 46.766666666,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q67313": {
+  "commune": "Tentlingen",
+  "site": "http://www.tentlingen.ch",
+  "lat": 46.766666666,
+  "lon": 7.2,
+  "pays": "CH"
+ },
+ "CH-Q67321": {
+  "commune": "Pierrafortscha",
+  "site": "http://www.pierrafortscha.ch",
+  "lat": 46.783333333,
+  "lon": 7.183333333,
+  "pays": "CH"
+ },
+ "CH-Q67324": {
+  "commune": "La Verrerie",
+  "site": "https://la-verrerie.ch",
+  "lat": 46.616666666,
+  "lon": 6.916666666,
+  "pays": "CH"
+ },
+ "CH-Q67326": {
+  "commune": "Misery-Courtion",
+  "site": "https://www.misery-courtion.ch",
+  "lat": 46.85,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q67332": {
+  "commune": "Grengiols",
+  "site": "https://www.grengiols.ch",
+  "lat": 46.366666666,
+  "lon": 8.1,
+  "pays": "CH"
+ },
+ "CH-Q67448": {
+  "commune": "Treyvaux",
+  "site": "https://www.treyvaux.ch",
+  "lat": 46.733333333,
+  "lon": 7.133333333,
+  "pays": "CH"
+ },
+ "CH-Q67456": {
+  "commune": "Courgevaux",
+  "site": "https://www.courgevaux-gurwolf.ch",
+  "lat": 46.90648,
+  "lon": 7.11215,
+  "pays": "CH"
+ },
+ "CH-Q67463": {
+  "commune": "Courtételle",
+  "site": "https://www.courtetelle.ch",
+  "lat": 47.33094,
+  "lon": 7.31764,
+  "pays": "CH"
+ },
+ "CH-Q67474": {
+  "commune": "Ried-Brig",
+  "site": "https://www.ried-brig.ch/",
+  "lat": 46.316666666,
+  "lon": 8.016666666,
+  "pays": "CH"
+ },
+ "CH-Q67480": {
+  "commune": "Soubey",
+  "site": "https://www.soubey.ch/",
+  "lat": 47.31014,
+  "lon": 7.04054,
+  "pays": "CH"
+ },
+ "CH-Q67482": {
+  "commune": "Varonne",
+  "site": "http://www.varen.ch",
+  "lat": 46.316666666,
+  "lon": 7.6,
+  "pays": "CH"
+ },
+ "CH-Q67486": {
+  "commune": "Eggerberg",
+  "site": "https://www.eggerberg.ch",
+  "lat": 46.3,
+  "lon": 7.883333333,
+  "pays": "CH"
+ },
+ "CH-Q67489": {
+  "commune": "Wiler",
+  "site": "https://www.wilervs.ch",
+  "lat": 46.40741,
+  "lon": 7.78703,
+  "pays": "CH"
+ },
+ "CH-Q67496": {
+  "commune": "Blatten",
+  "site": "https://www.blatten-vs.ch",
+  "lat": 46.416666666,
+  "lon": 7.816666666,
+  "pays": "CH"
+ },
+ "CH-Q67510": {
+  "commune": "Pont-la-Ville",
+  "site": "http://www.pont-la-ville.ch",
+  "lat": 46.7,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q67519": {
+  "commune": "Broc",
+  "site": "https://www.broc.ch",
+  "lat": 46.6,
+  "lon": 7.1,
+  "pays": "CH"
+ },
+ "CH-Q67959": {
+  "commune": "Fahy",
+  "site": "https://fahy.ch",
+  "lat": 47.416666666,
+  "lon": 6.95,
+  "pays": "CH"
+ },
+ "CH-Q67982": {
+  "commune": "Grandfontaine",
+  "site": "http://www.grandfontaine.ch",
+  "lat": 47.383333333,
+  "lon": 6.933333333,
+  "pays": "CH"
+ },
+ "CH-Q68297": {
+  "commune": "Sierre",
+  "site": "https://www.sierre.ch",
+  "lat": 46.2918,
+  "lon": 7.532,
+  "pays": "CH"
+ },
+ "CH-Q68308": {
+  "commune": "Bulle",
+  "site": "https://www.bulle.ch",
+  "lat": 46.616666666,
+  "lon": 7.05,
+  "pays": "CH"
+ },
+ "CH-Q66466": {
+  "commune": "Neyruz",
+  "site": "https://www.neyruz.ch",
+  "lat": 46.766666666,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q66480": {
+  "commune": "Le Mouret",
+  "site": "http://www.le-mouret.ch",
+  "lat": 46.75,
+  "lon": 7.166666666,
+  "pays": "CH"
+ },
+ "CH-Q66487": {
+  "commune": "Corminboeuf",
+  "site": "https://corminboeuf.ch",
+  "lat": 46.8,
+  "lon": 7.1,
+  "pays": "CH"
+ },
+ "CH-Q67361": {
+  "commune": "Crésuz",
+  "site": "https://www.cresuz.ch",
+  "lat": 46.616666666,
+  "lon": 7.133333333,
+  "pays": "CH"
+ },
+ "CH-Q67374": {
+  "commune": "Plasselb",
+  "site": "https://www.plasselb.ch",
+  "lat": 46.733333333,
+  "lon": 7.25,
+  "pays": "CH"
+ },
+ "CH-Q67379": {
+  "commune": "Bösingen",
+  "site": "https://www.boesingen.ch",
+  "lat": 46.9,
+  "lon": 7.233333333,
+  "pays": "CH"
+ },
+ "CH-Q67356": {
+  "commune": "Villarsel-sur-Marly",
+  "site": "https://www.villarsel-sur-marly.ch",
+  "lat": 46.766666666,
+  "lon": 7.166666666,
+  "pays": "CH"
+ },
+ "CH-Q67978": {
+  "commune": "Rocourt",
+  "site": "http://www.rocourt.ch",
+  "lat": 47.3894,
+  "lon": 6.9557,
+  "pays": "CH"
+ },
+ "CH-Q68019": {
+  "commune": "Saint-Sulpice",
+  "site": "https://www.st-sulpice.ch",
+  "lat": 46.516666666,
+  "lon": 6.566666666,
+  "pays": "CH"
+ },
+ "CH-Q68022": {
+  "commune": "Ausserberg",
+  "site": "http://www.ausserberg.ch",
+  "lat": 46.316666666,
+  "lon": 7.85,
+  "pays": "CH"
+ },
+ "CH-Q68026": {
+  "commune": "Embd",
+  "site": "http://www.embd.ch",
+  "lat": 46.216666666,
+  "lon": 7.816666666,
+  "pays": "CH"
+ },
+ "CH-Q68031": {
+  "commune": "Heitenried",
+  "site": "https://www.heitenried.ch",
+  "lat": 46.82755,
+  "lon": 7.30453,
+  "pays": "CH"
+ },
+ "CH-Q68033": {
+  "commune": "Ferden",
+  "site": "https://www.ferden.ch",
+  "lat": 46.366666666,
+  "lon": 7.75,
+  "pays": "CH"
+ },
+ "CH-Q68037": {
+  "commune": "Saas-Almagell",
+  "site": "https://www.saas-almagell.org",
+  "lat": 46.094497222,
+  "lon": 7.957352777,
+  "pays": "CH"
+ },
+ "CH-Q68042": {
+  "commune": "Saint-Sylvestre",
+  "site": "http://www.stsilvester.ch",
+  "lat": 46.73814,
+  "lon": 7.22064,
+  "pays": "CH"
+ },
+ "CH-Q68046": {
+  "commune": "Bitsch",
+  "site": "https://www.bitsch.ch",
+  "lat": 46.333333333,
+  "lon": 8.0,
+  "pays": "CH"
+ },
+ "CH-Q68048": {
+  "commune": "Torny",
+  "site": "https://torny.ch",
+  "lat": 46.766666666,
+  "lon": 6.966666666,
+  "pays": "CH"
+ },
+ "CH-Q68051": {
+  "commune": "Fiesch",
+  "site": "https://www.gemeinde-fiesch.ch/",
+  "lat": 46.4,
+  "lon": 8.133333333,
+  "pays": "CH"
+ },
+ "CH-Q68055": {
+  "commune": "Villorsonnens",
+  "site": "http://www.villorsonnens.com",
+  "lat": 46.716666666,
+  "lon": 7.0,
+  "pays": "CH"
+ },
+ "CH-Q68380": {
+  "commune": "Haut-Vully",
+  "site": "http://www.region-vully.ch/haut-vully",
+  "lat": 46.95,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q68387": {
+  "commune": "L'Isle",
+  "site": "https://www.lisle.ch",
+  "lat": 46.616666666,
+  "lon": 6.416666666,
+  "pays": "CH"
+ },
+ "CH-Q66520": {
+  "commune": "Vuadens",
+  "site": "http://www.vuadens.ch",
+  "lat": 46.616666666,
+  "lon": 7.016666666,
+  "pays": "CH"
+ },
+ "CH-Q66865": {
+  "commune": "Tavel",
+  "site": "https://www.tafers.ch",
+  "lat": 46.815074213,
+  "lon": 7.215976981,
+  "pays": "CH"
+ },
+ "CH-Q66873": {
+  "commune": "Echarlens",
+  "site": "https://echarlens.ch",
+  "lat": 46.64583,
+  "lon": 7.07716,
+  "pays": "CH"
+ },
+ "CH-Q66876": {
+  "commune": "Haut-Intyamon",
+  "site": "http://www.haut-intyamon.ch",
+  "lat": 46.516944444,
+  "lon": 7.056111111,
+  "pays": "CH"
+ },
+ "CH-Q66887": {
+  "commune": "Grandvillard",
+  "site": "https://www.grandvillard.ch",
+  "lat": 46.533333333,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q67037": {
+  "commune": "Grolley",
+  "site": "https://www.grolley.ch",
+  "lat": 46.833333333,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q67040": {
+  "commune": "Naters",
+  "site": "https://www.naters.ch",
+  "lat": 46.3237,
+  "lon": 7.9886,
+  "pays": "CH"
+ },
+ "CH-Q67060": {
+  "commune": "Granges-Paccot",
+  "site": "http://www.granges-paccot.ch",
+  "lat": 46.816666666,
+  "lon": 7.15,
+  "pays": "CH"
+ },
+ "CH-Q67073": {
+  "commune": "Avry",
+  "site": "https://www.avry.ch",
+  "lat": 46.783333333,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q67075": {
+  "commune": "Marsens",
+  "site": "http://www.marsens.ch",
+  "lat": 46.65,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q67079": {
+  "commune": "Chénens",
+  "site": "http://www.chenens.ch",
+  "lat": 46.733333333,
+  "lon": 7.0,
+  "pays": "CH"
+ },
+ "CH-Q67401": {
+  "commune": "Ponthaux",
+  "site": "http://www.ponthaux.ch",
+  "lat": 46.816666666,
+  "lon": 7.033333333,
+  "pays": "CH"
+ },
+ "CH-Q67414": {
+  "commune": "Courgenay",
+  "site": "https://www.courgenay.ch",
+  "lat": 47.4,
+  "lon": 7.133333333,
+  "pays": "CH"
+ },
+ "CH-Q68063": {
+  "commune": "Saint-Prex",
+  "site": "https://www.saint-prex.ch",
+  "lat": 46.483611111,
+  "lon": 6.4575,
+  "pays": "CH"
+ },
+ "CH-Q68068": {
+  "commune": "Lonay",
+  "site": "http://www.lonay.ch",
+  "lat": 46.533333333,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q68071": {
+  "commune": "Veytaux",
+  "site": "https://www.veytaux.ch",
+  "lat": 46.421388888,
+  "lon": 6.9275,
+  "pays": "CH"
+ },
+ "CH-Q68073": {
+  "commune": "Saint-Barthélemy",
+  "site": "http://www.st-barthelemy.ch",
+  "lat": 46.633333333,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q68076": {
+  "commune": "Perroy",
+  "site": "https://www.perroy.ch",
+  "lat": 46.466666666,
+  "lon": 6.366666666,
+  "pays": "CH"
+ },
+ "CH-Q68079": {
+  "commune": "Lajoux",
+  "site": "http://www.lajoux.ch",
+  "lat": 47.280558333,
+  "lon": 7.137511111,
+  "pays": "CH"
+ },
+ "CH-Q68081": {
+  "commune": "Montfaucon",
+  "site": "http://www.montfaucon.ch",
+  "lat": 47.281388888,
+  "lon": 7.050555555,
+  "pays": "CH"
+ },
+ "CH-Q68083": {
+  "commune": "Saulcy",
+  "site": "http://www.saulcy.ch",
+  "lat": 47.3,
+  "lon": 7.15,
+  "pays": "CH"
+ },
+ "CH-Q68086": {
+  "commune": "Les Breuleux",
+  "site": "https://www.breuleux.ch",
+  "lat": 47.20518,
+  "lon": 7.00254,
+  "pays": "CH"
+ },
+ "CH-Q68087": {
+  "commune": "Zwischbergen",
+  "site": "http://www.gondo.ch",
+  "lat": 46.166666666,
+  "lon": 8.116666666,
+  "pays": "CH"
+ },
+ "CH-Q68420": {
+  "commune": "Granges",
+  "site": "https://www.granges-veveyse.ch",
+  "lat": 46.516666666,
+  "lon": 6.833333333,
+  "pays": "CH"
+ },
+ "CH-Q68429": {
+  "commune": "Bossonnens",
+  "site": "http://www.bossonnens.ch",
+  "lat": 46.516666666,
+  "lon": 6.85,
+  "pays": "CH"
+ },
+ "CH-Q68445": {
+  "commune": "Bure",
+  "site": "http://www.bure.ch",
+  "lat": 47.43838,
+  "lon": 6.99693,
+  "pays": "CH"
+ },
+ "CH-Q68460": {
+  "commune": "Stalden",
+  "site": "https://www.stalden.ch",
+  "lat": 46.233333333,
+  "lon": 7.866666666,
+  "pays": "CH"
+ },
+ "CH-Q68464": {
+  "commune": "Saint-Nicolas",
+  "site": "https://st-niklaus.ch/de",
+  "lat": 46.183333333,
+  "lon": 7.8,
+  "pays": "CH"
+ },
+ "CH-Q68466": {
+  "commune": "Bellwald",
+  "site": "https://gemeinde.bellwald.ch",
+  "lat": 46.433333333,
+  "lon": 8.15,
+  "pays": "CH"
+ },
+ "CH-Q68471": {
+  "commune": "Binn",
+  "site": "https://www.binn.ch",
+  "lat": 46.366666666,
+  "lon": 8.183333333,
+  "pays": "CH"
+ },
+ "CH-Q67081": {
+  "commune": "Morlon",
+  "site": "http://www.morlon.ch",
+  "lat": 46.633333333,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q67088": {
+  "commune": "Eisten",
+  "site": "https://www.eisten.ch",
+  "lat": 46.2,
+  "lon": 7.9,
+  "pays": "CH"
+ },
+ "CH-Q67103": {
+  "commune": "Romont",
+  "site": "https://www.romont.ch",
+  "lat": 46.70013,
+  "lon": 6.91814,
+  "pays": "CH"
+ },
+ "CH-Q67666": {
+  "commune": "Saignelégier",
+  "site": "https://www.saignelegier.ch",
+  "lat": 47.25,
+  "lon": 7.0,
+  "pays": "CH"
+ },
+ "CH-Q67683": {
+  "commune": "Montagny",
+  "site": "https://www.montagny-fr.ch",
+  "lat": 46.810556,
+  "lon": 6.992222,
+  "pays": "CH"
+ },
+ "CH-Q67686": {
+  "commune": "La Roche",
+  "site": "http://www.la-roche.ch",
+  "lat": 46.7,
+  "lon": 7.133333333,
+  "pays": "CH"
+ },
+ "CH-Q68113": {
+  "commune": "Arbaz",
+  "site": "http://www.arbaz.ch",
+  "lat": 46.266666666,
+  "lon": 7.383333333,
+  "pays": "CH"
+ },
+ "CH-Q68124": {
+  "commune": "La Chaux-de-Fonds",
+  "site": "https://www.chaux-de-fonds.ch/",
+  "lat": 47.099627777,
+  "lon": 6.829558333,
+  "pays": "CH"
+ },
+ "CH-Q68136": {
+  "commune": "Sion",
+  "site": "https://www.sion.ch",
+  "lat": 46.23045,
+  "lon": 7.36606,
+  "pays": "CH"
+ },
+ "CH-Q68174": {
+  "commune": "Avusy",
+  "site": "https://www.avusy.ch",
+  "lat": 46.15,
+  "lon": 5.983333333,
+  "pays": "CH"
+ },
+ "CH-Q68180": {
+  "commune": "Choulex",
+  "site": "http://www.choulex.ch",
+  "lat": 46.22625,
+  "lon": 6.22384,
+  "pays": "CH"
+ },
+ "CH-Q68191": {
+  "commune": "Bardonnex",
+  "site": "https://www.bardonnex.ch/",
+  "lat": 46.133333333,
+  "lon": 6.1,
+  "pays": "CH"
+ },
+ "CH-Q68480": {
+  "commune": "Le Châtelard",
+  "site": "http://www.le-chatelard.ch",
+  "lat": 46.683333333,
+  "lon": 6.983333333,
+  "pays": "CH"
+ },
+ "CH-Q68487": {
+  "commune": "Dorénaz",
+  "site": "http://www.dorenaz.ch",
+  "lat": 46.15,
+  "lon": 7.05,
+  "pays": "CH"
+ },
+ "CH-Q68500": {
+  "commune": "Ferreyres",
+  "site": "http://www.ferreyres.ch",
+  "lat": 46.666666666,
+  "lon": 6.483333333,
+  "pays": "CH"
+ },
+ "CH-Q68502": {
+  "commune": "Le Bémont",
+  "site": "http://lebemont.ch/",
+  "lat": 47.266666666,
+  "lon": 7.016666666,
+  "pays": "CH"
+ },
+ "CH-Q68504": {
+  "commune": "Riddes",
+  "site": "https://www.riddes.ch",
+  "lat": 46.166666666,
+  "lon": 7.216666666,
+  "pays": "CH"
+ },
+ "CH-Q68506": {
+  "commune": "Muriaux",
+  "site": "https://www.muriaux.ch",
+  "lat": 47.25,
+  "lon": 6.983333333,
+  "pays": "CH"
+ },
+ "CH-Q68509": {
+  "commune": "Mervelier",
+  "site": "https://www.mervelier.ch",
+  "lat": 47.35,
+  "lon": 7.483333333,
+  "pays": "CH"
+ },
+ "CH-Q68511": {
+  "commune": "Movelier",
+  "site": "https://www.movelier.ch",
+  "lat": 47.416666666,
+  "lon": 7.3,
+  "pays": "CH"
+ },
+ "CH-Q68513": {
+  "commune": "Saint-Brais",
+  "site": "https://saint-brais.ch/",
+  "lat": 47.3,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q68515": {
+  "commune": "Pleigne",
+  "site": "https://www.pleigne.ch",
+  "lat": 47.407277777,
+  "lon": 7.289805555,
+  "pays": "CH"
+ },
+ "CH-Q68522": {
+  "commune": "Le Noirmont",
+  "site": "https://www.noirmont.ch",
+  "lat": 47.21366,
+  "lon": 6.94411,
+  "pays": "CH"
+ },
+ "CH-Q68532": {
+  "commune": "La Sagne",
+  "site": "https://www.lasagne.ch",
+  "lat": 47.0388,
+  "lon": 6.7988,
+  "pays": "CH"
+ },
+ "CH-Q68538": {
+  "commune": "Le Flon",
+  "site": "http://www.leflon.ch",
+  "lat": 46.616666666,
+  "lon": 6.883333333,
+  "pays": "CH"
+ },
+ "CH-Q68540": {
+  "commune": "Les Planchettes",
+  "site": "https://www.les-planchettes.ch",
+  "lat": 47.10821,
+  "lon": 6.77138,
+  "pays": "CH"
+ },
+ "CH-Q67689": {
+  "commune": "Ueberstorf",
+  "site": "http://www.ueberstorf.ch",
+  "lat": 46.86947,
+  "lon": 7.3264,
+  "pays": "CH"
+ },
+ "CH-Q67691": {
+  "commune": "Kippel",
+  "site": "https://www.kippel.ch",
+  "lat": 46.383333333,
+  "lon": 7.766666666,
+  "pays": "CH"
+ },
+ "CH-Q67694": {
+  "commune": "Rossinière",
+  "site": "https://rossiniere.ch",
+  "lat": 46.466666666,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q67699": {
+  "commune": "Semsales",
+  "site": "http://www.semsales.ch",
+  "lat": 46.566666666,
+  "lon": 6.933333333,
+  "pays": "CH"
+ },
+ "CH-Q67705": {
+  "commune": "Schmitten",
+  "site": "http://www.schmitten.ch",
+  "lat": 46.85,
+  "lon": 7.25,
+  "pays": "CH"
+ },
+ "CH-Q67708": {
+  "commune": "Corbières",
+  "site": "https://www.corbieres.ch",
+  "lat": 46.666666666,
+  "lon": 7.1,
+  "pays": "CH"
+ },
+ "CH-Q67714": {
+  "commune": "Cottens",
+  "site": "https://www.cottens-fr.ch",
+  "lat": 46.75,
+  "lon": 7.033333333,
+  "pays": "CH"
+ },
+ "CH-Q67718": {
+  "commune": "Wünnewil-Flamatt",
+  "site": "http://www.wuennewil-flamatt.ch",
+  "lat": 46.866666666,
+  "lon": 7.283333333,
+  "pays": "CH"
+ },
+ "CH-Q67720": {
+  "commune": "Randa",
+  "site": "https://www.randa.ch",
+  "lat": 46.1,
+  "lon": 7.783333333,
+  "pays": "CH"
+ },
+ "CH-Q67724": {
+  "commune": "Vex",
+  "site": "http://www.vex.ch",
+  "lat": 46.216666666,
+  "lon": 7.4,
+  "pays": "CH"
+ },
+ "CH-Q67736": {
+  "commune": "Sâles",
+  "site": "http://www.sales.ch",
+  "lat": 46.633333333,
+  "lon": 6.966666666,
+  "pays": "CH"
+ },
+ "CH-Q67741": {
+  "commune": "Riaz",
+  "site": "http://www.riaz.ch",
+  "lat": 46.633333333,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q68160": {
+  "commune": "Vevey",
+  "site": "http://www.vevey.ch",
+  "lat": 46.466666666,
+  "lon": 6.85,
+  "pays": "CH"
+ },
+ "CH-Q68201": {
+  "commune": "Thônex",
+  "site": "http://www.thonex.ch",
+  "lat": 46.2,
+  "lon": 6.216666666,
+  "pays": "CH"
+ },
+ "CH-Q68213": {
+  "commune": "Orbe",
+  "site": "https://www.orbe.ch",
+  "lat": 46.724452777,
+  "lon": 6.532227777,
+  "pays": "CH"
+ },
+ "CH-Q68215": {
+  "commune": "Unterbäch",
+  "site": "https://www.unterbaech.ch",
+  "lat": 46.266666666,
+  "lon": 7.783333333,
+  "pays": "CH"
+ },
+ "CH-Q68222": {
+  "commune": "Saint-Léonard",
+  "site": "http://www.st-leonard.ch",
+  "lat": 46.25656,
+  "lon": 7.42695,
+  "pays": "CH"
+ },
+ "CH-Q68230": {
+  "commune": "Meyrin",
+  "site": "http://www.meyrin.ch",
+  "lat": 46.23222,
+  "lon": 6.07911,
+  "pays": "CH"
+ },
+ "CH-Q68240": {
+  "commune": "Onex",
+  "site": "https://www.onex.ch",
+  "lat": 46.183333333,
+  "lon": 6.1,
+  "pays": "CH"
+ },
+ "CH-Q68469": {
+  "commune": "Törbel",
+  "site": "https://www.toerbel.ch",
+  "lat": 46.2382,
+  "lon": 7.8514,
+  "pays": "CH"
+ },
+ "CH-Q68485": {
+  "commune": "Vuisternens-devant-Romont",
+  "site": "https://www.vuisternens-devant-romont.ch",
+  "lat": 46.65,
+  "lon": 6.933333333,
+  "pays": "CH"
+ },
+ "CH-Q68489": {
+  "commune": "Denens",
+  "site": "https://www.denens.ch",
+  "lat": 46.516666666,
+  "lon": 6.45,
+  "pays": "CH"
+ },
+ "CH-Q68492": {
+  "commune": "Yvonand",
+  "site": "https://www.yvonand.ch",
+  "lat": 46.8,
+  "lon": 6.75,
+  "pays": "CH"
+ },
+ "CH-Q68517": {
+  "commune": "Rossemaison",
+  "site": "http://www.rossemaison.ch",
+  "lat": 47.35,
+  "lon": 7.35,
+  "pays": "CH"
+ },
+ "CH-Q68520": {
+  "commune": "Develier",
+  "site": "http://www.develier.ch",
+  "lat": 47.35,
+  "lon": 7.283333333,
+  "pays": "CH"
+ },
+ "CH-Q68526": {
+  "commune": "La Côte-aux-Fées",
+  "site": "http://www.lacote-aux-fees.ch",
+  "lat": 46.866666666,
+  "lon": 6.483333333,
+  "pays": "CH"
+ },
+ "CH-Q68528": {
+  "commune": "Val-d'Illiez",
+  "site": "https://www.illiez.ch",
+  "lat": 46.2,
+  "lon": 6.9,
+  "pays": "CH"
+ },
+ "CH-Q68546": {
+  "commune": "Enges",
+  "site": "http://enges.ne.ch",
+  "lat": 47.066666666,
+  "lon": 7.016666666,
+  "pays": "CH"
+ },
+ "CH-Q68552": {
+  "commune": "Delley-Portalban",
+  "site": "http://www.delley-portalban.ch",
+  "lat": 46.913333,
+  "lon": 6.967778,
+  "pays": "CH"
+ },
+ "CH-Q68558": {
+  "commune": "Cressier",
+  "site": "https://www.cressier.ch",
+  "lat": 46.9,
+  "lon": 7.133333333,
+  "pays": "CH"
+ },
+ "CH-Q68562": {
+  "commune": "Fräschels",
+  "site": "https://www.fraeschels.ch",
+  "lat": 47.0,
+  "lon": 7.2,
+  "pays": "CH"
+ },
+ "CH-Q68573": {
+  "commune": "Gletterens",
+  "site": "https://www.gletterens.ch",
+  "lat": 46.895,
+  "lon": 6.9375,
+  "pays": "CH"
+ },
+ "CH-Q68576": {
+  "commune": "Sévaz",
+  "site": "https://www.sevaz.ch",
+  "lat": 46.839167,
+  "lon": 6.875,
+  "pays": "CH"
+ },
+ "CH-Q68587": {
+  "commune": "Vallorbe",
+  "site": "https://www.vallorbe.ch",
+  "lat": 46.716666666,
+  "lon": 6.383333333,
+  "pays": "CH"
+ },
+ "CH-Q68606": {
+  "commune": "Surpierre",
+  "site": "http://www.surpierre-fr.ch",
+  "lat": 46.744444,
+  "lon": 6.861111,
+  "pays": "CH"
+ },
+ "CH-Q67143": {
+  "commune": "Botterens",
+  "site": "https://www.botterens.ch/",
+  "lat": 46.616666666,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q67151": {
+  "commune": "Termen",
+  "site": "https://www.termen.ch",
+  "lat": 46.316666666,
+  "lon": 8.016666666,
+  "pays": "CH"
+ },
+ "CH-Q67157": {
+  "commune": "Moutier",
+  "site": "https://moutier.ch/",
+  "lat": 47.280277777,
+  "lon": 7.370833333,
+  "pays": "CH"
+ },
+ "CH-Q67789": {
+  "commune": "Inden",
+  "site": "https://www.inden.ch",
+  "lat": 46.333333333,
+  "lon": 7.616666666,
+  "pays": "CH"
+ },
+ "CH-Q67798": {
+  "commune": "Planfayon",
+  "site": "https://www.plaffeien.ch",
+  "lat": 46.7412,
+  "lon": 7.2871,
+  "pays": "CH"
+ },
+ "CH-Q67800": {
+  "commune": "Châtel-sur-Montsalvens",
+  "site": "https://www.chatel-montsalvens.ch",
+  "lat": 46.616666666,
+  "lon": 7.133333333,
+  "pays": "CH"
+ },
+ "CH-Q68256": {
+  "commune": "Porrentruy",
+  "site": "https://porrentruy.ch",
+  "lat": 47.416666666,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q68283": {
+  "commune": "Morat",
+  "site": "https://www.murten-morat.ch",
+  "lat": 46.928055555,
+  "lon": 7.116944444,
+  "pays": "CH"
+ },
+ "CH-Q68609": {
+  "commune": "Ergisch",
+  "site": "https://www.ergisch.ch",
+  "lat": 46.283333333,
+  "lon": 7.7,
+  "pays": "CH"
+ },
+ "CH-Q68617": {
+  "commune": "Les Ponts-de-Martel",
+  "site": "https://www.lesponts-de-martel.ch",
+  "lat": 46.99684,
+  "lon": 6.72664,
+  "pays": "CH"
+ },
+ "CH-Q68619": {
+  "commune": "Siviriez",
+  "site": "http://www.siviriez.ch",
+  "lat": 46.65,
+  "lon": 6.883333333,
+  "pays": "CH"
+ },
+ "CH-Q68622": {
+  "commune": "Dully",
+  "site": "http://www.dully.ch",
+  "lat": 46.433333333,
+  "lon": 6.3,
+  "pays": "CH"
+ },
+ "CH-Q68624": {
+  "commune": "Cuarnens",
+  "site": "https://www.cuarnens.ch",
+  "lat": 46.633333333,
+  "lon": 6.433333333,
+  "pays": "CH"
+ },
+ "CH-Q68626": {
+  "commune": "Montricher",
+  "site": "https://www.montricher.ch",
+  "lat": 46.6,
+  "lon": 6.366666666,
+  "pays": "CH"
+ },
+ "CH-Q68628": {
+  "commune": "Vulliens",
+  "site": "http://www.vulliens.ch",
+  "lat": 46.616666666,
+  "lon": 6.8,
+  "pays": "CH"
+ },
+ "CH-Q68630": {
+  "commune": "Echandens",
+  "site": "http://www.echandens.ch",
+  "lat": 46.533333333,
+  "lon": 6.55,
+  "pays": "CH"
+ },
+ "CH-Q68634": {
+  "commune": "Saint-George",
+  "site": "http://stgeorge.ch",
+  "lat": 46.516666666,
+  "lon": 6.266666666,
+  "pays": "CH"
+ },
+ "CH-Q68636": {
+  "commune": "Vullierens",
+  "site": "https://www.vullierens.ch",
+  "lat": 46.57344,
+  "lon": 6.48081,
+  "pays": "CH"
+ },
+ "CH-Q68638": {
+  "commune": "Grancy",
+  "site": "http://www.grancy.ch",
+  "lat": 46.59208,
+  "lon": 6.4658,
+  "pays": "CH"
+ },
+ "CH-Q68640": {
+  "commune": "Maracon",
+  "site": "https://www.maracon.ch",
+  "lat": 46.55852,
+  "lon": 6.87899,
+  "pays": "CH"
+ },
+ "CH-Q68642": {
+  "commune": "Yens",
+  "site": "https://www.yens.ch",
+  "lat": 46.527,
+  "lon": 6.40671,
+  "pays": "CH"
+ },
+ "CH-Q68644": {
+  "commune": "Villars-le-Terroir",
+  "site": "http://www.villars-le-terroir.ch",
+  "lat": 46.65,
+  "lon": 6.633333333,
+  "pays": "CH"
+ },
+ "CH-Q68647": {
+  "commune": "Marchissy",
+  "site": "https://www.marchissy.ch",
+  "lat": 46.487777777,
+  "lon": 6.246944444,
+  "pays": "CH"
+ },
+ "CH-Q68649": {
+  "commune": "Servion",
+  "site": "http://www.servion.ch",
+  "lat": 46.566666666,
+  "lon": 6.783333333,
+  "pays": "CH"
+ },
+ "CH-Q68653": {
+  "commune": "Montcherand",
+  "site": "https://www.montcherand.ch",
+  "lat": 46.733333333,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q68659": {
+  "commune": "Prévondavaux",
+  "site": "https://www.prevondavaux.ch",
+  "lat": 46.727778,
+  "lon": 6.793333,
+  "pays": "CH"
+ },
+ "CH-Q68662": {
+  "commune": "Meyriez",
+  "site": "https://www.merlach.ch",
+  "lat": 46.916666666,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q67243": {
+  "commune": "Les Montets",
+  "site": "https://www.les-montets.ch",
+  "lat": 46.816389,
+  "lon": 6.866944,
+  "pays": "CH"
+ },
+ "CH-Q67254": {
+  "commune": "Oberems",
+  "site": "http://www.oberems.ch/gemeinde/index.htm",
+  "lat": 46.21525,
+  "lon": 7.68402,
+  "pays": "CH"
+ },
+ "CH-Q68651": {
+  "commune": "Vinzel",
+  "site": "http://www.vinzel.ch",
+  "lat": 46.45042,
+  "lon": 6.27702,
+  "pays": "CH"
+ },
+ "CH-Q68665": {
+  "commune": "Montilier",
+  "site": "https://www.muntelier.ch",
+  "lat": 46.93884,
+  "lon": 7.13023,
+  "pays": "CH"
+ },
+ "CH-Q68669": {
+  "commune": "Montagny-près-Yverdon",
+  "site": "http://www.montagny.ch",
+  "lat": 46.783333333,
+  "lon": 6.616666666,
+  "pays": "CH"
+ },
+ "CH-Q68671": {
+  "commune": "Denges",
+  "site": "http://www.denges.ch",
+  "lat": 46.52335,
+  "lon": 6.53903,
+  "pays": "CH"
+ },
+ "CH-Q68674": {
+  "commune": "Essertines-sur-Rolle",
+  "site": "https://www.essertines-sur-rolle.ch",
+  "lat": 46.5,
+  "lon": 6.316666666,
+  "pays": "CH"
+ },
+ "CH-Q68680": {
+  "commune": "Valeyres-sous-Ursins",
+  "site": "https://www.valeyres-sous-ursins.ch",
+  "lat": 46.75,
+  "lon": 6.65,
+  "pays": "CH"
+ },
+ "CH-Q68684": {
+  "commune": "Syens",
+  "site": "http://www.syens.ch",
+  "lat": 46.65,
+  "lon": 6.783333333,
+  "pays": "CH"
+ },
+ "CH-Q68690": {
+  "commune": "Luins",
+  "site": "http://www.luins.ch",
+  "lat": 46.45,
+  "lon": 6.266666666,
+  "pays": "CH"
+ },
+ "CH-Q68706": {
+  "commune": "Lignières",
+  "site": "https://www.lignieres.ch",
+  "lat": 47.083333333,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q68709": {
+  "commune": "Ménières",
+  "site": "http://www.menieres.ch",
+  "lat": 46.782222,
+  "lon": 6.880833,
+  "pays": "CH"
+ },
+ "CH-Q68711": {
+  "commune": "Préverenges",
+  "site": "http://www.preverenges.ch",
+  "lat": 46.516666666,
+  "lon": 6.533333333,
+  "pays": "CH"
+ },
+ "CH-Q68713": {
+  "commune": "Vernayaz",
+  "site": "https://www.vernayaz.ch",
+  "lat": 46.133333333,
+  "lon": 7.033333333,
+  "pays": "CH"
+ },
+ "CH-Q68718": {
+  "commune": "Treycovagnes",
+  "site": "http://treycovagnes.ch/",
+  "lat": 46.766666666,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q68720": {
+  "commune": "Froideville",
+  "site": "http://www.froideville.ch",
+  "lat": 46.59817,
+  "lon": 6.69177,
+  "pays": "CH"
+ },
+ "CH-Q68724": {
+  "commune": "Villars-sous-Yens",
+  "site": "http://www.villars-sous-yens.ch",
+  "lat": 46.516666666,
+  "lon": 6.433333333,
+  "pays": "CH"
+ },
+ "CH-Q68733": {
+  "commune": "Curtilles",
+  "site": "https://www.curtilles.ch",
+  "lat": 46.7,
+  "lon": 6.85,
+  "pays": "CH"
+ },
+ "CH-Q68735": {
+  "commune": "Essertines-sur-Yverdon",
+  "site": "https://essertines-sur-yverdon.ch",
+  "lat": 46.716666666,
+  "lon": 6.633333333,
+  "pays": "CH"
+ },
+ "CH-Q68737": {
+  "commune": "Lussy-sur-Morges",
+  "site": "http://www.lussy-sur-morges.ch",
+  "lat": 46.5,
+  "lon": 6.45,
+  "pays": "CH"
+ },
+ "CH-Q68739": {
+  "commune": "Etagnières",
+  "site": "https://etagnieres.ch",
+  "lat": 46.6,
+  "lon": 6.616666666,
+  "pays": "CH"
+ },
+ "CH-Q68742": {
+  "commune": "Echichens",
+  "site": "https://www.echichens.ch",
+  "lat": 46.533333333,
+  "lon": 6.5,
+  "pays": "CH"
+ },
+ "CH-Q68745": {
+  "commune": "Villars-Epeney",
+  "site": "http://www.villars-epeney.ch",
+  "lat": 46.783333333,
+  "lon": 6.7,
+  "pays": "CH"
+ },
+ "CH-Q68747": {
+  "commune": "Cugy",
+  "site": "https://www.cugy-vd.ch",
+  "lat": 46.58146,
+  "lon": 6.64373,
+  "pays": "CH"
+ },
+ "CH-Q68758": {
+  "commune": "Moiry",
+  "site": "http://www.moiry.ch",
+  "lat": 46.65,
+  "lon": 6.45,
+  "pays": "CH"
+ },
+ "CH-Q68760": {
+  "commune": "Saubraz",
+  "site": "http://www.saubraz.ch",
+  "lat": 46.516666666,
+  "lon": 6.333333333,
+  "pays": "CH"
+ },
+ "CH-Q68930": {
+  "commune": "Lully",
+  "site": "http://www.lully.ch",
+  "lat": 46.5,
+  "lon": 6.466666666,
+  "pays": "CH"
+ },
+ "CH-Q68936": {
+  "commune": "Vérossaz",
+  "site": "http://www.verossaz.ch",
+  "lat": 46.216666666,
+  "lon": 6.983333333,
+  "pays": "CH"
+ },
+ "CH-Q68940": {
+  "commune": "Morrens",
+  "site": "https://www.morrens.ch/",
+  "lat": 46.583333333,
+  "lon": 6.633333333,
+  "pays": "CH"
+ },
+ "CH-Q68943": {
+  "commune": "Suchy",
+  "site": "http://www.suchy.ch",
+  "lat": 46.72132,
+  "lon": 6.60508,
+  "pays": "CH"
+ },
+ "CH-Q68946": {
+  "commune": "Saint-Oyens",
+  "site": "http://www.saint-oyens.ch",
+  "lat": 46.5,
+  "lon": 6.316666666,
+  "pays": "CH"
+ },
+ "CH-Q68956": {
+  "commune": "Martigny",
+  "site": "http://www.martigny.ch",
+  "lat": 46.1,
+  "lon": 7.072777777,
+  "pays": "CH"
+ },
+ "CH-Q69760": {
+  "commune": "Villars-sur-Glâne",
+  "site": "http://www.villars-sur-glane.ch",
+  "lat": 46.783333333,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q69786": {
+  "commune": "Rarogne",
+  "site": "https://www.raron.ch",
+  "lat": 46.31,
+  "lon": 7.8,
+  "pays": "CH"
+ },
+ "CH-Q69807": {
+  "commune": "Les Verrières",
+  "site": "https://www.lesverrieres.ch",
+  "lat": 46.9,
+  "lon": 6.483333333,
+  "pays": "CH"
+ },
+ "CH-Q69811": {
+  "commune": "Chancy",
+  "site": "http://www.chancy.ch",
+  "lat": 46.1476,
+  "lon": 5.97891,
+  "pays": "CH"
+ },
+ "CH-Q69817": {
+  "commune": "Troinex",
+  "site": "https://www.troinex.ch",
+  "lat": 46.16313,
+  "lon": 6.14745,
+  "pays": "CH"
+ },
+ "CH-Q69822": {
+  "commune": "Pregny-Chambésy",
+  "site": "http://www.pregny-chambesy.ch",
+  "lat": 46.242138888,
+  "lon": 6.143472222,
+  "pays": "CH"
+ },
+ "CH-Q69826": {
+  "commune": "Russin",
+  "site": "https://www.russin.ch",
+  "lat": 46.19387,
+  "lon": 6.01397,
+  "pays": "CH"
+ },
+ "CH-Q69832": {
+  "commune": "Puplinge",
+  "site": "http://www.puplinge.ch",
+  "lat": 46.21081,
+  "lon": 6.23218,
+  "pays": "CH"
+ },
+ "CH-Q69836": {
+  "commune": "Bellevue",
+  "site": "http://www.mairie-bellevue.ch",
+  "lat": 46.25,
+  "lon": 6.15,
+  "pays": "CH"
+ },
+ "CH-Q69839": {
+  "commune": "Presinge",
+  "site": "http://www.presinge.ch",
+  "lat": 46.2190839,
+  "lon": 6.2550748,
+  "pays": "CH"
+ },
+ "CH-Q69842": {
+  "commune": "Anières",
+  "site": "https://www.anieres.ch",
+  "lat": 46.266666666,
+  "lon": 6.216666666,
+  "pays": "CH"
+ },
+ "CH-Q70145": {
+  "commune": "Bovernier",
+  "site": "https://www.bovernier.ch",
+  "lat": 46.083333333,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q70151": {
+  "commune": "Grône",
+  "site": "https://www.grone.ch",
+  "lat": 46.25,
+  "lon": 7.45,
+  "pays": "CH"
+ },
+ "CH-Q70154": {
+  "commune": "Q70154",
+  "site": "http://www.baltschieder.ch",
+  "lat": 46.37591,
+  "lon": 7.88059,
+  "pays": "CH"
+ },
+ "CH-Q70157": {
+  "commune": "Bourg-Saint-Pierre",
+  "site": "https://www.bourg-saint-pierre.ch",
+  "lat": 45.95,
+  "lon": 7.2,
+  "pays": "CH"
+ },
+ "CH-Q70161": {
+  "commune": "Niedergesteln",
+  "site": "https://www.niedergesteln.ch",
+  "lat": 46.316666666,
+  "lon": 7.766666666,
+  "pays": "CH"
+ },
+ "CH-Q70163": {
+  "commune": "Evionnaz",
+  "site": "https://www.evionnaz.ch",
+  "lat": 46.1792,
+  "lon": 7.0225,
+  "pays": "CH"
+ },
+ "CH-Q70165": {
+  "commune": "Collombey-Muraz",
+  "site": "http://www.collombey-muraz.ch",
+  "lat": 46.266666666,
+  "lon": 6.95,
+  "pays": "CH"
+ },
+ "CH-Q70167": {
+  "commune": "Ayent",
+  "site": "http://www.ayent.ch",
+  "lat": 46.283333333,
+  "lon": 7.4,
+  "pays": "CH"
+ },
+ "CH-Q70169": {
+  "commune": "Lalden",
+  "site": "http://www.lalden.ch",
+  "lat": 46.283333333,
+  "lon": 7.9,
+  "pays": "CH"
+ },
+ "CH-Q70175": {
+  "commune": "Chapelle",
+  "site": "http://www.chapelle.ch",
+  "lat": 46.583333333,
+  "lon": 6.833333333,
+  "pays": "CH"
+ },
+ "CH-Q70178": {
+  "commune": "Chamoson",
+  "site": "https://www.chamoson.net",
+  "lat": 46.2,
+  "lon": 7.216666666,
+  "pays": "CH"
+ },
+ "CH-Q70180": {
+  "commune": "Autigny",
+  "site": "https://www.autigny.ch",
+  "lat": 46.73984,
+  "lon": 7.02746,
+  "pays": "CH"
+ },
+ "CH-Q70184": {
+  "commune": "Massongex",
+  "site": "http://www.massongex.ch",
+  "lat": 46.25,
+  "lon": 6.983333333,
+  "pays": "CH"
+ },
+ "CH-Q70188": {
+  "commune": "Rue",
+  "site": "https://www.rue.ch",
+  "lat": 46.616666666,
+  "lon": 6.816666666,
+  "pays": "CH"
+ },
+ "CH-Q70190": {
+  "commune": "Grandcour",
+  "site": "https://www.grandcour.ch",
+  "lat": 46.8718,
+  "lon": 6.9288,
+  "pays": "CH"
+ },
+ "CH-Q70192": {
+  "commune": "Cudrefin",
+  "site": "https://www.cudrefin.ch",
+  "lat": 46.95213,
+  "lon": 7.02707,
+  "pays": "CH"
+ },
+ "CH-Q70199": {
+  "commune": "Grandson",
+  "site": "https://www.grandson.ch",
+  "lat": 46.8085,
+  "lon": 6.6443,
+  "pays": "CH"
+ },
+ "CH-Q70202": {
+  "commune": "Moudon",
+  "site": "https://www.moudon.ch",
+  "lat": 46.66871,
+  "lon": 6.79743,
+  "pays": "CH"
+ },
+ "CH-Q70206": {
+  "commune": "Orsières",
+  "site": "https://www.orsieres.ch",
+  "lat": 45.97225,
+  "lon": 7.10159,
+  "pays": "CH"
+ },
+ "CH-Q68749": {
+  "commune": "Saint-Livres",
+  "site": "https://st-livres.ch",
+  "lat": 46.5095,
+  "lon": 6.38563,
+  "pays": "CH"
+ },
+ "CH-Q68752": {
+  "commune": "Mathod",
+  "site": "http://www.mathod.ch",
+  "lat": 46.766666666,
+  "lon": 6.566666666,
+  "pays": "CH"
+ },
+ "CH-Q68754": {
+  "commune": "Lovatens",
+  "site": "https://www.lovatens.ch",
+  "lat": 46.683333333,
+  "lon": 6.866666666,
+  "pays": "CH"
+ },
+ "CH-Q68756": {
+  "commune": "Lavigny",
+  "site": "http://www.lavigny.ch",
+  "lat": 46.50053,
+  "lon": 6.4081,
+  "pays": "CH"
+ },
+ "CH-Q68762": {
+  "commune": "Mont-sur-Rolle",
+  "site": "https://www.mont-sur-rolle.ch",
+  "lat": 46.466666666,
+  "lon": 6.333333333,
+  "pays": "CH"
+ },
+ "CH-Q68769": {
+  "commune": "Corban",
+  "site": "https://www.corban.ch",
+  "lat": 47.35,
+  "lon": 7.466666666,
+  "pays": "CH"
+ },
+ "CH-Q68780": {
+  "commune": "Fontenais",
+  "site": "https://www.fontenais.ch",
+  "lat": 47.4,
+  "lon": 7.083333333,
+  "pays": "CH"
+ },
+ "CH-Q68803": {
+  "commune": "Châtillon",
+  "site": "http://www.chatillon.ch",
+  "lat": 47.32911,
+  "lon": 7.34187,
+  "pays": "CH"
+ },
+ "CH-Q68819": {
+  "commune": "Cornol",
+  "site": "https://www.cornol.ch",
+  "lat": 47.4,
+  "lon": 7.166666666,
+  "pays": "CH"
+ },
+ "CH-Q68821": {
+  "commune": "Coeuve",
+  "site": "https://coeuve.ch",
+  "lat": 47.4542,
+  "lon": 7.0975,
+  "pays": "CH"
+ },
+ "CH-Q68823": {
+  "commune": "Troistorrents",
+  "site": "http://www.troistorrents.ch",
+  "lat": 46.233333333,
+  "lon": 6.916666666,
+  "pays": "CH"
+ },
+ "CH-Q68831": {
+  "commune": "Rossenges",
+  "site": "https://rossenges.ch/",
+  "lat": 46.65,
+  "lon": 6.783333333,
+  "pays": "CH"
+ },
+ "CH-Q68834": {
+  "commune": "Cuarny",
+  "site": "http://www.cuarny.ch",
+  "lat": 46.766666666,
+  "lon": 6.683333333,
+  "pays": "CH"
+ },
+ "CH-Q68836": {
+  "commune": "Vaux-sur-Morges",
+  "site": "http://www.vaux-sur-morges.ch",
+  "lat": 46.533333333,
+  "lon": 6.466666666,
+  "pays": "CH"
+ },
+ "CH-Q68838": {
+  "commune": "La Brévine",
+  "site": "https://www.labrevine.ch",
+  "lat": 46.983333333,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q68840": {
+  "commune": "Pailly",
+  "site": "https://www.pailly.ch",
+  "lat": 46.69974,
+  "lon": 6.67349,
+  "pays": "CH"
+ },
+ "CH-Q68846": {
+  "commune": "Collonges",
+  "site": "https://www.collonges.ch",
+  "lat": 46.166666666,
+  "lon": 7.033333333,
+  "pays": "CH"
+ },
+ "CH-Q68849": {
+  "commune": "Leytron",
+  "site": "http://www.leytron.ch",
+  "lat": 46.183333333,
+  "lon": 7.2,
+  "pays": "CH"
+ },
+ "CH-Q68852": {
+  "commune": "Hermenches",
+  "site": "http://www.hermenches.ch",
+  "lat": 46.633333333,
+  "lon": 6.766666666,
+  "pays": "CH"
+ },
+ "CH-Q68856": {
+  "commune": "Trient",
+  "site": "https://www.trient.ch",
+  "lat": 46.05,
+  "lon": 7.0,
+  "pays": "CH"
+ },
+ "CH-Q68861": {
+  "commune": "Fiez",
+  "site": "https://www.fiez.ch",
+  "lat": 46.833333333,
+  "lon": 6.616666666,
+  "pays": "CH"
+ },
+ "CH-Q68871": {
+  "commune": "Martigny-Combe",
+  "site": "https://www.martigny-combe.ch",
+  "lat": 46.083333333,
+  "lon": 7.05,
+  "pays": "CH"
+ },
+ "CH-Q69845": {
+  "commune": "Meinier",
+  "site": "https://www.meinier.ch",
+  "lat": 46.243,
+  "lon": 6.23511,
+  "pays": "CH"
+ },
+ "CH-Q69848": {
+  "commune": "Laconnex",
+  "site": "http://www.laconnex.ch",
+  "lat": 46.1589,
+  "lon": 6.03404,
+  "pays": "CH"
+ },
+ "CH-Q69852": {
+  "commune": "Courchapoix",
+  "site": "https://www.courchapoix.ch",
+  "lat": 47.35,
+  "lon": 7.45,
+  "pays": "CH"
+ },
+ "CH-Q69855": {
+  "commune": "Courtedoux",
+  "site": "http://www.courtedoux.ch",
+  "lat": 47.41289,
+  "lon": 7.028,
+  "pays": "CH"
+ },
+ "CH-Q69871": {
+  "commune": "Chiètres",
+  "site": "https://www.kerzers.ch",
+  "lat": 46.983333333,
+  "lon": 7.2,
+  "pays": "CH"
+ },
+ "CH-Q69885": {
+  "commune": "Greng",
+  "site": "http://www.greng.ch",
+  "lat": 46.916666666,
+  "lon": 7.1,
+  "pays": "CH"
+ },
+ "CH-Q70204": {
+  "commune": "Le Landeron",
+  "site": "https://www.landeron.ch/",
+  "lat": 47.0554,
+  "lon": 7.0691,
+  "pays": "CH"
+ },
+ "CH-Q70210": {
+  "commune": "La Sarraz",
+  "site": "https://www.lasarraz.ch",
+  "lat": 46.65798,
+  "lon": 6.50837,
+  "pays": "CH"
+ },
+ "CH-Q70214": {
+  "commune": "Rennaz",
+  "site": "http://www.rennaz.ch",
+  "lat": 46.366666666,
+  "lon": 6.916666666,
+  "pays": "CH"
+ },
+ "CH-Q70216": {
+  "commune": "Etoy",
+  "site": "https://www.etoy.ch",
+  "lat": 46.483333333,
+  "lon": 6.416666666,
+  "pays": "CH"
+ },
+ "CH-Q70219": {
+  "commune": "Rochefort",
+  "site": "https://www.rochefort.ch",
+  "lat": 46.983333333,
+  "lon": 6.816666666,
+  "pays": "CH"
+ },
+ "CH-Q70221": {
+  "commune": "Le Mont-sur-Lausanne",
+  "site": "http://www.lemontsurlausanne.ch",
+  "lat": 46.55,
+  "lon": 6.633333333,
+  "pays": "CH"
+ },
+ "CH-Q70224": {
+  "commune": "Roche",
+  "site": "http://www.roche-vd.ch",
+  "lat": 46.35,
+  "lon": 6.916666666,
+  "pays": "CH"
+ },
+ "CH-Q70227": {
+  "commune": "Ormont-Dessous",
+  "site": "https://www.ormont-dessous.ch",
+  "lat": 46.366666666,
+  "lon": 7.05,
+  "pays": "CH"
+ },
+ "CH-Q70232": {
+  "commune": "Les Bois",
+  "site": "https://www.lesbois.ch",
+  "lat": 47.183333333,
+  "lon": 6.9,
+  "pays": "CH"
+ },
+ "CH-Q70240": {
+  "commune": "Yvorne",
+  "site": "https://www.yvorne.ch",
+  "lat": 46.333333333,
+  "lon": 6.95,
+  "pays": "CH"
+ },
+ "CH-Q70243": {
+  "commune": "Jouxtens-Mézery",
+  "site": "https://www.jouxtens-mezery.ch",
+  "lat": 46.55,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q70245": {
+  "commune": "Gimel",
+  "site": "http://www.gimel.ch",
+  "lat": 46.51015,
+  "lon": 6.30658,
+  "pays": "CH"
+ },
+ "CH-Q70248": {
+  "commune": "Paudex",
+  "site": "http://www.paudex.ch",
+  "lat": 46.50837,
+  "lon": 6.67369,
+  "pays": "CH"
+ },
+ "CH-Q70250": {
+  "commune": "Lavey-Morcles",
+  "site": "http://www.lavey.ch",
+  "lat": 46.2,
+  "lon": 7.033333333,
+  "pays": "CH"
+ },
+ "CH-Q70254": {
+  "commune": "Romanel-sur-Lausanne",
+  "site": "http://www.romanel-sur-lausanne.ch",
+  "lat": 46.566666666,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q70257": {
+  "commune": "Longirod",
+  "site": "http://www.longirod.ch",
+  "lat": 46.5,
+  "lon": 6.266666666,
+  "pays": "CH"
+ },
+ "CH-Q70260": {
+  "commune": "Féchy",
+  "site": "https://www.fechy.ch",
+  "lat": 46.483333333,
+  "lon": 6.366666666,
+  "pays": "CH"
+ },
+ "CH-Q69194": {
+  "commune": "Simplon",
+  "site": "https://gemeinde-simplon.ch",
+  "lat": 46.2,
+  "lon": 8.05,
+  "pays": "CH"
+ },
+ "CH-Q69200": {
+  "commune": "Avully",
+  "site": "https://www.avully.ch",
+  "lat": 46.16747,
+  "lon": 5.9985,
+  "pays": "CH"
+ },
+ "CH-Q69245": {
+  "commune": "Cologny",
+  "site": "http://www.cologny.ch",
+  "lat": 46.216666666,
+  "lon": 6.183333333,
+  "pays": "CH"
+ },
+ "CH-Q69252": {
+  "commune": "Épalinges",
+  "site": "http://www.epalinges.ch",
+  "lat": 46.55,
+  "lon": 6.666666666,
+  "pays": "CH"
+ },
+ "CH-Q69577": {
+  "commune": "Isérables",
+  "site": "https://iserables.ch",
+  "lat": 46.164466666,
+  "lon": 7.243383333,
+  "pays": "CH"
+ },
+ "CH-Q69579": {
+  "commune": "Grimisuat",
+  "site": "https://www.grimisuat.ch",
+  "lat": 46.266666666,
+  "lon": 7.383333333,
+  "pays": "CH"
+ },
+ "CH-Q69583": {
+  "commune": "Jongny",
+  "site": "http://www.jongny.ch",
+  "lat": 46.48761,
+  "lon": 6.84659,
+  "pays": "CH"
+ },
+ "CH-Q69587": {
+  "commune": "Veyrier",
+  "site": "http://www.veyrier.ch",
+  "lat": 46.166666666,
+  "lon": 6.183333333,
+  "pays": "CH"
+ },
+ "CH-Q69590": {
+  "commune": "Loèche",
+  "site": "https://leuk.ch",
+  "lat": 46.316666666,
+  "lon": 7.633333333,
+  "pays": "CH"
+ },
+ "CH-Q69600": {
+  "commune": "Gruyères",
+  "site": "https://www.gruyeres.ch",
+  "lat": 46.583611,
+  "lon": 7.081944,
+  "pays": "CH"
+ },
+ "CH-Q69610": {
+  "commune": "Leysin",
+  "site": "http://www.leysin.ch",
+  "lat": 46.333333333,
+  "lon": 7.0,
+  "pays": "CH"
+ },
+ "CH-Q69035": {
+  "commune": "Chêne-Bourg",
+  "site": "http://www.chene-bourg.ch",
+  "lat": 46.19737,
+  "lon": 6.19704,
+  "pays": "CH"
+ },
+ "CH-Q69037": {
+  "commune": "Collonge-Bellerive",
+  "site": "https://www.collonge-bellerive.ch",
+  "lat": 46.25,
+  "lon": 6.2,
+  "pays": "CH"
+ },
+ "CH-Q70297": {
+  "commune": "Châtillon",
+  "site": "https://www.chatillon-broye.ch",
+  "lat": 46.833056,
+  "lon": 6.825833,
+  "pays": "CH"
+ },
+ "CH-Q70302": {
+  "commune": "Cugy",
+  "site": "https://cugy-fr.ch",
+  "lat": 46.814722,
+  "lon": 6.890833,
+  "pays": "CH"
+ },
+ "CH-Q70304": {
+  "commune": "Saas-Balen",
+  "site": "http://gemeinde-saas-balen.ch",
+  "lat": 46.133333333,
+  "lon": 7.916666666,
+  "pays": "CH"
+ },
+ "CH-Q70308": {
+  "commune": "Cortaillod",
+  "site": "https://cortaillod.ch",
+  "lat": 46.94399,
+  "lon": 6.84793,
+  "pays": "CH"
+ },
+ "CH-Q70317": {
+  "commune": "Salquenen",
+  "site": "https://www.salgesch.ch",
+  "lat": 46.3,
+  "lon": 7.566666666,
+  "pays": "CH"
+ },
+ "CH-Q70321": {
+  "commune": "Riederalp",
+  "site": "https://www.gemeinde-riederalp.ch",
+  "lat": 46.383333333,
+  "lon": 8.033333333,
+  "pays": "CH"
+ },
+ "CH-Q70323": {
+  "commune": "Nuvilly",
+  "site": "https://www.nuvilly.ch",
+  "lat": 46.7825,
+  "lon": 6.831111,
+  "pays": "CH"
+ },
+ "CH-Q70332": {
+  "commune": "Romanel-sur-Morges",
+  "site": "https://www.romanel-sur-morges.ch/",
+  "lat": 46.55,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q70336": {
+  "commune": "Anniviers",
+  "site": "https://www.anniviers.org",
+  "lat": 46.2,
+  "lon": 7.583333333,
+  "pays": "CH"
+ },
+ "CH-Q70343": {
+  "commune": "Vallon",
+  "site": "http://www.vallon.ch",
+  "lat": 46.884722,
+  "lon": 6.953611,
+  "pays": "CH"
+ },
+ "CH-Q70347": {
+  "commune": "Ernen",
+  "site": "https://www.ernen.ch",
+  "lat": 46.4,
+  "lon": 8.15,
+  "pays": "CH"
+ },
+ "CH-Q70349": {
+  "commune": "Staldenried",
+  "site": "http://www.staldenried.ch",
+  "lat": 46.216666666,
+  "lon": 7.866666666,
+  "pays": "CH"
+ },
+ "CH-Q70359": {
+  "commune": "Zeneggen",
+  "site": "https://www.zeneggen.ch/",
+  "lat": 46.266666666,
+  "lon": 7.833333333,
+  "pays": "CH"
+ },
+ "CH-Q70361": {
+  "commune": "Lens",
+  "site": "https://www.lens.ch",
+  "lat": 46.280555555,
+  "lon": 7.447222222,
+  "pays": "CH"
+ },
+ "CH-Q70363": {
+  "commune": "Lax",
+  "site": "http://www.lax.ch",
+  "lat": 46.383333333,
+  "lon": 8.116666666,
+  "pays": "CH"
+ },
+ "CH-Q70671": {
+  "commune": "Romainmôtier-Envy",
+  "site": "http://www.romainmotier.ch",
+  "lat": 46.7,
+  "lon": 6.466666666,
+  "pays": "CH"
+ },
+ "CH-Q70673": {
+  "commune": "Treytorrens",
+  "site": "https://www.treytorrens.ch",
+  "lat": 46.766666666,
+  "lon": 6.8,
+  "pays": "CH"
+ },
+ "CH-Q70675": {
+  "commune": "Pompaples",
+  "site": "http://www.pompaples.ch",
+  "lat": 46.666666666,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q70679": {
+  "commune": "Missy",
+  "site": "https://www.missy.ch",
+  "lat": 46.87618,
+  "lon": 6.97383,
+  "pays": "CH"
+ },
+ "CH-Q70685": {
+  "commune": "Rovray",
+  "site": "http://www.rovray.ch",
+  "lat": 46.78887,
+  "lon": 6.76668,
+  "pays": "CH"
+ },
+ "CH-Q70687": {
+  "commune": "Grandevent",
+  "site": "http://www.grandevent.ch",
+  "lat": 46.833333333,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q70689": {
+  "commune": "Valbroye",
+  "site": "http://www.valbroye.ch",
+  "lat": 46.76306,
+  "lon": 6.886943,
+  "pays": "CH"
+ },
+ "CH-Q70701": {
+  "commune": "Jorat-Menthue",
+  "site": "http://www.jorat-menthue.ch",
+  "lat": 46.65,
+  "lon": 6.716667,
+  "pays": "CH"
+ },
+ "CH-Q70704": {
+  "commune": "Mont-Noble",
+  "site": "https://www.mont-noble.ch",
+  "lat": 46.23,
+  "lon": 7.428877,
+  "pays": "CH"
+ },
+ "CH-Q70706": {
+  "commune": "Vully-les-Lacs",
+  "site": "https://www.vully-les-lacs.ch",
+  "lat": 46.924169444,
+  "lon": 7.023336111,
+  "pays": "CH"
+ },
+ "CH-Q70710": {
+  "commune": "Saillon",
+  "site": "https://www.saillon.ch",
+  "lat": 46.166666666,
+  "lon": 7.183333333,
+  "pays": "CH"
+ },
+ "CH-Q70712": {
+  "commune": "Bürchen",
+  "site": "https://gemeinde.buerchen.ch",
+  "lat": 46.266666666,
+  "lon": 7.816666666,
+  "pays": "CH"
+ },
+ "CH-Q70714": {
+  "commune": "Echallens",
+  "site": "http://www.echallens.ch",
+  "lat": 46.633333333,
+  "lon": 6.633333333,
+  "pays": "CH"
+ },
+ "CH-Q70716": {
+  "commune": "Fieschertal",
+  "site": "http://www.fieschertal.ch",
+  "lat": 46.5,
+  "lon": 8.133333333,
+  "pays": "CH"
+ },
+ "CH-Q70726": {
+  "commune": "Tévenon",
+  "site": "https://www.villars-burquin.ch/",
+  "lat": 46.846671,
+  "lon": 6.625556,
+  "pays": "CH"
+ },
+ "CH-Q69282": {
+  "commune": "Vich",
+  "site": "https://www.vich.ch",
+  "lat": 46.433333333,
+  "lon": 6.25,
+  "pays": "CH"
+ },
+ "CH-Q69285": {
+  "commune": "Grens",
+  "site": "http://www.grens.ch",
+  "lat": 46.39377,
+  "lon": 6.19131,
+  "pays": "CH"
+ },
+ "CH-Q69287": {
+  "commune": "Eysins",
+  "site": "http://www.eysins.ch",
+  "lat": 46.383333333,
+  "lon": 6.2,
+  "pays": "CH"
+ },
+ "CH-Q69305": {
+  "commune": "Täsch",
+  "site": "https://www.gemeinde-taesch.ch",
+  "lat": 46.066666666,
+  "lon": 7.766666666,
+  "pays": "CH"
+ },
+ "CH-Q69312": {
+  "commune": "Tannay",
+  "site": "http://www.tannay.ch",
+  "lat": 46.3,
+  "lon": 6.183333333,
+  "pays": "CH"
+ },
+ "CH-Q69324": {
+  "commune": "Signy-Avenex",
+  "site": "http://www.signy-avenex.ch",
+  "lat": 46.389849444,
+  "lon": 6.197359722,
+  "pays": "CH"
+ },
+ "CH-Q69329": {
+  "commune": "Mies",
+  "site": "http://www.mies.ch",
+  "lat": 46.3,
+  "lon": 6.166666666,
+  "pays": "CH"
+ },
+ "CH-Q69331": {
+  "commune": "Founex",
+  "site": "https://www.founex.ch/",
+  "lat": 46.33644,
+  "lon": 6.18506,
+  "pays": "CH"
+ },
+ "CH-Q68869": {
+  "commune": "Clos du Doubs",
+  "site": "https://closdudoubs.ch",
+  "lat": 47.35,
+  "lon": 7.15,
+  "pays": "CH"
+ },
+ "CH-Q68873": {
+  "commune": "Henniez",
+  "site": "http://www.commune-henniez.ch",
+  "lat": 46.75,
+  "lon": 6.883333333,
+  "pays": "CH"
+ },
+ "CH-Q68875": {
+  "commune": "Démoret",
+  "site": "https://www.demoret.ch",
+  "lat": 46.75,
+  "lon": 6.75,
+  "pays": "CH"
+ },
+ "CH-Q68877": {
+  "commune": "Finhaut",
+  "site": "https://www.finhaut.ch",
+  "lat": 46.083,
+  "lon": 6.9767,
+  "pays": "CH"
+ },
+ "CH-Q68879": {
+  "commune": "Trey",
+  "site": "https://www.trey.ch",
+  "lat": 46.766666666,
+  "lon": 6.916666666,
+  "pays": "CH"
+ },
+ "CH-Q68883": {
+  "commune": "Villars-Sainte-Croix",
+  "site": "http://www.villars-sainte-croix.ch",
+  "lat": 46.566666666,
+  "lon": 6.566666666,
+  "pays": "CH"
+ },
+ "CH-Q68889": {
+  "commune": "Vouvry",
+  "site": "https://www.vouvry.ch",
+  "lat": 46.333333333,
+  "lon": 6.883333333,
+  "pays": "CH"
+ },
+ "CH-Q68892": {
+  "commune": "Daillens",
+  "site": "https://www.daillens.ch",
+  "lat": 46.616666666,
+  "lon": 6.55,
+  "pays": "CH"
+ },
+ "CH-Q68896": {
+  "commune": "Dompierre",
+  "site": "http://www.dompierre-vd.ch",
+  "lat": 46.71129,
+  "lon": 6.88008,
+  "pays": "CH"
+ },
+ "CH-Q68899": {
+  "commune": "Liddes",
+  "site": "https://www.liddes.ch",
+  "lat": 45.983333333,
+  "lon": 7.183333333,
+  "pays": "CH"
+ },
+ "CH-Q68902": {
+  "commune": "Dizy",
+  "site": "http://www.dizy.ch",
+  "lat": 46.633333333,
+  "lon": 6.5,
+  "pays": "CH"
+ },
+ "CH-Q68904": {
+  "commune": "Ropraz",
+  "site": "http://www.ropraz.ch",
+  "lat": 46.61099,
+  "lon": 6.75373,
+  "pays": "CH"
+ },
+ "CH-Q68908": {
+  "commune": "Ogens",
+  "site": "https://www.ogens.ch",
+  "lat": 46.716666666,
+  "lon": 6.716666666,
+  "pays": "CH"
+ },
+ "CH-Q68910": {
+  "commune": "Vuarrens",
+  "site": "https://www.vuarrens.ch",
+  "lat": 46.683333333,
+  "lon": 6.65,
+  "pays": "CH"
+ },
+ "CH-Q68912": {
+  "commune": "Salvan",
+  "site": "https://www.salvan.ch",
+  "lat": 46.116666666,
+  "lon": 7.016666666,
+  "pays": "CH"
+ },
+ "CH-Q68915": {
+  "commune": "Fey",
+  "site": "http://www.fey-vd.ch",
+  "lat": 46.67289,
+  "lon": 6.68008,
+  "pays": "CH"
+ },
+ "CH-Q68917": {
+  "commune": "Orny",
+  "site": "https://www.orny.ch",
+  "lat": 46.6684,
+  "lon": 6.52691,
+  "pays": "CH"
+ },
+ "CH-Q69889": {
+  "commune": "Albinen",
+  "site": "https://www.albinen.ch",
+  "lat": 46.333333333,
+  "lon": 7.633333333,
+  "pays": "CH"
+ },
+ "CH-Q69905": {
+  "commune": "Kleinbösingen",
+  "site": "http://www.kleinboesingen.ch",
+  "lat": 46.9,
+  "lon": 7.2,
+  "pays": "CH"
+ },
+ "CH-Q69918": {
+  "commune": "Le Pâquier",
+  "site": "http://www.lepaquier.ch",
+  "lat": 46.594277777,
+  "lon": 7.055194444,
+  "pays": "CH"
+ },
+ "CH-Q69924": {
+  "commune": "Ederswiler",
+  "site": "https://ederswiler.ch/",
+  "lat": 47.416666666,
+  "lon": 7.333333333,
+  "pays": "CH"
+ },
+ "CH-Q69928": {
+  "commune": "Grangettes",
+  "site": "https://grangettes-pres-romont.ch",
+  "lat": 46.683333333,
+  "lon": 6.966666666,
+  "pays": "CH"
+ },
+ "CH-Q69935": {
+  "commune": "Courchavon",
+  "site": "https://www.courchavon-mormont.ch",
+  "lat": 47.433333333,
+  "lon": 7.05,
+  "pays": "CH"
+ },
+ "CH-Q69938": {
+  "commune": "Ried bei Kerzers",
+  "site": "http://www.ried.ch",
+  "lat": 46.96335,
+  "lon": 7.18105,
+  "pays": "CH"
+ },
+ "CH-Q69942": {
+  "commune": "Boécourt",
+  "site": "https://www.boecourt.ch/",
+  "lat": 47.35,
+  "lon": 7.216666666,
+  "pays": "CH"
+ },
+ "CH-Q70262": {
+  "commune": "La Tène",
+  "site": "http://www.commune-la-tene.ch/",
+  "lat": 47.011111111,
+  "lon": 7.005555555,
+  "pays": "CH"
+ },
+ "CH-Q70311": {
+  "commune": "Fétigny",
+  "site": "https://www.fetigny.ch",
+  "lat": 46.796111,
+  "lon": 6.914444,
+  "pays": "CH"
+ },
+ "CH-Q70383": {
+  "commune": "Gilly",
+  "site": "https://www.gilly.ch",
+  "lat": 46.45,
+  "lon": 6.3,
+  "pays": "CH"
+ },
+ "CH-Q70387": {
+  "commune": "Visperterminen",
+  "site": "http://www.visperterminen.ch",
+  "lat": 46.25,
+  "lon": 7.9,
+  "pays": "CH"
+ },
+ "CH-Q70389": {
+  "commune": "Duillier",
+  "site": "https://www.duillier.ch",
+  "lat": 46.416666666,
+  "lon": 6.233333333,
+  "pays": "CH"
+ },
+ "CH-Q70391": {
+  "commune": "Eischoll",
+  "site": "https://www.eischoll.ch",
+  "lat": 46.266666666,
+  "lon": 7.766666666,
+  "pays": "CH"
+ },
+ "CH-Q70393": {
+  "commune": "Port-Valais",
+  "site": "https://www.port-valais.ch/",
+  "lat": 46.36763,
+  "lon": 6.85829,
+  "pays": "CH"
+ },
+ "CH-Q70395": {
+  "commune": "Saint-Martin",
+  "site": "http://www.saint-martin.ch",
+  "lat": 46.166666666,
+  "lon": 7.433333333,
+  "pays": "CH"
+ },
+ "CH-Q70397": {
+  "commune": "Montet",
+  "site": "http://www.montet-glane.ch",
+  "lat": 46.65,
+  "lon": 6.816666666,
+  "pays": "CH"
+ },
+ "CH-Q70403": {
+  "commune": "Saint-Aubin",
+  "site": "http://www.st-aubin.ch",
+  "lat": 46.89,
+  "lon": 6.980556,
+  "pays": "CH"
+ },
+ "CH-Q70411": {
+  "commune": "Les Enfers",
+  "site": "https://lesenfers.ch",
+  "lat": 47.2885,
+  "lon": 7.0471,
+  "pays": "CH"
+ },
+ "CH-Q70414": {
+  "commune": "Soyhières",
+  "site": "https://www.soyhieres.ch",
+  "lat": 47.4,
+  "lon": 7.366666666,
+  "pays": "CH"
+ },
+ "CH-Q70418": {
+  "commune": "Châtonnaye",
+  "site": "https://www.chatonnaye.ch/",
+  "lat": 46.75,
+  "lon": 6.933333333,
+  "pays": "CH"
+ },
+ "CH-Q70424": {
+  "commune": "Saint-Blaise",
+  "site": "https://www.saint-blaise.ch",
+  "lat": 47.0131,
+  "lon": 6.9864,
+  "pays": "CH"
+ },
+ "CH-Q70427": {
+  "commune": "Massonnens",
+  "site": "http://www.massonnens.ch",
+  "lat": 46.7,
+  "lon": 6.966666666,
+  "pays": "CH"
+ },
+ "CH-Q70731": {
+  "commune": "Montilliez",
+  "site": "http://www.montilliez.ch",
+  "lat": 46.65,
+  "lon": 6.666666666,
+  "pays": "CH"
+ },
+ "CH-Q70734": {
+  "commune": "Oron",
+  "site": "https://www.oron.ch",
+  "lat": 46.566666666,
+  "lon": 6.833333333,
+  "pays": "CH"
+ },
+ "CH-Q70736": {
+  "commune": "Chalais",
+  "site": "https://www.chalais.ch",
+  "lat": 46.266666666,
+  "lon": 7.5,
+  "pays": "CH"
+ },
+ "CH-Q70741": {
+  "commune": "Goumoëns",
+  "site": "https://www.goumoens.ch",
+  "lat": 46.65,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q807": {
+  "commune": "Lausanne",
+  "site": "https://www.lausanne.ch/",
+  "lat": 46.533333333,
+  "lon": 6.633333333,
+  "pays": "CH"
+ },
+ "CH-Q17310488": {
+  "commune": "Belmont-Broye",
+  "site": "https://www.belmont-broye.ch",
+  "lat": 46.866665,
+  "lon": 7.011674,
+  "pays": "CH"
+ },
+ "CH-Q19544878": {
+  "commune": "Jorat-Mézières",
+  "site": "http://www.jorat-mezieres.ch/",
+  "lat": 46.595843,
+  "lon": 6.770271,
+  "pays": "CH"
+ },
+ "CH-Q19843359": {
+  "commune": "Mont-Vully",
+  "site": "http://mont-vully.ch/",
+  "lat": 46.961941666,
+  "lon": 7.112505555,
+  "pays": "CH"
+ },
+ "CH-Q19843360": {
+  "commune": "Gibloux",
+  "site": "https://www.commune-gibloux.ch",
+  "lat": 46.720555555,
+  "lon": 7.064444444,
+  "pays": "CH"
+ },
+ "CH-Q20012496": {
+  "commune": "Grolley-Ponthaux",
+  "site": "https://grolley-ponthaux.ch/",
+  "lat": 46.833333333,
+  "lon": 7.066666666,
+  "pays": "CH"
+ },
+ "CH-Q22490623": {
+  "commune": "Cheyres-Châbles",
+  "site": "http://www.cheyres-chables.ch",
+  "lat": 46.81063,
+  "lon": 6.78809,
+  "pays": "CH"
+ },
+ "CH-Q26836831": {
+  "commune": "Goms",
+  "site": "https://www.gemeinde-goms.ch",
+  "lat": 46.483326,
+  "lon": 8.249993,
+  "pays": "CH"
+ },
+ "CH-Q28035756": {
+  "commune": "Estavayer",
+  "site": "https://www.estavayer.ch",
+  "lat": 46.850002777,
+  "lon": 6.847227777,
+  "pays": "CH"
+ },
+ "CH-Q30743849": {
+  "commune": "La Grande Béroche",
+  "site": "https://www.lagrandeberoche.ch/",
+  "lat": 46.90675,
+  "lon": 6.763305555,
+  "pays": "CH"
+ },
+ "CH-Q59925980": {
+  "commune": "Villaz",
+  "site": "https://www.communevillaz.ch/",
+  "lat": 46.719998,
+  "lon": 6.956669,
+  "pays": "CH"
+ },
+ "CH-Q65963837": {
+  "commune": "Prez",
+  "site": "https://prez.ch",
+  "lat": 46.785,
+  "lon": 7.013055,
+  "pays": "CH"
+ },
+ "CH-Q70017": {
+  "commune": "Suscévaz",
+  "site": "http://www.suscevaz.ch",
+  "lat": 46.766666666,
+  "lon": 6.583333333,
+  "pays": "CH"
+ },
+ "CH-Q69290": {
+  "commune": "Genolier",
+  "site": "http://www.genolier.ch",
+  "lat": 46.433333333,
+  "lon": 6.216666666,
+  "pays": "CH"
+ },
+ "CH-Q69293": {
+  "commune": "Prangins",
+  "site": "https://www.prangins.ch",
+  "lat": 46.4,
+  "lon": 6.25,
+  "pays": "CH"
+ },
+ "CH-Q69300": {
+  "commune": "Gland",
+  "site": "https://gland.ch",
+  "lat": 46.416666666,
+  "lon": 6.266666666,
+  "pays": "CH"
+ },
+ "CH-Q69309": {
+  "commune": "La Rippe",
+  "site": "https://www.larippe.ch",
+  "lat": 46.383333333,
+  "lon": 6.15,
+  "pays": "CH"
+ },
+ "CH-Q69315": {
+  "commune": "Givrins",
+  "site": "https://www.givrins.ch",
+  "lat": 46.433333333,
+  "lon": 6.2,
+  "pays": "CH"
+ },
+ "CH-Q69318": {
+  "commune": "Trélex",
+  "site": "https://www.trelex.ch",
+  "lat": 46.416666666,
+  "lon": 6.2,
+  "pays": "CH"
+ },
+ "CH-Q69335": {
+  "commune": "Saint-Cergue",
+  "site": "https://www.st-cergue.ch/",
+  "lat": 46.45,
+  "lon": 6.15,
+  "pays": "CH"
+ },
+ "CH-Q69345": {
+  "commune": "Neuchâtel",
+  "site": "https://www.neuchatelville.ch/",
+  "lat": 46.990277777,
+  "lon": 6.930555555,
+  "pays": "CH"
+ },
+ "CH-Q69354": {
+  "commune": "Montreux",
+  "site": "https://www.montreux.ch",
+  "lat": 46.435,
+  "lon": 6.9125,
+  "pays": "CH"
+ },
+ "CH-Q69364": {
+  "commune": "Carouge",
+  "site": "https://www.carouge.ch",
+  "lat": 46.18166,
+  "lon": 6.14037,
+  "pays": "CH"
+ },
+ "CH-Q69632": {
+  "commune": "Münster-Geschinen",
+  "site": "http://www.muenster-geschinen.ch",
+  "lat": 46.483333333,
+  "lon": 8.25,
+  "pays": "CH"
+ },
+ "CH-Q69693": {
+  "commune": "Saas-Fee",
+  "site": "https://www.3906.ch",
+  "lat": 46.109722222,
+  "lon": 7.929166666,
+  "pays": "CH"
+ },
+ "CH-Q69697": {
+  "commune": "Lutry",
+  "site": "https://www.lutry.ch",
+  "lat": 46.51508,
+  "lon": 6.69902,
+  "pays": "CH"
+ },
+ "CH-Q69714": {
+  "commune": "Grand-Saconnex",
+  "site": "https://www.grand-saconnex.ch",
+  "lat": 46.233333333,
+  "lon": 6.116666666,
+  "pays": "CH"
+ },
+ "CH-Q69721": {
+  "commune": "La Tour-de-Peilz",
+  "site": "https://www.la-tour-de-peilz.ch",
+  "lat": 46.45,
+  "lon": 6.866666666,
+  "pays": "CH"
+ },
+ "CH-Q69738": {
+  "commune": "Pully",
+  "site": "http://www.pully.ch",
+  "lat": 46.516666666,
+  "lon": 6.666666666,
+  "pays": "CH"
+ },
+ "CH-Q69972": {
+  "commune": "Villeneuve",
+  "site": "https://www.villeneuve.ch",
+  "lat": 46.396388888,
+  "lon": 6.925,
+  "pays": "CH"
+ },
+ "CH-Q69976": {
+  "commune": "Les Genevez",
+  "site": "https://www.lesgenevez.ch",
+  "lat": 47.25,
+  "lon": 7.133333333,
+  "pays": "CH"
+ },
+ "CH-Q69986": {
+  "commune": "Chippis",
+  "site": "http://www.chippis.ch",
+  "lat": 46.283333333,
+  "lon": 7.533333333,
+  "pays": "CH"
+ },
+ "CH-Q69988": {
+  "commune": "Guttet-Feschel",
+  "site": "https://www.guttet-feschel.ch",
+  "lat": 46.316666666,
+  "lon": 7.65,
+  "pays": "CH"
+ },
+ "CH-Q70000": {
+  "commune": "Rougemont",
+  "site": "https://rougemont.ch",
+  "lat": 46.5004,
+  "lon": 7.20939,
+  "pays": "CH"
+ },
+ "CH-Q70005": {
+  "commune": "Noville",
+  "site": "https://www.noville.ch",
+  "lat": 46.383333333,
+  "lon": 6.9,
+  "pays": "CH"
+ },
+ "CH-Q70048": {
+  "commune": "Vucherens",
+  "site": "http://www.vucherens.ch",
+  "lat": 46.616666666,
+  "lon": 6.8,
+  "pays": "CH"
+ },
+ "CH-Q70432": {
+  "commune": "Hauterive",
+  "site": "https://hauterive.ne.ch",
+  "lat": 47.016666666,
+  "lon": 6.966666666,
+  "pays": "CH"
+ },
+ "CH-Q70434": {
+  "commune": "Saint-Martin",
+  "site": "http://www.saint-martin-fr.ch",
+  "lat": 46.583333333,
+  "lon": 6.866666666,
+  "pays": "CH"
+ },
+ "CH-Q70436": {
+  "commune": "La Chaux-du-Milieu",
+  "site": "https://www.chaux-du-milieu.ch",
+  "lat": 47.016666666,
+  "lon": 6.7,
+  "pays": "CH"
+ },
+ "CH-Q70438": {
+  "commune": "Auboranges",
+  "site": "https://www.auboranges.ch",
+  "lat": 46.583333333,
+  "lon": 6.8,
+  "pays": "CH"
+ },
+ "CH-Q70450": {
+  "commune": "Provence",
+  "site": "https://www.provence.ch",
+  "lat": 46.90124,
+  "lon": 6.68415,
+  "pays": "CH"
+ },
+ "CH-Q70452": {
+  "commune": "Ursy",
+  "site": "https://www.ursy.ch",
+  "lat": 46.633333333,
+  "lon": 6.833333333,
+  "pays": "CH"
+ },
+ "CH-Q70454": {
+  "commune": "Billens-Hennens",
+  "site": "http://www.billens-hennens.ch",
+  "lat": 46.683333333,
+  "lon": 6.9,
+  "pays": "CH"
+ },
+ "CH-Q70456": {
+  "commune": "Le Cerneux-Péquignot",
+  "site": "https://www.cerneux-pequignot.ch",
+  "lat": 47.016666666,
+  "lon": 6.666666666,
+  "pays": "CH"
+ },
+ "CH-Q70479": {
+  "commune": "Cornaux",
+  "site": "http://cornaux.ne.ch",
+  "lat": 47.038740555,
+  "lon": 7.019946111,
+  "pays": "CH"
+ },
+ "CH-Q70481": {
+  "commune": "Ecublens",
+  "site": "http://www.ecublens-fr.ch",
+  "lat": 46.61534,
+  "lon": 6.80704,
+  "pays": "CH"
+ },
+ "CH-Q70490": {
+  "commune": "Juriens",
+  "site": "https://www.juriens.ch",
+  "lat": 46.683333333,
+  "lon": 6.45,
+  "pays": "CH"
+ },
+ "CH-Q70493": {
+  "commune": "Lully",
+  "site": "http://www.lully-fr.ch",
+  "lat": 46.833333333,
+  "lon": 6.844722222,
+  "pays": "CH"
+ },
+ "CH-Q70498": {
+  "commune": "Vuitebœuf",
+  "site": "http://www.vuiteboeuf.ch",
+  "lat": 46.808066666,
+  "lon": 6.549165,
+  "pays": "CH"
+ },
+ "CH-Q70501": {
+  "commune": "Valeyres-sous-Rances",
+  "site": "https://www.valeyres-sous-rances.ch",
+  "lat": 46.75,
+  "lon": 6.533333333,
+  "pays": "CH"
+ },
+ "CH-Q70505": {
+  "commune": "Rances",
+  "site": "https://www.rances.ch",
+  "lat": 46.76587,
+  "lon": 6.50753,
+  "pays": "CH"
+ },
+ "CH-Q70511": {
+  "commune": "La Baroche",
+  "site": "https://baroche.ch",
+  "lat": 47.416666666,
+  "lon": 7.166666666,
+  "pays": "CH"
+ },
+ "CH-Q70515": {
+  "commune": "Rivaz",
+  "site": "https://www.rivaz.ch",
+  "lat": 46.476388888,
+  "lon": 6.778611111,
+  "pays": "CH"
+ },
+ "CH-Q70519": {
+  "commune": "Brot-Plamboz",
+  "site": "http://www.brot-plamboz.ch",
+  "lat": 46.966666666,
+  "lon": 6.733333333,
+  "pays": "CH"
+ },
+ "CH-Q70525": {
+  "commune": "Eclépens",
+  "site": "https://www.eclepens.ch",
+  "lat": 46.65,
+  "lon": 6.533333333,
+  "pays": "CH"
+ },
+ "CH-Q70526": {
+  "commune": "Val-de-Travers",
+  "site": "https://val-de-travers.ch",
+  "lat": 46.9,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q70533": {
+  "commune": "Senarclens",
+  "site": "https://senarclens.ch/",
+  "lat": 46.6,
+  "lon": 6.483333333,
+  "pays": "CH"
+ },
+ "CH-Q70541": {
+  "commune": "Croy",
+  "site": "http://www.croy.ch",
+  "lat": 46.69384,
+  "lon": 6.47567,
+  "pays": "CH"
+ },
+ "CH-Q70561": {
+  "commune": "Orges",
+  "site": "https://www.orges.ch/",
+  "lat": 46.816666666,
+  "lon": 6.583333333,
+  "pays": "CH"
+ },
+ "CH-Q70563": {
+  "commune": "Prévonloup",
+  "site": "http://www.prevonloup.ch",
+  "lat": 46.7,
+  "lon": 6.883333333,
+  "pays": "CH"
+ },
+ "CH-Q70565": {
+  "commune": "Forel",
+  "site": "http://www.forel.ch",
+  "lat": 46.53788,
+  "lon": 6.76288,
+  "pays": "CH"
+ },
+ "CH-Q70570": {
+  "commune": "Villars-le-Comte",
+  "site": "http://www.villars-le-comte.ch",
+  "lat": 46.716666666,
+  "lon": 6.8,
+  "pays": "CH"
+ },
+ "CH-Q70572": {
+  "commune": "Mauraz",
+  "site": "http://www.mauraz.ch",
+  "lat": 46.6,
+  "lon": 6.416666666,
+  "pays": "CH"
+ },
+ "CH-Q70032": {
+  "commune": "Saas-Grund",
+  "site": "http://www.saas-grund.ch",
+  "lat": 46.116666666,
+  "lon": 7.933333333,
+  "pays": "CH"
+ },
+ "CH-Q70042": {
+  "commune": "Courtepin",
+  "site": "https://www.courtepin.ch",
+  "lat": 46.866666666,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q70046": {
+  "commune": "Ursins",
+  "site": "https://www.ursins.ch",
+  "lat": 46.733333333,
+  "lon": 6.666666666,
+  "pays": "CH"
+ },
+ "CH-Q70063": {
+  "commune": "Bourrignon",
+  "site": "http://www.bourrignon.ch",
+  "lat": 47.4,
+  "lon": 7.25,
+  "pays": "CH"
+ },
+ "CH-Q70065": {
+  "commune": "Tartegnin",
+  "site": "https://www.tartegnin.ch",
+  "lat": 46.4668,
+  "lon": 6.3157,
+  "pays": "CH"
+ },
+ "CH-Q70097": {
+  "commune": "Grächen",
+  "site": "http://www.gemeinde-graechen.ch",
+  "lat": 46.166666666,
+  "lon": 7.816666666,
+  "pays": "CH"
+ },
+ "CH-Q69333": {
+  "commune": "Le Vaud",
+  "site": "http://www.levaud.ch",
+  "lat": 46.477480555,
+  "lon": 6.233669444,
+  "pays": "CH"
+ },
+ "CH-Q69337": {
+  "commune": "Gingins",
+  "site": "https://www.gingins.ch",
+  "lat": 46.416666666,
+  "lon": 6.183333333,
+  "pays": "CH"
+ },
+ "CH-Q69398": {
+  "commune": "Tolochenaz",
+  "site": "http://www.tolochenaz.ch",
+  "lat": 46.5,
+  "lon": 6.466666666,
+  "pays": "CH"
+ },
+ "CH-Q69403": {
+  "commune": "Ependes",
+  "site": "https://www.ependesvd.ch",
+  "lat": 46.74483,
+  "lon": 6.60268,
+  "pays": "CH"
+ },
+ "CH-Q69410": {
+  "commune": "Céligny",
+  "site": "https://www.celigny.ch",
+  "lat": 46.35,
+  "lon": 6.2,
+  "pays": "CH"
+ },
+ "CH-Q69451": {
+  "commune": "Satigny",
+  "site": "https://www.satigny.ch/",
+  "lat": 46.21406,
+  "lon": 6.03683,
+  "pays": "CH"
+ },
+ "CH-Q69716": {
+  "commune": "Ecublens",
+  "site": "http://www.ecublens.ch",
+  "lat": 46.52758,
+  "lon": 6.56052,
+  "pays": "CH"
+ },
+ "CH-Q69745": {
+  "commune": "Renens",
+  "site": "https://www.renens.ch/",
+  "lat": 46.53528,
+  "lon": 6.58971,
+  "pays": "CH"
+ },
+ "CH-Q69401": {
+  "commune": "Morges",
+  "site": "http://www.morges.ch",
+  "lat": 46.509447222,
+  "lon": 6.498611111,
+  "pays": "CH"
+ },
+ "CH-Q69436": {
+  "commune": "Loèche-les-Bains",
+  "site": "https://www.leukerbad.org",
+  "lat": 46.383333333,
+  "lon": 7.633333333,
+  "pays": "CH"
+ },
+ "CH-Q69445": {
+  "commune": "Vufflens-le-Château",
+  "site": "https://www.vufflens-le-chateau.ch",
+  "lat": 46.52583,
+  "lon": 6.46669,
+  "pays": "CH"
+ },
+ "CH-Q69471": {
+  "commune": "Dardagny",
+  "site": "https://www.dardagny.ch",
+  "lat": 46.1952,
+  "lon": 5.9946,
+  "pays": "CH"
+ },
+ "CH-Q69507": {
+  "commune": "Boudry",
+  "site": "https://www.boudry.ch",
+  "lat": 46.95,
+  "lon": 6.833333333,
+  "pays": "CH"
+ },
+ "CH-Q69757": {
+  "commune": "Prilly",
+  "site": "http://www.prilly.ch",
+  "lat": 46.533333333,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q70082": {
+  "commune": "Ormont-Dessus",
+  "site": "http://www.ormont-dessus.ch",
+  "lat": 46.35,
+  "lon": 7.15,
+  "pays": "CH"
+ },
+ "CH-Q70090": {
+  "commune": "Sainte-Croix",
+  "site": "https://www.sainte-croix.ch",
+  "lat": 46.82369,
+  "lon": 6.48894,
+  "pays": "CH"
+ },
+ "CH-Q70095": {
+  "commune": "Courroux",
+  "site": "https://www.courroux.ch",
+  "lat": 47.366666666,
+  "lon": 7.366666666,
+  "pays": "CH"
+ },
+ "CH-Q70099": {
+  "commune": "Champéry",
+  "site": "https://www.admin-champery.ch",
+  "lat": 46.1750525,
+  "lon": 6.8713714,
+  "pays": "CH"
+ },
+ "CH-Q70101": {
+  "commune": "Sembrancher",
+  "site": "https://www.sembrancher.ch",
+  "lat": 46.078,
+  "lon": 7.1512,
+  "pays": "CH"
+ },
+ "CH-Q70108": {
+  "commune": "Guin",
+  "site": "https://www.duedingen.ch",
+  "lat": 46.846105555,
+  "lon": 7.190561111,
+  "pays": "CH"
+ },
+ "CH-Q70110": {
+  "commune": "Lucens",
+  "site": "https://www.lucens.ch",
+  "lat": 46.70916,
+  "lon": 6.83732,
+  "pays": "CH"
+ },
+ "CH-Q70112": {
+  "commune": "Veysonnaz",
+  "site": "https://veysonnaz.org",
+  "lat": 46.19722,
+  "lon": 7.33807,
+  "pays": "CH"
+ },
+ "CH-Q70115": {
+  "commune": "Ollon",
+  "site": "https://www.ollon.ch",
+  "lat": 46.29731,
+  "lon": 6.99348,
+  "pays": "CH"
+ },
+ "CH-Q70139": {
+  "commune": "Cressier",
+  "site": "https://www.cressier-ne.ch",
+  "lat": 47.0508,
+  "lon": 7.0356,
+  "pays": "CH"
+ },
+ "CH-Q70528": {
+  "commune": "Saint-Gingolph",
+  "site": "https://st-gingolph.ch",
+  "lat": 46.391671,
+  "lon": 6.806379,
+  "pays": "CH"
+ },
+ "CH-Q70531": {
+  "commune": "Basse-Allaine",
+  "site": "http://www.basse-allaine.ch",
+  "lat": 47.45,
+  "lon": 7.033333333,
+  "pays": "CH"
+ },
+ "CH-Q70535": {
+  "commune": "Saint-Saphorin",
+  "site": "https://www.saint-saphorin.ch",
+  "lat": 46.466666666,
+  "lon": 6.8,
+  "pays": "CH"
+ },
+ "CH-Q70537": {
+  "commune": "Sullens",
+  "site": "https://www.sullens.ch",
+  "lat": 46.6,
+  "lon": 6.566666666,
+  "pays": "CH"
+ },
+ "CH-Q70540": {
+  "commune": "Vufflens-la-Ville",
+  "site": "https://www.vufflens-la-ville.ch",
+  "lat": 46.583333333,
+  "lon": 6.533333333,
+  "pays": "CH"
+ },
+ "CH-Q70545": {
+  "commune": "Puidoux",
+  "site": "http://www.puidoux.ch",
+  "lat": 46.483333333,
+  "lon": 6.766666666,
+  "pays": "CH"
+ },
+ "CH-Q70547": {
+  "commune": "Mont-la-Ville",
+  "site": "https://www.mont-la-ville.ch",
+  "lat": 46.645833333,
+  "lon": 6.409444444,
+  "pays": "CH"
+ },
+ "CH-Q70549": {
+  "commune": "La Praz",
+  "site": "https://lapraz.ch/",
+  "lat": 46.666666666,
+  "lon": 6.433333333,
+  "pays": "CH"
+ },
+ "CH-Q70551": {
+  "commune": "Fontaines-sur-Grandson",
+  "site": "https://www.fontaines-sur-grandson.ch",
+  "lat": 46.833333333,
+  "lon": 6.616666666,
+  "pays": "CH"
+ },
+ "CH-Q70553": {
+  "commune": "Mollens",
+  "site": "https://www.mollensvd.ch",
+  "lat": 46.583333333,
+  "lon": 6.366666666,
+  "pays": "CH"
+ },
+ "CH-Q70555": {
+  "commune": "Sergey",
+  "site": "https://www.sergey.ch",
+  "lat": 46.75115,
+  "lon": 6.50102,
+  "pays": "CH"
+ },
+ "CH-Q70559": {
+  "commune": "Faoug",
+  "site": "http://www.faoug.ch",
+  "lat": 46.90243,
+  "lon": 7.07442,
+  "pays": "CH"
+ },
+ "CH-Q70568": {
+  "commune": "Molondin",
+  "site": "https://www.molondin.ch",
+  "lat": 46.766666666,
+  "lon": 6.75,
+  "pays": "CH"
+ },
+ "CH-Q70574": {
+  "commune": "Premier",
+  "site": "http://www.premier.ch",
+  "lat": 46.70409,
+  "lon": 6.44563,
+  "pays": "CH"
+ },
+ "CH-Q70578": {
+  "commune": "Poliez-Pittet",
+  "site": "http://www.poliez-pittet.ch",
+  "lat": 46.633333333,
+  "lon": 6.683333333,
+  "pays": "CH"
+ },
+ "CH-Q70580": {
+  "commune": "Mauborget",
+  "site": "https://www.mauborget.ch",
+  "lat": 46.86678,
+  "lon": 6.6082,
+  "pays": "CH"
+ },
+ "CH-Q70582": {
+  "commune": "Valeyres-sous-Montagny",
+  "site": "http://www.valeyres-sous-montagny.ch",
+  "lat": 46.8,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q70584": {
+  "commune": "Donneloye",
+  "site": "https://www.donneloye.ch",
+  "lat": 46.75,
+  "lon": 6.716666666,
+  "pays": "CH"
+ },
+ "CH-Q70586": {
+  "commune": "Lussery-Villars",
+  "site": "http://www.lussery-villars.ch",
+  "lat": 46.633333333,
+  "lon": 6.533333333,
+  "pays": "CH"
+ },
+ "CH-Q70588": {
+  "commune": "Onnens",
+  "site": "https://www.onnens.ch",
+  "lat": 46.833333333,
+  "lon": 6.683333333,
+  "pays": "CH"
+ },
+ "CH-Q70591": {
+  "commune": "Villarzel",
+  "site": "https://villarzel.ch/",
+  "lat": 46.75,
+  "lon": 6.916666666,
+  "pays": "CH"
+ },
+ "CH-Q70594": {
+  "commune": "Gollion",
+  "site": "http://www.gollion.ch",
+  "lat": 46.583333333,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q70597": {
+  "commune": "L'Abergement",
+  "site": "https://www.labergement.ch/",
+  "lat": 46.75,
+  "lon": 6.483333333,
+  "pays": "CH"
+ },
+ "CH-Q70600": {
+  "commune": "Pomy",
+  "site": "http://www.pomy.ch/",
+  "lat": 46.75831,
+  "lon": 6.66922,
+  "pays": "CH"
+ },
+ "CH-Q70609": {
+  "commune": "Haute-Ajoie",
+  "site": "http://www.hauteajoie.ch",
+  "lat": 47.383333333,
+  "lon": 7.0,
+  "pays": "CH"
+ },
+ "CH-Q70614": {
+  "commune": "Obergoms",
+  "site": "https://gemeinde.obergoms.ch",
+  "lat": 46.533333333,
+  "lon": 8.35,
+  "pays": "CH"
+ },
+ "CH-Q70617": {
+  "commune": "Montpreveyres",
+  "site": "http://www.montpreveyres.ch",
+  "lat": 46.583333333,
+  "lon": 6.733333333,
+  "pays": "CH"
+ },
+ "CH-Q70624": {
+  "commune": "Steg-Hohtenn",
+  "site": "https://www.steg-hohtenn.ch",
+  "lat": 46.283333333,
+  "lon": 7.783327777,
+  "pays": "CH"
+ },
+ "CH-Q70627": {
+  "commune": "Vugelles-La Mothe",
+  "site": "https://vugelleslamothe.ch",
+  "lat": 46.816666666,
+  "lon": 6.583333333,
+  "pays": "CH"
+ },
+ "CH-Q69": {
+  "commune": "Courrendlin",
+  "site": "https://www.courrendlin.ch",
+  "lat": 47.333333333,
+  "lon": 7.366666666,
+  "pays": "CH"
+ },
+ "CH-Q71": {
+  "commune": "Genève",
+  "site": "https://www.geneve.ch/",
+  "lat": 46.2,
+  "lon": 6.15,
+  "pays": "CH"
+ },
+ "CH-Q15583": {
+  "commune": "Brigue-Glis",
+  "site": "http://www.brig-glis.ch",
+  "lat": 46.315916666,
+  "lon": 7.987619444,
+  "pays": "CH"
+ },
+ "CH-Q24771": {
+  "commune": "La Sonnaz",
+  "site": "http://www.lasonnaz.ch",
+  "lat": 46.833889,
+  "lon": 7.108611,
+  "pays": "CH"
+ },
+ "CH-Q25333": {
+  "commune": "Alle",
+  "site": "https://www.alle.ch",
+  "lat": 47.4257,
+  "lon": 7.1291,
+  "pays": "CH"
+ },
+ "CH-Q25843": {
+  "commune": "Remaufens",
+  "site": "http://www.remaufens.ch",
+  "lat": 46.516666666,
+  "lon": 6.866666666,
+  "pays": "CH"
+ },
+ "CH-Q27494": {
+  "commune": "Zermatt",
+  "site": "https://gemeinde.zermatt.ch/",
+  "lat": 46.0193,
+  "lon": 7.7461,
+  "pays": "CH"
+ },
+ "CH-Q30986": {
+  "commune": "Aclens",
+  "site": "https://www.aclens.ch",
+  "lat": 46.566666666,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q69515": {
+  "commune": "Vétroz",
+  "site": "http://www.vetroz.ch",
+  "lat": 46.22584,
+  "lon": 7.27066,
+  "pays": "CH"
+ },
+ "CH-Q69517": {
+  "commune": "Châtel-Saint-Denis",
+  "site": "https://www.chatel-st-denis.ch",
+  "lat": 46.526944,
+  "lon": 6.901111,
+  "pays": "CH"
+ },
+ "CH-Q69525": {
+  "commune": "Payerne",
+  "site": "https://www.payerne.ch",
+  "lat": 46.816666666,
+  "lon": 6.933333333,
+  "pays": "CH"
+ },
+ "CH-Q69530": {
+  "commune": "Chêne-Bougeries",
+  "site": "http://www.chene-bougeries.ch",
+  "lat": 46.183333333,
+  "lon": 6.183333333,
+  "pays": "CH"
+ },
+ "CH-Q69535": {
+  "commune": "Icogne",
+  "site": "http://www.icogne.ch",
+  "lat": 46.283333333,
+  "lon": 7.433333333,
+  "pays": "CH"
+ },
+ "CH-Q69545": {
+  "commune": "Saint-Maurice",
+  "site": "https://www.saint-maurice.ch",
+  "lat": 46.219,
+  "lon": 7.0047,
+  "pays": "CH"
+ },
+ "CH-Q69551": {
+  "commune": "Evolène",
+  "site": "https://www.commune-evolene.ch",
+  "lat": 46.1128,
+  "lon": 7.4961,
+  "pays": "CH"
+ },
+ "CH-Q69553": {
+  "commune": "Hérémence",
+  "site": "https://www.heremence.ch",
+  "lat": 46.183333333,
+  "lon": 7.4,
+  "pays": "CH"
+ },
+ "CH-Q69558": {
+  "commune": "Savièse",
+  "site": "https://www.saviese.ch",
+  "lat": 46.25,
+  "lon": 7.333333333,
+  "pays": "CH"
+ },
+ "CH-Q36378": {
+  "commune": "Fribourg",
+  "site": "http://www.ville-fribourg.ch",
+  "lat": 46.8,
+  "lon": 7.15,
+  "pays": "CH"
+ },
+ "CH-Q38652": {
+  "commune": "Attalens",
+  "site": "https://www.attalens.ch",
+  "lat": 46.5103,
+  "lon": 6.8489,
+  "pays": "CH"
+ },
+ "CH-Q43188": {
+  "commune": "Agiez",
+  "site": "https://agiez.ch",
+  "lat": 46.716666666,
+  "lon": 6.5,
+  "pays": "CH"
+ },
+ "CH-Q43195": {
+  "commune": "Aigle",
+  "site": "https://www.aigle.ch",
+  "lat": 46.3173,
+  "lon": 6.9646,
+  "pays": "CH"
+ },
+ "CH-Q43201": {
+  "commune": "Allaman",
+  "site": "https://www.allaman.ch",
+  "lat": 46.466666666,
+  "lon": 6.4,
+  "pays": "CH"
+ },
+ "CH-Q43206": {
+  "commune": "Arnex-sur-Nyon",
+  "site": "http://www.arnex-sur-nyon.ch",
+  "lat": 46.366666666,
+  "lon": 6.183333333,
+  "pays": "CH"
+ },
+ "CH-Q43212": {
+  "commune": "Arnex-sur-Orbe",
+  "site": "https://www.arnex-sur-orbe.ch",
+  "lat": 46.7,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q43218": {
+  "commune": "Arzier-Le Muids",
+  "site": "http://www.arzier.ch",
+  "lat": 46.455277777,
+  "lon": 6.212777777,
+  "pays": "CH"
+ },
+ "CH-Q43225": {
+  "commune": "Assens",
+  "site": "https://www.assens.ch",
+  "lat": 46.61778,
+  "lon": 6.62738,
+  "pays": "CH"
+ },
+ "CH-Q43232": {
+  "commune": "Aubonne",
+  "site": "https://www.aubonne.ch",
+  "lat": 46.5,
+  "lon": 6.383333333,
+  "pays": "CH"
+ },
+ "CH-Q43236": {
+  "commune": "Avenches",
+  "site": "https://www.avenches.ch",
+  "lat": 46.88,
+  "lon": 7.0398,
+  "pays": "CH"
+ },
+ "CH-Q43239": {
+  "commune": "Ballaigues",
+  "site": "http://www.ballaigues.ch",
+  "lat": 46.733333333,
+  "lon": 6.416666666,
+  "pays": "CH"
+ },
+ "CH-Q43240": {
+  "commune": "Ballens",
+  "site": "http://www.ballens.ch",
+  "lat": 46.55,
+  "lon": 6.366666666,
+  "pays": "CH"
+ },
+ "CH-Q43243": {
+  "commune": "Bassins",
+  "site": "http://www.bassins.ch",
+  "lat": 46.466666666,
+  "lon": 6.233333333,
+  "pays": "CH"
+ },
+ "CH-Q43245": {
+  "commune": "Baulmes",
+  "site": "https://www.baulmes.ch",
+  "lat": 46.783333333,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q43248": {
+  "commune": "Bavois",
+  "site": "https://www.bavois.ch",
+  "lat": 46.683333333,
+  "lon": 6.566666666,
+  "pays": "CH"
+ },
+ "CH-Q43251": {
+  "commune": "Begnins",
+  "site": "https://www.begnins.ch",
+  "lat": 46.433333333,
+  "lon": 6.25,
+  "pays": "CH"
+ },
+ "CH-Q43254": {
+  "commune": "Belmont-sur-Lausanne",
+  "site": "http://www.belmont.ch",
+  "lat": 46.52652,
+  "lon": 6.68762,
+  "pays": "CH"
+ },
+ "CH-Q43256": {
+  "commune": "Belmont-sur-Yverdon",
+  "site": "http://www.belmont-sur-yverdon.ch",
+  "lat": 46.75,
+  "lon": 6.616666666,
+  "pays": "CH"
+ },
+ "CH-Q48923": {
+  "commune": "Genthod",
+  "site": "https://www.genthod.ch",
+  "lat": 46.266666666,
+  "lon": 6.15,
+  "pays": "CH"
+ },
+ "CH-Q52262": {
+  "commune": "Bière",
+  "site": "https://www.biere-vd.ch",
+  "lat": 46.533333333,
+  "lon": 6.333333333,
+  "pays": "CH"
+ },
+ "CH-Q52272": {
+  "commune": "Bougy-Villars",
+  "site": "https://www.bougy-villars.ch",
+  "lat": 46.483333333,
+  "lon": 6.35,
+  "pays": "CH"
+ },
+ "CH-Q70137": {
+  "commune": "Fully",
+  "site": "https://www.fully.ch",
+  "lat": 46.133333333,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q69520": {
+  "commune": "L'Abbaye",
+  "site": "https://www.labbaye.ch",
+  "lat": 46.65,
+  "lon": 6.316666666,
+  "pays": "CH"
+ },
+ "CH-Q69522": {
+  "commune": "Gryon",
+  "site": "https://www.gryon.ch",
+  "lat": 46.2906,
+  "lon": 7.0975,
+  "pays": "CH"
+ },
+ "CH-Q69540": {
+  "commune": "Nendaz",
+  "site": "http://www.nendaz.org",
+  "lat": 46.183333333,
+  "lon": 7.3,
+  "pays": "CH"
+ },
+ "CH-Q69546": {
+  "commune": "Le Lieu",
+  "site": "https://www.lelieu.ch/",
+  "lat": 46.65,
+  "lon": 6.283333333,
+  "pays": "CH"
+ },
+ "CH-Q69549": {
+  "commune": "Vionnaz",
+  "site": "https://www.vionnaz.ch",
+  "lat": 46.316666666,
+  "lon": 6.9,
+  "pays": "CH"
+ },
+ "CH-Q69556": {
+  "commune": "Ardon",
+  "site": "https://www.ardon.ch",
+  "lat": 46.2,
+  "lon": 7.25,
+  "pays": "CH"
+ },
+ "CH-Q69563": {
+  "commune": "Conthey",
+  "site": "https://www.conthey.ch",
+  "lat": 46.216666666,
+  "lon": 7.3,
+  "pays": "CH"
+ },
+ "CH-Q69570": {
+  "commune": "Rolle",
+  "site": "https://www.rolle.ch",
+  "lat": 46.45755,
+  "lon": 6.33167,
+  "pays": "CH"
+ },
+ "CH-Q69572": {
+  "commune": "Saxon",
+  "site": "https://www.saxon.ch",
+  "lat": 46.15,
+  "lon": 7.166666666,
+  "pays": "CH"
+ },
+ "CH-Q52256": {
+  "commune": "Bercher",
+  "site": "https://www.bercher-vd.ch/",
+  "lat": 46.69163,
+  "lon": 6.70623,
+  "pays": "CH"
+ },
+ "CH-Q52258": {
+  "commune": "Berolle",
+  "site": "http://www.berolle.ch",
+  "lat": 46.55,
+  "lon": 6.333333333,
+  "pays": "CH"
+ },
+ "CH-Q52259": {
+  "commune": "Bettens",
+  "site": "http://www.commune-bettens.ch",
+  "lat": 46.633333333,
+  "lon": 6.583333333,
+  "pays": "CH"
+ },
+ "CH-Q52261": {
+  "commune": "Bex",
+  "site": "https://www.bex.ch",
+  "lat": 46.25,
+  "lon": 7.016666666,
+  "pays": "CH"
+ },
+ "CH-Q52263": {
+  "commune": "Bioley-Magnoux",
+  "site": "https://www.bioley-magnoux.ch",
+  "lat": 46.733333333,
+  "lon": 6.716666666,
+  "pays": "CH"
+ },
+ "CH-Q52267": {
+  "commune": "Bofflens",
+  "site": "https://www.bofflens.ch",
+  "lat": 46.7,
+  "lon": 6.5,
+  "pays": "CH"
+ },
+ "CH-Q52268": {
+  "commune": "Bogis-Bossey",
+  "site": "http://www.bogis-bossey.ch",
+  "lat": 46.35,
+  "lon": 6.166666666,
+  "pays": "CH"
+ },
+ "CH-Q52269": {
+  "commune": "Bonvillars",
+  "site": "https://www.bonvillars.ch",
+  "lat": 46.8378,
+  "lon": 6.6713,
+  "pays": "CH"
+ },
+ "CH-Q52270": {
+  "commune": "Borex",
+  "site": "http://www.borex.ch",
+  "lat": 46.37873,
+  "lon": 6.17809,
+  "pays": "CH"
+ },
+ "CH-Q52271": {
+  "commune": "Bottens",
+  "site": "https://www.bottens.ch",
+  "lat": 46.616666666,
+  "lon": 6.666666666,
+  "pays": "CH"
+ },
+ "CH-Q52273": {
+  "commune": "Boulens",
+  "site": "http://www.boulens.ch",
+  "lat": 46.683333333,
+  "lon": 6.716666666,
+  "pays": "CH"
+ },
+ "CH-Q52274": {
+  "commune": "Bourg-en-Lavaux",
+  "site": "http://www.b-e-l.ch",
+  "lat": 46.5,
+  "lon": 6.716666666,
+  "pays": "CH"
+ },
+ "CH-Q52276": {
+  "commune": "Bournens",
+  "site": "https://www.bournens.ch",
+  "lat": 46.6,
+  "lon": 6.566666666,
+  "pays": "CH"
+ },
+ "CH-Q52278": {
+  "commune": "Boussens",
+  "site": "http://www.boussens.ch",
+  "lat": 46.6,
+  "lon": 6.583333333,
+  "pays": "CH"
+ },
+ "CH-Q52281": {
+  "commune": "Bremblens",
+  "site": "http://www.bremblens.ch",
+  "lat": 46.55,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q52287": {
+  "commune": "Bretigny-sur-Morrens",
+  "site": "http://www.bretigny.ch",
+  "lat": 46.6,
+  "lon": 6.633333333,
+  "pays": "CH"
+ },
+ "CH-Q52289": {
+  "commune": "Bretonnières",
+  "site": "http://www.1329.ch",
+  "lat": 46.716666666,
+  "lon": 6.466666666,
+  "pays": "CH"
+ },
+ "CH-Q52291": {
+  "commune": "Buchillon",
+  "site": "http://www.buchillon.ch",
+  "lat": 46.466666666,
+  "lon": 6.416666666,
+  "pays": "CH"
+ },
+ "CH-Q52293": {
+  "commune": "Bullet",
+  "site": "https://www.bullet.ch",
+  "lat": 46.84263,
+  "lon": 6.55689,
+  "pays": "CH"
+ },
+ "CH-Q52296": {
+  "commune": "Bursinel",
+  "site": "http://www.bursinel.ch",
+  "lat": 46.433333333,
+  "lon": 6.3,
+  "pays": "CH"
+ },
+ "CH-Q52298": {
+  "commune": "Bursins",
+  "site": "https://www.bursins.ch",
+  "lat": 46.45,
+  "lon": 6.283333333,
+  "pays": "CH"
+ },
+ "CH-Q52299": {
+  "commune": "Burtigny",
+  "site": "https://www.burtigny.ch",
+  "lat": 46.466666666,
+  "lon": 6.25,
+  "pays": "CH"
+ },
+ "CH-Q52300": {
+  "commune": "Bussigny",
+  "site": "http://www.bussigny.ch",
+  "lat": 46.55,
+  "lon": 6.55,
+  "pays": "CH"
+ },
+ "CH-Q52304": {
+  "commune": "Bussy-sur-Moudon",
+  "site": "http://bussy-sur-moudon.ch/",
+  "lat": 46.683333333,
+  "lon": 6.816666666,
+  "pays": "CH"
+ },
+ "CH-Q52678": {
+  "commune": "Chamblon",
+  "site": "http://www.chamblon.ch",
+  "lat": 46.783333333,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q52685": {
+  "commune": "Champagne",
+  "site": "https://www.champagne.ch",
+  "lat": 46.83576,
+  "lon": 6.65159,
+  "pays": "CH"
+ },
+ "CH-Q52690": {
+  "commune": "Champtauroz",
+  "site": "https://champtauroz.ch/",
+  "lat": 46.766666666,
+  "lon": 6.783333333,
+  "pays": "CH"
+ },
+ "CH-Q52694": {
+  "commune": "Champvent",
+  "site": "https://www.champvent.ch",
+  "lat": 46.78302,
+  "lon": 6.57186,
+  "pays": "CH"
+ },
+ "CH-Q52698": {
+  "commune": "Chardonne",
+  "site": "https://www.chardonne.ch",
+  "lat": 46.4886,
+  "lon": 6.82165,
+  "pays": "CH"
+ },
+ "CH-Q52699": {
+  "commune": "Château-d’Oex",
+  "site": "https://www.chateaudoex-admin.ch",
+  "lat": 46.466666666,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q52701": {
+  "commune": "La Chaux (Cossonay)",
+  "site": "https://www.lachaux.ch",
+  "lat": 46.616,
+  "lon": 6.4727,
+  "pays": "CH"
+ },
+ "CH-Q52702": {
+  "commune": "Chavannes-de-Bogis",
+  "site": "http://www.chavannes-de-bogis.ch",
+  "lat": 46.35,
+  "lon": 6.166666666,
+  "pays": "CH"
+ },
+ "CH-Q52703": {
+  "commune": "Chavannes-des-Bois",
+  "site": "http://www.chavannes-des-bois.ch",
+  "lat": 46.316666666,
+  "lon": 6.133333333,
+  "pays": "CH"
+ },
+ "CH-Q52704": {
+  "commune": "Chavannes-le-Chêne",
+  "site": "http://www.chavannes-le-chene.ch/",
+  "lat": 46.7801,
+  "lon": 6.78091,
+  "pays": "CH"
+ },
+ "CH-Q52706": {
+  "commune": "Chavannes-le-Veyron",
+  "site": "http://www.chavannes-le-veyron.ch",
+  "lat": 46.6,
+  "lon": 6.45,
+  "pays": "CH"
+ },
+ "CH-Q52714": {
+  "commune": "Chavannes-près-Renens",
+  "site": "https://www.chavannes.ch",
+  "lat": 46.52816,
+  "lon": 6.57625,
+  "pays": "CH"
+ },
+ "CH-Q52719": {
+  "commune": "Chavannes-sur-Moudon",
+  "site": "https://www.chavannes-sur-moudon.ch",
+  "lat": 46.65,
+  "lon": 6.8,
+  "pays": "CH"
+ },
+ "CH-Q52726": {
+  "commune": "Chavornay",
+  "site": "http://www.chavornay.ch",
+  "lat": 46.70654,
+  "lon": 6.56898,
+  "pays": "CH"
+ },
+ "CH-Q52737": {
+  "commune": "Chêne-Pâquier",
+  "site": "https://www.chene-paquier.ch",
+  "lat": 46.766666666,
+  "lon": 6.766666666,
+  "pays": "CH"
+ },
+ "CH-Q52743": {
+  "commune": "Le Chenit",
+  "site": "http://www.communeduchenit.ch",
+  "lat": 46.6,
+  "lon": 6.233333333,
+  "pays": "CH"
+ },
+ "CH-Q52752": {
+  "commune": "Cheseaux-Noréaz",
+  "site": "https://www.cheseaux-noreaz.ch",
+  "lat": 46.783333333,
+  "lon": 6.683333333,
+  "pays": "CH"
+ },
+ "CH-Q52773": {
+  "commune": "Cheseaux-sur-Lausanne",
+  "site": "http://www.cheseaux.ch",
+  "lat": 46.583333333,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q52777": {
+  "commune": "Chéserex",
+  "site": "http://www.cheserex.ch",
+  "lat": 46.416666666,
+  "lon": 6.166666666,
+  "pays": "CH"
+ },
+ "CH-Q52781": {
+  "commune": "Chessel",
+  "site": "http://www.chessel.ch",
+  "lat": 46.34959,
+  "lon": 6.89547,
+  "pays": "CH"
+ },
+ "CH-Q70637": {
+  "commune": "Mézières",
+  "site": "https://www.mezieres-fr.ch",
+  "lat": 46.6785,
+  "lon": 6.9258,
+  "pays": "CH"
+ },
+ "CH-Q70639": {
+  "commune": "Gampel-Bratsch",
+  "site": "http://www.gampel-bratsch.ch",
+  "lat": 46.316666666,
+  "lon": 7.75,
+  "pays": "CH"
+ },
+ "CH-Q70641": {
+  "commune": "Rueyres",
+  "site": "http://www.rueyres.ch",
+  "lat": 46.69384,
+  "lon": 6.69351,
+  "pays": "CH"
+ },
+ "CH-Q70643": {
+  "commune": "Mörel-Filet",
+  "site": "http://www.moerel-filet.ch",
+  "lat": 46.357,
+  "lon": 8.048,
+  "pays": "CH"
+ },
+ "CH-Q70645": {
+  "commune": "Penthéréaz",
+  "site": "http://www.penthereaz.ch",
+  "lat": 46.683333333,
+  "lon": 6.6,
+  "pays": "CH"
+ },
+ "CH-Q70647": {
+  "commune": "Savigny",
+  "site": "https://www.savigny.ch",
+  "lat": 46.566666666,
+  "lon": 6.716666666,
+  "pays": "CH"
+ },
+ "CH-Q70649": {
+  "commune": "Novalles",
+  "site": "https://www.novalles.ch",
+  "lat": 46.816666666,
+  "lon": 6.583333333,
+  "pays": "CH"
+ },
+ "CH-Q70651": {
+  "commune": "Oulens-sous-Échallens",
+  "site": "https://www.oulens.ch",
+  "lat": 46.65,
+  "lon": 6.583333333,
+  "pays": "CH"
+ },
+ "CH-Q70653": {
+  "commune": "Penthaz",
+  "site": "https://www.penthaz.ch",
+  "lat": 46.6,
+  "lon": 6.533333333,
+  "pays": "CH"
+ },
+ "CH-Q70655": {
+  "commune": "Mex",
+  "site": "https://www.mex.ch",
+  "lat": 46.57746,
+  "lon": 6.55921,
+  "pays": "CH"
+ },
+ "CH-Q70659": {
+  "commune": "Penthalaz",
+  "site": "https://www.penthalaz.ch",
+  "lat": 46.61277,
+  "lon": 6.52912,
+  "pays": "CH"
+ },
+ "CH-Q70661": {
+  "commune": "Giez",
+  "site": "https://www.giez.ch",
+  "lat": 46.816666666,
+  "lon": 6.616666666,
+  "pays": "CH"
+ },
+ "CH-Q70663": {
+  "commune": "Oppens",
+  "site": "http://www.oppens.ch",
+  "lat": 46.716666666,
+  "lon": 6.7,
+  "pays": "CH"
+ },
+ "CH-Q70665": {
+  "commune": "Vaulion",
+  "site": "https://www.vaulion.ch",
+  "lat": 46.683333333,
+  "lon": 6.383333333,
+  "pays": "CH"
+ },
+ "CH-Q70667": {
+  "commune": "Orzens",
+  "site": "http://www.orzens.ch",
+  "lat": 46.716666666,
+  "lon": 6.683333333,
+  "pays": "CH"
+ },
+ "CH-Q251727": {
+  "commune": "Milvignes",
+  "site": "http://www.milvignes.ch",
+  "lat": 46.966666666,
+  "lon": 6.866666666,
+  "pays": "CH"
+ },
+ "CH-Q52785": {
+  "commune": "Chevilly",
+  "site": "https://www.chevilly.ch/",
+  "lat": 46.65,
+  "lon": 6.483333333,
+  "pays": "CH"
+ },
+ "CH-Q52803": {
+  "commune": "Chevroux",
+  "site": "http://www.chevroux.ch",
+  "lat": 46.883333333,
+  "lon": 6.9,
+  "pays": "CH"
+ },
+ "CH-Q52818": {
+  "commune": "Chexbres",
+  "site": "http://www.chexbres.ch",
+  "lat": 46.48432,
+  "lon": 6.78008,
+  "pays": "CH"
+ },
+ "CH-Q57086": {
+  "commune": "Chigny",
+  "site": "http://www.chigny.ch",
+  "lat": 46.519733333,
+  "lon": 6.477216666,
+  "pays": "CH"
+ },
+ "CH-Q57088": {
+  "commune": "Clarmont",
+  "site": "http://www.clarmont.ch",
+  "lat": 46.55,
+  "lon": 6.45,
+  "pays": "CH"
+ },
+ "CH-Q57090": {
+  "commune": "Les Clées",
+  "site": "https://www.lesclees.ch",
+  "lat": 46.733333333,
+  "lon": 6.466666666,
+  "pays": "CH"
+ },
+ "CH-Q57091": {
+  "commune": "Coinsins",
+  "site": "https://coinsins.ch/",
+  "lat": 46.416666666,
+  "lon": 6.233333333,
+  "pays": "CH"
+ },
+ "CH-Q57094": {
+  "commune": "Commugny",
+  "site": "https://www.commugny.ch",
+  "lat": 46.316666666,
+  "lon": 6.183333333,
+  "pays": "CH"
+ },
+ "CH-Q57096": {
+  "commune": "Concise",
+  "site": "https://www.concise.ch",
+  "lat": 46.851,
+  "lon": 6.7205,
+  "pays": "CH"
+ },
+ "CH-Q57097": {
+  "commune": "Coppet",
+  "site": "https://www.coppet.ch",
+  "lat": 46.32135,
+  "lon": 6.18907,
+  "pays": "CH"
+ },
+ "CH-Q57099": {
+  "commune": "Corbeyrier",
+  "site": "https://www.corbeyrier.ch",
+  "lat": 46.36956,
+  "lon": 6.97975,
+  "pays": "CH"
+ },
+ "CH-Q57101": {
+  "commune": "Corcelles-le-Jorat",
+  "site": "https://www.corcelles-le-jorat.ch",
+  "lat": 46.6,
+  "lon": 6.75,
+  "pays": "CH"
+ },
+ "CH-Q57102": {
+  "commune": "Corcelles-près-Concise",
+  "site": "https://www.corcelles-concise.ch",
+  "lat": 46.833333333,
+  "lon": 6.7,
+  "pays": "CH"
+ },
+ "CH-Q57104": {
+  "commune": "Corcelles-près-Payerne",
+  "site": "https://www.corcelles.ch",
+  "lat": 46.833333333,
+  "lon": 6.966666666,
+  "pays": "CH"
+ },
+ "CH-Q57108": {
+  "commune": "Corseaux",
+  "site": "https://www.corseaux.ch",
+  "lat": 46.466666666,
+  "lon": 6.833333333,
+  "pays": "CH"
+ },
+ "CH-Q57110": {
+  "commune": "Corsier-sur-Vevey",
+  "site": "https://www.corsier-sur-vevey.ch",
+  "lat": 46.466666666,
+  "lon": 6.85,
+  "pays": "CH"
+ },
+ "CH-Q57111": {
+  "commune": "Cossonay",
+  "site": "https://www.cossonay.ch",
+  "lat": 46.616666666,
+  "lon": 6.516666666,
+  "pays": "CH"
+ },
+ "CH-Q57115": {
+  "commune": "Crans",
+  "site": "http://www.crans-pres-celigny.ch",
+  "lat": 46.35,
+  "lon": 6.2,
+  "pays": "CH"
+ },
+ "CH-Q57117": {
+  "commune": "Crassier",
+  "site": "http://www.crassier.ch",
+  "lat": 46.366666666,
+  "lon": 6.166666666,
+  "pays": "CH"
+ },
+ "CH-Q57121": {
+  "commune": "Crissier",
+  "site": "http://www.crissier.ch",
+  "lat": 46.55,
+  "lon": 6.583333333,
+  "pays": "CH"
+ },
+ "CH-Q57122": {
+  "commune": "Cronay",
+  "site": "https://www.cronay.ch",
+  "lat": 46.75,
+  "lon": 6.7,
+  "pays": "CH"
+ },
+ "CH-Q63922": {
+  "commune": "Vernier",
+  "site": "https://www.vernier.ch",
+  "lat": 46.2,
+  "lon": 6.1,
+  "pays": "CH"
+ },
+ "CH-Q63979": {
+  "commune": "Versoix",
+  "site": "http://www.versoix.ch",
+  "lat": 46.283333333,
+  "lon": 6.166666666,
+  "pays": "CH"
+ },
+ "CH-Q58038": {
+  "commune": "Vendlincourt",
+  "site": "http://www.vendlincourt.ch",
+  "lat": 47.45,
+  "lon": 7.15,
+  "pays": "CH"
+ },
+ "CH-Q63896": {
+  "commune": "Delémont",
+  "site": "https://www.delemont.ch",
+  "lat": 47.365277777,
+  "lon": 7.347222222,
+  "pays": "CH"
+ },
+ "CH-Q63946": {
+  "commune": "Yverdon-les-Bains",
+  "site": "https://www.yverdon-les-bains.ch",
+  "lat": 46.7785,
+  "lon": 6.640833333,
+  "pays": "CH"
+ },
+ "CH-Q64051": {
+  "commune": "Monthey",
+  "site": "https://www.monthey.ch/",
+  "lat": 46.25,
+  "lon": 6.95,
+  "pays": "CH"
+ },
+ "CH-Q64065": {
+  "commune": "Lancy",
+  "site": "https://www.lancy.ch",
+  "lat": 46.18969,
+  "lon": 6.11578,
+  "pays": "CH"
+ },
+ "CH-Q64093": {
+  "commune": "Le Locle",
+  "site": "https://www.lelocle.ch",
+  "lat": 47.05317,
+  "lon": 6.74816,
+  "pays": "CH"
+ },
+ "CH-Q64147": {
+  "commune": "Viège",
+  "site": "http://www.visp.ch",
+  "lat": 46.292222222,
+  "lon": 7.882777777,
+  "pays": "CH"
+ },
+ "CH-Q585496": {
+  "commune": "Montanaire",
+  "site": "http://www.montanaire.ch",
+  "lat": 46.666666666,
+  "lon": 6.733333333,
+  "pays": "CH"
+ },
+ "CH-Q662294": {
+  "commune": "Hauteville",
+  "site": "https://www.hauteville.ch",
+  "lat": 46.666666666,
+  "lon": 7.116666666,
+  "pays": "CH"
+ },
+ "CH-Q688557": {
+  "commune": "Crans-Montana",
+  "site": "https://www.commune-cransmontana.ch/",
+  "lat": 46.311944444,
+  "lon": 7.4825,
+  "pays": "CH"
+ },
+ "CH-Q2363869": {
+  "commune": "Turtmann-Unterems",
+  "site": "https://www.turtmann-unterems.ch",
+  "lat": 46.301943,
+  "lon": 7.703883,
+  "pays": "CH"
+ },
+ "CH-Q2507659": {
+  "commune": "Val-de-Ruz",
+  "site": "https://www.val-de-ruz.ch",
+  "lat": 47.061947777,
+  "lon": 6.911831111,
+  "pays": "CH"
+ },
+ "CH-Q2507678": {
+  "commune": "Val-de-Charmey",
+  "site": "https://www.val-de-charmey.ch",
+  "lat": 46.618888888,
+  "lon": 7.164722222,
+  "pays": "CH"
+ },
+ "CH-Q3553411": {
+  "commune": "Val Terbi",
+  "site": "https://www.val-terbi.ch",
+  "lat": 47.349998,
+  "lon": 7.411123,
+  "pays": "CH"
+ },
+ "CH-Q5682949": {
+  "commune": "Haute-Sorne",
+  "site": "https://www.haute-sorne.ch/",
+  "lat": 47.338894444,
+  "lon": 7.245838888,
+  "pays": "CH"
+ },
+ "CH-Q15107547": {
+  "commune": "Bettmeralp",
+  "site": "https://gemeinde.bettmeralp.ch/",
+  "lat": 46.3775,
+  "lon": 8.0708333,
+  "pays": "CH"
+ },
+ "CH-Q65259": {
+  "commune": "Bernex",
+  "site": "http://www.bernex.ch",
+  "lat": 46.17845,
+  "lon": 6.0684,
+  "pays": "CH"
+ },
+ "CH-Q65273": {
+  "commune": "Plan-les-Ouates",
+  "site": "http://www.plan-les-ouates.ch",
+  "lat": 46.166666666,
+  "lon": 6.116666666,
+  "pays": "CH"
+ },
+ "CH-Q65277": {
+  "commune": "Confignon",
+  "site": "http://www.confignon.ch",
+  "lat": 46.183354,
+  "lon": 6.083323,
+  "pays": "CH"
+ },
+ "CH-Q65280": {
+  "commune": "Aire-la-Ville",
+  "site": "http://www.aire-la-ville.ch",
+  "lat": 46.19022,
+  "lon": 6.04226,
+  "pays": "CH"
+ },
+ "CH-Q64027": {
+  "commune": "Nyon",
+  "site": "http://www.nyon.ch",
+  "lat": 46.381961666,
+  "lon": 6.23888,
+  "pays": "CH"
+ },
+ "CH-Q65516": {
+  "commune": "Perly-Certoux",
+  "site": "http://www.perly-certoux.ch",
+  "lat": 46.1565,
+  "lon": 6.0913,
+  "pays": "CH"
+ },
+ "CH-Q65522": {
+  "commune": "Vandœuvres",
+  "site": "http://www.vandoeuvres.ch",
+  "lat": 46.216666666,
+  "lon": 6.2,
+  "pays": "CH"
+ },
+ "CH-Q65531": {
+  "commune": "Cartigny",
+  "site": "https://www.cartigny.ch",
+  "lat": 46.174,
+  "lon": 6.021,
+  "pays": "CH"
+ },
+ "CH-Q65535": {
+  "commune": "Soral",
+  "site": "https://www.soral.ch",
+  "lat": 46.1434,
+  "lon": 6.0427,
+  "pays": "CH"
+ },
+ "CH-Q99519702": {
+  "commune": "Noble-Contrée",
+  "site": "https://www.noble-contree.ch",
+  "lat": 46.3,
+  "lon": 7.533333333,
+  "pays": "CH"
+ },
+ "CH-Q111647468": {
+  "commune": "Damphreux-Lugnez",
+  "site": "https://www.damphreux-lugnez.ch/",
+  "lat": 47.484722222,
+  "lon": 7.098611111,
+  "pays": "CH"
+ },
+ "CH-Q88464491": {
+  "commune": "Bois-d'Amont",
+  "site": "https://www.bois-damont.ch",
+  "lat": 46.754723888,
+  "lon": 7.145838888,
+  "pays": "CH"
+ },
+ "CH-Q99519700": {
+  "commune": "Val de Bagnes",
+  "site": "https://www.valdebagnes.ch/",
+  "lat": 46.080277777,
+  "lon": 7.211666666,
+  "pays": "CH"
+ },
+ "CH-Q104776665": {
+  "commune": "Hautemorges",
+  "site": "https://www.hautemorges.ch/",
+  "lat": 46.56605,
+  "lon": 6.42507,
+  "pays": "CH"
+ },
+ "CH-Q106804643": {
+  "commune": "Blonay – Saint-Légier",
+  "site": "https://www.blonay-saint-legier.ch",
+  "lat": 46.465283,
+  "lon": 6.894712,
+  "pays": "CH"
+ },
+ "CH-Q113535598": {
+  "commune": "Basse-Vendline",
+  "site": "https://www.basse-vendline.ch/",
+  "lat": 47.486848,
+  "lon": 7.141384,
+  "pays": "CH"
+ },
+ "CH-Q123995545": {
+  "commune": "Laténa",
+  "site": "https://commune-latena.ch/",
+  "lat": 47.011111111,
+  "lon": 7.005555555,
+  "pays": "CH"
+ },
+ "CH-Q133571724": {
+  "commune": "Fétigny-Ménières",
+  "site": "https://fetigny-menieres.ch/",
+  "lat": 46.79611,
+  "lon": 6.91445,
+  "pays": "CH"
+ },
+ "CH-Q133572062": {
+  "commune": "La Vallée de Joux",
+  "site": "https://fusion.valleedejoux.ch/",
+  "lat": null,
+  "lon": null,
+  "pays": "CH"
+ }
+}

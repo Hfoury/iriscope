@@ -1,0 +1,132 @@
+{
+ "BE-Q244513": {
+  "site": "https://www.zwevegem.be/",
+  "pages": [
+   {
+    "url": "https://www.zwevegem.be/wekelijkse-markt",
+    "lignes": [
+     "Wekelijkse markt Zwevegem : elke dinsdagvoormiddag van 8u tot 12u op het Theophiel Toyeplein.",
+     "Wekelijkse markt Moen : elke donderdagnamiddag van 14u tot 18 op Moenplaats."
+    ]
+   }
+  ]
+ },
+ "BE-Q628733": {
+  "site": "http://www.moorslede.be/",
+  "pages": []
+ },
+ "BE-Q742906": {
+  "site": "https://www.dentergem.be/",
+  "pages": [
+   {
+    "url": "https://www.dentergem.be/wekelijkse-markt",
+    "lignes": [
+     "Het lokaal bestuur organiseert elke dinsdag van 7.00 u tot 12.30 uur een openbare markt op de Wapenplaats in Wakken. Aanbod"
+    ]
+   }
+  ]
+ },
+ "BE-Q984881": {
+  "site": "http://www.linter.be/",
+  "pages": []
+ },
+ "CH-Q18411365": {
+  "site": "http://www.tomils.ch",
+  "pages": []
+ },
+ "CH-Q64292": {
+  "site": "https://www.lungern.ch",
+  "pages": []
+ },
+ "CH-Q64665": {
+  "site": "https://www.birsfelden.ch/",
+  "pages": []
+ },
+ "CH-Q65007": {
+  "site": "https://www.kuettigen.ch",
+  "pages": []
+ },
+ "CH-Q65294": {
+  "site": "http://www.ehrendingen.ch",
+  "pages": []
+ },
+ "CH-Q65615": {
+  "site": "http://www.diepoldsau.ch",
+  "pages": []
+ },
+ "CH-Q65895": {
+  "site": "https://www.kirchdorf-be.ch",
+  "pages": []
+ },
+ "CH-Q66181": {
+  "site": "https://www.grono.ch",
+  "pages": []
+ },
+ "CH-Q66442": {
+  "site": "https://www.woelflinswil.ch",
+  "pages": [
+   {
+    "url": "https://www.woelflinswil.ch/herbstmaert",
+    "lignes": [
+     "Am letzten Samstag im Oktober findet seit 1982 jeweils auf dem Dorfplatz in Wölflinswil der traditionelle Herbstmärt statt. An 50 Ständen werden Waren aller Art angeboten."
+    ]
+   }
+  ]
+ },
+ "CH-Q66725": {
+  "site": "http://www.brislach.ch",
+  "pages": []
+ },
+ "CH-Q66986": {
+  "site": "https://www.gipf-oberfrick.ch",
+  "pages": []
+ },
+ "CH-Q67278": {
+  "site": "https://www.muehleberg.ch",
+  "pages": []
+ },
+ "CH-Q67623": {
+  "site": "http://www.schwarzhaeusern.ch",
+  "pages": []
+ },
+ "CH-Q68155": {
+  "site": "https://www.gemeindeschwyz.ch",
+  "pages": []
+ },
+ "CH-Q69090": {
+  "site": "https://www.homberg.ch",
+  "pages": []
+ },
+ "CH-Q69503": {
+  "site": "https://www.poschiavo.ch",
+  "pages": []
+ },
+ "CH-Q70008": {
+  "site": "http://www.burg-il.ch",
+  "pages": []
+ },
+ "CH-Q7139": {
+  "site": "http://www.bueron.ch",
+  "pages": []
+ },
+ "NL-Q1019303": {
+  "site": "http://www.moordrecht.nl/",
+  "pages": []
+ },
+ "NL-Q2311189": {
+  "site": "https://www.leeuwarden.nl/",
+  "pages": []
+ },
+ "NL-Q599733": {
+  "site": "http://www.farmsum.net/",
+  "pages": []
+ },
+ "NL-Q9771": {
+  "site": "https://valkenburg.nl",
+  "pages": []
+ },
+ "NL-Q9876": {
+  "site": "https://vught.nl/",
+  "pages": []
+ }
+}

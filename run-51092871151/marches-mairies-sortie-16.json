@@ -1,0 +1,259 @@
+{
+ "BE-Q159981": {
+  "site": "https://www.burg-reuland.be/",
+  "pages": []
+ },
+ "BE-Q222233": {
+  "site": "https://www.ouffet.be/",
+  "pages": []
+ },
+ "BE-Q319463": {
+  "site": "https://nivelles.be",
+  "pages": []
+ },
+ "BE-Q49743": {
+  "site": "https://www.vise.be",
+  "pages": []
+ },
+ "BE-Q612267": {
+  "site": "https://www.libramontchevigny.be/",
+  "pages": []
+ },
+ "BE-Q666238": {
+  "site": "https://www.enghien-edingen.be",
+  "pages": []
+ },
+ "BE-Q668187": {
+  "site": "https://www.momignies.be",
+  "pages": [
+   {
+    "url": "https://www.momignies.be/economie/commerces/marche-1",
+    "lignes": [
+     "Le marché a lieu chaque mercredi sur la Grand-Place de Momignies, on y retrouve du textile, des fleurs, des animaux et des produits divers..."
+    ]
+   },
+   {
+    "url": "https://www.momignies.be/commune/services-communaux/marche",
+    "lignes": [
+     "Le marché se tient de 8h00 à 12h, chaque merdredi"
+    ]
+   }
+  ]
+ },
+ "BE-Q670407": {
+  "site": "https://www.lahulpe.be",
+  "pages": [
+   {
+    "url": "https://www.lahulpe.be/vivre-a-la-hulpe/commerce/marches",
+    "lignes": [
+     "Marché hebdomadaire du dimanche matin",
+     "Marché hebdomadaire du jeudi matin"
+    ]
+   }
+  ]
+ },
+ "BE-Q682163": {
+  "site": "http://www.donceel.be",
+  "pages": []
+ },
+ "BE-Q696127": {
+  "site": "https://www.paliseul.be",
+  "pages": []
+ },
+ "BE-Q711292": {
+  "site": "http://www.verlaine.be",
+  "pages": []
+ },
+ "BE-Q713677": {
+  "site": "https://rouvroy.be",
+  "pages": []
+ },
+ "BE-Q793396": {
+  "site": "http://www.aywaille.be",
+  "pages": [
+   {
+    "url": "https://www.aywaille.be/fr/economie/marche-hebdomadaire",
+    "lignes": [
+     "Les fidèles commerçants du marché hebdomadaire d'Aywaille vous accueillent tous les samedis entre 8h et 13h, sur le parking de la gare d'Aywaille (place Marcellis)."
+    ]
+   }
+  ]
+ },
+ "BE-Q95144": {
+  "site": "https://www.chatelet.be",
+  "pages": []
+ },
+ "CH-Q2507659": {
+  "site": "https://www.val-de-ruz.ch",
+  "pages": []
+ },
+ "CH-Q43232": {
+  "site": "https://www.aubonne.ch",
+  "pages": []
+ },
+ "CH-Q52270": {
+  "site": "http://www.borex.ch",
+  "pages": []
+ },
+ "CH-Q52694": {
+  "site": "https://www.champvent.ch",
+  "pages": []
+ },
+ "CH-Q5682949": {
+  "site": "https://www.haute-sorne.ch/",
+  "pages": []
+ },
+ "CH-Q585496": {
+  "site": "http://www.montanaire.ch",
+  "pages": []
+ },
+ "CH-Q65643": {
+  "site": "http://www.corsier.ch",
+  "pages": [
+   {
+    "url": "https://www.corsier.ch/marche",
+    "lignes": [
+     "Le marché de Corsier se tient chaque vendredi matin de 7h00 à 12h30 sur la place de l'école primaire."
+    ]
+   }
+  ]
+ },
+ "CH-Q66763": {
+  "site": "http://www.rechthalten.ch",
+  "pages": []
+ },
+ "CH-Q67103": {
+  "site": "https://www.romont.ch",
+  "pages": []
+ },
+ "CH-Q67463": {
+  "site": "https://www.courtetelle.ch",
+  "pages": []
+ },
+ "CH-Q67720": {
+  "site": "https://www.randa.ch",
+  "pages": []
+ },
+ "CH-Q68055": {
+  "site": "http://www.villorsonnens.com",
+  "pages": []
+ },
+ "CH-Q68215": {
+  "site": "https://www.unterbaech.ch",
+  "pages": []
+ },
+ "CH-Q68487": {
+  "site": "http://www.dorenaz.ch",
+  "pages": []
+ },
+ "CH-Q68552": {
+  "site": "http://www.delley-portalban.ch",
+  "pages": []
+ },
+ "CH-Q68644": {
+  "site": "http://www.villars-le-terroir.ch",
+  "pages": [
+   {
+    "url": "https://randosuisse.ch/yverdon-echallens/",
+    "lignes": [
+     "Cette proposition s’adresse à des marcheurs confirmés. En effet il faudra un peu plus de 6 heures pour rejoindre Echallens à partir d’Yverdon."
+    ]
+   }
+  ]
+ },
+ "CH-Q68724": {
+  "site": "http://www.villars-sous-yens.ch",
+  "pages": []
+ },
+ "CH-Q68823": {
+  "site": "http://www.troistorrents.ch",
+  "pages": []
+ },
+ "CH-Q68892": {
+  "site": "https://www.daillens.ch",
+  "pages": []
+ },
+ "CH-Q69200": {
+  "site": "https://www.avully.ch",
+  "pages": []
+ },
+ "CH-Q69345": {
+  "site": "https://www.neuchatelville.ch/",
+  "pages": []
+ },
+ "CH-Q69545": {
+  "site": "https://www.saint-maurice.ch",
+  "pages": []
+ },
+ "CH-Q69714": {
+  "site": "https://www.grand-saconnex.ch",
+  "pages": []
+ },
+ "CH-Q69855": {
+  "site": "http://www.courtedoux.ch",
+  "pages": []
+ },
+ "CH-Q70046": {
+  "site": "https://www.ursins.ch",
+  "pages": []
+ },
+ "CH-Q70161": {
+  "site": "https://www.niedergesteln.ch",
+  "pages": []
+ },
+ "CH-Q70221": {
+  "site": "http://www.lemontsurlausanne.ch",
+  "pages": [
+   {
+    "url": "https://www.lemontsurlausanne.ch/actualites/details-des-actualites/demarche-participative-mise-en-oeuvre-de-linitiative-valleyre",
+    "lignes": [
+     "La Municipalité invite la population à participer à une démarche participative consacrée à l’avenir du Vallon de la Valleyre, dans le cadre de la mise en œuvre de l’initiative populaire acceptée en septembre 2024. Cette rencontre se déroulera le lundi 15 juin en début de soirée à la Grande Salle du Petit-Mont, précédée d’une balade le long du sentier pédestre qui parcourt le vallon. Un apéritif se"
+    ]
+   }
+  ]
+ },
+ "CH-Q70323": {
+  "site": "https://www.nuvilly.ch",
+  "pages": []
+ },
+ "CH-Q70424": {
+  "site": "https://www.saint-blaise.ch",
+  "pages": []
+ },
+ "CH-Q70525": {
+  "site": "https://www.eclepens.ch",
+  "pages": []
+ },
+ "CH-Q70570": {
+  "site": "http://www.villars-le-comte.ch",
+  "pages": []
+ },
+ "CH-Q70641": {
+  "site": "http://www.rueyres.ch",
+  "pages": []
+ },
+ "CH-Q70701": {
+  "site": "http://www.jorat-menthue.ch",
+  "pages": []
+ },
+ "LU-Q1017404": {
+  "site": "https://www.junglinster.lu/",
+  "pages": []
+ },
+ "LU-Q18693153": {
+  "site": "http://www.beaufort.lu/",
+  "pages": []
+ },
+ "LU-Q676957": {
+  "site": "https://colmar-berg.lu/",
+  "pages": []
+ },
+ "LU-Q836082": {
+  "site": "https://vianden.lu/",
+  "pages": []
+ },
+ "LU-Q985393": {
+  "site": "https://nommern.lu/",
+  "pages": []
+ }
+}

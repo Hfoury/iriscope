@@ -1,0 +1,59 @@
+{
+ "CH-Q19843360": {
+  "site": "https://www.commune-gibloux.ch",
+  "pages": []
+ },
+ "CH-Q66476": {
+  "site": "https://www.giffers.ch",
+  "pages": []
+ },
+ "CH-Q67116": {
+  "site": "http://www.losone.ch",
+  "pages": []
+ },
+ "CH-Q67664": {
+  "site": "http://www.onsernone.swiss",
+  "pages": []
+ },
+ "CH-Q67872": {
+  "site": "https://castelsanpietro.ch",
+  "pages": []
+ },
+ "CH-Q68308": {
+  "site": "https://www.bulle.ch",
+  "pages": [
+   {
+    "url": "https://www.bulle.ch",
+    "lignes": [
+     "Marché du jeudi",
+     "Marché du jeudi",
+     "Marché du samedi"
+    ]
+   }
+  ]
+ },
+ "CH-Q68665": {
+  "site": "https://www.muntelier.ch",
+  "pages": []
+ },
+ "CH-Q69065": {
+  "site": "http://www.minusio.ch",
+  "pages": []
+ },
+ "CH-Q69760": {
+  "site": "http://www.villars-sur-glane.ch",
+  "pages": []
+ },
+ "CH-Q70133": {
+  "site": "http://www.comano.ch/",
+  "pages": []
+ },
+ "CH-Q70328": {
+  "site": "https://www.bosco-gurin.ch",
+  "pages": []
+ },
+ "CH-Q70637": {
+  "site": "https://www.mezieres-fr.ch",
+  "pages": []
+ }
+}

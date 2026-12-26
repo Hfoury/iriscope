@@ -1,0 +1,53 @@
+{
+ "CH-Q64147": {
+  "site": "http://www.visp.ch",
+  "pages": []
+ },
+ "CH-Q67035": {
+  "site": "https://www.bedretto.ch",
+  "pages": []
+ },
+ "CH-Q67448": {
+  "site": "https://www.treyvaux.ch",
+  "pages": []
+ },
+ "CH-Q67738": {
+  "site": "https://coldrerio.ch",
+  "pages": []
+ },
+ "CH-Q68055": {
+  "site": "http://www.villorsonnens.com",
+  "pages": []
+ },
+ "CH-Q68528": {
+  "site": "https://www.illiez.ch",
+  "pages": []
+ },
+ "CH-Q688557": {
+  "site": "https://www.commune-cransmontana.ch/",
+  "pages": []
+ },
+ "CH-Q69563": {
+  "site": "https://www.conthey.ch",
+  "pages": []
+ },
+ "CH-Q70032": {
+  "site": "http://www.saas-grund.ch",
+  "pages": []
+ },
+ "CH-Q70184": {
+  "site": "http://www.massongex.ch",
+  "pages": [
+   {
+    "url": "https://www.massongex.ch/events/marche-de-l-avent-a-massongex/",
+    "lignes": [
+     "Le samedi 5 décembre 2026, le Complexe polyvalent de Massongex prendra des airs de fête à l’occasion du traditionnel Marché de l’Avent !"
+    ]
+   }
+  ]
+ },
+ "CH-Q70438": {
+  "site": "https://www.auboranges.ch",
+  "pages": []
+ }
+}

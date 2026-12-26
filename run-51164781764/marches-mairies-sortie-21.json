@@ -1,0 +1,145 @@
+{
+ "BE-Q263177": {
+  "site": "https://www.schilde.be/",
+  "pages": []
+ },
+ "BE-Q631639": {
+  "site": "https://www.linkebeek.be/",
+  "pages": []
+ },
+ "BE-Q746078": {
+  "site": "https://www.boortmeerbeek.be/",
+  "pages": [
+   {
+    "url": "https://www.boortmeerbeek.be/",
+    "lignes": [
+     "Op donderdag 24 en donderdag 31 december 2026 vindt de wekelijkse markt in Boortmeerbeek niet plaats. Uit een bevraging bij de marktkramers blijkt dat er tijdens de eindejaarsperiode te weinig marktkramers aanwezig kunnen zijn. Daarom werd beslist om beide markten niet te laten doorgaan."
+    ]
+   },
+   {
+    "url": "https://www.boortmeerbeek.be/wekelijks-markt",
+    "lignes": [
+     "Iedere donderdagmiddag is er in het centrum van Boortmeerbeek markt op het kerkplein. Telkens staan er een tiental kramen die een gevarieerd aanbod aan producten aanbieden"
+    ]
+   },
+   {
+    "url": "https://www.boortmeerbeek.be/wekelijkse-markt-boortmeerbeek",
+    "lignes": [
+     "Iedere donderdagmiddag is er in het centrum van Boortmeerbeek markt op het kerkplein. Telkens staan er een tiental kramen die een gevarieerd aanbod aan producten aanbieden."
+    ]
+   },
+   {
+    "url": "https://www.boortmeerbeek.be/geen-wekelijkse-markt-op-24-en-31-december",
+    "lignes": [
+     "Op donderdag 24 en donderdag 31 december 2026 vindt de wekelijkse markt in Boortmeerbeek niet plaats."
+    ]
+   }
+  ]
+ },
+ "BE-Q984888": {
+  "site": "https://www.steenokkerzeel.be",
+  "pages": []
+ },
+ "CH-Q19944645": {
+  "site": "https://surses.ch/",
+  "pages": []
+ },
+ "CH-Q64296": {
+  "site": "https://www.schoenengrund.ch",
+  "pages": []
+ },
+ "CH-Q64679": {
+  "site": "https://www.pratteln.ch",
+  "pages": []
+ },
+ "CH-Q65009": {
+  "site": "https://www.niedergoesgen.ch/",
+  "pages": []
+ },
+ "CH-Q65306": {
+  "site": "https://www.rupperswil.ch",
+  "pages": []
+ },
+ "CH-Q65618": {
+  "site": "http://www.riggisberg.ch",
+  "pages": []
+ },
+ "CH-Q65907": {
+  "site": "https://www.gemeinde-thalheim.ch",
+  "pages": []
+ },
+ "CH-Q66184": {
+  "site": "https://www.zuoz.ch",
+  "pages": []
+ },
+ "CH-Q66457": {
+  "site": "https://www.rafz.ch",
+  "pages": []
+ },
+ "CH-Q66728": {
+  "site": "http://www.ruefenach.ch",
+  "pages": []
+ },
+ "CH-Q66996": {
+  "site": "http://www.oberhof.ch",
+  "pages": []
+ },
+ "CH-Q67280": {
+  "site": "http://www.diepflingen.ch",
+  "pages": []
+ },
+ "CH-Q67632": {
+  "site": "https://www.heimiswil.ch",
+  "pages": []
+ },
+ "CH-Q68165": {
+  "site": "http://www.kloten.ch",
+  "pages": []
+ },
+ "CH-Q69107": {
+  "site": "https://www.doerflingen.ch",
+  "pages": []
+ },
+ "CH-Q69512": {
+  "site": "https://www.lyss.ch",
+  "pages": []
+ },
+ "CH-Q70022": {
+  "site": "https://www.oberglatt.ch/",
+  "pages": []
+ },
+ "CH-Q7140": {
+  "site": "https://www.schlierbach.ch",
+  "pages": []
+ },
+ "NL-Q104758977": {
+  "site": "https://www.dijkenwaard.nl/",
+  "pages": [
+   {
+    "url": "https://www.dijkenwaard.nl/ondernemen/vergunningen/collecte-verkoop-en-reclame/marktstandplaats",
+    "lignes": [
+     "Op maandag van 10.00-16.30 uur is er een wekelijkse markt op het Raadhuisplein in Heerhugowaard.",
+     "Op donderdag van 9.00 - 18.00 uur is er een weekmarkt op het Broekerplein te Broek op Langedijk (naast het winkelcentrum Broekerveiling). Aanmelden kan per mail (Verwijst naar een e-mailadres) .",
+     "De Grote Jaarmarkt vindt plaats op de derde maandag in september Centrumwaard in Heerhugowaard.",
+     "Wilt u weten wat een marktstandplaats kost? Bel dan de marktmeester via ons telefoonnummer . Bereikbaar op maandag, woensdag, donderdag en vrijdag."
+    ]
+   }
+  ]
+ },
+ "NL-Q2331369": {
+  "site": "http://www.oerterp.nl",
+  "pages": []
+ },
+ "NL-Q60453": {
+  "site": "https://www.coevorden.nl/",
+  "pages": []
+ },
+ "NL-Q9775": {
+  "site": "https://www.venray.nl/",
+  "pages": []
+ },
+ "NL-Q988": {
+  "site": "https://www.almelo.nl",
+  "pages": []
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "BE-Q13126": {
+  "site": "https://www.sint-laureins.be/",
+  "pages": []
+ },
+ "BE-Q478795": {
+  "site": "https://www.houthalen-helchteren.be/",
+  "pages": [
+   {
+    "url": "https://www.houthalen-helchteren.be/markten",
+    "lignes": [
+     "Wekelijkse woensdagmarkt",
+     "Standhouder worden op de wekelijkse woensdagmarkt"
+    ]
+   },
+   {
+    "url": "https://www.houthalen-helchteren.be/wekelijkse-woensdagmarkt",
+    "lignes": [
+     "Wekelijkse woensdagmarkt - Houthalen-Helchteren { \"apiURl\": \"https://prod.widgets.burgerprofiel.vlaanderen.be/api/v1/widget/81ad9724-77d4-4d54-9446-1ff4d6b8959c\", \"profileLinkSelector\": \"#my-profile-link2\", \"isAuthenticated\": false, \"integratedLogin\": false, \"isLoggedInWithACM\": false }",
+     "Wekelijkse woensdagmarkt",
+     "Wekelijkse woensdagmarkt",
+     "Elke woensdagvoormiddag ben je welkom op onze gezellige woensdagmarkt in Houthalen. Tussen 8 en 12.30 uur kan je er terecht voor verse producten, leuke koopjes en een gezellige babbel met de marktkramers.",
+     "Word marktkramer op onze woensdagmarkt",
+     "We willen onze woensdagmarkt in de toekomst graag verder uitbreiden. Ben je marktkramer en wil je graag een plaatsje op onze markt? Stel je dan kandidaat via deze pagina ."
+    ]
+   }
+  ]
+ },
+ "BE-Q724534": {
+  "site": "https://www.herenthout.be/",
+  "pages": []
+ },
+ "BE-Q912084": {
+  "site": "https://www.nijlen.be/",
+  "pages": [
+   {
+    "url": "https://www.nijlen.be/jaarmarkt-en-kruiskensmarkt",
+    "lignes": [
+     "De Nijlense Jaarmarkt op paasmaandag is simpelweg beestig plezant. De dierenprijskampen, kraampjes en terrasjes van handelaars en verenigingen, het terras met lokale producten en vooral ook de gezelligheid en gemoedelijke sfeer maken er dé hoogdag van het jaar van.",
+     "Nijlen Jaarmarkt gaat steeds door op paasmaandag. Tot dan!",
+     "Wist je dat Kruiskensmarkt al meer dan 300 jaar bestaat? Sinds het einde van de 18de eeuw bezoeken mensen met Goede Vrijdag massaal de kapel van Kruiskensberg en slaan marktkramers daarrond hun tentjes op. Geniet van het mooie decor met de vele marktkramers, foodtrucks en terrassen. Ook voor de kleinsten is er steeds een hele hoop animatie.",
+     "Kruiskensmarkt gaat steeds door op Goede Vrijdag. Tot dan!"
+    ]
+   },
+   {
+    "url": "https://www.nijlen.be/ambulante-activiteiten-markten-en-kermissen",
+    "lignes": [
+     "Weekoverzicht marktkramen op vaste standplaatsen Naast de maandelijkse markt op het Kerkplein in Nijlen, die telkens plaatsvindt op de tweede dinsdag van de maand, kan je ook op verschillende vaste standplaatsen terecht bij ambulante handelaars. Ontdek hier waar en wanneer je bij hen terechtkan."
+    ]
+   }
+  ]
+ },
+ "CH-Q14600": {
+  "site": "https://www.grossdietwil.ch/",
+  "pages": []
+ },
+ "CH-Q64183": {
+  "site": "https://www.kuessnacht.ch",
+  "pages": []
+ },
+ "CH-Q64537": {
+  "site": "http://www.densbueren.ch",
+  "pages": []
+ },
+ "CH-Q64890": {
+  "site": "http://www.zillis-reischen.ch",
+  "pages": []
+ },
+ "CH-Q65188": {
+  "site": "http://www.zetzwil.ch",
+  "pages": []
+ },
+ "CH-Q65508": {
+  "site": "https://www.balgach.ch",
+  "pages": []
+ },
+ "CH-Q65810": {
+  "site": "https://www.uesslingen-buch.ch",
+  "pages": []
+ },
+ "CH-Q66069": {
+  "site": "https://www.muotathal.ch",
+  "pages": [
+   {
+    "url": "https://www.muotathal.ch",
+    "lignes": [
+     "Die Busse halten ab sofort (23.11.2026) nicht mehr an der Marktstrasse sondern wieder an der Hauptstrasse."
+    ]
+   }
+  ]
+ },
+ "CH-Q66352": {
+  "site": "http://www.matzendorf.ch",
+  "pages": []
+ },
+ "CH-Q66638": {
+  "site": "https://www.madulain.ch",
+  "pages": []
+ },
+ "CH-Q66860": {
+  "site": "https://www.steinach.ch",
+  "pages": [
+   {
+    "url": "https://steinach.ch/anlass/herbstmarkt-schloss-wartegg/",
+    "lignes": [
+     "Besuchen Sie unseren traditionellen Herbstmarkt am Sonntag, 28. September 2025 von 10 bis 16 Uhr – ein Fest für die ganze Familie! Freuen Sie sich auf ein buntes Markttreiben und zahlreiche Stände mit regionalen Spezialitäten und handgefertigten Produkten. Ein besonderes Highlight ist in diesem Jahr der kleine, exklusive Trüffelmarkt im Sommerbühnen-Zelt. Es ist der einzige Trüffelmarkt in der Deu"
+    ]
+   }
+  ]
+ },
+ "CH-Q67178": {
+  "site": "https://www.lutzenberg.ch",
+  "pages": []
+ },
+ "CH-Q67536": {
+  "site": "https://www.wangen-a-a.ch",
+  "pages": [
+   {
+    "url": "https://www.wangen-a-a.ch/de/verwaltung/dienstleistungen/58_markt-stand---bewilligung-beantragen",
+    "lignes": [
+     "Maimarkt: letzter Sonntag im Mai",
+     "Herbstmarkt: zweiter Samstag im Oktober*"
+    ]
+   }
+  ]
+ },
+ "CH-Q67907": {
+  "site": "https://www.stadel.ch",
+  "pages": []
+ },
+ "CH-Q68442": {
+  "site": "https://www.schoenholzerswilen.ch",
+  "pages": []
+ },
+ "CH-Q69358": {
+  "site": "https://www.samnaun.swiss",
+  "pages": []
+ },
+ "CH-Q69783": {
+  "site": "https://www.muensingen.ch",
+  "pages": []
+ },
+ "CH-Q70677": {
+  "site": "http://portalebregaglia.ch",
+  "pages": []
+ },
+ "NL-Q10042": {
+  "site": "https://stichtsevecht.nl/",
+  "pages": []
+ },
+ "NL-Q1915621": {
+  "site": "https://www.dorpsraadclinge.nl/",
+  "pages": []
+ },
+ "NL-Q389213": {
+  "site": "https://www.dantumadiel.frl/",
+  "pages": [
+   {
+    "url": "https://www.dantumadiel.frl/informatiemarkt-startende-ondernemer",
+    "lignes": [
+     "20.15 uur: Start break-out sessies en informatiemarkt"
+    ]
+   }
+  ]
+ },
+ "NL-Q935657": {
+  "site": "http://www.westvoorne.nl/",
+  "pages": []
+ },
+ "NL-Q9843": {
+  "site": "https://www.heeze-leende.nl/",
+  "pages": []
+ },
+ "NL-Q9970": {
+  "site": "https://www.velsen.nl/",
+  "pages": []
+ }
+}

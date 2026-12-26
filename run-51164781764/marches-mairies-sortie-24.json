@@ -1,0 +1,150 @@
+{
+ "BE-Q303246": {
+  "site": "https://www.aartselaar.be/",
+  "pages": [
+   {
+    "url": "https://www.aartselaar.be/wekelijkse-markt",
+    "lignes": [
+     "Op vrijdag is het markt in Aartselaar. Een uitstekende manier om dagverse producten te kopen en tegelijkertijd sociale contacten te onderhouden. Op de markt worden allerlei diverse producten aangeboden.",
+     "De vrijdagmarkt staat in de Kapellestraat (vanaf het Laar tot aan Stijn Streuvelslaan) + Laar (verlengde van de Kapellestraat en stuk voor de kerk tot aan Carillolei).",
+     "De markt vindt ook plaats feestdagen als deze op vrijdag vallen, met uitzondering van Kerstdag en Nieuwjaar."
+    ]
+   }
+  ]
+ },
+ "BE-Q641905": {
+  "site": "https://arendonk.be/",
+  "pages": []
+ },
+ "BE-Q819133": {
+  "site": "http://www.kinrooi.be/",
+  "pages": []
+ },
+ "CH-Q10317": {
+  "site": "https://www.fraubrunnen.ch",
+  "pages": []
+ },
+ "CH-Q4191": {
+  "site": "https://www.stadtluzern.ch/",
+  "pages": [
+   {
+    "url": "https://www.stadtluzern.ch/dienstleistungeninformation/9815",
+    "lignes": [
+     "Mariä Empfängnis: Dienstag, 8. Dezember 2026 findet der Wochenmarkt beim Standort an der Reuss statt.",
+     "Heiligabend: Donnerstag, 24. Dezember 2026 findet ein vorgezogener Wochenmarkt an allen Standorten statt. (Beidseitig der Reuss und Helvetiaplatz)",
+     "Fasnacht 2027: Am Rüüdigen Samstag, 6. Februar 2027 und am Güdisdienstag, 9. Februar 2027 fällt der Wochenmarkt beim Standort an der Reuss aus. Auf dem Helvetiaplatz findet der Wochenmarkt am 6. Februar 2027 wie gewohnt statt.",
+     "Heiligabend: Freitag, 24. Dezember 2027 findet ein vorgezogener Wochenmarkt an allen Standorten statt. (Beidseitig der Reuss und Helvetiaplatz)",
+     "Der Markt ist dienstags und samstags offen von 7 Uhr bis 12 Uhr"
+    ]
+   }
+  ]
+ },
+ "CH-Q64334": {
+  "site": "https://www.berikon.ch/",
+  "pages": []
+ },
+ "CH-Q64727": {
+  "site": "https://www.allschwil.ch",
+  "pages": []
+ },
+ "CH-Q65026": {
+  "site": "http://www.eschlikon.ch",
+  "pages": []
+ },
+ "CH-Q65347": {
+  "site": "https://www.langnauamalbis.ch/",
+  "pages": []
+ },
+ "CH-Q65634": {
+  "site": "https://www.uttwil.ch",
+  "pages": []
+ },
+ "CH-Q659378": {
+  "site": "http://www.besenbueren.ch",
+  "pages": []
+ },
+ "CH-Q66208": {
+  "site": "https://www.frutigen.ch",
+  "pages": []
+ },
+ "CH-Q66523": {
+  "site": "https://www.fuellinsdorf.ch",
+  "pages": []
+ },
+ "CH-Q66741": {
+  "site": "http://www.giebenach.ch",
+  "pages": []
+ },
+ "CH-Q67027": {
+  "site": "https://www.mels.ch",
+  "pages": []
+ },
+ "CH-Q67296": {
+  "site": "http://www.belprahon.ch",
+  "pages": []
+ },
+ "CH-Q67726": {
+  "site": "http://www.andwil.ch",
+  "pages": []
+ },
+ "CH-Q68189": {
+  "site": "https://www.trogen.ch",
+  "pages": []
+ },
+ "CH-Q69140": {
+  "site": "https://www.beckenried.ch",
+  "pages": []
+ },
+ "CH-Q69619": {
+  "site": "https://www.huttwil.ch",
+  "pages": [
+   {
+    "url": "https://www.huttwil.ch/marktanmeldung.html/344",
+    "lignes": [
+     "Anmeldungen sind bis spätestens 14 Tage vor dem jeweiligen Markt schriftlich an die Gemeindeverwaltung zu richten. Der Antrag muss Angaben über das Warensortiment, den Platzbedarf (Anzahl Meter bei eigenem Stand oder Marktstand der Gemeinde Huttwil) und das Marktdatum unbedingt enthalten. Unvollständige Gesuche werden nicht berücksichtigt. Die Warenmärkte dauern jeweils von 09.00 - 17.00 Uhr. Die "
+    ]
+   }
+  ]
+ },
+ "CH-Q70072": {
+  "site": "http://www.truttikon.ch",
+  "pages": []
+ },
+ "CH-Q7147": {
+  "site": "https://www.eich.ch",
+  "pages": []
+ },
+ "NL-Q1226753": {
+  "site": "http://www.dinxperlo.nl",
+  "pages": []
+ },
+ "NL-Q23987486": {
+  "site": "https://www.midden-groningen.nl/",
+  "pages": []
+ },
+ "NL-Q691754": {
+  "site": "http://www.haren.nl",
+  "pages": []
+ },
+ "NL-Q9789": {
+  "site": "https://www.nederweert.nl/",
+  "pages": [
+   {
+    "url": "https://www.nederweert.nl/markt",
+    "lignes": [
+     "In Nederweert vindt elke woensdagmorgen van 9.00 tot 12.00 uur de weekmarkt plaats op het Raadhuisplein."
+    ]
+   },
+   {
+    "url": "https://www.nederweert.nl/kofferbakmarkt",
+    "lignes": [
+     "Kofferbakmarkt georganiseerd door CV de Bengels op 5 september van 10.00 tot 17.00 uur op de sportvelden bij de Bengele."
+    ]
+   }
+  ]
+ },
+ "NL-Q9883": {
+  "site": "https://www.zundert.nl/",
+  "pages": []
+ }
+}

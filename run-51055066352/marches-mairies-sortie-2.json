@@ -1,0 +1,948 @@
+{
+ "01138": {
+  "site": "http://www.culoz-beon.fr",
+  "pages": []
+ },
+ "02237": {
+  "site": "https://www.crecysurserre.fr/",
+  "pages": []
+ },
+ "04005": {
+  "site": "https://www.allons-alpes-haute-provence.fr",
+  "pages": []
+ },
+ "06112": {
+  "site": "https://lerouret.fr/",
+  "pages": []
+ },
+ "07207": {
+  "site": "https://www.saintalbanauriolles.com",
+  "pages": [
+   {
+    "url": "https://www.saintalbanauriolles.com/index.php/marche-et-brocante/",
+    "lignes": [
+     "Marché hebdomadaire le lundi matin, place de la mairie."
+    ]
+   }
+  ]
+ },
+ "09125": {
+  "site": "https://fougaxetbarrineuf.fr/",
+  "pages": []
+ },
+ "11202": {
+  "site": "https://www.leucate.fr/",
+  "pages": [
+   {
+    "url": "https://www.leucate.fr/leucate-loisirs/loisirs/marches/",
+    "lignes": [
+     "Port Leucate – Marché artisanal nocturne : tous les soirs de 19h à minuit (juillet / août)",
+     "Leucate Plage – Marché « Art, Artisanat et Saveurs » : tous les lundis soirs de 18h30 à 23h30 (sf 13/07/2026 et 24/08/2026)",
+     "La Franqui – Marché « Art, Artisanat et Saveurs » : tous les mardis soirs de 18h30 à 23h30",
+     "Leucate Village – Marché « Art, Artisanat et Saveurs » : tous les jeudis soirs de 18h30 à 23h30",
+     "Port Leucate – Marché « Art, Artisanat et Saveurs » : tous les vendredis soirs de 18h30 à 23h30 (sf 28/08/2026)"
+    ]
+   },
+   {
+    "url": "https://www.leucate.fr/leucate-loisirs/loisirs/marches/",
+    "lignes": [
+     "Port Leucate – Marché artisanal nocturne : tous les soirs de 19h à minuit (juillet / août)",
+     "Leucate Plage – Marché « Art, Artisanat et Saveurs » : tous les lundis soirs de 18h30 à 23h30 (sf 13/07/2026 et 24/08/2026)",
+     "La Franqui – Marché « Art, Artisanat et Saveurs » : tous les mardis soirs de 18h30 à 23h30",
+     "Leucate Village – Marché « Art, Artisanat et Saveurs » : tous les jeudis soirs de 18h30 à 23h30",
+     "Port Leucate – Marché « Art, Artisanat et Saveurs » : tous les vendredis soirs de 18h30 à 23h30 (sf 28/08/2026)"
+    ]
+   },
+   {
+    "url": "https://www.leucate.fr/leucate-loisirs/loisirs/marches/",
+    "lignes": [
+     "Port Leucate – Marché artisanal nocturne : tous les soirs de 19h à minuit (juillet / août)",
+     "Leucate Plage – Marché « Art, Artisanat et Saveurs » : tous les lundis soirs de 18h30 à 23h30 (sf 13/07/2026 et 24/08/2026)",
+     "La Franqui – Marché « Art, Artisanat et Saveurs » : tous les mardis soirs de 18h30 à 23h30",
+     "Leucate Village – Marché « Art, Artisanat et Saveurs » : tous les jeudis soirs de 18h30 à 23h30",
+     "Port Leucate – Marché « Art, Artisanat et Saveurs » : tous les vendredis soirs de 18h30 à 23h30 (sf 28/08/2026)"
+    ]
+   },
+   {
+    "url": "https://www.leucate.fr/leucate-loisirs/loisirs/marches/",
+    "lignes": [
+     "Port Leucate – Marché artisanal nocturne : tous les soirs de 19h à minuit (juillet / août)",
+     "Leucate Plage – Marché « Art, Artisanat et Saveurs » : tous les lundis soirs de 18h30 à 23h30 (sf 13/07/2026 et 24/08/2026)",
+     "La Franqui – Marché « Art, Artisanat et Saveurs » : tous les mardis soirs de 18h30 à 23h30",
+     "Leucate Village – Marché « Art, Artisanat et Saveurs » : tous les jeudis soirs de 18h30 à 23h30",
+     "Port Leucate – Marché « Art, Artisanat et Saveurs » : tous les vendredis soirs de 18h30 à 23h30 (sf 28/08/2026)"
+    ]
+   }
+  ]
+ },
+ "16102": {
+  "site": "https://www.ville-cognac.fr/",
+  "pages": [
+   {
+    "url": "https://www.ville-cognac.fr/ma-ville/vos-services-municipaux/commerce/marche/",
+    "lignes": [
+     "Deux marchés de plein vent hebdomadaires prennent place à Cognac place du Champ de Foire tous les mardis et vendredis matins entre 8 h et 13 h."
+    ]
+   }
+  ]
+ },
+ "18109": {
+  "site": "https://henrichemont.fr/infos-pratiques/mairie/",
+  "pages": []
+ },
+ "19275": {
+  "site": "https://www.ussel19.fr/",
+  "pages": []
+ },
+ "22050": {
+  "site": "https://www.dinan.fr/",
+  "pages": []
+ },
+ "22210": {
+  "site": "https://www.ploubazlanec.bzh",
+  "pages": [
+   {
+    "url": "https://www.ploubazlanec.bzh/marche",
+    "lignes": [
+     "C’est à l’initiative de Bernard Renault alors conseiller municipal, que fût créé le 13 avril 1997, le marché de Ploubazlanec. Après étude de ce qui existait dans les communes avoisinantes, la décision de proposer ce marché le dimanche matin fût adoptée. Le choix de son emplacement s’arrêta sur la place François Mitterrand.",
+     "Les commerçants à l’année s’installent à leur place habituelle. L’emplacement d’un nouvel arrivant-pour quelques semaines-est attribué par Jérôme ou Valérie, les 2 placiers qui officient le dimanche matin sur le marché après avoir installé les déviations et fermé les lieux d’achalandise à toute circulation."
+    ]
+   },
+   {
+    "url": "https://www.ploubazlanec.bzh/Marche",
+    "lignes": [
+     "C’est à l’initiative de Bernard Renault alors conseiller municipal, que fût créé le 13 avril 1997, le marché de Ploubazlanec. Après étude de ce qui existait dans les communes avoisinantes, la décision de proposer ce marché le dimanche matin fût adoptée. Le choix de son emplacement s’arrêta sur la place François Mitterrand.",
+     "Les commerçants à l’année s’installent à leur place habituelle. L’emplacement d’un nouvel arrivant-pour quelques semaines-est attribué par Jérôme ou Valérie, les 2 placiers qui officient le dimanche matin sur le marché après avoir installé les déviations et fermé les lieux d’achalandise à toute circulation."
+    ]
+   }
+  ]
+ },
+ "23176": {
+  "site": "https://www.ville-lasouterraine.fr/",
+  "pages": []
+ },
+ "25056": {
+  "site": "https://www.besancon.fr/",
+  "pages": []
+ },
+ "26154": {
+  "site": "https://lachau.fr",
+  "pages": [
+   {
+    "url": "https://lachau.fr",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   },
+   {
+    "url": "https://lachau.fr/",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   },
+   {
+    "url": "https://lachau.fr/",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   },
+   {
+    "url": "https://lachau.fr/",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   },
+   {
+    "url": "https://lachau.fr/",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   },
+   {
+    "url": "https://lachau.fr/",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   },
+   {
+    "url": "https://lachau.fr/",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   },
+   {
+    "url": "https://lachau.fr/",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   },
+   {
+    "url": "https://lachau.fr/vie-economique_fr/le-marche-du-samedi/",
+    "lignes": [
+     "Marché du samedi à Lachau en Drôme Provençale",
+     "Le marché du samedi",
+     "Le marché du samedi matin à Lachau",
+     "Désormais, le marché se tient tous les samedis matins de l'année, entre 8 h 30 et 13 h 00. Aux beaux jours, les stands sont établis en plein air, sur la Place de la Mairie et autour de la mairie. En hiver, et en cas de mauvais temps en demi-saison, le marché se replie dans la salle des fêtes.",
+     "Chaque année, un samedi courant décembre, le marché de Noël est organisé dans la salle des fêtes ."
+    ]
+   },
+   {
+    "url": "https://lachau.fr/infos-pratiques_fr/demarches-administratives/",
+    "lignes": [
+     "Le marché du samedi"
+    ]
+   }
+  ]
+ },
+ "27377": {
+  "site": "http://www.lyons-la-foret.fr",
+  "pages": [
+   {
+    "url": "https://www.lyons-la-foret.fr/marches-de-lyons-la-foret/",
+    "lignes": [
+     "De tout temps le marché dans l’ancien temps était le jeudi, jour où l’on venait payer le lait et apprécier le cuir des vaches… Ce marché du jeudi est aujourd’hui réservé aux locaux et comporte le strict nécessaire (viande, légumes bio, fruits et légumes, poisson, affûteur de couteaux).",
+     "Le samedi, un autre marché était en place qui ne fait plus recette, les habitudes des résidents secondaires ayant changé.",
+     "C’est le dimanche matin vers les dix heures que le marché s’anime jusque 13h-13h30 et que les queues se forment pendant que d’autres attendent en sirotant sur les terrasses de la place."
+    ]
+   },
+   {
+    "url": "https://www.lyons-la-foret.fr/marches-de-lyons-la-foret/",
+    "lignes": [
+     "De tout temps le marché dans l’ancien temps était le jeudi, jour où l’on venait payer le lait et apprécier le cuir des vaches… Ce marché du jeudi est aujourd’hui réservé aux locaux et comporte le strict nécessaire (viande, légumes bio, fruits et légumes, poisson, affûteur de couteaux).",
+     "Le samedi, un autre marché était en place qui ne fait plus recette, les habitudes des résidents secondaires ayant changé.",
+     "C’est le dimanche matin vers les dix heures que le marché s’anime jusque 13h-13h30 et que les queues se forment pendant que d’autres attendent en sirotant sur les terrasses de la place."
+    ]
+   },
+   {
+    "url": "https://www.lyons-la-foret.fr/marches-de-lyons-la-foret/",
+    "lignes": [
+     "De tout temps le marché dans l’ancien temps était le jeudi, jour où l’on venait payer le lait et apprécier le cuir des vaches… Ce marché du jeudi est aujourd’hui réservé aux locaux et comporte le strict nécessaire (viande, légumes bio, fruits et légumes, poisson, affûteur de couteaux).",
+     "Le samedi, un autre marché était en place qui ne fait plus recette, les habitudes des résidents secondaires ayant changé.",
+     "C’est le dimanche matin vers les dix heures que le marché s’anime jusque 13h-13h30 et que les queues se forment pendant que d’autres attendent en sirotant sur les terrasses de la place."
+    ]
+   },
+   {
+    "url": "https://www.lyons-la-foret.fr/marches-de-lyons-la-foret/",
+    "lignes": [
+     "De tout temps le marché dans l’ancien temps était le jeudi, jour où l’on venait payer le lait et apprécier le cuir des vaches… Ce marché du jeudi est aujourd’hui réservé aux locaux et comporte le strict nécessaire (viande, légumes bio, fruits et légumes, poisson, affûteur de couteaux).",
+     "Le samedi, un autre marché était en place qui ne fait plus recette, les habitudes des résidents secondaires ayant changé.",
+     "C’est le dimanche matin vers les dix heures que le marché s’anime jusque 13h-13h30 et que les queues se forment pendant que d’autres attendent en sirotant sur les terrasses de la place."
+    ]
+   }
+  ]
+ },
+ "2B298": {
+  "site": "https://www.mairiedesaintflorent.fr",
+  "pages": [
+   {
+    "url": "https://www.mairiedesaintflorent.fr/marche-avec-les-femmes-2/",
+    "lignes": [
+     "Ce dimanche 7 Octobre 2018, à l’occasion d’Octobre Rose, mois de sensibilisation pour le dépistage du cancer du sein, une marche avec les femmes a eu lieu à Saint-Florent."
+    ]
+   },
+   {
+    "url": "https://www.mairiedesaintflorent.fr/category/marche-de-noel/",
+    "lignes": [
+     "Le Dimanche 17 Décembre 2023 aura lieu le Marché de [...]",
+     "Le Dimanche 18 Décembre 2022 aura lieu le Marché de [...]",
+     "Le marché de Noël 2021 a eu lieu ce dimanche [...]",
+     "Le Dimanche 19 Décembre 2021 aura lieu le Marché de [...]",
+     "Le Samedi 21 Décembre 2019 aura lieu le Marché de [...]"
+    ]
+   },
+   {
+    "url": "https://www.mairiedesaintflorent.fr/marche-avec-les-femmes-2/",
+    "lignes": [
+     "Ce dimanche 7 Octobre 2018, à l’occasion d’Octobre Rose, mois de sensibilisation pour le dépistage du cancer du sein, une marche avec les femmes a eu lieu à Saint-Florent."
+    ]
+   }
+  ]
+ },
+ "30258": {
+  "site": "https://saint-gilles.fr/",
+  "pages": [
+   {
+    "url": "https://www.saint-gilles.fr/ma-ville/economie-emploi/marche-en-plein-air-sur-les-allees-cazelles/",
+    "lignes": [
+     "La Ville de Saint-Gilles vous invite à découvrir son marché en plein air, un rendez-vous incontournable qui se tient deux fois par semaine sur les charmantes allées Émile Cazelles. Ce marché, imprégné de l’authenticité provençale, vous accueille chaque jeudi et dimanche matin, de 8h à midi.",
+     "Le dimanche, un marché de plein air plus important vous est offert avec près de 60 commerçants.",
+     "Ouverture : l’installation des commerçants peut se faire à partir de 6h. Les emplacements devront être occupés obligatoirement à 7h30 au plus tard. Passé ce délai, le régisseur du marché pourra alors disposer des emplacements pour les commerçants de passage."
+    ]
+   },
+   {
+    "url": "https://www.saint-gilles.fr/evenement/marche-pour-la-paix-2026/",
+    "lignes": [
+     "Marche Interreligieuse de Générac à Saint-Gilles avec la lumière de la paix, mercredi 9 décembre.",
+     "Départ de la marche : 16h impérativement"
+    ]
+   }
+  ]
+ },
+ "31100": {
+  "site": "https://www.calmont31.fr",
+  "pages": [
+   {
+    "url": "https://calmont31.fr/fr/index.html",
+    "lignes": [
+     "🚶 9h45 : départ de la marche solidaire avec l'association \"Y arrivarem\"."
+    ]
+   },
+   {
+    "url": "https://calmont31.fr/fr/vie-culturelle-1/marche-dominical.html",
+    "lignes": [
+     "FLASH SUR LE MARCHÉ DE PLEIN VENT : LE DIMANCHE MATIN DE 8h à 13h",
+     "Les commerçants du marché sont heureux de vous accueillir tous les dimanches matin devant la Halle, avec leur bonne humeur et leurs produits variés : légumes, fruits, fromages, etc."
+    ]
+   }
+  ]
+ },
+ "31239": {
+  "site": "https://www.lisleendodon.com",
+  "pages": []
+ },
+ "31395": {
+  "site": "https://www.mairie-muret.fr/",
+  "pages": [
+   {
+    "url": "https://www.mairie-muret.fr/demarches/urbanisme",
+    "lignes": [
+     "Depuis le 1 er janvier 2022, tout usager peut déposer sa demande de permis de construire en ligne, à tout moment et où qu’il soit, dans une démarche simplifiée et sans frais. Toutes les communes sont donc en mesure de recevoir sous forme électronique les demandes d’autorisation d’urbanisme. Celles de plus de 3500 habitants, donc Muret, en assurent également leur instruction sous forme dématérialis"
+    ]
+   }
+  ]
+ },
+ "31490": {
+  "site": "https://saint-jory.fr/",
+  "pages": [
+   {
+    "url": "https://saint-jory.fr/vie-economique/le-marche-de-plein-vent/",
+    "lignes": [
+     "Plein-Vent La ville de Saint-Jory accueille tous les dimanches matin le marché de Plein-Vent.",
+     "La ville de Saint-Jory, en pleine expansion, recherche des producteurs locaux pour étoffer son offre et apporter de la variété à ses habitants. Le marché de Plein vent compte actuellement une vingtaine de commerçants et se tient tous les dimanches matin. La convivialité est le mot d’ordre. Si le local, les circuits courts et bio, sont privilégiés, c’est surtout la qualité mais aussi une certaine o",
+     "Chaque dimanche, de 8h à 13h, une vingtaine de commerçants prennent possession du centre-ville de Saint-Jory, pour vous proposer une multitude de produits de qualité aussi bons que variés. Le marché de plein vent est aussi un lieu incontournable de sociabilité, d’échanges et de rencontres."
+    ]
+   }
+  ]
+ },
+ "32096": {
+  "site": "https://mairie-cazaubon.fr/",
+  "pages": []
+ },
+ "33067": {
+  "site": "https://www.bourg-gironde.fr",
+  "pages": [
+   {
+    "url": "https://bourg-gironde.fr/les-marches/",
+    "lignes": [
+     "Tous les dimanches matin, le cœur de Bourg s’anime autour de la halle, place de la Libération, avec un grand marché piéton. Une vingtaine d’exposants, principalement spécialisés dans les produits alimentaires locaux, vous y accueillent. Ce rendez-vous convivial offre une expérience vivante et familiale, idéale pour découvrir le charme et la saveur de notre ville.",
+     "Les mardis et vendredis matin, un petit marché alimentaire se tient également autour de la halle, place de la Libération. Avec 2 à 3 exposants, ces marchés plus intimistes permettent de s’approvisionner en produits frais tout en profitant d’un moment tranquille dans le centre de Bourg."
+    ]
+   },
+   {
+    "url": "https://bourg-gironde.fr/les-marches/",
+    "lignes": [
+     "Tous les dimanches matin, le cœur de Bourg s’anime autour de la halle, place de la Libération, avec un grand marché piéton. Une vingtaine d’exposants, principalement spécialisés dans les produits alimentaires locaux, vous y accueillent. Ce rendez-vous convivial offre une expérience vivante et familiale, idéale pour découvrir le charme et la saveur de notre ville.",
+     "Les mardis et vendredis matin, un petit marché alimentaire se tient également autour de la halle, place de la Libération. Avec 2 à 3 exposants, ces marchés plus intimistes permettent de s’approvisionner en produits frais tout en profitant d’un moment tranquille dans le centre de Bourg."
+    ]
+   }
+  ]
+ },
+ "33261": {
+  "site": "https://lussac-gironde.fr",
+  "pages": []
+ },
+ "34038": {
+  "site": "https://lebousquetdorb.fr/",
+  "pages": []
+ },
+ "34150": {
+  "site": "https://www.ville-marseillan.fr/",
+  "pages": [
+   {
+    "url": "https://www.ville-marseillan.fr/agenda/le-marche-de-la-capechade-gouter-lautomne-se-retrouver-et-consommer-local/",
+    "lignes": [
+     "Le vendredi 9 Octobre, à partir de 15h, La Capéchade s’installe sur le parvis du port de Marseillan pour un marché de producteurs et artisans locaux !",
+     "Ce marché est organisé désormais chaque deuxième vendredi du mois et concrétise la volonté de La Capéchade de rapprocher producteurs, artisans et consommateurs."
+    ]
+   },
+   {
+    "url": "https://www.ville-marseillan.fr/agenda/le-marche-de-la-capechade-gouter-lautomne-se-retrouver-et-consommer-local/",
+    "lignes": [
+     "Le vendredi 9 Octobre, à partir de 15h, La Capéchade s’installe sur le parvis du port de Marseillan pour un marché de producteurs et artisans locaux !",
+     "Ce marché est organisé désormais chaque deuxième vendredi du mois et concrétise la volonté de La Capéchade de rapprocher producteurs, artisans et consommateurs."
+    ]
+   }
+  ]
+ },
+ "34290": {
+  "site": "https://saintvincentdebarbeyrargues.fr/",
+  "pages": [
+   {
+    "url": "https://saintvincentdebarbeyrargues.fr/",
+    "lignes": [
+     "Bonjour à toutes et à tous, La municipalité a le plaisir de vous inviter au Marché de Noël le jeudi 10 décembre à partir de 16h30 sur l’esplanade. Venez profiter d’un moment convivial pour préparer Lire la suite"
+    ]
+   },
+   {
+    "url": "https://saintvincentdebarbeyrargues.fr/2021/12/11/le-marche-de-noel-a-tenu-ses-promesses/",
+    "lignes": [
+     "Le jeudi 9 décembre, l’esplanade grouillait de monde en fin d’après-midi. De nombreux nouveaux exposants ont créé la « 3ème allée » (le marché n’en compte que deux, d’habitude), et l’on a pu découvrir cuirs, poteries, lainages, savons, bijoux, tisanes, bouchées gourmandes…",
+     "Catégories : Actualité des Associations Actualités Actualités Culture Marché du jeudi Vie du village",
+     "Marché du jeudi",
+     "Bonjour à toutes et à tous, La municipalité a le plaisir de vous inviter au Marché de Noël le jeudi 10 décembre à partir de 16h30 sur l’esplanade. Venez profiter d’un moment convivial pour préparer Lire la suite"
+    ]
+   },
+   {
+    "url": "https://saintvincentdebarbeyrargues.fr/2021/12/11/le-marche-de-noel-a-tenu-ses-promesses/",
+    "lignes": [
+     "Le jeudi 9 décembre, l’esplanade grouillait de monde en fin d’après-midi. De nombreux nouveaux exposants ont créé la « 3ème allée » (le marché n’en compte que deux, d’habitude), et l’on a pu découvrir cuirs, poteries, lainages, savons, bijoux, tisanes, bouchées gourmandes…",
+     "Catégories : Actualité des Associations Actualités Actualités Culture Marché du jeudi Vie du village",
+     "Marché du jeudi",
+     "Bonjour à toutes et à tous, La municipalité a le plaisir de vous inviter au Marché de Noël le jeudi 10 décembre à partir de 16h30 sur l’esplanade. Venez profiter d’un moment convivial pour préparer Lire la suite"
+    ]
+   },
+   {
+    "url": "https://saintvincentdebarbeyrargues.fr/category/demarches/",
+    "lignes": [
+     "Marché du jeudi"
+    ]
+   },
+   {
+    "url": "https://saintvincentdebarbeyrargues.fr/category/demarches/etat-civil/",
+    "lignes": [
+     "C’est avec une grande tristesse que nous avons appris le décès d’Arlette DELAVOIE (née LOISEAU) survenu le vendredi 12 août 2022. Arlette était une personne réservée, dévouée et tournée vers les autres. Le village lui doit le Marché de Printemps, marché annuel qu’elle avait mis en place avec Claire, sa Lire la suite",
+     "Marché du jeudi"
+    ]
+   },
+   {
+    "url": "https://saintvincentdebarbeyrargues.fr/2026/05/04/des-nouvelles-du-marche/",
+    "lignes": [
+     "Nous avons la chance d’avoir un marché, tous les jeudis soirs, avec des commerçants attachés à notre village. Il ne tient qu’à nous tous de le faire vivre si nous souhaitons en profiter pendant longtemps.",
+     "Marché du jeudi"
+    ]
+   },
+   {
+    "url": "https://saintvincentdebarbeyrargues.fr/category/demarches/emploi-formation/",
+    "lignes": [
+     "Marché du jeudi"
+    ]
+   }
+  ]
+ },
+ "36180": {
+  "site": "https://www.saint-aout.fr",
+  "pages": []
+ },
+ "37174": {
+  "site": "https://www.mairie-nouatre.fr/",
+  "pages": [
+   {
+    "url": "https://www.mairie-nouatre.fr/restauration/",
+    "lignes": [
+     "Le marché se déroule le mardi et samedi matin sur la Place Ludovic Bouchet",
+     "Boucherie (Gendre) : le marché du samedi matin, 05 16 17 10 88",
+     "Fromages de chèvre (Roy) : le marché du samedi matin, 02 47 65 11 71",
+     "Volailles et charcuterie : le marché du mardi matin, 06 83 67 55 55"
+    ]
+   }
+  ]
+ },
+ "38187": {
+  "site": "https://www.legua-mairie.fr/",
+  "pages": []
+ },
+ "38486": {
+  "site": "https://www.seyssins.fr",
+  "pages": []
+ },
+ "40043": {
+  "site": "https://www.bias40.fr/",
+  "pages": [
+   {
+    "url": "https://www.bias40.fr/",
+    "lignes": [
+     "Marché de Noël dimanche 6 décembre 2026"
+    ]
+   },
+   {
+    "url": "https://www.bias40.fr/Mairie/Ma-vie-quotidienne/Actualites-et-agenda/Actualite/Marche-de-Noel",
+    "lignes": [
+     "Marché de Noël dimanche 6 décembre 2026",
+     "Voici le programme du marché de Noël qui se déroulera dimanche 6 décembre de 10h à 22h"
+    ]
+   }
+  ]
+ },
+ "40155": {
+  "site": "https://www.mairie-linxe.fr",
+  "pages": [
+   {
+    "url": "https://www.mairie-linxe.fr/vivre-a-linxe/le-marche-traditionnel",
+    "lignes": [
+     "A Linxe, le marché traditionnel est présent hebdomadairement le vendredi matin, sous la halle couverte de 8h00 à 12h00. C'est un lieu convivial pour toutes les générations où sont présents une quinzaine de stands des plus variés : primeur, huitrier, boucher/charcutier, pâtissier, café, volailler, poissonnier, affuteur, viticulteur, producteur de miel, marchands de vêtements, d'épices, et fleurs, ."
+    ]
+   },
+   {
+    "url": "https://www.mairie-linxe.fr/decouvrir/les-actualites/marche-linxe",
+    "lignes": [
+     "Informations marché hebdomadaire du mardi et du vendredi",
+     "Le marché hebdomadaire du mardi et du vendredi se fera aux halles, place des muletiers."
+    ]
+   },
+   {
+    "url": "https://www.mairie-linxe.fr/acces-rapides/habitant/le-marche-traditionnel",
+    "lignes": [
+     "A Linxe, le marché traditionnel est présent hebdomadairement le vendredi matin, sur la Place de l'Église de 8h00 à 12h00.C'est un lieu convivial pour toutes les générations où sont présents une quinzaine de stands des plus variés : primeur, huitrier, boucher/charcutier, pâtissier, café, volailler, poissonnier, affuteur, viticulteur, producteur de miel, marchands de vêtements, d'épices, et fleurs, "
+    ]
+   }
+  ]
+ },
+ "40246": {
+  "site": "https://www.mairie-sabres.fr/",
+  "pages": []
+ },
+ "41018": {
+  "site": "https://www.blois.fr/",
+  "pages": [
+   {
+    "url": "https://www.blois.fr/",
+    "lignes": [
+     "Afin de vous permettre de compléter vos achats pour la fin d’année, la Ville de Blois met en place 2 marchés « de réapprovisionnement », place Louis-12, les jeudis 24 et 31 décembre 2026, de 6 h à 13 h 15. Les commerces non sédentaires habituels, notamment alimentaires, seront présents.",
+     "À noter également : les marchés de Villiersfins et bio en Vienne, habituellement prévus les vendredis, seront annulés ces vendredis 25 décembre 2026 et 1er janvier 2027. Les marchés des places Louis-12 et République, habituellement prévus les samedis, sont eux maintenus."
+    ]
+   }
+  ]
+ },
+ "43112": {
+  "site": "https://www.langeac.fr/",
+  "pages": [
+   {
+    "url": "https://www.langeac.fr/",
+    "lignes": [
+     "MARCHE DE NOEL Lundi 21 DEC. 12h00 MARCHE DE NOEL A LANGEAC- 𝟏𝟐 𝐞𝐭 𝟏𝟑 𝐃𝐞́𝐜𝐞𝐦𝐛𝐫𝐞: Marché de Noël de l’Artisanat et des Métiers d’Art avec l’association Loz'arts, de 10h à 18h, salle Jean Jaurès.- 𝟐𝟏 𝐃𝐞́𝐜𝐞𝐦𝐛𝐫𝐞: 𝐎𝐮𝐯𝐞𝐫𝐭𝐮𝐫𝐞 𝐝𝐮 𝐌𝐚𝐫𝐜𝐡𝐞́ 𝐝𝐞 𝐍𝐨𝐞̈𝐥 𝐬𝐮𝐫 l𝐞 𝐐𝐮𝐚𝐢 𝐕𝐨𝐥𝐭𝐚𝐢𝐫𝐞 ."
+    ]
+   },
+   {
+    "url": "https://www.langeac.fr/evenement/marche-de-noel/",
+    "lignes": [
+     "– 𝟏𝟐 𝐞𝐭 𝟏𝟑 𝐃𝐞́𝐜𝐞𝐦𝐛𝐫𝐞: Marché de Noël de l’Artisanat et des Métiers d’Art avec l’association Loz’arts, de 10h à 18h, salle Jean Jaurès.",
+     "-𝟐𝟒 𝐃𝐞́𝐜𝐞𝐦𝐛𝐫𝐞: Marché de Noël ouvert jusqu’à 16h, en présence du Père Noël"
+    ]
+   },
+   {
+    "url": "https://www.langeac.fr/les-marches",
+    "lignes": [
+     "Le marché a lieu les mardis et les jeudis de chaque semaine, de 8h à 12h en centre-ville."
+    ]
+   },
+   {
+    "url": "https://www.langeac.fr/les-marches/",
+    "lignes": [
+     "Le marché a lieu les mardis et les jeudis de chaque semaine, de 8h à 12h en centre-ville."
+    ]
+   }
+  ]
+ },
+ "45227": {
+  "site": "https://www.nevoy.fr/",
+  "pages": []
+ },
+ "47031": {
+  "site": "https://www.ville-boe.fr",
+  "pages": []
+ },
+ "48061": {
+  "site": "https://www.floractroisrivieres.fr/",
+  "pages": [
+   {
+    "url": "https://www.floractroisrivieres.fr/",
+    "lignes": [
+     "Marché du jeudi !"
+    ]
+   },
+   {
+    "url": "https://www.floractroisrivieres.fr/marche-hebdomadaire/",
+    "lignes": [
+     "Chaque jeudi, ce marché a lieu dans le centre bourg de Florac Trois Rivières, de la place de l’Esplanade, en passant par la place de la Mairie jusqu’aux portes du Château du Parc National des Cévennes, mais également au square MAURY.",
+     "Les marchés paysans du dimanche",
+     "Tous les dimanches matins de Juillet et Août, Florac Trois Rivières accueille le Marché paysan.",
+     "Tous les mardis soirs de juillet et août, un marché nocturne est organisé.",
+     "A partir de 2026, les marchés aux plants auront lieu chaque année le deuxième jeudi du mois de mai et juin.",
+     "Marché Square MAURY, le Jeudi."
+    ]
+   }
+  ]
+ },
+ "49248": {
+  "site": "https://www.ombreedanjou.fr",
+  "pages": [
+   {
+    "url": "https://www.ombreedanjou.fr/marches-de-commercants-ambulants/",
+    "lignes": [
+     "Marchés de commerçants ambulants jeudi matin de 8h à 12h30Une vingtaine de commerçants ambulants s’installent chaque semaine en centre ville pour proposer : charcuteries, volailles, fruits et légumes, galettes, fleurs, vêtements, bijoux…Bel-Air de Combrée - Place du Val Fleuri > samedi matin\" />"
+    ]
+   },
+   {
+    "url": "https://www.ombreedanjou.fr/marches-de-commercants-ambulants/",
+    "lignes": [
+     "Marchés de commerçants ambulants jeudi matin de 8h à 12h30Une vingtaine de commerçants ambulants s’installent chaque semaine en centre ville pour proposer : charcuteries, volailles, fruits et légumes, galettes, fleurs, vêtements, bijoux…Bel-Air de Combrée - Place du Val Fleuri > samedi matin\" />"
+    ]
+   }
+  ]
+ },
+ "50237": {
+  "site": "https://lahayepesnel.fr/",
+  "pages": [
+   {
+    "url": "https://lahayepesnel.fr/",
+    "lignes": [
+     "La Haye Pesnel dispose de nombreux commerces, d’une zone artisanale ainsi que des services de proximité. Le marché hebdomadaire a lieu tous les mercredis matins place de la Mairie."
+    ]
+   }
+  ]
+ },
+ "51531": {
+  "site": "https://www.ville-sermaize-les-bains.fr",
+  "pages": []
+ },
+ "56094": {
+  "site": "https://www.kervignac.bzh",
+  "pages": []
+ },
+ "57672": {
+  "site": "https://www.thionville.fr",
+  "pages": [
+   {
+    "url": "https://www.thionville.fr/demarches-grc-1",
+    "lignes": [
+     "Sur cette page, vous pouvez effectuer des démarches administratives en ligne 24h/24 sur le portail citoyens : créer un compte et suivre vos demandes, prendre rendez-vous en ligne, remplir un formulaire, contacter un service, ..."
+    ]
+   }
+  ]
+ },
+ "59131": {
+  "site": "https://www.cappellelagrande.fr",
+  "pages": [
+   {
+    "url": "https://www.cappellelagrande.fr/page/marche-communal-1",
+    "lignes": [
+     "Depuis l’été 2014, vous avez la possibilité d'effectuer vos courses sur le marché communal qui a lieu le samedi de 8h à 13h."
+    ]
+   }
+  ]
+ },
+ "59346": {
+  "site": "http://www.lezennes.fr",
+  "pages": []
+ },
+ "60057": {
+  "site": "https://www.beauvais.fr/",
+  "pages": []
+ },
+ "62041": {
+  "site": "https://www.arras.fr/",
+  "pages": []
+ },
+ "63019": {
+  "site": "https://www.ville-aulnat.fr/",
+  "pages": []
+ },
+ "64189": {
+  "site": "https://www.mairie-ciboure.fr",
+  "pages": []
+ },
+ "65123": {
+  "site": "https://www.campan.fr",
+  "pages": []
+ },
+ "66037": {
+  "site": "https://www.canetenroussillon.fr/#",
+  "pages": []
+ },
+ "66189": {
+  "site": "https://www.saleilles.fr",
+  "pages": [
+   {
+    "url": "https://www.saleilles.fr/agenda/marche-de-noel-3/",
+    "lignes": [
+     "Cette année, le marché de Noel qui se tiendra du vendredi 18 décembre 2026 au 3 janvier 2027 a été remanié:"
+    ]
+   }
+  ]
+ },
+ "68278": {
+  "site": "https://rixheim.fr/",
+  "pages": [
+   {
+    "url": "https://rixheim.fr/",
+    "lignes": [
+     "ℹ️ En raison des fêtes de fin d'année, les deux prochains marchés, prévus les samedis 26 décembre 2026 et 2 janvier 2027, n'auront exceptionnellement pas lieu.",
+     "ℹ️ En raison des fêtes de fin d'année, les deux prochains marchés, prévus les samedis 26 décembre 2026 et 2 janvier 2027, n'auront exceptionnellement pas lieu."
+    ]
+   }
+  ]
+ },
+ "69266": {
+  "site": "https://www.villeurbanne.fr/",
+  "pages": []
+ },
+ "72065": {
+  "site": "http://www.lachapellesaintaubin.fr",
+  "pages": []
+ },
+ "73157": {
+  "site": "http://www.modane.fr",
+  "pages": [
+   {
+    "url": "https://www.modane.fr/vivre-a-modane/marche-hebdomadaire-2/",
+    "lignes": [
+     "Le marché local de Modane a lieu tous les jeudis matins, place de l’hôtel de ville et ce même lorsque le jeudi est férié."
+    ]
+   },
+   {
+    "url": "https://www.modane.fr/vivre-a-modane/marche-hebdomadaire-2/",
+    "lignes": [
+     "Le marché local de Modane a lieu tous les jeudis matins, place de l’hôtel de ville et ce même lorsque le jeudi est férié."
+    ]
+   }
+  ]
+ },
+ "74242": {
+  "site": "http://www.saint-jorioz.fr",
+  "pages": []
+ },
+ "76222": {
+  "site": "https://www.duclair.fr/",
+  "pages": [
+   {
+    "url": "https://www.duclair.fr/agenda/marche-de-noel-3/",
+    "lignes": [
+     "Le Père Noël sera présent pour faire des photos dans son chalet et distribuer des chocolats aux enfants pendant les deux jours à partir de 14h sur le marché de Noël."
+    ]
+   },
+   {
+    "url": "https://www.duclair.fr/actualites/concert-marche/",
+    "lignes": [
+     "Aujourd’hui, mardi 19 août, le marché hebdomadaire de Duclair s’est animé ce matin avec Charles Maletras, Doud Drummer et Bruno di Meri !"
+    ]
+   },
+   {
+    "url": "https://www.duclair.fr/cadre-de-vie/demarches-et-formalites/",
+    "lignes": [
+     "La déclaration de décès peut être effectuée par toute personne, dans un délai de 24 heures après le décès. La déclaration se fait dans la mairie de la commune du décès. La famille doit ensuite faire appel à une entreprise de pompes funèbres qui peut d’ailleurs se charger des démarches administratives."
+    ]
+   },
+   {
+    "url": "https://www.duclair.fr/actualites/rando-poussette-et-marche-petite-enfance/",
+    "lignes": [
+     "🌸 À l’occasion d’Octobre rose, la Ville de Duclair organisait ce dimanche sa toute première rando poussette et marche petite enfance, placée sous le signe de la jeunesse, du partage et de la solidarité."
+    ]
+   }
+  ]
+ },
+ "76575": {
+  "site": "http://www.saintetiennedurouvray.fr",
+  "pages": []
+ },
+ "77333": {
+  "site": "https://www.nemours.fr/",
+  "pages": []
+ },
+ "79184": {
+  "site": "https://www.la-mothe-saint-heray.fr",
+  "pages": [
+   {
+    "url": "https://www.la-mothe-saint-heray.fr",
+    "lignes": [
+     "jeudis Le marché Tous les jeudis, 8 h – 13 h · Place Clémenceau Toute l’année.",
+     "Le club sera présent sur le marché du jeudi 17 décembre – ventes au bénéfice d’un voyage à Munich"
+    ]
+   }
+  ]
+ },
+ "81106": {
+  "site": "https://www.grazac-tarn.fr/",
+  "pages": []
+ },
+ "83001": {
+  "site": "https://www.lesadretsdelesterel.fr/",
+  "pages": [
+   {
+    "url": "https://lesadretsdelesterel.fr/accueil-site/tourisme-et-vie-locale/infos-utiles/le-marche/",
+    "lignes": [
+     "Le marché des Adrets de l’Estérel a lieu sur la placette du jeu de boules, située en face de la mairie, de 08h30 à 13h30, le :"
+    ]
+   },
+   {
+    "url": "https://lesadretsdelesterel.fr/accueil-site/tourisme-et-vie-locale/infos-utiles/le-marche/",
+    "lignes": [
+     "Le marché des Adrets de l’Estérel a lieu sur la placette du jeu de boules, située en face de la mairie, de 08h30 à 13h30, le :"
+    ]
+   },
+   {
+    "url": "https://lesadretsdelesterel.fr/tag/marche/",
+    "lignes": [
+     "Le samedi 28 novembre 2026, de 11h30 à 20h, le centre du village des Adrets-de-l’Estérel se plongera dans la magie de Noël ! Tout au long de la journée, petits et grands pourront profiter du marché de Noël, de nombreuses animations et de moments festifs. Au programme..."
+    ]
+   }
+  ]
+ },
+ "83072": {
+  "site": "https://www.mairiedelorgues.fr/",
+  "pages": []
+ },
+ "84031": {
+  "site": "https://www.carpentras.fr/accueil.html",
+  "pages": [
+   {
+    "url": "https://www.carpentras.fr/accueil.html",
+    "lignes": [
+     "Marché du Vendredi",
+     "Le marché se déroule tous les vendredis matin de 8h à 12h30 sur les rues et places du Centre Ville ainsi que sur les allées Jean Jaurès.Il offre un éventail très large de couleurs, de parfums et de goûts. Vous trouverez notamment des produits du…"
+    ]
+   },
+   {
+    "url": "https://www.carpentras.fr/pratique/foires-et-marches.html",
+    "lignes": [
+     "Marché du Vendredi",
+     "Marché du Vendredi",
+     "Le marché se déroule tous les vendredis matin de 8h à 12h30 sur les rues et places du Centre Ville ainsi que sur les allées Jean Jaurès.Il offre un éventail très large de couleurs, de parfums et de…",
+     "Afin de favoriser le développement économique local tout en répondant à une demande de la clientèle, la Ville de Carpentras a créé en 2008 un marché de producteurs qui se déroule tous les mardis…"
+    ]
+   },
+   {
+    "url": "https://www.carpentras.fr/pratique/foires-et-marches/troc-dautomne.html",
+    "lignes": [
+     "Marché du Vendredi",
+     "Le Troc d'Automne de la Ville de Carpentras. Organisé par le service municipal « Foires et Marchés », ce vide-grenier, se déroulera sur la place Maurice Charretier, Place du Général de Gaulle et Place d'Inguimbert, le samedi 19 septembre prochain. L’occasion rêvée pour les enfants de vendre, acheter ou échanger jouets, jeux de société, matériels éducatifs, équipements sportifs, vetements et de loi",
+     "soit directement auprès du service Foires et Marchés – 82 rue de la Monnaie - sur présentation d’une pièce d’identité des parents (Ouvert du lundi au vendredi de 8h30 à 12h00 et de 14h00 à 17h00)"
+    ]
+   },
+   {
+    "url": "https://www.carpentras.fr/pratique/foires-et-marches/foire-aux-fleurs.html",
+    "lignes": [
+     "Marché du Vendredi"
+    ]
+   },
+   {
+    "url": "https://www.carpentras.fr/pratique/foires-et-marches/carpentras-commerces.html",
+    "lignes": [
+     "Marché du Vendredi"
+    ]
+   },
+   {
+    "url": "https://www.carpentras.fr/pratique/foires-et-marches/vente-de-chrysanthemes.html",
+    "lignes": [
+     "Marché du Vendredi"
+    ]
+   }
+  ]
+ },
+ "85114": {
+  "site": "https://www.ville-jardsurmer.fr/",
+  "pages": [
+   {
+    "url": "https://www.ville-jardsurmer.fr/le-marche-hebdomadaire/",
+    "lignes": [
+     "Le marché du lundi matin !",
+     "Il a lieu chaque lundi matin de 8h00 à 13h00 place des Ormeaux . Le marché du lundi matin devient une référence régionale : avec près de 150 commerçants, notre marché est devenu incontournable. Aussi, afin de développer et renforcer nos bonnes relations avec les commerçants, la Charte des Marchés de France a été signée en 2015."
+    ]
+   },
+   {
+    "url": "https://www.ville-jardsurmer.fr/le-marche-hebdomadaire/",
+    "lignes": [
+     "Le marché du lundi matin !",
+     "Il a lieu chaque lundi matin de 8h00 à 13h00 place des Ormeaux . Le marché du lundi matin devient une référence régionale : avec près de 150 commerçants, notre marché est devenu incontournable. Aussi, afin de développer et renforcer nos bonnes relations avec les commerçants, la Charte des Marchés de France a été signée en 2015."
+    ]
+   }
+  ]
+ },
+ "86100": {
+  "site": "https://fontaine-le-comte.fr/",
+  "pages": [
+   {
+    "url": "https://fontaine-le-comte.fr/evenements/marche-de-noel/",
+    "lignes": [
+     "Sam 06 Dec 11h00 18h30 MARCHÉ DE NOËL Abbatiale Type d'événement: Fête"
+    ]
+   }
+  ]
+ },
+ "88032": {
+  "site": "http://www.mairie-bandelaveline.fr/",
+  "pages": []
+ },
+ "88270": {
+  "site": "https://liffol-le-grand.fr/",
+  "pages": []
+ },
+ "88470": {
+  "site": "https://mairie-letholy.fr/",
+  "pages": [
+   {
+    "url": "https://mairie-letholy.fr/marche-du-terroir-et-de-lartisanat/",
+    "lignes": [
+     "Le traditionnel Marché du Terroir et de l’Artisanat organisé par le Comité des Fêtes de Le Tholy s’est déroulé le vendredi 24 juillet 2026."
+    ]
+   }
+  ]
+ },
+ "89368": {
+  "site": "https://www.saintsauveurenpuisaye.fr/",
+  "pages": []
+ },
+ "92025": {
+  "site": "https://www.colombes.fr",
+  "pages": []
+ },
+ "92075": {
+  "site": "http://www.vanves.fr",
+  "pages": []
+ },
+ "95018": {
+  "site": "https://www.argenteuil.fr/fr",
+  "pages": []
+ },
+ "95491": {
+  "site": "https://ville-le-plessis-bouchard.fr/",
+  "pages": []
+ },
+ "97118": {
+  "site": "https://www.ville-petitbourg.fr",
+  "pages": []
+ },
+ "97223": {
+  "site": "https://www.villedusaintesprit.fr/",
+  "pages": []
+ },
+ "97413": {
+  "site": "https://www.saintleu.re/",
+  "pages": []
+ },
+ "98811": {
+  "site": "https://www.koohne.nc/",
+  "pages": [
+   {
+    "url": "https://www.koohne.nc/",
+    "lignes": [
+     "Rdv de 8h à 16h le samedi 28 octobre 2023 au marché communal de Koné. Au programme des prestations danses, chants et musical. Aussi des jeux et concours divers. Sur site des stands d’informations, vide-greniers, expo-ventes de produits artisanales, horticoles, vivriers, … Restauration sur place....",
+     "L’animation « Koohnê en couleurs » a rassemblé plus de 300 personnes le samedi 22 juillet 2023. En présence du maire et des adjoints, la marche colorée est partie du stade Yoshida pour un tour de ville.",
+     "La reprise des Mairches c’est ce Mercredi 1er mars ! Envie de pratiquer une activité physique en groupe, venez marcher avec nous !",
+     "La Fédération des femmes de Koohnê organise son Grand Marché ce vendredi 28 octobre de 8h à 18h au marché communal …."
+    ]
+   },
+   {
+    "url": "https://www.koohne.nc/grand-marche-de-kone/",
+    "lignes": [
+     "La Fédération des femmes de Koohnê organise son Grand Marché ce vendredi 28 octobre de 8h à 18h au marché communal …. Vous trouverez des produits vivriers, des plantes vertes ou de l’artisanat et bien d’autres produits encore…"
+    ]
+   },
+   {
+    "url": "https://www.koohne.nc/renovation-de-la-case-communale/",
+    "lignes": [
+     "La case du marché communal de Koné a été rénovée. La mairie a participé à ce chantier en payant 1,5 M de travaux, suivis par l’Association qui gère le marché. D’autres travaux sont en cours pour la cuisine et les WC. Nous rappelons que le marché est ouvert aux stands et clients le mercredi matin et le samedi matin."
+    ]
+   }
+  ]
+ }
+}

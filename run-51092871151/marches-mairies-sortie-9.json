@@ -1,0 +1,281 @@
+{
+ "BE-Q152748": {
+  "site": "https://www.st.vith.be",
+  "pages": []
+ },
+ "BE-Q208713": {
+  "site": "https://www.ixelles.be/",
+  "pages": []
+ },
+ "BE-Q274522": {
+  "site": "https://www.eghezee.be/",
+  "pages": [
+   {
+    "url": "https://www.eghezee.be/votre-commune/services-communaux/affaires-economiques/le-marche-dominical",
+    "lignes": [
+     "Le marché d’Eghezée a lieu le dimanche de 8h00 à 13h00 rue de la Gare à Eghezée."
+    ]
+   },
+   {
+    "url": "https://www.eghezee.be/votre-commune/services-communaux/affaires-economiques/le-marche-dominical",
+    "lignes": [
+     "Le marché d’Eghezée a lieu le dimanche de 8h00 à 13h00 rue de la Gare à Eghezée."
+    ]
+   },
+   {
+    "url": "https://www.eghezee.be/votre-commune/services-communaux/affaires-economiques/le-marche-dominical",
+    "lignes": [
+     "Le marché d’Eghezée a lieu le dimanche de 8h00 à 13h00 rue de la Gare à Eghezée."
+    ]
+   }
+  ]
+ },
+ "BE-Q3992": {
+  "site": "https://www.liege.be",
+  "pages": []
+ },
+ "BE-Q517899": {
+  "site": "https://www.genappe.be",
+  "pages": []
+ },
+ "BE-Q650274": {
+  "site": "https://www.houffalize.be",
+  "pages": []
+ },
+ "BE-Q667091": {
+  "site": "https://www.honnelles.be/",
+  "pages": []
+ },
+ "BE-Q669134": {
+  "site": "https://www.meix-devant-virton.be",
+  "pages": []
+ },
+ "BE-Q681039": {
+  "site": "http://www.beyne-heusay.be",
+  "pages": []
+ },
+ "BE-Q690926": {
+  "site": "https://www.attert.be/",
+  "pages": []
+ },
+ "BE-Q710718": {
+  "site": "https://www.saint-georges-sur-meuse.be/",
+  "pages": [
+   {
+    "url": "https://www.saint-georges-sur-meuse.be/vivre-a-saint-georges/economie-commerces/le-marche-hebdomadaire",
+    "lignes": [
+     "Tous les jeudis matins, de 8 heures à 13h, des producteurs locaux et quelques commerçants se retrouvent , Place Douffet, pour former un marché local."
+    ]
+   }
+  ]
+ },
+ "BE-Q713353": {
+  "site": "https://www.herbeumont.be",
+  "pages": []
+ },
+ "BE-Q720429": {
+  "site": "https://www.florennes.be/",
+  "pages": []
+ },
+ "BE-Q95123": {
+  "site": "http://www.les-bons-villers.be",
+  "pages": []
+ },
+ "CH-Q19544878": {
+  "site": "http://www.jorat-mezieres.ch/",
+  "pages": []
+ },
+ "CH-Q43188": {
+  "site": "https://agiez.ch",
+  "pages": []
+ },
+ "CH-Q52259": {
+  "site": "http://www.commune-bettens.ch",
+  "pages": []
+ },
+ "CH-Q52298": {
+  "site": "https://www.bursins.ch",
+  "pages": []
+ },
+ "CH-Q52752": {
+  "site": "https://www.cheseaux-noreaz.ch",
+  "pages": []
+ },
+ "CH-Q57110": {
+  "site": "https://www.corsier-sur-vevey.ch",
+  "pages": []
+ },
+ "CH-Q65277": {
+  "site": "http://www.confignon.ch",
+  "pages": [
+   {
+    "url": "https://www.confignon.ch/",
+    "lignes": [
+     "Le marché de Confignon propose des fruits et légumes et des produits fromagers, un stand de vente de miel et du poulet grillé le mardi."
+    ]
+   },
+   {
+    "url": "https://www.confignon.ch/marches/3615",
+    "lignes": [
+     "Chaque mardi et vendredi matin, de 7h à 13h , la place du Village s’anime autour du marché de Confignon.",
+     "Un stand de réparation de vélos, le Bicyclologue Ce lien externe va ouvrir une nouvelle fenêtre. , est également présent sur le marché les deuxième et quatrième mardis du mois, ainsi que le troisième vendredi du mois."
+    ]
+   },
+   {
+    "url": "https://www.confignon.ch/marches/3615",
+    "lignes": [
+     "Chaque mardi et vendredi matin, de 7h à 13h , la place du Village s’anime autour du marché de Confignon.",
+     "Un stand de réparation de vélos, le Bicyclologue Ce lien externe va ouvrir une nouvelle fenêtre. , est également présent sur le marché les deuxième et quatrième mardis du mois, ainsi que le troisième vendredi du mois."
+    ]
+   }
+  ]
+ },
+ "CH-Q66466": {
+  "site": "https://www.neyruz.ch",
+  "pages": []
+ },
+ "CH-Q67040": {
+  "site": "https://www.naters.ch",
+  "pages": []
+ },
+ "CH-Q67361": {
+  "site": "https://www.cresuz.ch",
+  "pages": []
+ },
+ "CH-Q67691": {
+  "site": "https://www.kippel.ch",
+  "pages": []
+ },
+ "CH-Q68031": {
+  "site": "https://www.heitenried.ch",
+  "pages": []
+ },
+ "CH-Q68136": {
+  "site": "https://www.sion.ch",
+  "pages": []
+ },
+ "CH-Q68460": {
+  "site": "https://www.stalden.ch",
+  "pages": []
+ },
+ "CH-Q68522": {
+  "site": "https://www.noirmont.ch",
+  "pages": []
+ },
+ "CH-Q68628": {
+  "site": "http://www.vulliens.ch",
+  "pages": []
+ },
+ "CH-Q68690": {
+  "site": "http://www.luins.ch",
+  "pages": []
+ },
+ "CH-Q68760": {
+  "site": "http://www.saubraz.ch",
+  "pages": []
+ },
+ "CH-Q68871": {
+  "site": "https://www.martigny-combe.ch",
+  "pages": []
+ },
+ "CH-Q68943": {
+  "site": "http://www.suchy.ch",
+  "pages": []
+ },
+ "CH-Q69318": {
+  "site": "https://www.trelex.ch",
+  "pages": []
+ },
+ "CH-Q69517": {
+  "site": "https://www.chatel-st-denis.ch",
+  "pages": []
+ },
+ "CH-Q69587": {
+  "site": "http://www.veyrier.ch",
+  "pages": []
+ },
+ "CH-Q69832": {
+  "site": "http://www.puplinge.ch",
+  "pages": []
+ },
+ "CH-Q69986": {
+  "site": "http://www.chippis.ch",
+  "pages": []
+ },
+ "CH-Q70115": {
+  "site": "https://www.ollon.ch",
+  "pages": []
+ },
+ "CH-Q70202": {
+  "site": "https://www.moudon.ch",
+  "pages": [
+   {
+    "url": "https://moudon.ch/foires-et-marches",
+    "lignes": [
+     "Chaque vendredi, marché \"produits du terroir\" sur le place du Forum dès 16h00."
+    ]
+   }
+  ]
+ },
+ "CH-Q70297": {
+  "site": "https://www.chatillon-broye.ch",
+  "pages": []
+ },
+ "CH-Q70393": {
+  "site": "https://www.port-valais.ch/",
+  "pages": []
+ },
+ "CH-Q70493": {
+  "site": "http://www.lully-fr.ch",
+  "pages": []
+ },
+ "CH-Q70553": {
+  "site": "https://www.mollensvd.ch",
+  "pages": []
+ },
+ "CH-Q70609": {
+  "site": "http://www.hauteajoie.ch",
+  "pages": []
+ },
+ "CH-Q70671": {
+  "site": "http://www.romainmotier.ch",
+  "pages": []
+ },
+ "CH-Q807": {
+  "site": "https://www.lausanne.ch/",
+  "pages": []
+ },
+ "LU-Q145727": {
+  "site": "http://www.ell.lu/",
+  "pages": [
+   {
+    "url": "https://www.ell.lu/events/marche-en-soiree-dans-la-vallee-de-lattert/",
+    "lignes": [
+     "Marches en soirée dans la vallée de l’attert 2024 – chaque jeudi – une organisation du Syndicat d’Initiative du Val d’Attert"
+    ]
+   },
+   {
+    "url": "https://www.ell.lu/events/marche-en-soiree-dans-la-vallee-de-lattert-2/",
+    "lignes": [
+     "Marches en soirée dans la vallée de l’attert 2024 – chaque jeudi – une organisation du Syndicat d’Initiative du Val d’Attert"
+    ]
+   }
+  ]
+ },
+ "LU-Q513740": {
+  "site": "https://putscheid.lu/",
+  "pages": []
+ },
+ "LU-Q811880": {
+  "site": "https://www.boulaide.lu",
+  "pages": []
+ },
+ "LU-Q985333": {
+  "site": "https://useldeng.lu/",
+  "pages": []
+ },
+ "LU-Q986396": {
+  "site": "http://www.rambrouch.lu",
+  "pages": []
+ }
+}

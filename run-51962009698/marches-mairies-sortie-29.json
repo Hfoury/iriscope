@@ -1,0 +1,53 @@
+{
+ "CH-Q65880": {
+  "site": "http://www.belfaux.ch",
+  "pages": []
+ },
+ "CH-Q67037": {
+  "site": "https://www.grolley.ch",
+  "pages": []
+ },
+ "CH-Q67456": {
+  "site": "https://www.courgevaux-gurwolf.ch",
+  "pages": []
+ },
+ "CH-Q67741": {
+  "site": "http://www.riaz.ch",
+  "pages": [
+   {
+    "url": "https://riaz.ch/manifestation/marche-de-noel-de-riaz/",
+    "lignes": [
+     "Le traditionnel marché de Noël de Riaz aura lieu le dimanche 13 décembre 2026 de 10 h 00 à 18 h 30 à la salle paroissiale, sur deux étages."
+    ]
+   }
+  ]
+ },
+ "CH-Q68087": {
+  "site": "http://www.gondo.ch",
+  "pages": []
+ },
+ "CH-Q68538": {
+  "site": "http://www.leflon.ch",
+  "pages": []
+ },
+ "CH-Q68856": {
+  "site": "https://www.trient.ch",
+  "pages": []
+ },
+ "CH-Q69572": {
+  "site": "https://www.saxon.ch",
+  "pages": []
+ },
+ "CH-Q70038": {
+  "site": "http://www.neggio.ch/",
+  "pages": []
+ },
+ "CH-Q70188": {
+  "site": "https://www.rue.ch",
+  "pages": []
+ },
+ "CH-Q70452": {
+  "site": "https://www.ursy.ch",
+  "pages": []
+ }
+}
