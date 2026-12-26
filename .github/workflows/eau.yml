@@ -1,0 +1,50 @@
+name: Température de l'eau (Copernicus Marine)
+
+# Décidé par Hervé le 26 déc 2026 : la température de la mer vient de Copernicus Marine (gratuite, tout usage,
+# mention obligatoire). Le robot lit une fois par jour les modèles de prévision (mers d'Europe + outre-mer), garde
+# les mailles proches des côtes et publie un petit fichier par carré de 1° sur la branche « eau » (format :
+# outils/eau-FORMAT.md). L'appli lit cette branche, jamais Copernicus en direct.
+# Identifiants en secrets COPERNICUS_USER et COPERNICUS_PASS, jamais dans le code.
+# Un modèle qui ne répond pas garde ses points de la veille ; si rien n'est lu, rien n'est publié.
+# Passage automatique (à activer sur l'ordre d'Hervé, jamais à heure ronde) : 15 h 47 en temps universel,
+# après la mise à jour des modèles européens (vers 14 h), soit 16 h 47 à Paris en hiver.
+on:
+  # schedule:
+  #   - cron: '47 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eau
+  cancel-in-progress: false
+
+jobs:
+  eau:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "copernicusmarine>=2.5,<3" "numpy<3"
+      - name: Publication précédente (si elle existe)
+        run: |
+          git clone -q --depth 1 -b eau "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" precedent || mkdir -p precedent
+          rm -rf precedent/.git
+      - name: Lecture des modèles
+        env:
+          COPERNICUS_USER: ${{ secrets.COPERNICUS_USER }}
+          COPERNICUS_PASS: ${{ secrets.COPERNICUS_PASS }}
+        run: python outils/eau.py sortie precedent
+      - name: Publication sur la branche eau
+        run: |
+          cd sortie
+          git init -q -b eau
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Température de l'eau du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" eau
