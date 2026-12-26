@@ -12,12 +12,33 @@ on:
       essai:
         description: '1 = essai du lecteur des mairies au lieu du relevé'
         default: '0'
+      forme:
+        description: "Essai d'un seul modèle (creasit, tribe, eolas, neopse, fiches), vide = tous ; fiches:38229,epci-thonon = ces communes seules"
+        default: ''
+      detail:
+        description: "1 = l'essai écrit chaque sortie lue"
+        default: '0'
+      outil:
+        description: 'Autre outil de relevé à lancer (dans outils/), par exemple diag-modeles-agendas.mjs'
+        default: ''
+      pages:
+        description: 'Pour diag-page.mjs : adresses de départ, séparées par un espace'
+        default: ''
+      suivre:
+        description: 'Pour diag-page.mjs : motifs des liens à suivre, séparés par ;;'
+        default: ''
+      debut:
+        description: "Pour diag-page.mjs : motif où commencer l'extrait"
+        default: ''
+      max:
+        description: "Pour diag-page.mjs : taille de l'extrait, en signes"
+        default: '18000'
 permissions:
   contents: read
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,4 +48,14 @@ jobs:
           node-version: 22
       - env:
           POP_MIN: ${{ inputs.pop_min }}
-        run: if [ "${{ inputs.essai }}" = "1" ]; then node outils/essai-mairies.mjs; else node outils/diag-agendas-mairies.mjs; fi
+          FORME: ${{ inputs.forme }}
+          DETAIL: ${{ inputs.detail }}
+          OUTIL: ${{ inputs.outil }}
+          PAGES: ${{ inputs.pages }}
+          SUIVRE: ${{ inputs.suivre }}
+          DEBUT: ${{ inputs.debut }}
+          MAX: ${{ inputs.max }}
+        run: |
+          if [ -n "$OUTIL" ]; then node "outils/$OUTIL"
+          elif [ "${{ inputs.essai }}" = "1" ]; then node outils/essai-mairies.mjs
+          else node outils/diag-agendas-mairies.mjs; fi

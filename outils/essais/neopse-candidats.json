@@ -1,0 +1,3236 @@
+[
+{
+"type": "mairie",
+"id": "68311",
+"pop": 590,
+"nom": "Sondernach",
+"site": "https://www.sondernach.fr"
+},
+{
+"type": "mairie",
+"id": "44156",
+"pop": 3265,
+"nom": "Corcoué-sur-Logne",
+"site": "https://corcoue-sur-logne.fr"
+},
+{
+"type": "mairie",
+"id": "60058",
+"pop": 239,
+"nom": "Beauvoir",
+"site": "https://villagebeauvoir60.fr"
+},
+{
+"type": "mairie",
+"id": "59047",
+"pop": 339,
+"nom": "Banteux",
+"site": "https://commune-de-banteux.neopse-site.com"
+},
+{
+"type": "mairie",
+"id": "51472",
+"pop": 1015,
+"nom": "Saint-Amand-sur-Fion",
+"site": "https://www.saint-amand-sur-fion.fr"
+},
+{
+"type": "mairie",
+"id": "60182",
+"pop": 178,
+"nom": "Le Crocq",
+"site": "http://www.lecrocq.fr"
+},
+{
+"type": "mairie",
+"id": "60137",
+"pop": 288,
+"nom": "Cernoy",
+"site": "https://www.cernoy.fr"
+},
+{
+"type": "mairie",
+"id": "25267",
+"pop": 669,
+"nom": "Gennes",
+"site": "https://gennes25.fr"
+},
+{
+"type": "mairie",
+"id": "60644",
+"pop": 1875,
+"nom": "Trie-Château",
+"site": "http://www.trie-chateau.fr"
+},
+{
+"type": "mairie",
+"id": "14706",
+"pop": 257,
+"nom": "Tourville-en-Auge",
+"site": "http://www.tourville-en-auge.fr"
+},
+{
+"type": "mairie",
+"id": "77384",
+"pop": 2127,
+"nom": "Réau",
+"site": "https://reau.fr"
+},
+{
+"type": "mairie",
+"id": "71150",
+"pop": 3198,
+"nom": "Crêches-sur-Saône",
+"site": "https://www.creches-sur-saone.com"
+},
+{
+"type": "mairie",
+"id": "14536",
+"pop": 2527,
+"nom": "La Rivière-Saint-Sauveur",
+"site": "https://la-riviere-saint-sauveur.neopse-site.fr"
+},
+{
+"type": "mairie",
+"id": "24167",
+"pop": 2569,
+"nom": "Eymet",
+"site": "https://www.eymet-dordogne.fr"
+},
+{
+"type": "mairie",
+"id": "01094",
+"pop": 726,
+"nom": "Chavannes-sur-Reyssouze",
+"site": "https://www.chavannessurreyssouze.fr"
+},
+{
+"type": "mairie",
+"id": "25262",
+"pop": 473,
+"nom": "Fuans",
+"site": "https://fuans.fr"
+},
+{
+"type": "mairie",
+"id": "16086",
+"pop": 836,
+"nom": "Chassenon",
+"site": "http://chassenon.fr"
+},
+{
+"type": "mairie",
+"id": "63055",
+"pop": 1032,
+"nom": "Bromont-Lamothe",
+"site": "http://www.bromont-lamothe.fr"
+},
+{
+"type": "mairie",
+"id": "30330",
+"pop": 945,
+"nom": "Tornac",
+"site": "http://www.tornac.fr"
+},
+{
+"type": "mairie",
+"id": "97226",
+"pop": 4306,
+"nom": "Sainte-Anne",
+"site": "http://www.sainte-anne972.fr"
+},
+{
+"type": "mairie",
+"id": "02795",
+"pop": 1608,
+"nom": "Vic-sur-Aisne",
+"site": "https://vicsuraisne.fr"
+},
+{
+"type": "mairie",
+"id": "57159",
+"pop": 3691,
+"nom": "Créhange",
+"site": "http://www.ville-crehange.fr"
+},
+{
+"type": "mairie",
+"id": "69086",
+"pop": 2361,
+"nom": "Fleurieux-sur-l'Arbresle",
+"site": "https://fleurieuxsurlarbresle.fr"
+},
+{
+"type": "mairie",
+"id": "47278",
+"pop": 454,
+"nom": "Saint-Sernin",
+"site": "http://www.mairie-stsernin47.fr"
+},
+{
+"type": "mairie",
+"id": "79273",
+"pop": 806,
+"nom": "Saint-Martin-de-Bernegoue",
+"site": "https://www.saintmartindebernegoue.fr"
+},
+{
+"type": "mairie",
+"id": "60372",
+"pop": 682,
+"nom": "Luchy",
+"site": "https://luchy.fr"
+},
+{
+"type": "mairie",
+"id": "60695",
+"pop": 1380,
+"nom": "Vineuil-Saint-Firmin",
+"site": "https://www.vineuilsaintfirmin.fr"
+},
+{
+"type": "mairie",
+"id": "50359",
+"pop": 2961,
+"nom": "Mortain-Bocage",
+"site": "http://www.mortain-bocage.fr"
+},
+{
+"type": "mairie",
+"id": "05184",
+"pop": 221,
+"nom": "Vitrolles",
+"site": "https://www.vitrolles05.fr"
+},
+{
+"type": "mairie",
+"id": "85034",
+"pop": 3452,
+"nom": "Bournezeau",
+"site": "https://www.bournezeau.fr"
+},
+{
+"type": "mairie",
+"id": "02307",
+"pop": 2027,
+"nom": "La Ferté-Milon",
+"site": "https://www.lafertemilon.fr"
+},
+{
+"type": "mairie",
+"id": "39283",
+"pop": 621,
+"nom": "Lavancia-Epercy",
+"site": "https://lavancia-epercy.fr"
+},
+{
+"type": "mairie",
+"id": "60283",
+"pop": 15,
+"nom": "Gouy-les-Groseillers",
+"site": "https://gouy-les-groseillers.fr"
+},
+{
+"type": "mairie",
+"id": "25277",
+"pop": 84,
+"nom": "Gondenans-les-Moulins",
+"site": "https://www.rougemont-doubs.fr"
+},
+{
+"type": "mairie",
+"id": "95058",
+"pop": 2684,
+"nom": "Bernes-sur-Oise",
+"site": "http://www.bernes-sur-oise.fr"
+},
+{
+"type": "mairie",
+"id": "87180",
+"pop": 564,
+"nom": "Saint-Sornin-Leulac",
+"site": "https://www.stsorninleulac.fr"
+},
+{
+"type": "mairie",
+"id": "33123",
+"pop": 2727,
+"nom": "Cézac",
+"site": "https://mairiecezac.fr"
+},
+{
+"type": "mairie",
+"id": "87017",
+"pop": 468,
+"nom": "Blanzac",
+"site": "https://blanzac87.fr"
+},
+{
+"type": "mairie",
+"id": "35163",
+"pop": 1868,
+"nom": "Luitré-Dompierre",
+"site": "https://luitre-dompierre.fr"
+},
+{
+"type": "mairie",
+"id": "78537",
+"pop": 5875,
+"nom": "Saint-Arnoult-en-Yvelines",
+"site": "http://www.saintarnoultenyvelines.fr"
+},
+{
+"type": "mairie",
+"id": "68318",
+"pop": 2487,
+"nom": "Soultzmatt",
+"site": "http://www.ville-soultzmatt.fr"
+},
+{
+"type": "mairie",
+"id": "10234",
+"pop": 255,
+"nom": "Mesgrigny",
+"site": "http://www.mesgrigny10.fr"
+},
+{
+"type": "mairie",
+"id": "84111",
+"pop": 334,
+"nom": "Saint-Marcellin-lès-Vaison",
+"site": "https://st-marcellin-vaison.fr"
+},
+{
+"type": "mairie",
+"id": "42284",
+"pop": 1436,
+"nom": "Saint-Romain-la-Motte",
+"site": "http://www.st-romain-la-motte.fr"
+},
+{
+"type": "mairie",
+"id": "77237",
+"pop": 650,
+"nom": "Jossigny",
+"site": "https://www.jossigny.fr"
+},
+{
+"type": "mairie",
+"id": "60153",
+"pop": 98,
+"nom": "Choqueuse-les-Bénards",
+"site": "https://www.choqueuse-les-benards.fr"
+},
+{
+"type": "mairie",
+"id": "22179",
+"pop": 1611,
+"nom": "Fréhel",
+"site": "https://frehel.info"
+},
+{
+"type": "mairie",
+"id": "30214",
+"pop": 2040,
+"nom": "Ribaute-les-Tavernes",
+"site": "http://www.ribautelestavernes.fr"
+},
+{
+"type": "mairie",
+"id": "57661",
+"pop": 168,
+"nom": "Sturzelbronn",
+"site": "https://www.sturzelbronn.fr"
+},
+{
+"type": "mairie",
+"id": "44108",
+"pop": 2893,
+"nom": "Mouzillon",
+"site": "https://mairie-mouzillon.fr"
+},
+{
+"type": "mairie",
+"id": "68055",
+"pop": 1042,
+"nom": "Bruebach",
+"site": "https://bruebach.fr"
+},
+{
+"type": "mairie",
+"id": "64400",
+"pop": 1120,
+"nom": "Montaut",
+"site": "https://www.montaut64.fr"
+},
+{
+"type": "mairie",
+"id": "18179",
+"pop": 966,
+"nom": "Pigny",
+"site": "https://www.pigny.fr"
+},
+{
+"type": "mairie",
+"id": "26273",
+"pop": 1084,
+"nom": "Rochefort-Samson",
+"site": "https://www.rochefortsamson.fr"
+},
+{
+"type": "mairie",
+"id": "77248",
+"pop": 763,
+"nom": "Lesches",
+"site": "https://mairie-lesches.fr"
+},
+{
+"type": "mairie",
+"id": "37265",
+"pop": 250,
+"nom": "Varennes",
+"site": "https://www.mairie-varennes37.fr"
+},
+{
+"type": "mairie",
+"id": "01347",
+"pop": 2203,
+"nom": "Saint-Didier-de-Formans",
+"site": "http://www.mairie-stdidierdeformans.fr"
+},
+{
+"type": "mairie",
+"id": "27502",
+"pop": 2199,
+"nom": "Rugles",
+"site": "http://www.rugles.fr"
+},
+{
+"type": "mairie",
+"id": "86019",
+"pop": 2908,
+"nom": "Beaumont Saint-Cyr",
+"site": "https://beaumontsaintcyr.fr"
+},
+{
+"type": "mairie",
+"id": "71276",
+"pop": 140,
+"nom": "Marcilly-la-Gueurce",
+"site": "http://www.marcillylagueurce.fr"
+},
+{
+"type": "mairie",
+"id": "63213",
+"pop": 2252,
+"nom": "Les Martres-d'Artière",
+"site": "https://les-martres-dartiere.fr"
+},
+{
+"type": "mairie",
+"id": "04101",
+"pop": 143,
+"nom": "Lardiers",
+"site": "http://www.lardiers04.fr"
+},
+{
+"type": "mairie",
+"id": "60520",
+"pop": 217,
+"nom": "Le Quesnel-Aubry",
+"site": "https://lequesnelaubry.fr"
+},
+{
+"type": "mairie",
+"id": "60131",
+"pop": 100,
+"nom": "Catheux",
+"site": "https://www.catheux.fr"
+},
+{
+"type": "mairie",
+"id": "27011",
+"pop": 1207,
+"nom": "Amfreville-Saint-Amand",
+"site": "http://www.amfrevillesaintamand.fr"
+},
+{
+"type": "mairie",
+"id": "70324",
+"pop": 610,
+"nom": "Mailley-et-Chazelot",
+"site": "https://www.mailley-chazelot.fr"
+},
+{
+"type": "mairie",
+"id": "45102",
+"pop": 364,
+"nom": "Conflans-sur-Loing",
+"site": "https://www.conflans-sur-loing.fr"
+},
+{
+"type": "mairie",
+"id": "35300",
+"pop": 1354,
+"nom": "Saint-M'Hervé",
+"site": "https://saintmherve.fr"
+},
+{
+"type": "mairie",
+"id": "38539",
+"pop": 608,
+"nom": "Vertrieu",
+"site": "https://commune-vertrieu.fr"
+},
+{
+"type": "mairie",
+"id": "33290",
+"pop": 1510,
+"nom": "Montagne",
+"site": "http://www.mairie-montagne33.fr"
+},
+{
+"type": "mairie",
+"id": "69084",
+"pop": 1382,
+"nom": "Fleurie",
+"site": "http://www.fleurie.fr"
+},
+{
+"type": "mairie",
+"id": "91514",
+"pop": 9477,
+"nom": "Quincy-sous-Sénart",
+"site": "http://www.mairie-quincy-sous-senart.fr"
+},
+{
+"type": "mairie",
+"id": "26023",
+"pop": 1143,
+"nom": "Barbières",
+"site": "https://www.barbieres.fr"
+},
+{
+"type": "mairie",
+"id": "37134",
+"pop": 709,
+"nom": "Louans",
+"site": "https://louans.eu"
+},
+{
+"type": "mairie",
+"id": "81093",
+"pop": 762,
+"nom": "Florentin",
+"site": "http://www.florentin-tarn.fr"
+},
+{
+"type": "mairie",
+"id": "44024",
+"pop": 2709,
+"nom": "Brains",
+"site": "https://www.mairie-brains.fr"
+},
+{
+"type": "mairie",
+"id": "24064",
+"pop": 3763,
+"nom": "Brantôme en Périgord",
+"site": "https://www.brantomeenperigord.fr"
+},
+{
+"type": "mairie",
+"id": "64386",
+"pop": 1255,
+"nom": "Mirepeix",
+"site": "https://www.mirepeix.fr"
+},
+{
+"type": "mairie",
+"id": "74170",
+"pop": 852,
+"nom": "Massingy",
+"site": "https://massingy74.fr"
+},
+{
+"type": "mairie",
+"id": "67097",
+"pop": 1237,
+"nom": "Dingsheim",
+"site": "https://www.dingsheim.fr"
+},
+{
+"type": "mairie",
+"id": "85014",
+"pop": 1184,
+"nom": "Bazoges-en-Pareds",
+"site": "https://www.bazoges-en-pareds.fr"
+},
+{
+"type": "mairie",
+"id": "52193",
+"pop": 299,
+"nom": "Euffigneix",
+"site": "http://www.euffigneix.fr"
+},
+{
+"type": "mairie",
+"id": "54027",
+"pop": 897,
+"nom": "Atton",
+"site": "https://atton.fr"
+},
+{
+"type": "mairie",
+"id": "79190",
+"pop": 487,
+"nom": "Neuvy-Bouin",
+"site": "https://neuvy-bouin.fr"
+},
+{
+"type": "mairie",
+"id": "81098",
+"pop": 712,
+"nom": "Fréjeville",
+"site": "https://village-frejeville.fr"
+},
+{
+"type": "mairie",
+"id": "24558",
+"pop": 624,
+"nom": "Trémolat",
+"site": "https://www.tremolat.fr"
+},
+{
+"type": "mairie",
+"id": "04148",
+"pop": 255,
+"nom": "Peyroules",
+"site": "http://www.peyroules.fr"
+},
+{
+"type": "mairie",
+"id": "65313",
+"pop": 722,
+"nom": "Momères",
+"site": "http://www.momeres.fr"
+},
+{
+"type": "mairie",
+"id": "26330",
+"pop": 2251,
+"nom": "Saint-Sorlin-en-Valloire",
+"site": "http://www.stsorlinenvalloire.com"
+},
+{
+"type": "mairie",
+"id": "27306",
+"pop": 3087,
+"nom": "Guichainville",
+"site": "https://www.guichainville.fr"
+},
+{
+"type": "mairie",
+"id": "74122",
+"pop": 684,
+"nom": "Faucigny",
+"site": "https://faucigny.fr"
+},
+{
+"type": "mairie",
+"id": "74301",
+"pop": 947,
+"nom": "Villard",
+"site": "http://www.villard74.fr"
+},
+{
+"type": "mairie",
+"id": "45029",
+"pop": 1734,
+"nom": "Beaulieu-sur-Loire",
+"site": "http://www.beaulieu-sur-loire.fr"
+},
+{
+"type": "mairie",
+"id": "44127",
+"pop": 2810,
+"nom": "La Planche",
+"site": "https://laplanche.fr"
+},
+{
+"type": "mairie",
+"id": "09076",
+"pop": 222,
+"nom": "Canté",
+"site": "https://mairiedecante.fr"
+},
+{
+"type": "mairie",
+"id": "59605",
+"pop": 1518,
+"nom": "Uxem",
+"site": "https://www.uxem.fr"
+},
+{
+"type": "mairie",
+"id": "60470",
+"pop": 887,
+"nom": "Noyers-Saint-Martin",
+"site": "http://www.noyers-saint-martin.fr"
+},
+{
+"type": "mairie",
+"id": "27678",
+"pop": 1052,
+"nom": "Les Ventes",
+"site": "http://www.mairielesventes27.fr"
+},
+{
+"type": "mairie",
+"id": "30124",
+"pop": 277,
+"nom": "Le Garn",
+"site": "https://www.legarn.com"
+},
+{
+"type": "mairie",
+"id": "60656",
+"pop": 265,
+"nom": "Varinfroy",
+"site": "https://varinfroy.fr"
+},
+{
+"type": "mairie",
+"id": "68270",
+"pop": 3905,
+"nom": "Richwiller",
+"site": "https://www.richwiller.fr"
+},
+{
+"type": "mairie",
+"id": "69218",
+"pop": 1056,
+"nom": "Saint-Lager",
+"site": "http://www.saintlager.fr"
+},
+{
+"type": "mairie",
+"id": "32334",
+"pop": 1750,
+"nom": "Pujaudran",
+"site": "https://pujaudran.fr"
+},
+{
+"type": "mairie",
+"id": "79076",
+"pop": 2054,
+"nom": "La Chapelle-Saint-Laurent",
+"site": "https://www.lachapellesaintlaurent.fr"
+},
+{
+"type": "mairie",
+"id": "14302",
+"pop": 158,
+"nom": "Glanville",
+"site": "http://www.glanville.fr"
+},
+{
+"type": "mairie",
+"id": "42036",
+"pop": 527,
+"nom": "Chagnon",
+"site": "http://www.chagnon42.fr"
+},
+{
+"type": "mairie",
+"id": "23059",
+"pop": 99,
+"nom": "La Chaussade",
+"site": "http://lachaussade.fr"
+},
+{
+"type": "mairie",
+"id": "38045",
+"pop": 2377,
+"nom": "Biviers",
+"site": "https://mairie-biviers.fr"
+},
+{
+"type": "mairie",
+"id": "35195",
+"pop": 2420,
+"nom": "Montreuil-sur-Ille",
+"site": "https://montreuil-sur-ille.fr"
+},
+{
+"type": "mairie",
+"id": "60599",
+"pop": 281,
+"nom": "Saint-Thibault",
+"site": "https://www.saintthibault.fr"
+},
+{
+"type": "mairie",
+"id": "67173",
+"pop": 1216,
+"nom": "Griesheim-sur-Souffel",
+"site": "https://www.griesheim-sur-souffel.fr"
+},
+{
+"type": "mairie",
+"id": "59666",
+"pop": 1562,
+"nom": "Zegerscappel",
+"site": "https://zegerscappel.fr"
+},
+{
+"type": "mairie",
+"id": "76741",
+"pop": 313,
+"nom": "Villainville",
+"site": "http://www.villainville.fr"
+},
+{
+"type": "mairie",
+"id": "26001",
+"pop": 456,
+"nom": "Solaure en Diois",
+"site": "https://mairiesolaureendiois.fr"
+},
+{
+"type": "mairie",
+"id": "80063",
+"pop": 937,
+"nom": "Beauchamps",
+"site": "http://www.beauchamps.fr"
+},
+{
+"type": "mairie",
+"id": "77369",
+"pop": 797,
+"nom": "Poincy",
+"site": "https://commune-de-poincy.neopse-site.com"
+},
+{
+"type": "mairie",
+"id": "81076",
+"pop": 702,
+"nom": "Cuq-Toulza",
+"site": "https://www.mairie-cuqtoulza.fr"
+},
+{
+"type": "mairie",
+"id": "86290",
+"pop": 1512,
+"nom": "La Villedieu-du-Clain",
+"site": "https://www.la-villedieu-du-clain.fr"
+},
+{
+"type": "mairie",
+"id": "84058",
+"pop": 468,
+"nom": "Lacoste",
+"site": "http://www.lacoste-84.com"
+},
+{
+"type": "mairie",
+"id": "60222",
+"pop": 505,
+"nom": "Essuiles",
+"site": "https://essuiles.fr"
+},
+{
+"type": "mairie",
+"id": "93033",
+"pop": 7320,
+"nom": "Gournay-sur-Marne",
+"site": "https://www.ville-gournay-sur-marne.fr"
+},
+{
+"type": "mairie",
+"id": "07288",
+"pop": 1345,
+"nom": "Saint-Priest",
+"site": "http://www.saint-priest-ardeche.fr"
+},
+{
+"type": "mairie",
+"id": "26144",
+"pop": 2204,
+"nom": "Grane",
+"site": "https://grane.fr"
+},
+{
+"type": "mairie",
+"id": "69074",
+"pop": 1571,
+"nom": "Denicé",
+"site": "http://www.denice-beaujolais.fr"
+},
+{
+"type": "mairie",
+"id": "62748",
+"pop": 2349,
+"nom": "Saint-Folquin",
+"site": "http://www.mairie-saint-folquin.fr"
+},
+{
+"type": "mairie",
+"id": "65138",
+"pop": 829,
+"nom": "Cauterets",
+"site": "http://www.ville-cauterets.fr"
+},
+{
+"type": "mairie",
+"id": "85135",
+"pop": 2808,
+"nom": "Mareuil-sur-Lay-Dissais",
+"site": "http://www.mareuilsurlay.fr"
+},
+{
+"type": "mairie",
+"id": "32120",
+"pop": 445,
+"nom": "Encausse",
+"site": "https://www.encausse32.fr"
+},
+{
+"type": "mairie",
+"id": "67011",
+"pop": 1005,
+"nom": "Artolsheim",
+"site": "http://www.artolsheim.fr"
+},
+{
+"type": "epci",
+"id": "70478",
+"pop": 0,
+"nom": "Communauté de communes - Triangle Vert",
+"site": "https://cctv70.fr"
+},
+{
+"type": "mairie",
+"id": "38180",
+"pop": 1009,
+"nom": "Gillonnay",
+"site": "https://gillonnay.fr"
+},
+{
+"type": "mairie",
+"id": "57591",
+"pop": 9371,
+"nom": "Rombas",
+"site": "https://rombas.com"
+},
+{
+"type": "mairie",
+"id": "01082",
+"pop": 574,
+"nom": "Chanay",
+"site": "http://www.mairie-chanay.fr"
+},
+{
+"type": "mairie",
+"id": "28099",
+"pop": 1126,
+"nom": "Chuisnes",
+"site": "http://www.chuisnes.fr"
+},
+{
+"type": "mairie",
+"id": "76737",
+"pop": 624,
+"nom": "Vibeuf",
+"site": "http://www.vibeuf.fr"
+},
+{
+"type": "mairie",
+"id": "27100",
+"pop": 1236,
+"nom": "Boulleville",
+"site": "http://www.boulleville.fr"
+},
+{
+"type": "mairie",
+"id": "30036",
+"pop": 3286,
+"nom": "Bernis",
+"site": "https://commune-de-bernis.neopse-site.com"
+},
+{
+"type": "mairie",
+"id": "59516",
+"pop": 899,
+"nom": "Rubrouck",
+"site": "https://www.rubrouck.fr"
+},
+{
+"type": "mairie",
+"id": "66096",
+"pop": 1043,
+"nom": "Latour-de-France",
+"site": "https://www.latourdefrance.fr"
+},
+{
+"type": "mairie",
+"id": "59317",
+"pop": 7921,
+"nom": "Houplines",
+"site": "https://www.ville-houplines.fr"
+},
+{
+"type": "mairie",
+"id": "19078",
+"pop": 403,
+"nom": "Estivaux",
+"site": "https://www.estivaux.fr"
+},
+{
+"type": "mairie",
+"id": "59145",
+"pop": 766,
+"nom": "Chemy",
+"site": "http://www.chemy.fr"
+},
+{
+"type": "mairie",
+"id": "60355",
+"pop": 1116,
+"nom": "Laversines",
+"site": "https://www.laversines.fr"
+},
+{
+"type": "mairie",
+"id": "59375",
+"pop": 4507,
+"nom": "Marchiennes",
+"site": "https://marchiennes.fr"
+},
+{
+"type": "mairie",
+"id": "69057",
+"pop": 580,
+"nom": "Chevinay",
+"site": "https://www.mairie-chevinay.fr"
+},
+{
+"type": "mairie",
+"id": "21162",
+"pop": 483,
+"nom": "Chaux",
+"site": "https://chaux21.fr"
+},
+{
+"type": "mairie",
+"id": "28035",
+"pop": 1000,
+"nom": "Berchères-les-Pierres",
+"site": "http://www.berchereslespierres.fr"
+},
+{
+"type": "mairie",
+"id": "76148",
+"pop": 302,
+"nom": "Bures-en-Bray",
+"site": "http://www.buresenbray.fr"
+},
+{
+"type": "mairie",
+"id": "67163",
+"pop": 531,
+"nom": "Gougenheim",
+"site": "https://gougenheim.fr"
+},
+{
+"type": "mairie",
+"id": "64194",
+"pop": 374,
+"nom": "Coslédaà-Lube-Boast",
+"site": "http://www.mairie-cosledaa-lube-boast.fr"
+},
+{
+"type": "mairie",
+"id": "64505",
+"pop": 285,
+"nom": "Sarpourenx",
+"site": "http://www.sarpourenx.fr"
+},
+{
+"type": "mairie",
+"id": "59579",
+"pop": 1405,
+"nom": "Steene",
+"site": "https://steene.fr"
+},
+{
+"type": "mairie",
+"id": "35200",
+"pop": 896,
+"nom": "Moutiers",
+"site": "https://www.moutiers.bzh"
+},
+{
+"type": "mairie",
+"id": "69012",
+"pop": 628,
+"nom": "Les Ardillats",
+"site": "https://lesardillats.fr"
+},
+{
+"type": "mairie",
+"id": "45253",
+"pop": 1718,
+"nom": "Pithiviers-le-Vieil",
+"site": "https://www.pithiviers-le-vieil.fr"
+},
+{
+"type": "mairie",
+"id": "60578",
+"pop": 1060,
+"nom": "Saintines",
+"site": "https://saintines.fr"
+},
+{
+"type": "mairie",
+"id": "60082",
+"pop": 787,
+"nom": "Bonneuil-les-Eaux",
+"site": "http://www.bonneuil-les-eaux.fr"
+},
+{
+"type": "mairie",
+"id": "38197",
+"pop": 1896,
+"nom": "Janneyrias",
+"site": "https://janneyrias.fr"
+},
+{
+"type": "mairie",
+"id": "38546",
+"pop": 1024,
+"nom": "Vignieu",
+"site": "https://vignieu.fr"
+},
+{
+"type": "mairie",
+"id": "69077",
+"pop": 1212,
+"nom": "Dracé",
+"site": "http://www.drace.fr"
+},
+{
+"type": "mairie",
+"id": "45130",
+"pop": 1408,
+"nom": "Dry",
+"site": "https://mairie-dry.fr"
+},
+{
+"type": "mairie",
+"id": "68329",
+"pop": 1323,
+"nom": "Stosswihr",
+"site": "https://stosswihr68.fr"
+},
+{
+"type": "mairie",
+"id": "60161",
+"pop": 71,
+"nom": "Conteville",
+"site": "https://www.conteville60.fr"
+},
+{
+"type": "mairie",
+"id": "97134",
+"pop": 7077,
+"nom": "Vieux-Habitants",
+"site": "https://www.villedevieuxhabitants.fr"
+},
+{
+"type": "epci",
+"id": "25434",
+"pop": 0,
+"nom": "Communauté de communes - Loue Lison",
+"site": "https://cclouelison.fr"
+},
+{
+"type": "mairie",
+"id": "42199",
+"pop": 1966,
+"nom": "Saint-André-d'Apchon",
+"site": "http://www.saint-andre-d-apchon.fr"
+},
+{
+"type": "mairie",
+"id": "65047",
+"pop": 8031,
+"nom": "Aureilhan",
+"site": "https://www.ville-aureilhan.fr"
+},
+{
+"type": "epci",
+"id": "47086",
+"pop": 0,
+"nom": "Communauté de communes - Pays de Duras",
+"site": "https://cc-paysdeduras.fr"
+},
+{
+"type": "mairie",
+"id": "25385",
+"pop": 121,
+"nom": "Montagney-Servigney",
+"site": "https://rougemont-doubs.fr"
+},
+{
+"type": "mairie",
+"id": "81079",
+"pop": 864,
+"nom": "Dénat",
+"site": "https://www.mairie-denat.fr"
+},
+{
+"type": "mairie",
+"id": "91599",
+"pop": 1174,
+"nom": "Soisy-sur-École",
+"site": "https://soisysurecole.fr"
+},
+{
+"type": "mairie",
+"id": "28382",
+"pop": 881,
+"nom": "Terminiers",
+"site": "https://commune-terminiers.fr"
+},
+{
+"type": "mairie",
+"id": "27064",
+"pop": 664,
+"nom": "Berville-sur-Mer",
+"site": "http://www.berville-sur-mer.fr"
+},
+{
+"type": "mairie",
+"id": "29085",
+"pop": 742,
+"nom": "Île-Tudy",
+"site": "https://iletudy.fr"
+},
+{
+"type": "mairie",
+"id": "87133",
+"pop": 485,
+"nom": "Saint-Amand-Magnazeix",
+"site": "https://www.saintamandmagnazeix.fr"
+},
+{
+"type": "mairie",
+"id": "10375",
+"pop": 341,
+"nom": "Thennelières",
+"site": "https://www.thennelieres.fr"
+},
+{
+"type": "mairie",
+"id": "62543",
+"pop": 1973,
+"nom": "Mametz",
+"site": "https://www.mametz62.fr"
+},
+{
+"type": "mairie",
+"id": "76392",
+"pop": 1234,
+"nom": "Londinières",
+"site": "http://www.londinieres.fr"
+},
+{
+"type": "mairie",
+"id": "42320",
+"pop": 739,
+"nom": "Valfleury",
+"site": "http://www.valfleury.fr"
+},
+{
+"type": "mairie",
+"id": "73124",
+"pop": 3149,
+"nom": "Gilly-sur-Isère",
+"site": "https://www.gilly.fr"
+},
+{
+"type": "mairie",
+"id": "35159",
+"pop": 340,
+"nom": "Lourmais",
+"site": "https://lourmais.fr"
+},
+{
+"type": "mairie",
+"id": "89077",
+"pop": 1513,
+"nom": "Champs-sur-Yonne",
+"site": "https://www.champs-sur-yonne.fr"
+},
+{
+"type": "mairie",
+"id": "51550",
+"pop": 258,
+"nom": "Sompuis",
+"site": "http://www.sompuis.fr"
+},
+{
+"type": "mairie",
+"id": "57484",
+"pop": 2635,
+"nom": "Morsbach",
+"site": "https://www.mairie-morsbach.fr"
+},
+{
+"type": "mairie",
+"id": "67362",
+"pop": 635,
+"nom": "Orschwiller",
+"site": "https://www.mairie-orschwiller.fr"
+},
+{
+"type": "mairie",
+"id": "60457",
+"pop": 162,
+"nom": "La Neuville-Saint-Pierre",
+"site": "https://laneuvillestpierre.fr"
+},
+{
+"type": "mairie",
+"id": "41080",
+"pop": 1408,
+"nom": "Faverolles-sur-Cher",
+"site": "http://www.faverollessurcher.fr"
+},
+{
+"type": "mairie",
+"id": "24176",
+"pop": 36,
+"nom": "Faurilles",
+"site": "http://www.ccpsp24.fr"
+},
+{
+"type": "mairie",
+"id": "26008",
+"pop": 1338,
+"nom": "Ancône",
+"site": "http://www.anconedrome.fr"
+},
+{
+"type": "mairie",
+"id": "60001",
+"pop": 569,
+"nom": "Abancourt",
+"site": "https://abancourt.fr"
+},
+{
+"type": "mairie",
+"id": "60023",
+"pop": 548,
+"nom": "Armancourt",
+"site": "http://www.armancourt.fr"
+},
+{
+"type": "mairie",
+"id": "25256",
+"pop": 867,
+"nom": "Frambouhans",
+"site": "https://www.frambouhans.fr"
+},
+{
+"type": "mairie",
+"id": "60496",
+"pop": 159,
+"nom": "Plainville",
+"site": "https://plainville.fr"
+},
+{
+"type": "mairie",
+"id": "69151",
+"pop": 1500,
+"nom": "Le Perréon",
+"site": "http://www.leperreon.fr"
+},
+{
+"type": "mairie",
+"id": "26234",
+"pop": 882,
+"nom": "Piégros-la-Clastre",
+"site": "https://mairie-piegroslaclastre.fr"
+},
+{
+"type": "mairie",
+"id": "42202",
+"pop": 679,
+"nom": "Saint-Barthélemy-Lestra",
+"site": "http://www.saintbarthelemylestra.fr"
+},
+{
+"type": "mairie",
+"id": "71372",
+"pop": 2005,
+"nom": "Romanèche-Thorins",
+"site": "https://romaneche-thorins.fr"
+},
+{
+"type": "mairie",
+"id": "78601",
+"pop": 1678,
+"nom": "Sonchamp",
+"site": "https://www.sonchamp.fr"
+},
+{
+"type": "mairie",
+"id": "26223",
+"pop": 518,
+"nom": "Oriol-en-Royans",
+"site": "https://mairie-oriol-en-royans.fr"
+},
+{
+"type": "mairie",
+"id": "44076",
+"pop": 1364,
+"nom": "Jans",
+"site": "https://www.mairie-jans.fr"
+},
+{
+"type": "mairie",
+"id": "61486",
+"pop": 4813,
+"nom": "Tinchebray-Bocage",
+"site": "http://www.tinchebray.fr"
+},
+{
+"type": "mairie",
+"id": "27602",
+"pop": 5524,
+"nom": "Saint-Sébastien-de-Morsent",
+"site": "http://www.saintsebastiendemorsent.fr"
+},
+{
+"type": "mairie",
+"id": "60615",
+"pop": 132,
+"nom": "Sérévillers",
+"site": "https://serevillers.fr"
+},
+{
+"type": "mairie",
+"id": "60240",
+"pop": 236,
+"nom": "Fontaine-Bonneleau",
+"site": "https://www.fontaine-bonneleau.fr"
+},
+{
+"type": "mairie",
+"id": "22246",
+"pop": 2116,
+"nom": "Pommeret",
+"site": "https://www.pommeret22.fr"
+},
+{
+"type": "mairie",
+"id": "27425",
+"pop": 2276,
+"nom": "Nassandres sur Risle",
+"site": "http://www.nassandres-sur-risle.fr"
+},
+{
+"type": "mairie",
+"id": "21192",
+"pop": 684,
+"nom": "Corcelles-les-Monts",
+"site": "http://www.corcelles-les-monts.fr"
+},
+{
+"type": "mairie",
+"id": "60492",
+"pop": 848,
+"nom": "Pimprez",
+"site": "https://mairiepimprez.fr"
+},
+{
+"type": "mairie",
+"id": "68155",
+"pop": 4774,
+"nom": "Ingersheim",
+"site": "http://www.ville-ingersheim.fr"
+},
+{
+"type": "mairie",
+"id": "81274",
+"pop": 806,
+"nom": "Saliès",
+"site": "https://www.salies-tarn.fr"
+},
+{
+"type": "mairie",
+"id": "68147",
+"pop": 555,
+"nom": "Hunawihr",
+"site": "http://www.hunawihr.fr"
+},
+{
+"type": "mairie",
+"id": "51040",
+"pop": 235,
+"nom": "Bassuet",
+"site": "http://www.bassuet51.fr"
+},
+{
+"type": "mairie",
+"id": "81102",
+"pop": 333,
+"nom": "Garrigues",
+"site": "https://www.mairie-garrigues.fr"
+},
+{
+"type": "mairie",
+"id": "60536",
+"pop": 134,
+"nom": "Rhuis",
+"site": "https://www.rhuis60.fr"
+},
+{
+"type": "mairie",
+"id": "60634",
+"pop": 438,
+"nom": "Thieux",
+"site": "https://www.thieux.fr"
+},
+{
+"type": "mairie",
+"id": "51204",
+"pop": 1322,
+"nom": "Damery",
+"site": "https://damery51.fr"
+},
+{
+"type": "mairie",
+"id": "89145",
+"pop": 403,
+"nom": "Domecy-sur-Cure",
+"site": "https://www.domecy-sur-cure.fr"
+},
+{
+"type": "mairie",
+"id": "23137",
+"pop": 521,
+"nom": "Mourioux-Vieilleville",
+"site": "https://mouriouxvieilleville.fr"
+},
+{
+"type": "mairie",
+"id": "62271",
+"pop": 826,
+"nom": "Dohem",
+"site": "https://www.dohem.fr"
+},
+{
+"type": "mairie",
+"id": "57168",
+"pop": 670,
+"nom": "Danne-et-Quatre-Vents",
+"site": "https://www.danneetquatrevents.fr"
+},
+{
+"type": "mairie",
+"id": "68366",
+"pop": 742,
+"nom": "Wickerschwihr",
+"site": "https://www.communedewickerschwihr.fr"
+},
+{
+"type": "mairie",
+"id": "71032",
+"pop": 708,
+"nom": "Berzé-la-Ville",
+"site": "https://berzelaville.fr"
+},
+{
+"type": "mairie",
+"id": "01008",
+"pop": 760,
+"nom": "Ambutrix",
+"site": "http://www.ambutrix.fr"
+},
+{
+"type": "mairie",
+"id": "17190",
+"pop": 3000,
+"nom": "L'Houmeau",
+"site": "http://www.mairie-lhoumeau.fr"
+},
+{
+"type": "mairie",
+"id": "29173",
+"pop": 2409,
+"nom": "Plonéis",
+"site": "https://www.ploneis.com"
+},
+{
+"type": "mairie",
+"id": "02621",
+"pop": 401,
+"nom": "Presles-et-Thierny",
+"site": "https://www.presles-et-thierny.fr"
+},
+{
+"type": "mairie",
+"id": "26185",
+"pop": 611,
+"nom": "Mirmande",
+"site": "https://mirmande.org"
+},
+{
+"type": "mairie",
+"id": "76232",
+"pop": 626,
+"nom": "Életot",
+"site": "http://www.eletot.fr"
+},
+{
+"type": "mairie",
+"id": "52093",
+"pop": 2353,
+"nom": "Chalindrey",
+"site": "https://www.ville-chalindrey.fr"
+},
+{
+"type": "mairie",
+"id": "86153",
+"pop": 834,
+"nom": "Mazerolles",
+"site": "https://mazerolles.fr"
+},
+{
+"type": "mairie",
+"id": "70290",
+"pop": 190,
+"nom": "Jasney",
+"site": "https://jasney70.fr"
+},
+{
+"type": "mairie",
+"id": "76340",
+"pop": 522,
+"nom": "Harcanville",
+"site": "http://www.harcanville.fr"
+},
+{
+"type": "mairie",
+"id": "54060",
+"pop": 1512,
+"nom": "Belleville",
+"site": "https://belleville54.fr"
+},
+{
+"type": "mairie",
+"id": "60122",
+"pop": 483,
+"nom": "Campeaux",
+"site": "https://www.campeaux.fr"
+},
+{
+"type": "mairie",
+"id": "42087",
+"pop": 1334,
+"nom": "Écotay-l'Olme",
+"site": "https://www.ecotaylolme.fr"
+},
+{
+"type": "mairie",
+"id": "76467",
+"pop": 1300,
+"nom": "Néville",
+"site": "http://www.neville.fr"
+},
+{
+"type": "mairie",
+"id": "60003",
+"pop": 499,
+"nom": "Abbeville-Saint-Lucien",
+"site": "http://www.abbeville-saint-lucien.fr"
+},
+{
+"type": "mairie",
+"id": "50391",
+"pop": 2605,
+"nom": "Grandparigny",
+"site": "https://grandparigny.fr"
+},
+{
+"type": "mairie",
+"id": "27481",
+"pop": 381,
+"nom": "Pullay",
+"site": "http://www.pullay.fr"
+},
+{
+"type": "mairie",
+"id": "62819",
+"pop": 1072,
+"nom": "Tilques",
+"site": "http://www.tilques.fr"
+},
+{
+"type": "mairie",
+"id": "02568",
+"pop": 176,
+"nom": "Oigny-en-Valois",
+"site": "http://www.oignyenvalois.fr"
+},
+{
+"type": "mairie",
+"id": "26339",
+"pop": 1631,
+"nom": "Savasse",
+"site": "https://www.savasse.fr"
+},
+{
+"type": "mairie",
+"id": "39265",
+"pop": 196,
+"nom": "Hautecour",
+"site": "https://www.hautecour-savoie.fr"
+},
+{
+"type": "mairie",
+"id": "56031",
+"pop": 3260,
+"nom": "Camors",
+"site": "https://camors.fr"
+},
+{
+"type": "mairie",
+"id": "60199",
+"pop": 250,
+"nom": "Doméliers",
+"site": "https://www.domeliers.fr"
+},
+{
+"type": "mairie",
+"id": "65083",
+"pop": 743,
+"nom": "Bernac-Debat",
+"site": "https://bernac-debat.fr"
+},
+{
+"type": "mairie",
+"id": "26212",
+"pop": 1292,
+"nom": "Montvendre",
+"site": "https://montvendre.fr"
+},
+{
+"type": "mairie",
+"id": "68267",
+"pop": 1894,
+"nom": "Reiningue",
+"site": "http://www.mairie-reiningue.fr"
+},
+{
+"type": "mairie",
+"id": "73194",
+"pop": 324,
+"nom": "Orelle",
+"site": "http://www.orelle.fr"
+},
+{
+"type": "mairie",
+"id": "83102",
+"pop": 2380,
+"nom": "Régusse",
+"site": "https://mairie-regusse83.fr"
+},
+{
+"type": "mairie",
+"id": "60267",
+"pop": 154,
+"nom": "Le Gallet",
+"site": "https://legallet.fr"
+},
+{
+"type": "mairie",
+"id": "27230",
+"pop": 3644,
+"nom": "Ézy-sur-Eure",
+"site": "http://www.ezysureure.fr"
+},
+{
+"type": "mairie",
+"id": "74205",
+"pop": 1299,
+"nom": "Onnion",
+"site": "https://www.onnion.fr"
+},
+{
+"type": "mairie",
+"id": "26337",
+"pop": 1892,
+"nom": "Saulce-sur-Rhône",
+"site": "http://www.saulce.com"
+},
+{
+"type": "mairie",
+"id": "59536",
+"pop": 825,
+"nom": "Sainte-Marie-Cappel",
+"site": "https://www.sainte-marie-cappel.fr"
+},
+{
+"type": "mairie",
+"id": "83095",
+"pop": 784,
+"nom": "Pontevès",
+"site": "http://www.ponteves.fr"
+},
+{
+"type": "mairie",
+"id": "29240",
+"pop": 1012,
+"nom": "Rosnoën",
+"site": "https://www.mairiederosnoen.fr"
+},
+{
+"type": "mairie",
+"id": "38146",
+"pop": 835,
+"nom": "Dizimieu",
+"site": "https://dizimieu.com"
+},
+{
+"type": "epci",
+"id": "41095",
+"pop": 0,
+"nom": "Communauté de communes - Perche et Haut Vendômois",
+"site": "https://cphv41.fr"
+},
+{
+"type": "mairie",
+"id": "42075",
+"pop": 1342,
+"nom": "Craintilleux",
+"site": "https://www.craintilleux.fr"
+},
+{
+"type": "mairie",
+"id": "01047",
+"pop": 1401,
+"nom": "Blyes",
+"site": "https://www.blyes.fr"
+},
+{
+"type": "mairie",
+"id": "37270",
+"pop": 2870,
+"nom": "Vernou-sur-Brenne",
+"site": "https://www.vernou-sur-brenne.fr"
+},
+{
+"type": "mairie",
+"id": "51601",
+"pop": 176,
+"nom": "Vavray-le-Grand",
+"site": "https://vavray-le-grand.fr"
+},
+{
+"type": "mairie",
+"id": "27285",
+"pop": 430,
+"nom": "Giverny",
+"site": "https://www.giverny27.fr"
+},
+{
+"type": "mairie",
+"id": "70195",
+"pop": 272,
+"nom": "Dambenoît-lès-Colombe",
+"site": "https://dambenoit-les-colombe.fr"
+},
+{
+"type": "mairie",
+"id": "65099",
+"pop": 152,
+"nom": "Bordères-Louron",
+"site": "http://www.borderes-louron-ilhan.fr"
+},
+{
+"type": "mairie",
+"id": "91240",
+"pop": 192,
+"nom": "Fontaine-la-Rivière",
+"site": "https://fontainelariviere.fr"
+},
+{
+"type": "mairie",
+"id": "68277",
+"pop": 999,
+"nom": "Riquewihr",
+"site": "https://www.riquewihr.fr"
+},
+{
+"type": "mairie",
+"id": "35199",
+"pop": 293,
+"nom": "Moussé",
+"site": "http://mairie-mousse.fr"
+},
+{
+"type": "mairie",
+"id": "81156",
+"pop": 3518,
+"nom": "Marssac-sur-Tarn",
+"site": "http://www.marssac-sur-tarn.fr"
+},
+{
+"type": "mairie",
+"id": "62810",
+"pop": 1310,
+"nom": "Thélus",
+"site": "http://www.commune-thelus.fr"
+},
+{
+"type": "mairie",
+"id": "26253",
+"pop": 98,
+"nom": "Poyols",
+"site": "http://www.poyols.fr"
+},
+{
+"type": "mairie",
+"id": "62756",
+"pop": 1708,
+"nom": "Sainte-Marie-Kerque",
+"site": "http://www.mairie-saintemariekerque.fr"
+},
+{
+"type": "mairie",
+"id": "62856",
+"pop": 368,
+"nom": "Villers-Brûlin",
+"site": "https://villers-brulin-guestreville.fr"
+},
+{
+"type": "mairie",
+"id": "59071",
+"pop": 2318,
+"nom": "Bersée",
+"site": "https://bersee.fr"
+},
+{
+"type": "mairie",
+"id": "50492",
+"pop": 2516,
+"nom": "Saint-Jean-d'Elle",
+"site": "https://www.saintjeandelle.fr"
+},
+{
+"type": "mairie",
+"id": "02128",
+"pop": 1411,
+"nom": "Bruyères-et-Montbérault",
+"site": "http://www.bruyeres-et-montberault.fr"
+},
+{
+"type": "mairie",
+"id": "77239",
+"pop": 1630,
+"nom": "Jouy-le-Châtel",
+"site": "https://www.jouylechatel.fr"
+},
+{
+"type": "mairie",
+"id": "2A254",
+"pop": 200,
+"nom": "Quenza",
+"site": "https://www.cumunaquenza.corsica"
+},
+{
+"type": "mairie",
+"id": "23165",
+"pop": 565,
+"nom": "Royère-de-Vassivière",
+"site": "http://www.mairie-royeredevassiviere.fr"
+},
+{
+"type": "mairie",
+"id": "25489",
+"pop": 268,
+"nom": "Reugney",
+"site": "http://www.reugney.fr"
+},
+{
+"type": "mairie",
+"id": "25334",
+"pop": 2400,
+"nom": "Levier",
+"site": "https://levier.fr"
+},
+{
+"type": "mairie",
+"id": "24010",
+"pop": 1511,
+"nom": "Annesse-et-Beaulieu",
+"site": "https://www.annesse-et-beaulieu.fr"
+},
+{
+"type": "mairie",
+"id": "30204",
+"pop": 363,
+"nom": "Potelières",
+"site": "http://www.potelieres.fr"
+},
+{
+"type": "mairie",
+"id": "84094",
+"pop": 585,
+"nom": "Puyméras",
+"site": "http://www.mairiepuymeras.com"
+},
+{
+"type": "mairie",
+"id": "49155",
+"pop": 1447,
+"nom": "Grez-Neuville",
+"site": "https://mairie-grez-neuville.com"
+},
+{
+"type": "epci",
+"id": "45053",
+"pop": 0,
+"nom": "Communauté de communes - Berry Loire Puisaye",
+"site": "https://cc-berryloirepuisaye.fr"
+},
+{
+"type": "mairie",
+"id": "24536",
+"pop": 314,
+"nom": "Singleyrac",
+"site": "http://www.eymet-dordogne.fr"
+},
+{
+"type": "mairie",
+"id": "60261",
+"pop": 551,
+"nom": "Fresnoy-le-Luat",
+"site": "http://www.fresnoyleluat.fr"
+},
+{
+"type": "mairie",
+"id": "89237",
+"pop": 493,
+"nom": "Mailly-la-Ville",
+"site": "http://www.maillylaville.fr"
+},
+{
+"type": "mairie",
+"id": "60573",
+"pop": 331,
+"nom": "Sainte-Eusoye",
+"site": "http://www.sainte-eusoye.fr"
+},
+{
+"type": "mairie",
+"id": "71416",
+"pop": 592,
+"nom": "Saint-Gengoux-de-Scissé",
+"site": "https://saint-gengoux-de-scisse.fr"
+},
+{
+"type": "mairie",
+"id": "22356",
+"pop": 945,
+"nom": "Trégomeur",
+"site": "https://tregomeur.fr"
+},
+{
+"type": "mairie",
+"id": "68157",
+"pop": 1360,
+"nom": "Jebsheim",
+"site": "https://jebsheim.fr"
+},
+{
+"type": "mairie",
+"id": "01213",
+"pop": 1441,
+"nom": "Leyment",
+"site": "https://www.leymentmairie.com"
+},
+{
+"type": "mairie",
+"id": "73077",
+"pop": 568,
+"nom": "Les Chapelles",
+"site": "https://www.commune-des-chapelles.fr"
+},
+{
+"type": "mairie",
+"id": "63052",
+"pop": 1028,
+"nom": "Le Breuil-sur-Couze",
+"site": "https://www.lebreuilsurcouze.fr"
+},
+{
+"type": "mairie",
+"id": "38336",
+"pop": 2035,
+"nom": "Reventin-Vaugris",
+"site": "https://mairiereventinvaugris.fr"
+},
+{
+"type": "mairie",
+"id": "38415",
+"pop": 1505,
+"nom": "Saint-Marcel-Bel-Accueil",
+"site": "https://saintmarcelbelaccueil.fr"
+},
+{
+"type": "mairie",
+"id": "67202",
+"pop": 4038,
+"nom": "Hochfelden",
+"site": "https://www.hochfelden.fr"
+},
+{
+"type": "mairie",
+"id": "87127",
+"pop": 590,
+"nom": "La Roche-l'Abeille",
+"site": "http://www.larochelabeille.fr"
+},
+{
+"type": "mairie",
+"id": "76533",
+"pop": 1734,
+"nom": "Rogerville",
+"site": "https://www.rogerville.fr"
+},
+{
+"type": "mairie",
+"id": "77146",
+"pop": 2018,
+"nom": "Croissy-Beaubourg",
+"site": "https://www.croissy-beaubourg.fr"
+},
+{
+"type": "mairie",
+"id": "69182",
+"pop": 368,
+"nom": "Saint-Bonnet-des-Bruyères",
+"site": "http://www.saintbonnetdesbruyeres.fr"
+},
+{
+"type": "mairie",
+"id": "78009",
+"pop": 281,
+"nom": "Allainville",
+"site": "http://www.allainville-aux-bois.fr"
+},
+{
+"type": "mairie",
+"id": "52182",
+"pop": 2008,
+"nom": "Éclaron-Braucourt-Sainte-Livière",
+"site": "https://www.eclaron-braucourt-steliviere.fr"
+},
+{
+"type": "mairie",
+"id": "59305",
+"pop": 1638,
+"nom": "Herzeele",
+"site": "https://herzeele.fr"
+},
+{
+"type": "mairie",
+"id": "04106",
+"pop": 385,
+"nom": "Lurs",
+"site": "http://www.lurs.fr"
+},
+{
+"type": "mairie",
+"id": "71583",
+"pop": 758,
+"nom": "Vinzelles",
+"site": "https://vinzelles71.fr"
+},
+{
+"type": "mairie",
+"id": "69022",
+"pop": 538,
+"nom": "Bibost",
+"site": "http://www.mairie-bibost.fr"
+},
+{
+"type": "mairie",
+"id": "63276",
+"pop": 2104,
+"nom": "Peschadoires",
+"site": "https://peschadoires.fr"
+},
+{
+"type": "mairie",
+"id": "78407",
+"pop": 659,
+"nom": "Mittainville",
+"site": "http://www.mairie-mittainville.fr"
+},
+{
+"type": "mairie",
+"id": "86064",
+"pop": 596,
+"nom": "Château-Garnier",
+"site": "http://www.chateau-garnier.fr"
+},
+{
+"type": "mairie",
+"id": "71090",
+"pop": 4018,
+"nom": "La Chapelle-de-Guinchay",
+"site": "https://lachapelledeguinchay.fr"
+},
+{
+"type": "mairie",
+"id": "45129",
+"pop": 1370,
+"nom": "Douchy-Montcorbon",
+"site": "https://douchy-montcorbon.fr"
+},
+{
+"type": "mairie",
+"id": "24523",
+"pop": 407,
+"nom": "Saussignac",
+"site": "https://saussignac-perigord.fr"
+},
+{
+"type": "epci",
+"id": "24167",
+"pop": 0,
+"nom": "Communauté de communes - Portes Sud Périgord",
+"site": "https://www.ccpsp24.fr"
+},
+{
+"type": "mairie",
+"id": "14288",
+"pop": 951,
+"nom": "Le Fresne-Camilly",
+"site": "https://www.lefresnecamilly.fr"
+},
+{
+"type": "mairie",
+"id": "17128",
+"pop": 721,
+"nom": "Courcoury",
+"site": "https://ville-courcoury.fr"
+},
+{
+"type": "mairie",
+"id": "17034",
+"pop": 475,
+"nom": "Barzan",
+"site": "https://barzan.fr"
+},
+{
+"type": "mairie",
+"id": "60155",
+"pop": 3978,
+"nom": "Cires-lès-Mello",
+"site": "https://cires-les-mello.fr"
+},
+{
+"type": "mairie",
+"id": "77427",
+"pop": 579,
+"nom": "Saint-Mesmes",
+"site": "https://www.saint-mesmes.fr"
+},
+{
+"type": "mairie",
+"id": "62869",
+"pop": 1062,
+"nom": "Wailly",
+"site": "https://wailly.fr"
+},
+{
+"type": "mairie",
+"id": "30261",
+"pop": 284,
+"nom": "Saint-Hippolyte-de-Caton",
+"site": "https://sainthippolytedecaton.fr"
+},
+{
+"type": "epci",
+"id": "25334",
+"pop": 0,
+"nom": "Communauté de communes - Altitude 800",
+"site": "https://cca800.fr"
+},
+{
+"type": "mairie",
+"id": "81048",
+"pop": 2621,
+"nom": "Cagnac-les-Mines",
+"site": "https://www.cagnac-les-mines.fr"
+},
+{
+"type": "mairie",
+"id": "73014",
+"pop": 298,
+"nom": "Allondaz",
+"site": "https://www.allondaz.fr"
+},
+{
+"type": "mairie",
+"id": "44070",
+"pop": 4775,
+"nom": "La Haie-Fouassière",
+"site": "https://www.la-haye-fouassiere.fr"
+},
+{
+"type": "mairie",
+"id": "60026",
+"pop": 562,
+"nom": "Auchy-la-Montagne",
+"site": "https://auchylamontagne.fr"
+},
+{
+"type": "mairie",
+"id": "56032",
+"pop": 1991,
+"nom": "Campénéac",
+"site": "https://www.campeneac.fr"
+},
+{
+"type": "mairie",
+"id": "73283",
+"pop": 767,
+"nom": "Saint-Vital",
+"site": "https://www.mairie-st-vital.fr"
+},
+{
+"type": "mairie",
+"id": "46208",
+"pop": 314,
+"nom": "Montvalent",
+"site": "http://www.montvalent.fr"
+},
+{
+"type": "mairie",
+"id": "24067",
+"pop": 2663,
+"nom": "Le Bugue",
+"site": "http://www.lebugue.fr"
+},
+{
+"type": "mairie",
+"id": "77109",
+"pop": 1607,
+"nom": "Chenoise-Cucharmoy",
+"site": "http://www.chenoise-cucharmoy.fr"
+},
+{
+"type": "mairie",
+"id": "74267",
+"pop": 4333,
+"nom": "Sevrier",
+"site": "http://www.sevrier.fr"
+},
+{
+"type": "mairie",
+"id": "45185",
+"pop": 307,
+"nom": "Lombreuil",
+"site": "https://www.lombreuil.fr"
+},
+{
+"type": "mairie",
+"id": "24139",
+"pop": 2380,
+"nom": "Coursac",
+"site": "https://www.coursac.fr"
+},
+{
+"type": "mairie",
+"id": "32117",
+"pop": 862,
+"nom": "Duran",
+"site": "http://www.mairie-de-duran.net"
+},
+{
+"type": "mairie",
+"id": "60495",
+"pop": 422,
+"nom": "Plainval",
+"site": "https://plainval.fr"
+},
+{
+"type": "mairie",
+"id": "86289",
+"pop": 657,
+"nom": "Le Vigeant",
+"site": "https://levigeant.fr"
+},
+{
+"type": "mairie",
+"id": "24074",
+"pop": 546,
+"nom": "Calviac-en-Périgord",
+"site": "https://commune-de-calviac-en-perigord.neopse-site.com"
+},
+{
+"type": "mairie",
+"id": "73188",
+"pop": 988,
+"nom": "Notre-Dame-des-Millières",
+"site": "https://notre-dame-des-millieres.fr"
+},
+{
+"type": "mairie",
+"id": "27089",
+"pop": 1014,
+"nom": "Thénouville",
+"site": "https://thenouville.fr"
+},
+{
+"type": "mairie",
+"id": "73186",
+"pop": 463,
+"nom": "Notre-Dame-de-Bellecombe",
+"site": "https://notredamedebellecombe.fr"
+},
+{
+"type": "mairie",
+"id": "87067",
+"pop": 439,
+"nom": "Folles",
+"site": "https://commune-folles.fr"
+},
+{
+"type": "mairie",
+"id": "74061",
+"pop": 984,
+"nom": "Chapeiry",
+"site": "https://chapeiry.fr"
+},
+{
+"type": "mairie",
+"id": "59571",
+"pop": 4142,
+"nom": "Solesmes",
+"site": "https://www.solesmes.fr"
+},
+{
+"type": "mairie",
+"id": "69184",
+"pop": 969,
+"nom": "Sainte-Catherine",
+"site": "https://mairie-saintecatherine.fr"
+},
+{
+"type": "mairie",
+"id": "91017",
+"pop": 1772,
+"nom": "Angervilliers",
+"site": "http://ville-angervilliers.fr"
+},
+{
+"type": "mairie",
+"id": "67522",
+"pop": 525,
+"nom": "Weislingen",
+"site": "http://www.weislingen.fr"
+},
+{
+"type": "mairie",
+"id": "55132",
+"pop": 1621,
+"nom": "Cousances-les-Forges",
+"site": "http://www.cousanceslesforges.fr"
+},
+{
+"type": "mairie",
+"id": "30285",
+"pop": 753,
+"nom": "Saint-Maurice-de-Cazevieille",
+"site": "http://www.saintmauricedecazevieille.fr"
+},
+{
+"type": "mairie",
+"id": "37110",
+"pop": 1461,
+"nom": "Francueil",
+"site": "https://www.francueil.fr"
+},
+{
+"type": "mairie",
+"id": "38282",
+"pop": 875,
+"nom": "Optevoz",
+"site": "https://optevoz.fr"
+},
+{
+"type": "mairie",
+"id": "42242",
+"pop": 1996,
+"nom": "Saint-Joseph",
+"site": "https://www.commune-saint-joseph.fr"
+},
+{
+"type": "mairie",
+"id": "91207",
+"pop": 7166,
+"nom": "Égly",
+"site": "https://mairie-egly.fr"
+},
+{
+"type": "mairie",
+"id": "10233",
+"pop": 1431,
+"nom": "Méry-sur-Seine",
+"site": "http://www.mery-sur-seine.fr"
+},
+{
+"type": "mairie",
+"id": "19111",
+"pop": 103,
+"nom": "Laval-sur-Luzège",
+"site": "http://www.lavalsurluzege.fr"
+},
+{
+"type": "mairie",
+"id": "74280",
+"pop": 6654,
+"nom": "Thônes",
+"site": "http://www.mairie-thones.fr"
+},
+{
+"type": "mairie",
+"id": "60135",
+"pop": 1669,
+"nom": "Cauvigny",
+"site": "http://www.cauvigny.fr"
+},
+{
+"type": "mairie",
+"id": "23129",
+"pop": 52,
+"nom": "La Mazière-aux-Bons-Hommes",
+"site": "http://www.la-maziere-aux-bons-hommes.fr"
+},
+{
+"type": "mairie",
+"id": "47168",
+"pop": 3081,
+"nom": "Miramont-de-Guyenne",
+"site": "https://www.ville-miramontdeguyenne.fr"
+},
+{
+"type": "mairie",
+"id": "62264",
+"pop": 1311,
+"nom": "Dannes",
+"site": "https://dannes.fr"
+},
+{
+"type": "mairie",
+"id": "66118",
+"pop": 324,
+"nom": "Montner",
+"site": "http://www.montner.fr"
+},
+{
+"type": "mairie",
+"id": "38106",
+"pop": 339,
+"nom": "Cholonge",
+"site": "https://cholonge.fr"
+},
+{
+"type": "mairie",
+"id": "91458",
+"pop": 4471,
+"nom": "Nozay",
+"site": "https://nozay91.fr"
+},
+{
+"type": "mairie",
+"id": "58092",
+"pop": 399,
+"nom": "Crux-la-Ville",
+"site": "https://crux-la-ville.fr"
+},
+{
+"type": "mairie",
+"id": "30020",
+"pop": 2253,
+"nom": "Aubord",
+"site": "https://www.aubord.fr"
+},
+{
+"type": "mairie",
+"id": "69196",
+"pop": 603,
+"nom": "Saint-Didier-sur-Beaujeu",
+"site": "http://www.saintdidiersurbeaujeu.fr"
+},
+{
+"type": "mairie",
+"id": "69006",
+"pop": 4876,
+"nom": "Amplepuis",
+"site": "http://www.amplepuis.fr"
+},
+{
+"type": "mairie",
+"id": "69045",
+"pop": 1273,
+"nom": "Charentay",
+"site": "http://www.mairie-charentay.fr"
+},
+{
+"type": "mairie",
+"id": "25138",
+"pop": 135,
+"nom": "Les Terres-de-Chaux",
+"site": "https://www.lesterresdechaux.fr"
+},
+{
+"type": "mairie",
+"id": "69205",
+"pop": 5439,
+"nom": "Saint-Genis-les-Ollières",
+"site": "http://www.mairie-stgenislesollieres.fr"
+},
+{
+"type": "mairie",
+"id": "01134",
+"pop": 1847,
+"nom": "Crottet",
+"site": "https://www.crottet.fr"
+},
+{
+"type": "mairie",
+"id": "59641",
+"pop": 2020,
+"nom": "Warhem",
+"site": "https://warhem.fr"
+},
+{
+"type": "mairie",
+"id": "45281",
+"pop": 952,
+"nom": "Saint-Hilaire-les-Andrésis",
+"site": "https://www.saint-hilaire-les-andresis.fr"
+},
+{
+"type": "mairie",
+"id": "68015",
+"pop": 2596,
+"nom": "Baldersheim",
+"site": "https://www.baldersheim.fr"
+},
+{
+"type": "mairie",
+"id": "44049",
+"pop": 4056,
+"nom": "Le Croisic",
+"site": "https://www.lecroisic.fr"
+},
+{
+"type": "mairie",
+"id": "71258",
+"pop": 519,
+"nom": "Leynes",
+"site": "https://leynes.fr"
+},
+{
+"type": "mairie",
+"id": "54431",
+"pop": 14190,
+"nom": "Pont-à-Mousson",
+"site": "https://ville-pont-a-mousson.fr"
+},
+{
+"type": "mairie",
+"id": "61494",
+"pop": 1165,
+"nom": "Trun",
+"site": "http://www.trun.fr"
+},
+{
+"type": "mairie",
+"id": "47159",
+"pop": 1456,
+"nom": "Le Mas-d'Agenais",
+"site": "http://www.lemasdagenais.fr"
+},
+{
+"type": "mairie",
+"id": "27674",
+"pop": 272,
+"nom": "Vaux-sur-Eure",
+"site": "http://www.vaux-sur-eure.fr"
+},
+{
+"type": "mairie",
+"id": "27214",
+"pop": 863,
+"nom": "Écouis",
+"site": "https://ecouis.fr"
+},
+{
+"type": "mairie",
+"id": "19203",
+"pop": 1798,
+"nom": "Sainte-Fortunade",
+"site": "https://sainte-fortunade19.fr"
+},
+{
+"type": "mairie",
+"id": "77302",
+"pop": 1891,
+"nom": "Moncourt-Fromonville",
+"site": "https://moncourt-fromonville.fr"
+},
+{
+"type": "mairie",
+"id": "47086",
+"pop": 1208,
+"nom": "Duras",
+"site": "https://commune-de-duras.neopse-site.com"
+},
+{
+"type": "mairie",
+"id": "86052",
+"pop": 998,
+"nom": "Champagné-Saint-Hilaire",
+"site": "https://www.champagne-saint-hilaire.fr"
+},
+{
+"type": "mairie",
+"id": "60239",
+"pop": 592,
+"nom": "Fleury",
+"site": "http://www.fleury60.fr"
+},
+{
+"type": "mairie",
+"id": "01011",
+"pop": 415,
+"nom": "Apremont",
+"site": "http://www.apremont-ain.fr"
+},
+{
+"type": "mairie",
+"id": "77328",
+"pop": 414,
+"nom": "Nanteau-sur-Essonne",
+"site": "http://www.nanteau-sur-essonne.fr"
+},
+{
+"type": "mairie",
+"id": "60104",
+"pop": 4222,
+"nom": "Breteuil",
+"site": "https://ville-breteuil.fr"
+},
+{
+"type": "mairie",
+"id": "68385",
+"pop": 824,
+"nom": "Zimmerbach",
+"site": "https://www.zimmerbach.fr"
+},
+{
+"type": "mairie",
+"id": "25078",
+"pop": 1053,
+"nom": "Bouclans",
+"site": "https://bouclans.fr"
+},
+{
+"type": "mairie",
+"id": "76303",
+"pop": 748,
+"nom": "Gommerville",
+"site": "http://www.gommerville76.fr"
+},
+{
+"type": "mairie",
+"id": "42118",
+"pop": 777,
+"nom": "Lay",
+"site": "https://villagedelay.fr"
+},
+{
+"type": "mairie",
+"id": "66061",
+"pop": 95,
+"nom": "Coustouges",
+"site": "http://www.coustouges.fr"
+},
+{
+"type": "mairie",
+"id": "04210",
+"pop": 95,
+"nom": "Soleilhas",
+"site": "http://www.soleilhas.fr"
+},
+{
+"type": "mairie",
+"id": "17376",
+"pop": 2150,
+"nom": "Saint-Ouen-d'Aunis",
+"site": "http://saintouendaunis.fr"
+},
+{
+"type": "mairie",
+"id": "41247",
+"pop": 1546,
+"nom": "Soings-en-Sologne",
+"site": "https://www.soingsensologne.fr"
+},
+{
+"type": "mairie",
+"id": "42287",
+"pop": 1081,
+"nom": "Saint-Sauveur-en-Rue",
+"site": "http://www.stsauveurenrue.fr"
+},
+{
+"type": "mairie",
+"id": "74254",
+"pop": 595,
+"nom": "Saint-Sylvestre",
+"site": "http://www.saint-sylvestre74.fr"
+},
+{
+"type": "mairie",
+"id": "68316",
+"pop": 731,
+"nom": "Soultzbach-les-Bains",
+"site": "http://www.soultzbach.fr"
+},
+{
+"type": "mairie",
+"id": "87125",
+"pop": 4805,
+"nom": "Rilhac-Rancon",
+"site": "https://rilhac-rancon.fr"
+},
+{
+"type": "mairie",
+"id": "66183",
+"pop": 77,
+"nom": "Saint-Marsal",
+"site": "https://mairie-saintmarsal.fr"
+},
+{
+"type": "mairie",
+"id": "81116",
+"pop": 2002,
+"nom": "Labastide-Saint-Georges",
+"site": "https://labastide-saint-georges.fr"
+},
+{
+"type": "mairie",
+"id": "87057",
+"pop": 375,
+"nom": "Dompierre-les-Églises",
+"site": "https://dompierre-les-eglises.fr"
+},
+{
+"type": "mairie",
+"id": "58096",
+"pop": 460,
+"nom": "Devay",
+"site": "https://devay.fr"
+},
+{
+"type": "mairie",
+"id": "10261",
+"pop": 914,
+"nom": "Mussy-sur-Seine",
+"site": "http://www.mussy-sur-seine.fr"
+},
+{
+"type": "mairie",
+"id": "34070",
+"pop": 646,
+"nom": "Cébazan",
+"site": "http://www.cebazan.fr"
+},
+{
+"type": "epci",
+"id": "95052",
+"pop": 0,
+"nom": "Communauté de communes - Haut-Val d'Oise",
+"site": "https://cc-hautvaldoise.fr"
+},
+{
+"type": "mairie",
+"id": "07349",
+"pop": 4854,
+"nom": "La Voulte-sur-Rhône",
+"site": "https://lavoultesurrhone.fr"
+},
+{
+"type": "mairie",
+"id": "10140",
+"pop": 1099,
+"nom": "Ervy-le-Châtel",
+"site": "https://ervy-le-chatel.fr"
+},
+{
+"type": "mairie",
+"id": "73323",
+"pop": 355,
+"nom": "Villaroger",
+"site": "https://www.mairie-villaroger.fr"
+},
+{
+"type": "mairie",
+"id": "89359",
+"pop": 407,
+"nom": "Saint-Maurice-aux-Riches-Hommes",
+"site": "https://stmaurice89.fr"
+},
+{
+"type": "mairie",
+"id": "22377",
+"pop": 813,
+"nom": "Tréveneuc",
+"site": "https://treveneuc.fr"
+},
+{
+"type": "mairie",
+"id": "73114",
+"pop": 799,
+"nom": "Flumet",
+"site": "http://www.flumet.fr"
+},
+{
+"type": "mairie",
+"id": "87118",
+"pop": 1365,
+"nom": "Peyrilhac",
+"site": "http://www.peyrilhac.fr"
+},
+{
+"type": "mairie",
+"id": "80657",
+"pop": 311,
+"nom": "Quiry-le-Sec",
+"site": "http://www.quirylesec.fr"
+},
+{
+"type": "mairie",
+"id": "41173",
+"pop": 3341,
+"nom": "Beauce la Romaine",
+"site": "https://www.beaucelaromaine.fr"
+},
+{
+"type": "mairie",
+"id": "81049",
+"pop": 356,
+"nom": "Cahuzac",
+"site": "https://mairie-cahuzac.fr"
+},
+{
+"type": "mairie",
+"id": "40037",
+"pop": 1913,
+"nom": "Benquet",
+"site": "http://www.communedebenquet.com"
+},
+{
+"type": "mairie",
+"id": "57083",
+"pop": 1162,
+"nom": "Bining",
+"site": "http://www.bining.fr"
+},
+{
+"type": "mairie",
+"id": "25189",
+"pop": 218,
+"nom": "Dammartin-les-Templiers",
+"site": "http://www.dammartinlestempliers.fr"
+},
+{
+"type": "mairie",
+"id": "74242",
+"pop": 6390,
+"nom": "Saint-Jorioz",
+"site": "http://www.saint-jorioz.fr"
+},
+{
+"type": "mairie",
+"id": "28024",
+"pop": 1742,
+"nom": "Barjouville",
+"site": "https://barjouville.fr"
+},
+{
+"type": "mairie",
+"id": "42074",
+"pop": 1085,
+"nom": "Coutouvre",
+"site": "http://www.coutouvre.fr"
+},
+{
+"type": "mairie",
+"id": "59366",
+"pop": 783,
+"nom": "Lynde",
+"site": "https://mairie-lynde.neopse-site.com"
+},
+{
+"type": "mairie",
+"id": "60530",
+"pop": 210,
+"nom": "Rémérangles",
+"site": "https://remerangles.fr"
+},
+{
+"type": "mairie",
+"id": "24120",
+"pop": 557,
+"nom": "Cherveix-Cubas",
+"site": "https://www.cherveix-cubas.fr"
+},
+{
+"type": "mairie",
+"id": "41179",
+"pop": 201,
+"nom": "Le Poislay",
+"site": "https://www.cphv41.fr"
+},
+{
+"type": "mairie",
+"id": "73129",
+"pop": 1195,
+"nom": "Grésy-sur-Isère",
+"site": "https://www.gresy-sur-isere.com"
+},
+{
+"type": "mairie",
+"id": "28388",
+"pop": 1119,
+"nom": "Thivars",
+"site": "https://www.thivars.fr"
+},
+{
+"type": "mairie",
+"id": "59289",
+"pop": 1451,
+"nom": "Haussy",
+"site": "https://haussy.fr"
+},
+{
+"type": "mairie",
+"id": "50267",
+"pop": 2278,
+"nom": "Lessay",
+"site": "https://lessay.fr"
+},
+{
+"type": "mairie",
+"id": "22075",
+"pop": 687,
+"nom": "Hémonstoir",
+"site": "https://www.hemonstoir.fr"
+},
+{
+"type": "mairie",
+"id": "56161",
+"pop": 3175,
+"nom": "Ploemel",
+"site": "https://www.ploemel.com"
+},
+{
+"type": "mairie",
+"id": "25519",
+"pop": 981,
+"nom": "Saint-Hippolyte",
+"site": "http://www.ville-saint-hippolyte.fr"
+},
+{
+"type": "mairie",
+"id": "79046",
+"pop": 564,
+"nom": "Le Bourdet",
+"site": "http://www.lebourdet.fr"
+},
+{
+"type": "mairie",
+"id": "37091",
+"pop": 2543,
+"nom": "La Croix-en-Touraine",
+"site": "https://www.lacroixentouraine.fr"
+},
+{
+"type": "mairie",
+"id": "29105",
+"pop": 9426,
+"nom": "Landivisiau",
+"site": "https://landivisiau.fr"
+},
+{
+"type": "mairie",
+"id": "31311",
+"pop": 1254,
+"nom": "La Magdelaine-sur-Tarn",
+"site": "https://www.la-magdelaine-sur-tarn.fr"
+},
+{
+"type": "mairie",
+"id": "77489",
+"pop": 229,
+"nom": "Vaux-sur-Lunain",
+"site": "https://vauxsurlunain.fr"
+},
+{
+"type": "mairie",
+"id": "68358",
+"pop": 465,
+"nom": "Wasserbourg",
+"site": "http://www.wasserbourg.fr"
+},
+{
+"type": "mairie",
+"id": "50505",
+"pop": 686,
+"nom": "Saint-Loup",
+"site": "https://www.saintloup50.fr"
+},
+{
+"type": "mairie",
+"id": "01239",
+"pop": 650,
+"nom": "Massignieu-de-Rives",
+"site": "https://massignieuderives.fr"
+},
+{
+"type": "mairie",
+"id": "85055",
+"pop": 1124,
+"nom": "La Chapelle-Palluau",
+"site": "https://lachapellepalluau.fr"
+},
+{
+"type": "mairie",
+"id": "60479",
+"pop": 805,
+"nom": "Ormoy-Villers",
+"site": "http://www.ormoy-villers.fr"
+},
+{
+"type": "mairie",
+"id": "27279",
+"pop": 3062,
+"nom": "Gasny",
+"site": "https://www.gasny.fr"
+},
+{
+"type": "mairie",
+"id": "42050",
+"pop": 138,
+"nom": "La Chapelle-en-Lafaye",
+"site": "http://www.la-chapelle-en-lafaye.fr"
+},
+{
+"type": "mairie",
+"id": "69018",
+"pop": 2082,
+"nom": "Beaujeu",
+"site": "http://www.beaujeu.fr"
+},
+{
+"type": "mairie",
+"id": "81032",
+"pop": 1093,
+"nom": "Blan",
+"site": "http://www.blan.fr"
+},
+{
+"type": "mairie",
+"id": "66007",
+"pop": 130,
+"nom": "Arboussols",
+"site": "https://arboussols.fr"
+},
+{
+"type": "mairie",
+"id": "21190",
+"pop": 425,
+"nom": "Corcelles-les-Arts",
+"site": "https://www.corcelleslesarts.fr"
+},
+{
+"type": "mairie",
+"id": "31587",
+"pop": 1687,
+"nom": "Villeneuve-lès-Bouloc",
+"site": "https://villeneuvelesbouloc.fr"
+},
+{
+"type": "mairie",
+"id": "74062",
+"pop": 1537,
+"nom": "Charvonnex",
+"site": "https://mairie-charvonnex.fr"
+},
+{
+"type": "mairie",
+"id": "60251",
+"pop": 305,
+"nom": "Fouquerolles",
+"site": "http://www.fouquerolles.fr"
+},
+{
+"type": "mairie",
+"id": "68113",
+"pop": 1490,
+"nom": "Guémar",
+"site": "https://www.ville-guemar.fr"
+},
+{
+"type": "mairie",
+"id": "77387",
+"pop": 449,
+"nom": "Remauville",
+"site": "https://remauville77.fr"
+},
+{
+"type": "mairie",
+"id": "59084",
+"pop": 2008,
+"nom": "Blaringhem",
+"site": "https://www.ville-blaringhem.fr"
+},
+{
+"type": "mairie",
+"id": "81090",
+"pop": 244,
+"nom": "Fénols",
+"site": "http://www.mairie-fenols.fr"
+},
+{
+"type": "mairie",
+"id": "86262",
+"pop": 584,
+"nom": "Sillars",
+"site": "http://www.sillars.fr"
+}
+]
