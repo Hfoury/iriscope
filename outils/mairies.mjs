@@ -263,14 +263,15 @@ export async function lireCreasitPages(m, from, to, lirePage = page, autorise = 
 }
 
 // Extension WordPress « The Events Calendar » : API publique /wp-json/tribe/events/v1/events (faits seuls, même règle).
-// Un site dont le serveur plante (erreur 500) sur les grandes pages est relu par pages de 10 (Vittefleur, 27 déc 2026).
+// Un site dont le serveur plante (erreur 500) quand on lui donne des dates est relu sans elles (il répond alors avec les sorties à venir),
+// et la période est triée ici (Vittefleur, 27 déc 2026).
 export async function lireTribe(m, from, to, lirePage = page) {
   const events = [], ecartes = {};
-  let taille = 50;
-  for (let n = 1; n <= 500 / taille; n++) {
+  let dates = `&start_date=${from}&end_date=${to}`;
+  for (let n = 1; n <= 10; n++) {
     let txt;
-    try { txt = await lirePage(`${m.site}/wp-json/tribe/events/v1/events?per_page=${taille}&page=${n}&start_date=${from}&end_date=${to}`); }
-    catch (e) { if (taille === 50 && n === 1 && /\(500\)/.test(e.message)) { taille = 10; n = 0; continue; } throw e; }
+    try { txt = await lirePage(`${m.site}/wp-json/tribe/events/v1/events?per_page=50&page=${n}${dates}`); }
+    catch (e) { if (dates && n === 1 && /\(500\)/.test(e.message)) { dates = ''; n = 0; continue; } throw e; }
     let j = null; try { j = JSON.parse(txt); } catch { break; }
     for (const x of (j && j.events) || []) {
       const titre = ent(x.title), v = x.venue && !Array.isArray(x.venue) ? x.venue : {};
@@ -281,6 +282,7 @@ export async function lireTribe(m, from, to, lirePage = page) {
       const geo = Number.isFinite(vlat) && Number.isFinite(vlon) && vlat && vlon ? { lat: vlat, lon: vlon } : null;
       if (!geo && /^\d{5}$/.test(zip) && !m.cps.includes(zip)) { ecartes['lieu dans une autre commune'] = (ecartes['lieu dans une autre commune'] || 0) + 1; continue; }
       const s = x.start_date.slice(0, 10), e = (x.end_date || '').slice(0, 10) >= s ? x.end_date.slice(0, 10) : s;
+      if (!dates && (e < from || s > to)) { ecartes['hors période'] = (ecartes['hors période'] || 0) + 1; continue; }
       const st = x.all_day ? '' : x.start_date.slice(11, 16), et = x.all_day ? '' : (x.end_date || '').slice(11, 16);
       events.push({ id: `mairie-${m.insee}-t${x.id}`, t: titre.slice(0, 140), ...(geo || { lat: m.lat, lon: m.lon }), c: !/^\d{5}$/.test(zip) || m.cps.includes(zip) ? m.nom : ent(v.city).toLowerCase().replace(/(^|[\s'-])\p{L}/gu, x => x.toUpperCase()) || m.nom,
         a: ent(v.venue || v.address).slice(0, 80), cp: /^\d{5}$/.test(zip) ? zip : m.cps[0], p: [{ s, e, st, et }], d: '',
