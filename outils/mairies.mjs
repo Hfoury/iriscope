@@ -642,6 +642,74 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   return { titre: T.t, cats: cat ? [cat] : [], p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)), ...ou, ...(pt && +pt[1] > 40 && +pt[1] < 52 && Math.abs(+pt[2]) < 10 ? { lat: +pt[1], lon: +pt[2] } : {}) };
 }
 
+// ——— Calendriers au format iCal (26 déc 2026) ———
+// Plusieurs extensions d'agenda publient toutes leurs sorties à venir dans un calendrier (Events Manager : /events.ics) : une seule
+// lecture par site donne le titre, les dates, les heures, le lieu et le lien de chaque sortie.
+// lireIcal rend, pour chaque sortie du calendrier : { uid, titre, s, e, st, et, lieu, lien, lat, lon, cats, annule, revient }.
+//   Heures : une heure écrite en temps universel (« …Z ») est ramenée à l'heure du « fuseau » ; les autres sont déjà à l'heure du lieu.
+//   Journée entière : pas d'heure, et la fin, que le format donne au lendemain, est ramenée au dernier jour. Pareil pour une sortie
+//   qui finit à minuit pile.
+//   Une sortie qui revient (règle RRULE) n'est pas dépliée : seule sa première date est rendue, avec « revient », et le lecteur la
+//   laisse (ce sont surtout des cours et des marchés à l'année).
+const texteIcal = v => String(v || '').replace(/\\n/gi, ' ').replace(/\\([,;\\])/g, '$1').replace(/\s+/g, ' ').trim();
+function ligneIcal(l) {
+  let i = 0, q = false;
+  for (; i < l.length; i++) { if (l[i] === '"') q = !q; else if (l[i] === ':' && !q) break; }
+  if (i >= l.length) return null;
+  return { nom: l.slice(0, i).split(';')[0].trim().toUpperCase(), v: l.slice(i + 1) };
+}
+const veille = j => new Date(Date.parse(`${j}T12:00:00Z`) - 86400000).toISOString().slice(0, 10);
+function quandIcal(x, fuseau) {
+  const m = x && x.v.trim().match(/^(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(?:\d{2})?(Z)?)?$/);
+  if (!m || !vraie(`${m[1]}-${m[2]}-${m[3]}`)) return null;
+  if (!m[4] || !m[6]) return { j: `${m[1]}-${m[2]}-${m[3]}`, h: m[4] ? `${m[4]}:${m[5]}` : '' };
+  const t = new Intl.DateTimeFormat('sv-SE', { timeZone: fuseau, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+    .format(new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5])));
+  return { j: t.slice(0, 10), h: t.slice(11, 16) };
+}
+export function lireIcal(texte, fuseau = 'Europe/Paris') {
+  const bruts = []; let ev = null;
+  for (const l of String(texte || '').replace(/\r?\n[ \t]/g, '').split(/\r?\n/)) {
+    if (/^BEGIN:VEVENT\s*$/i.test(l)) ev = {};
+    else if (/^END:VEVENT\s*$/i.test(l)) { if (ev) bruts.push(ev); ev = null; }
+    else if (ev) { const x = ligneIcal(l); if (x && !(x.nom in ev)) ev[x.nom] = x; }
+  }
+  return bruts.map(x => {
+    const a = quandIcal(x.DTSTART, fuseau), b = quandIcal(x.DTEND, fuseau);
+    if (!a) return null;
+    let fin = b && b.j >= a.j ? b.j : a.j;
+    if (b && fin > a.j && (!b.h || b.h === '00:00')) fin = veille(fin);
+    const st = a.h && a.h !== '00:00' ? a.h : '', et = st && b && b.h && b.h !== '23:59' && (fin > a.j || b.h > st || b.h === '00:00') ? b.h : '';
+    const geo = x.GEO ? x.GEO.v.split(/[;,]/).map(Number) : [];
+    return {
+      uid: x.UID ? x.UID.v.trim() : '', titre: texteIcal(x.SUMMARY && x.SUMMARY.v), s: a.j, e: fin, st, et, lieu: texteIcal(x.LOCATION && x.LOCATION.v), lien: x.URL ? x.URL.v.trim() : '',
+      ...(geo.length === 2 && geo.every(Number.isFinite) && (geo[0] || geo[1]) ? { lat: geo[0], lon: geo[1] } : {}),
+      cats: x.CATEGORIES ? x.CATEGORIES.v.split(',').map(texteIcal).filter(Boolean) : [], annule: !!(x.STATUS && /CANCELLED/i.test(x.STATUS.v)), revient: !!x.RRULE,
+    };
+  }).filter(Boolean);
+}
+// Un numéro court et stable pour une sortie qui n'en porte pas (calendriers) : il ne change pas d'une nuit à l'autre.
+const numCourt = s => { let h = 2166136261; for (const c of String(s)) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619) >>> 0; } return h.toString(36); };
+const FUSEAUX = { 971: 'America/Guadeloupe', 972: 'America/Martinique', 973: 'America/Cayenne', 974: 'Indian/Reunion', 975: 'America/Miquelon', 976: 'Indian/Mayotte' };
+// Lit le calendrier d'une mairie (m.agenda = son adresse) : une seule lecture. Le lieu écrit dans le calendrier (« Salle des fêtes,
+// 3 rue de la Mairie, 12345 Ville ») est rangé par lieuLibre, comme celui d'une fiche ; la conversion est celle des fiches.
+export async function lireCalendrier(m, from, to, lirePage = page) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set();
+  for (const x of lireIcal(await lirePage(m.agenda), FUSEAUX[m.dep] || 'Europe/Paris')) {
+    if (!x.titre) { non('sans titre'); continue; }
+    if (x.annule) { non('annulée ou reportée'); continue; }
+    if (x.revient) { non('rendez-vous qui revient (calendrier non déplié)'); continue; }
+    const cle = `${norm(x.titre)}|${x.s}|${x.st}`; // même titre, même jour, même heure = doublon du site
+    if (vus.has(cle)) { non('doublon'); continue; }
+    vus.add(cle);
+    const ou = x.lieu ? lieuLibre(x.lieu.split(/\s*,\s*/).filter(Boolean)) : {};
+    const r = enSortieFiche(m, { num: numCourt(`${x.uid || x.titre}|${x.s}`), titre: x.titre, ps: [{ s: x.s, e: x.e, st: x.st, et: x.et }], lien: /^https?:\/\//.test(x.lien) ? x.lien : m.site },
+      { cats: x.cats, ...ou, ...(x.lat != null ? { lat: x.lat, lon: x.lon } : {}) }, from, to, 'c');
+    if (r.ev) events.push(r.ev); else non(r.motif);
+  }
+  return { events, ecartes };
+}
+
 // Le site déclaré dans l'annuaire n'est pas toujours celui de la commune : un village renvoie parfois au site du bourg voisin ou de
 // son intercommunalité. Avant de ranger un agenda sous une mairie, les relevés vérifient donc que le nom de la commune se lit dans le
 // titre du site ou sur ses cartes (mots entiers : « Chenoise » dans « Chenoise-Cucharmoy », « Crocq » dans « Mairie du Crocq ») ou,
@@ -656,7 +724,7 @@ export function nommeLaCommune(nom, texte, colle = false) {
 
 // Un lecteur par MODÈLE de site (« forme » dans mairies-liste.json). Ajouter un modèle = écrire son lecteur et l'inscrire ici,
 // puis ranger sous cette forme toutes les mairies qui ont ce modèle (relevé : outils/diag-modeles-agendas.mjs).
-const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches };
+const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, ical: lireCalendrier };
 
 // Le nom affiché sous chaque sortie : « Mairie d'Aurillac », « Mairie des Andelys », « Mairie du Portel », « Mairie de La Tronche ».
 // Devant un H, on garde « de » (Hendaye, Honfleur et bien d'autres ne s'élident pas) ; devant un Y suivi d'une voyelle aussi (Yutz).
