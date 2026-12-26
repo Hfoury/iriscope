@@ -846,7 +846,7 @@ export function lireIcal(texte, fuseau = 'Europe/Paris') {
     const st = a.h && a.h !== '00:00' ? a.h : '', et = st && b && b.h && b.h !== '23:59' && (fin > a.j || b.h > st || b.h === '00:00') ? b.h : '';
     const geo = x.GEO ? x.GEO.v.split(/[;,]/).map(Number) : [];
     return {
-      uid: x.UID ? x.UID.v.trim() : '', titre: texteIcal(x.SUMMARY && x.SUMMARY.v), s: a.j, e: fin, st, et, lieu: texteIcal(x.LOCATION && x.LOCATION.v), lien: x.URL ? x.URL.v.trim() : '',
+      uid: x.UID ? x.UID.v.trim() : '', titre: ent(texteIcal(x.SUMMARY && x.SUMMARY.v)), s: a.j, e: fin, st, et, lieu: ent(texteIcal(x.LOCATION && x.LOCATION.v)), lien: x.URL ? x.URL.v.trim() : '',
       ...(geo.length === 2 && geo.every(Number.isFinite) && (geo[0] || geo[1]) ? { lat: geo[0], lon: geo[1] } : {}),
       cats: x.CATEGORIES ? x.CATEGORIES.v.split(',').map(texteIcal).filter(Boolean) : [], annule: !!(x.STATUS && /CANCELLED/i.test(x.STATUS.v)), revient: !!x.RRULE,
     };
