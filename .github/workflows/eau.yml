@@ -6,11 +6,11 @@ name: Température de l'eau (Copernicus Marine)
 # outils/eau-FORMAT.md). L'appli lit cette branche, jamais Copernicus en direct.
 # Identifiants en secrets COPERNICUS_USER et COPERNICUS_PASS, jamais dans le code.
 # Un modèle qui ne répond pas garde ses points de la veille ; si rien n'est lu, rien n'est publié.
-# Passage automatique (à activer sur l'ordre d'Hervé, jamais à heure ronde) : 15 h 47 en temps universel,
-# après la mise à jour des modèles européens (vers 14 h), soit 16 h 47 à Paris en hiver.
+# Passage automatique activé sur l'ordre d'Hervé (27 déc 2026, 0 h 09), jamais à heure ronde : 15 h 47 en temps
+# universel, après la mise à jour des modèles européens (vers 14 h), soit 16 h 47 à Paris en hiver.
 on:
-  # schedule:
-  #   - cron: '47 15 * * *'
+  schedule:
+    - cron: '47 15 * * *'
   workflow_dispatch:
 
 permissions:
