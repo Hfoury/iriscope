@@ -1,17 +1,19 @@
 # Diagnostic ponctuel : communes voisines avec leur site officiel (Wikidata P856)
 import json,urllib.request,urllib.parse
-# 2e passage : Flandre, Pays-Bas, Suisse alémanique (néerlandais, allemand)
+# 3e passage : Tessin (italien), Valais et Fribourg (allemand)
 ROMANDS='wd:Q11917 wd:Q12771 wd:Q12738 wd:Q12755 wd:Q12640 wd:Q834'
 Q={
- 'BE':'?c wdt:P31 wd:Q493522; wdt:P131* wd:Q9337.',
- 'NL':'?c wdt:P31 wd:Q2039348.',
- 'CH':'?c wdt:P31 wd:Q70208. FILTER NOT EXISTS { ?c wdt:P131* ?k. VALUES ?k { '+ROMANDS+' wd:Q12724 } }',
+ 'CH':'?c wdt:P31 wd:Q70208. ?c wdt:P131* ?k. VALUES ?k { wd:Q12724 wd:Q834 wd:Q12640 }',
 }
 out={}
 for pays,w in Q.items():
-    q=f'SELECT ?c ?cLabel ?site ?coord WHERE {{ {w} ?c wdt:P856 ?site. OPTIONAL {{?c wdt:P625 ?coord}} FILTER NOT EXISTS {{?c wdt:P576 ?fin}} SERVICE wikibase:label {{ bd:serviceParam wikibase:language "nl,de,fr,en". }} }}'
+    q=f'SELECT ?c ?cLabel ?site ?coord WHERE {{ {w} ?c wdt:P856 ?site. OPTIONAL {{?c wdt:P625 ?coord}} FILTER NOT EXISTS {{?c wdt:P576 ?fin}} SERVICE wikibase:label {{ bd:serviceParam wikibase:language "fr,de,it,en". }} }}'
     u='https://query.wikidata.org/sparql?format=json&query='+urllib.parse.quote(q)
-    r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'IriScope-diagnostic/1.0 (marches)'}),timeout=120))
+    for essai in range(5):
+        try:
+            r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'IriScope-diagnostic/1.0 (marches)'}),timeout=120)); break
+        except Exception as e:
+            print('wikidata',e,flush=True); import time; time.sleep(20+essai*20)
     for b in r['results']['bindings']:
         k=pays+'-'+b['c']['value'].rsplit('/',1)[1]
         if k in out: continue
