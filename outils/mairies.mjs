@@ -1031,30 +1031,37 @@ export function lireFluxWp(xml, repere = '') {
       cats: [...it.matchAll(/<((?:[a-z_]+:)?category)\b[^>]*>([\s\S]*?)<\/\1>/g)].flatMap(x => (x[1].startsWith('mec:') ? ent(x[2]).split(/\s*,\s*/) : [ent(x[2])])).filter(Boolean) };
   });
 }
-// Voie « flux » : dix articles par page, cinq pages au plus (les derniers publiés)
+// Voie « flux » : dix articles par page, cinq pages au plus (les derniers publiés). Un rendez-vous qui revient est annoncé une fois
+// par date, sous le même numéro : ses dates sont réunies en une seule sortie.
 export async function lireWpFlux(m, from, to, lirePage = page) {
-  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), nums = new Set(), flux = m.agenda || `${m.site}/feed/?post_type=${m.type}`;
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vues = new Set(), parNum = new Map(), doubles = new Set();
+  const flux = m.agenda || `${m.site}/feed/?post_type=${m.type}`;
   let lus = 0, dates = 0, pages = 0;
   for (let k = 1; k <= 5; k++) {
     let arts = [];
     try { arts = lireFluxWp(await lirePage(k === 1 ? flux : `${flux}${flux.includes('?') ? '&' : '?'}paged=${k}`), from); } catch (e) { if (e.robots || k === 1) throw e; break; }
-    const neufs = arts.filter(a => !nums.has(a.num));
+    const neufs = arts.filter(a => !vues.has(`${a.num}|${a.s}|${a.st}`));
     if (!neufs.length) break;
     pages++;
     for (const a of neufs) {
-      nums.add(a.num); lus++;
+      vues.add(`${a.num}|${a.s}|${a.st}`);
+      const deja = parNum.get(a.num), quand = { s: a.s, e: a.e, st: a.st, et: a.et };
+      if (deja) { if (a.s) deja.ps.push(quand); continue; }
+      lus++;
       if (!a.titre || !surLeSite(a.lien, m.site)) { non('sans titre ou lien hors du site'); continue; }
       if (!a.s) { non('sans date'); continue; }
-      dates++;
-      const cle = `${norm(a.titre)}|${a.s}|${a.st}`;
-      if (vus.has(cle)) { non('doublon'); continue; }
-      vus.add(cle);
-      const ou = a.lieu && a.lieu !== '-' ? lieuLibre(a.lieu.split(/\s*,\s*/).filter(Boolean)) : {};
-      const r = enSortieFiche(m, { num: a.num, titre: a.titre, ps: [{ s: a.s, e: a.e, st: a.st, et: a.et }], lien: a.lien }, { cats: a.cats, ...ou }, from, to, 'w');
-      if (r.ev) events.push(r.ev); else non(r.motif);
+      dates++; parNum.set(a.num, { ...a, ps: [quand] });
     }
     if (arts.length < 10) break;
     await sleep(1000);
+  }
+  for (const a of parNum.values()) {
+    const cles = a.ps.map(q => `${norm(a.titre)}|${q.s}|${q.st}`); // même titre, même jour, même heure = doublon du site
+    if (cles.every(c => doubles.has(c))) { non('doublon'); continue; }
+    cles.forEach(c => doubles.add(c));
+    const ou = a.lieu && a.lieu !== '-' ? lieuLibre(a.lieu.split(/\s*,\s*/).filter(Boolean)) : {};
+    const r = enSortieFiche(m, { num: a.num, titre: a.titre, ps: a.ps, lien: a.lien }, { cats: a.cats, ...ou }, from, to, 'w');
+    if (r.ev) events.push(r.ev); else non(r.motif);
   }
   return { events, ecartes, suivi: { voie: 'flux', pages, articles: lus, 'avec date': dates } };
 }
