@@ -33,9 +33,10 @@ export async function reperer(sites, par = 80) {
 // Une passe : « par » visites à la fois, chacune à son rythme (un site lent ne retient pas les autres), sans jamais dépasser max24
 // visites à la fois dans un groupe de 256 adresses ni max16 dans un groupe de 65 536, avec « ecart » millisecondes entre deux départs
 // vers le même groupe de 256. Les plus gros hébergeurs passent en premier, pour ne pas rester seuls à la fin.
-// options.finAvant = heure limite (les sites pas encore partis sont laissés) ; options.suivi(faits, total) après chaque visite.
+// options.finAvant = heure limite (les sites pas encore partis sont laissés) ; options.suivi(faits, total) après chaque visite ;
+// options.arret() = vrai pour tout arrêter (par exemple quand le réseau du passage ne répond plus).
 // Rend le nombre de sites restés sans visite. « chaque » ne doit pas lever d'erreur (une erreur est comptée et la passe continue).
-export async function passe(sites, { par = 16, max24 = 2, max16 = 4, ecart = 0 }, chaque, { finAvant = Infinity, suivi = null } = {}) {
+export async function passe(sites, { par = 16, max24 = 2, max16 = 4, ecart = 0 }, chaque, { finAvant = Infinity, suivi = null, arret = null } = {}) {
   const files = new Map();
   for (const s of sites) { if (!files.has(s.r16)) files.set(s.r16, []); files.get(s.r16).push(s); }
   let cles = [...files.keys()].sort((a, b) => files.get(b).length - files.get(a).length), tour = 0, reste = sites.length, faits = 0;
@@ -56,7 +57,7 @@ export async function passe(sites, { par = 16, max24 = 2, max16 = 4, ecart = 0 }
     return null;
   };
   await Promise.all(Array.from({ length: par }, async () => {
-    while (reste > 0 && Date.now() < finAvant) {
+    while (reste > 0 && Date.now() < finAvant && !(arret && arret())) {
       const s = prendre();
       if (!s) { await sleep(40); continue; }
       try { await chaque(s); } catch (x) { /* comptée par l'appelant s'il le veut */ }

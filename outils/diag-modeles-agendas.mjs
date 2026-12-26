@@ -8,12 +8,15 @@
 // Sites : annuaire officiel de l'administration (service-public, Licence Ouverte) pour les mairies et les intercommunalités,
 // branche « sources » (offices.json, tiré de DATAtourisme) pour les offices de tourisme.
 // POP_MIN = population minimale des communes (0 = toutes). SITES_FILE = liste JSON toute faite, pour un essai sur quelques sites.
+// Second passage : quand le fichier outils/essais/modeles-candidats.json existe (branche d'essai), le relevé ne visite que ces sites,
+// plus doucement (24 visites à la fois). Il sert à revoir lentement les sites restés muets au premier relevé.
 import fs from 'node:fs';
 import { execSync } from 'node:child_process';
 import { lireListeEolas, lireFicheEolas } from './mairies.mjs';
 import { reperer, passe } from './politesse.mjs';
 
-const POP_MIN = +(process.env.POP_MIN || 0), PAR = 64, UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
+const CANDIDATS = new URL('./essais/modeles-candidats.json', import.meta.url), FICHIER = process.env.SITES_FILE || (fs.existsSync(CANDIDATS) ? CANDIDATS : '');
+const POP_MIN = +(process.env.POP_MIN || 0), PAR = +(process.env.PAR || (FICHIER ? 24 : 64)), UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const jour = d => d.toISOString().slice(0, 10), fr = d => `${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(0, 4)}`;
 const from = jour(new Date()), to = jour(new Date(Date.now() + 30 * 86400000));
@@ -21,7 +24,7 @@ const net = s => String(s || '').replace(/[|\r\n]+/g, ' ').replace(/\s+/g, ' ').
 
 // ——— Les sites à visiter ———
 let sites = [];
-if (process.env.SITES_FILE) sites = JSON.parse(fs.readFileSync(process.env.SITES_FILE, 'utf8'));
+if (FICHIER) sites = JSON.parse(fs.readFileSync(FICHIER, 'utf8'));
 else {
   const communes = await (await fetch('https://geo.api.gouv.fr/communes?fields=code,nom,population&format=json')).json();
   const pop = new Map(communes.map(c => [c.code, c]));
@@ -58,7 +61,7 @@ console.log(`Sites à visiter : ${sites.length} (mairies ${par('mairie')}, inter
 // La politesse se compte par hébergeur, pas par site (outils/politesse.mjs) : on relève l'adresse de la machine de chaque site, et on
 // ne visite jamais plus de 2 sites à la fois dans un même groupe de 256 adresses, ni plus de 4 dans un même groupe de 65 536.
 // Les sites refusés quand même sont revus à la fin, encore plus doucement (partie 1 bis).
-await reperer(sites);
+await reperer(sites, FICHIER ? 24 : 80);
 console.log(`Machines : ${new Set(sites.map(s => s.ip)).size} adresses pour ${sites.length} sites, ${sites.filter(s => !s.ip).length} sites sans adresse trouvée`);
 
 async function get(url, ms = 12000) {
@@ -160,13 +163,20 @@ async function visite(s, dernier = false) {
 }
 // TEMPS_MIN = minutes accordées à cette première partie : passé ce temps on s'arrête, pour que les bilans et la partie 2 sortent toujours.
 const TEMPS_MIN = +(process.env.TEMPS_MIN || 60), TEMPS_REPASSE = +(process.env.TEMPS_REPASSE || 30);
-const suivi = (faits, total) => { if (faits % 1600 === 0) console.log(`… ${faits}/${total}`, JSON.stringify(bilan), `à revoir ${aRevoir.length}`); };
+// Garde-fou (relevé du 26 déc 2026, perdu en entier) : quand presque toutes les visites échouent, ce n'est pas la faute des sites,
+// c'est le réseau du passage qui ne répond plus. On s'arrête tout de suite, au lieu de frapper 90 minutes pour rien.
+let panne = false;
+const suivi = (faits, total) => {
+  if (faits >= 300 && aRevoir.length > faits * 0.9) panne = true;
+  if (faits % 1600 === 0) console.log(`… ${faits}/${total}`, JSON.stringify(bilan), `à revoir ${aRevoir.length}`);
+};
 const sur = dernier => async s => { try { await visite(s, dernier); } catch (x) { compte(bilan, 'erreur'); } };
-const oublies = await passe(sites, { par: PAR, max24: 2, max16: 4, ecart: 150 }, sur(false), { finAvant: Date.now() + TEMPS_MIN * 60000, suivi });
-if (oublies) console.log(`ARRÊT AU BOUT DE ${TEMPS_MIN} MINUTES : ${oublies} sites non visités sur ${sites.length}`);
+const oublies = await passe(sites, { par: PAR, max24: 2, max16: 4, ecart: 150 }, sur(false), { finAvant: Date.now() + TEMPS_MIN * 60000, suivi, arret: () => panne });
+if (panne) console.log(`LE RÉSEAU DE CE PASSAGE NE RÉPOND PLUS (${aRevoir.length} visites sans réponse sur les ${sites.length - oublies} premières) : relevé arrêté, à relancer.`);
+else if (oublies) console.log(`ARRÊT AU BOUT DE ${TEMPS_MIN} MINUTES : ${oublies} sites non visités sur ${sites.length}`);
 
 // ——— 1 bis) Les sites refusés ou sans réponse au premier passage : on y revient, un seul à la fois par groupe de 256 adresses ———
-if (aRevoir.length) {
+if (aRevoir.length && !panne) {
   const liste = aRevoir.splice(0);
   console.log(`Repasse : ${liste.length} sites refusés ou sans réponse au premier passage`, JSON.stringify(bilan));
   await sleep(20000);

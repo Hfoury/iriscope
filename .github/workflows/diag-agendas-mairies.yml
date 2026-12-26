@@ -47,6 +47,8 @@ jobs:
         with:
           node-version: 22
       - env:
+          # Les noms de sites se cherchent sur plus de fils à la fois : un nom lent à répondre ne retient plus les autres visites
+          UV_THREADPOOL_SIZE: 64
           POP_MIN: ${{ inputs.pop_min }}
           FORME: ${{ inputs.forme }}
           DETAIL: ${{ inputs.detail }}
