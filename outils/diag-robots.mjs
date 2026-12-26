@@ -14,6 +14,9 @@ const compte = (o, k, n = 1) => { o[k] = (o[k] || 0) + n; };
 // Ce que le robot de nuit lit sur un site, selon son lecteur (mairies.mjs)
 function chemins(l) {
   if (l.forme === 'tribe') return ['/wp-json/tribe/events/v1/events?per_page=50'];
+  // Autres agendas WordPress : le flux du type, ou la liste de l'interface (lue sans paramètre quand l'adresse à paramètres est fermée)
+  if (l.forme === 'wp') return [l.voie === 'flux' ? (l.agenda ? new URL(l.agenda).pathname + new URL(l.agenda).search : `/feed/?post_type=${l.type}`) : `/wp-json/wp/v2/${l.type}`];
+  if (l.forme === 'ical' && l.agenda) return [new URL(l.agenda).pathname + new URL(l.agenda).search];
   if (l.forme === 'creasit' || !l.agenda) return ['/feed/?post_type=agenda'];
   const u = new URL(l.agenda), liste = u.pathname + u.search;
   if (l.forme === 'neopse') return [liste, `${liste}?page=2`];
