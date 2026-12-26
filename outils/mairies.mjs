@@ -860,6 +860,174 @@ export async function lireCalendrier(m, from, to, lirePage = page) {
   return { events, ecartes };
 }
 
+// ——— Autres agendas WordPress (26 déc 2026) ———
+// Beaucoup de mairies tiennent leur agenda dans WordPress sans l'extension « The Events Calendar » ni le modèle Créasit : un type
+// d'articles « agenda », « evenement »…, ou une autre extension (Modern Events Calendar, WP Event Manager). Relevé du 26 déc 2026
+// (outils/diag-wordpress-types.mjs) : deux voies donnent des dates sûres, sans lire les fiches une à une.
+//   voie « interface » : /wp-json/wp/v2/<type> rend les articles avec leurs champs ; la date de la sortie est dans un champ au nom
+//     parlant (« debut », « date_debut », « start_date », « event_date_from »…), sa fin dans le champ jumeau (« fin », « end_date »…).
+//   voie « flux » : /feed/?post_type=<type> porte des balises de dates (« mec:startDate », « ev:startdate », « event_listing:start_date »).
+// Les champs sont reconnus à leur NOM, puis à leur valeur : un champ de publication, d'affichage, d'expiration ou d'inscription
+// n'est jamais pris pour la date d'une sortie.
+
+// Une date comme ces sites l'écrivent : « 20261217 », « 2026-12-17 », « 2026-12-12 11:00:00 », « 2027-01-30T20:00:00+01:00 »,
+// « 21/12/2026 », « Sat, 15 May 2027 10:00:00 », un nombre de secondes (WordPress y range l'heure du lieu comme si elle était
+// universelle) ou une date en clair (« Jeu. 14 janv. ») → { j, h } ou rien.
+const MOIS_EN = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+export function dateWp(v, repere = '') {
+  const s = String(v ?? '').trim();
+  const rend = (j, h = '') => (vraie(j) ? { j, h } : null);
+  let m = s.match(/^(\d{4})(\d{2})(\d{2})$/);
+  if (m) return rend(`${m[1]}-${m[2]}-${m[3]}`);
+  m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?/);
+  if (m) return rend(`${m[1]}-${m[2]}-${m[3]}`, m[4] ? `${m[4]}:${m[5]}` : '');
+  m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})(?:\D{1,3}(\d{1,2}) ?[:h] ?(\d{2}))?/);
+  if (m) return rend(iso(m[3], +m[2], +m[1]), m[4] ? hhmm(m[4], m[5]) : '');
+  if (/^\d{10}$/.test(s) && +s > 1420070400 && +s < 2082758400) { const d = new Date(+s * 1000).toISOString(); return rend(d.slice(0, 10), d.slice(11, 16)); }
+  // « Sat, 15 May 2027 10:00:00 », « sam, 14 Nov 2026 20:30:00 » : le jour de la semaine, abrégé, ne sert à rien
+  const sansJour = s.replace(/^[A-Za-zéû]{2,4}\.?,? (?=\d)/, '');
+  m = sansJour.match(/^(\d{1,2}) ([A-Za-z]{3}) (\d{4})(?: (\d{2}):(\d{2}))?/);
+  if (m && MOIS_EN[m[2].toLowerCase()]) return rend(iso(m[3], MOIS_EN[m[2].toLowerCase()], +m[1]), m[4] ? `${m[4]}:${m[5]}` : '');
+  const p = s.length < 60 ? periodeFr(sansJour, repere) : null;
+  return p ? { j: p.s, h: p.st } : null;
+}
+// « 14h30 », « 9 h 30 min », « 14:30 », « 2:30 pm » → « 14:30 » ; « Journée entière », « Toute la journée », vide → ''
+export function heureWp(v) {
+  const m = String(v ?? '').match(/(\d{1,2}) ?(?:h|:) ?(\d{2})?(?: ?min)? ?([ap]m)?/i);
+  if (!m) return '';
+  const h = +m[1] % 12 + (m[3] && /pm/i.test(m[3]) ? 12 : 0);
+  return hhmm(String(m[3] ? h : +m[1]), m[2]);
+}
+const WP_SAUTE = new Set(['_links', '_embedded', 'content', 'excerpt', 'title', 'guid', 'class_list', 'yoast_head', 'yoast_head_json']);
+// Les valeurs simples d'un article, avec leur chemin (« acf.dates[1].start_date ») et le chemin de leur groupe (« acf.dates[1] »)
+function feuillesWp(o, chemin = '', out = [], prof = 0) {
+  if (o == null || prof > 6 || out.length > 900) return out;
+  if (Array.isArray(o)) { o.slice(0, 40).forEach((v, i) => feuillesWp(v, `${chemin}[${i}]`, out, prof + 1)); return out; }
+  if (typeof o === 'object') { for (const [k, v] of Object.entries(o)) if (!WP_SAUTE.has(k)) feuillesWp(v, chemin ? `${chemin}.${k}` : k, out, prof + 1); return out; }
+  const i = Math.max(chemin.lastIndexOf('.'), 0), cle = chemin.slice(chemin.lastIndexOf('.') + 1).replace(/\[\d+\]$/, '').toLowerCase();
+  out.push({ chemin, groupe: chemin.slice(0, i), cle, v: o }); return out;
+}
+const WP_PAS_UNE_DATE = /publi|affich|expir|creat|modif|update|inscri|reserv|billet|vente|limit|absolute|aioseo|yoast|seo|future|rappel|relance|naissance|deces/i;
+const WP_DEBUT = /debut|start|begin|(?:^|_)from(?:$|_)|(?:^|_)deb(?:$|_)|date_?(?:de_?l_?)?evenement|date_?event|(?:^|_)date$/;
+const WP_FIN = /(?:^|_)fin(?:$|_)|defin$|datefin|(?:^|_)end(?:$|_)|enddate|(?:^|_)to(?:$|_)/;
+const WP_HEURE = /heure|hour|horaire|time/;
+// Les périodes et le lieu d'un article de l'interface, ou rien quand aucun champ ne porte la date de la sortie.
+// Rend { ps: [{ s, e, st, et }], lieu, adresse, cp, commune, lat, lon, champs } ; « champs » dit d'où viennent les dates (pour le suivi).
+// « cleDebut » = le nom du champ de début relevé pour ce site (mairies-liste.json, « debut ») : quand il est donné, lui seul porte la
+// date de la sortie, pour qu'un autre champ au nom voisin ne soit jamais pris à sa place une nuit suivante.
+export function quandOuWp(article, repere = '', cleDebut = '') {
+  // Les dates de l'article lui-même (publication, dernière modification) ne sont jamais celles de la sortie
+  const f = feuillesWp(article).filter(x => !WP_PAS_UNE_DATE.test(x.chemin) && !/^(?:date|date_gmt|modified|modified_gmt)$/.test(x.chemin)), ps = [], vus = new Set();
+  let champs = '';
+  for (const g of new Set(f.map(x => x.groupe))) {
+    const dans = f.filter(x => x.groupe === g), date = x => (typeof x.v === 'string' || typeof x.v === 'number' ? dateWp(x.v, repere) : null);
+    const debuts = dans.filter(x => (cleDebut ? x.cle === cleDebut : WP_DEBUT.test(x.cle) && !WP_FIN.test(x.cle))).map(x => ({ ...x, d: date(x) })).filter(x => x.d);
+    if (!debuts.length) continue;
+    const d = debuts.find(x => x.d.h) || debuts[0], fins = dans.filter(x => WP_FIN.test(x.cle)).map(x => ({ ...x, d: date(x) })).filter(x => x.d && x.d.j >= d.d.j);
+    const fin = fins.find(x => x.d.h) || fins[0];
+    // Les heures : celles de la date elle-même, sinon les champs d'heure voisins (« heure_ouvert_1 », « heure_fin_2 », « hour »)
+    const autour = f.filter(x => x.groupe === g || g.startsWith(`${x.groupe}.`) || g.startsWith(`${x.groupe}[`));
+    const heures = autour.filter(x => WP_HEURE.test(x.cle) && !/^\d{4}-\d{2}-\d{2}|^\d{8}$|^\d{10}$|^\d{1,2}\/\d{1,2}\/\d{4}/.test(String(x.v).trim())).map(x => ({ ...x, h: heureWp(x.v) })).filter(x => x.h);
+    const hd = heures.filter(x => !WP_FIN.test(x.cle) && !/ferm/.test(x.cle)), hf = heures.filter(x => WP_FIN.test(x.cle) || /ferm/.test(x.cle));
+    let st = d.d.h || (hd[0] && hd[0].h) || '', et = (fin && fin.d.h) || (hf.length ? hf[hf.length - 1].h : '');
+    const e = fin ? fin.d.j : d.d.j;
+    if (st === '00:00' && (!et || et === '00:00' || et === '23:59')) { st = ''; et = ''; }
+    if (!st || et === '23:59' || (et <= st && e === d.d.j)) et = '';
+    const cle = `${d.d.j}|${e}|${st}`;
+    if (vus.has(cle)) continue;
+    vus.add(cle); ps.push({ s: d.d.j, e, st, et });
+    champs = champs || `${d.chemin}${fin ? ` → ${fin.chemin}` : ''}${!d.d.h && hd[0] ? ` ; heure ${hd[0].chemin}` : ''}`;
+  }
+  if (!ps.length) return null;
+  // Le lieu : un champ au nom parlant, qui porte un vrai texte (pas un numéro de fiche, pas « false »)
+  const texte = re => { const x = f.find(y => re.test(y.cle) && typeof y.v === 'string' && /\p{L}{2}/u.test(y.v) && y.v.length < 120 && !/^(?:true|false|null|a:\d|https?:)/i.test(y.v.trim())); return x ? ent(x.v) : ''; };
+  const nombre = re => { const x = f.find(y => re.test(y.cle) && Number.isFinite(+y.v) && +y.v !== 0 && String(y.v).trim() !== ''); return x ? +x.v : null; };
+  const cp = (String((f.find(y => /(?:^|_)(?:cp|code_?postal|zip|postal_?code)(?:$|_)/.test(y.cle) && /^\d{5}$/.test(String(y.v).trim())) || {}).v || '')).trim();
+  const lat = nombre(/(?:^|_)lat(?:itude)?$/), lon = nombre(/(?:^|_)(?:lng|lon|long|longitude)$/);
+  // « Route de Courseulles, 14990, Bernières-sur-Mer » : une adresse entière est rangée comme celle d'une fiche (lieuLibre)
+  const brute = texte(/(?:^|_)(?:adresse|address)$/), rangee = /\b\d{5}\b/.test(brute) ? lieuLibre(brute.split(/\s*,\s*/).filter(Boolean)) : null;
+  return { ps, lieu: texte(/^_?(?:[a-z0-9]+_)*(?:lieu|place|venue|salle|location)(?:_(?:text|nom|name|evenement))?$/) || (rangee && rangee.adresse ? rangee.lieu : ''),
+    adresse: rangee ? rangee.adresse || rangee.lieu : brute, cp: cp || (rangee ? rangee.cp : ''),
+    commune: texte(/(?:^|_)(?:ville|city|commune)$/) || (rangee ? rangee.commune : ''), ...(lat != null && lon != null ? { lat, lon } : {}), champs };
+}
+// Voie « interface » : les 300 articles publiés en dernier (trois pages de cent), avec leurs catégories. Quand le fichier robots.txt
+// du site ferme les adresses à paramètres, l'interface est lue sans paramètre : elle rend alors les dix derniers articles.
+export async function lireWpInterface(m, from, to, lirePage = page, autorise = permis) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), base = `${m.site}/wp-json/wp/v2/${m.type}`;
+  const demande = ['id', 'link', 'title', 'meta', 'acf', '_links', '_embedded', ...(m.plus || [])].join(',');
+  let lus = 0, dates = 0, champs = '', pages = 0;
+  for (let k = 1; k <= 3; k++) {
+    let url = `${base}?per_page=100&page=${k}&_embed=wp:term&_fields=${demande}`;
+    if (!(await autorise(url)).ok) { if (k > 1) break; url = base; }
+    let j = null;
+    try { j = JSON.parse(await lirePage(url)); } catch (e) { if (e.robots || k === 1) throw e; break; }
+    if (!Array.isArray(j) || !j.length) break;
+    pages++;
+    for (const a of j) {
+      const titre = ent(a.title && a.title.rendered), lien = String(a.link || '');
+      if (!titre || !a.id || !lien.startsWith(new URL(m.site).origin)) { non('sans titre ou lien hors du site'); continue; }
+      lus++;
+      const q = quandOuWp(a, from, m.debut || '');
+      if (!q) { non('sans date'); continue; }
+      dates++; champs = champs || q.champs;
+      const cle = `${norm(titre)}|${q.ps[0].s}|${q.ps[0].st}`; // même titre, même jour, même heure = doublon du site
+      if (vus.has(cle)) { non('doublon'); continue; }
+      vus.add(cle);
+      const cats = ((a._embedded && a._embedded['wp:term']) || []).flat().map(t => ent(t && t.name)).filter(Boolean).slice(0, 6);
+      const r = enSortieFiche(m, { num: a.id, titre, ps: q.ps, lien }, { cats, ...q }, from, to, 'w');
+      if (r.ev) events.push(r.ev); else non(r.motif);
+    }
+    if (j.length < 100 || url === base) break;
+    await sleep(1000);
+  }
+  return { events, ecartes, suivi: { voie: 'interface', pages, articles: lus, 'avec date': dates, champs } };
+}
+// Un article du flux → { titre, lien, num, cats, s, e, st, et, lieu } ; les balises de dates sont reconnues à leur nom
+export function lireFluxWp(xml, repere = '') {
+  return [...String(xml).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/g)].map(([, it]) => {
+    const sans = it.replace(/<(description|content:encoded)\b[^>]*>[\s\S]*?<\/\1>/g, '');
+    const bal = [...sans.matchAll(/<([A-Za-z_][\w:.-]*)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/g)].map(x => [x[1].replace(/^.*:/, '').toLowerCase(), ent(x[2])]);
+    const une = re => (bal.find(([k, v]) => re.test(k) && v) || [])[1] || '';
+    const d = dateWp(une(/^start_?date$/), repere), f = dateWp(une(/^end_?date$/), repere);
+    let st = heureWp(une(/^start_?hour$/)) || (d && d.h) || '', et = heureWp(une(/^end_?hour$/)) || (f && f.h) || '';
+    const e = d && f && f.j >= d.j ? f.j : d ? d.j : '';
+    if (st === '00:00' && (!et || et === '00:00' || et === '23:59')) { st = ''; et = ''; }
+    if (!st || et === '23:59' || (d && et <= st && e === d.j)) et = '';
+    const lien = champ(it, 'link'), guid = ent((it.match(/<guid\b[^>]*>([\s\S]*?)<\/guid>/) || [])[1]);
+    return { titre: champ(it, 'title'), lien, num: (guid.match(/[?&]p=(\d+)/) || [])[1] || une(/^post-id$/) || numCourt(lien), s: d ? d.j : '', e, st, et, lieu: une(/^location$/),
+      cats: [...it.matchAll(/<(?:[a-z_]+:)?category\b[^>]*>([\s\S]*?)<\/(?:[a-z_]+:)?category>/g)].map(x => ent(x[1])).filter(Boolean) };
+  });
+}
+// Voie « flux » : dix articles par page, cinq pages au plus (les derniers publiés)
+export async function lireWpFlux(m, from, to, lirePage = page) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), nums = new Set(), flux = m.agenda || `${m.site}/feed/?post_type=${m.type}`;
+  let lus = 0, dates = 0, pages = 0;
+  for (let k = 1; k <= 5; k++) {
+    let arts = [];
+    try { arts = lireFluxWp(await lirePage(k === 1 ? flux : `${flux}${flux.includes('?') ? '&' : '?'}paged=${k}`), from); } catch (e) { if (e.robots || k === 1) throw e; break; }
+    const neufs = arts.filter(a => !nums.has(a.num));
+    if (!neufs.length) break;
+    pages++;
+    for (const a of neufs) {
+      nums.add(a.num); lus++;
+      if (!a.titre || !a.lien.startsWith(new URL(m.site).origin)) { non('sans titre ou lien hors du site'); continue; }
+      if (!a.s) { non('sans date'); continue; }
+      dates++;
+      const cle = `${norm(a.titre)}|${a.s}|${a.st}`;
+      if (vus.has(cle)) { non('doublon'); continue; }
+      vus.add(cle);
+      const ou = a.lieu && a.lieu !== '-' ? lieuLibre(a.lieu.split(/\s*,\s*/).filter(Boolean)) : {};
+      const r = enSortieFiche(m, { num: a.num, titre: a.titre, ps: [{ s: a.s, e: a.e, st: a.st, et: a.et }], lien: a.lien }, { cats: a.cats, ...ou }, from, to, 'w');
+      if (r.ev) events.push(r.ev); else non(r.motif);
+    }
+    if (arts.length < 10) break;
+    await sleep(1000);
+  }
+  return { events, ecartes, suivi: { voie: 'flux', pages, articles: lus, 'avec date': dates } };
+}
+// La forme « wp » de mairies-liste.json : « voie » dit par où le site se lit, « type » le nom de son type d'articles
+export const lireWp = (m, from, to) => (m.voie === 'flux' ? lireWpFlux(m, from, to) : lireWpInterface(m, from, to));
+
 // Le site déclaré dans l'annuaire n'est pas toujours celui de la commune : un village renvoie parfois au site du bourg voisin ou de
 // son intercommunalité. Avant de ranger un agenda sous une mairie, les relevés vérifient donc que le nom de la commune se lit dans le
 // titre du site ou sur ses cartes (mots entiers : « Chenoise » dans « Chenoise-Cucharmoy », « Crocq » dans « Mairie du Crocq ») ou,
@@ -874,7 +1042,7 @@ export function nommeLaCommune(nom, texte, colle = false) {
 
 // Un lecteur par MODÈLE de site (« forme » dans mairies-liste.json). Ajouter un modèle = écrire son lecteur et l'inscrire ici,
 // puis ranger sous cette forme toutes les mairies qui ont ce modèle (relevé : outils/diag-modeles-agendas.mjs).
-const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, ical: lireCalendrier };
+const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, ical: lireCalendrier, wp: lireWp };
 
 // Le nom affiché sous chaque sortie : « Mairie d'Aurillac », « Mairie des Andelys », « Mairie du Portel », « Mairie de La Tronche ».
 // Devant un H, on garde « de » (Hendaye, Honfleur et bien d'autres ne s'élident pas) ; devant un Y suivi d'une voyelle aussi (Yutz).

@@ -1,12 +1,13 @@
 // Range dans outils/mairies-liste.json les agendas trouvés par un relevé (26 déc 2026). Ne lit aucun site : il relit le journal d'un
-// relevé (lignes « NEOPSE| » de diag-neopse.mjs, « WP| » de diag-wordpress-agendas.mjs, « EOLAS| » de diag-modeles-agendas.mjs).
+// relevé (lignes « NEOPSE| » de diag-neopse.mjs, « WP| » de diag-wordpress-agendas.mjs, « EOLAS| » de diag-modeles-agendas.mjs,
+// « W2| » de diag-wordpress-types.mjs).
 //   node outils/ranger-mairies.mjs journal.txt            dit ce qu'il ajouterait, sans rien écrire
 //   node outils/ranger-mairies.mjs journal.txt --ecrire   complète la liste (rangée par code de commune, même écriture qu'avant)
 // Règles : un agenda n'est rangé que sous SA commune (reconnue par le titre du site, ses cartes ou son adresse) ; une commune déjà
 // dans la liste n'est pas ajoutée une seconde fois ; un site déclaré par plusieurs communes va à la plus peuplée de celles qu'il nomme ;
 // les intercommunalités et les offices de tourisme ne sont pas rangés ici (leurs sorties sont dans plusieurs communes) : ils sont listés.
 import fs from 'node:fs';
-import { nommeLaCommune } from './mairies.mjs';
+import { nommeLaCommune, quandOuWp, norm } from './mairies.mjs';
 
 const [journal, ...opts] = process.argv.slice(2), ecrire = opts.includes('--ecrire');
 if (!journal) { console.error('Usage : node outils/ranger-mairies.mjs journal.txt [--ecrire]'); process.exit(1); }
@@ -29,13 +30,56 @@ function candidat(c) {
     return { ...base, site: c[5], forme: c[6].toLowerCase(), n: +c[9] || 0, sure };
   }
   if (c[0] === 'EOLAS' && c[6] === 'LU') return { ...base, site: c[5], forme: 'eolas', agenda: c[7], n: +c[8] || 0, sure: c[9] || '' };
+  if (c[0] === 'W2' && c.length >= 13) return candidatWp(c, base);
+  return null;
+}
+
+// Autres agendas WordPress (relevé W2) : la voie de lecture se décide ici, avec la même reconnaissance des champs que le lecteur
+// (quandOuWp), sur le premier article que le relevé a montré. Ordre : champs de date dans l'interface, calendrier de l'extension,
+// balises de date dans le flux. Les autres sites (dates à lire fiche par fiche) ne sont pas rangés ici.
+function pose(o, chemin, v) {
+  const pas = chemin.replace(/\[(\d+)\]/g, '.$1').split('.').filter(Boolean);
+  let x = o;
+  pas.forEach((k, i) => { if (i === pas.length - 1) x[k] = v; else { if (x[k] == null || typeof x[k] !== 'object') x[k] = /^\d+$/.test(pas[i + 1]) ? [] : {}; x = x[k]; } });
+}
+// Une adresse courte dit aussi la commune, quand elle ne dit rien d'autre : « nice.fr », « sagy.fr », « villedegien.fr »,
+// « alex-village.com », « villederueil.fr » (Rueil-Malmaison), « mairie-castelnau-medoc.fr » (Castelnau-de-Médoc), « ville-montereau77.fr ».
+// Deux sites qui s'écrivent en initiales sont connus à la main.
+const INITIALES = { 'ville-jsv.fr': '30135', 'stgo.fr': '31483' };
+function adresseCourte(nom, site) {
+  const h = site.replace(/^https?:\/\/(www\d?\.)?/, '').split('/')[0], colle = x => norm(x).replace(/[^a-z0-9]/g, '');
+  const entier = colle(nom.replace(/^(?:Le|La|Les|L')\s*/i, '')), court = colle(nom.replace(/\b(?:de|du|des|d'|le|la|les|l'|sur|sous|en|et)\b/gi, ' '));
+  const nu = colle(h.split('.').slice(0, -1).join('')), sans = nu.replace(/^(?:ville|mairie|commune)(?:de|du|des|d)?/, '').replace(/(?:village|ville|mairie)$/, '').replace(/\d+$/, '');
+  return [nu, sans].some(x => x && (x === entier || x === court || (x.length >= 5 && (entier.startsWith(x) || court.startsWith(x)))));
+}
+function candidatWp(c, base) {
+  const site = c[5], hote = site.replace(/^https?:\/\/(www\.)?/, '').split('/')[0].split('.').slice(0, -1).join(' ');
+  // Le relevé W2 ne dit pas si le site est bien celui de la commune : on le lit dans son adresse, sinon dans le nom que porte la fiche
+  const nomFiche = (c[11].match(/ ; titre: (.*?) ; dates lues/) || [])[1] || '';
+  const sure = nommeLaCommune(c[4], hote, true) || adresseCourte(c[4], site) || INITIALES[site.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]] === c[2] ? 'adresse' : nommeLaCommune(c[4], nomFiche) ? 'titre' : 'NON RECONNUE';
+  const inter = c[8].match(/^INTERFACE (sans paramètre )?200 .*? ; dates: (.*?) ; lieux: (.*?) ; acf: /);
+  if (inter && inter[2] !== 'aucune') {
+    const o = {}, chemins = [];
+    for (const x of `${inter[2]} ; ${inter[3] === 'aucun' ? '' : inter[3]}`.split(' ; ')) { const i = x.indexOf('='); if (i > 0) { pose(o, x.slice(0, i), x.slice(i + 1)); chemins.push(x.slice(0, i)); } }
+    const q = quandOuWp(o, '2026-12-26');
+    if (q) {
+      const plus = [...new Set(q.champs.split(/ → | ; heure /).map(x => x.split(/[.[]/)[0]).filter(x => x && x !== 'meta' && x !== 'acf'))];
+      const debut = q.champs.split(/ → | ; heure /)[0].split('.').pop().replace(/\[\d+\]$/, '').toLowerCase();
+      return { ...base, site, forme: 'wp', sure, n: 1, plus: { type: c[7], voie: 'interface', debut, ...(plus.length ? { plus } : {}) }, note: q.champs };
+    }
+  }
+  const cal = c[10].match(/^ICAL (\S+) 200 (\d+) sorties/);
+  if (cal && +cal[2] > 0) return { ...base, site, forme: 'ical', agenda: site + cal[1], sure, n: +cal[2], note: `calendrier ${cal[1]}` };
+  const balise = /(?:^|[ ;:])start_?date=\S/i;
+  if (/^FLUX 200 /.test(c[9]) && balise.test(c[9])) return { ...base, site, forme: 'wp', sure, n: 1, plus: { type: c[6], voie: 'flux' }, note: 'flux du type' };
+  if (/ = FLUX 200 /.test(c[10]) && balise.test(c[10])) return { ...base, site, forme: 'wp', sure, n: 1, plus: { type: c[6], voie: 'flux', agenda: site + c[10].match(/^ICAL (\S+)/)[1] }, note: 'flux de l’extension' };
   return null;
 }
 
 // Une entrée qui porte une « cle » est une intercommunalité, rangée sous la commune de son siège : elle n'empêche pas d'ajouter cette commune.
 const bilan = {}, deja = new Set(liste.filter(l => !l.cle).map(l => l.insee)), parSite = new Map(), aPart = [], douteux = [];
 for (const l of lignes) {
-  if (!/^(NEOPSE|WP|EOLAS)\|/.test(l)) continue;
+  if (!/^(NEOPSE|WP|EOLAS|W2)\|/.test(l)) continue;
   const c = candidat(l.split('|'));
   if (!c) continue;
   if (c.type !== 'mairie') { compte(bilan, `mis de côté : ${c.type}`); aPart.push(c); continue; }
@@ -45,8 +89,9 @@ for (const l of lignes) {
   if (autre) { compte(bilan, 'site déclaré par deux communes (la plus peuplée gardée)'); if (autre.pop >= c.pop) continue; }
   parSite.set(cle, c);
 }
-const neuves = [...parSite.values()].map(c => ({ insee: c.insee, nom: c.nom, site: c.site, forme: c.forme, ...(c.agenda ? { agenda: c.agenda } : {}), ...(c.n ? { n: c.n } : {}) }));
-for (const n of neuves) compte(bilan, `à ajouter, forme ${n.forme}${n.n ? '' : ' (agenda vide le jour du relevé)'}`);
+const neuves = [...parSite.values()].map(c => ({ insee: c.insee, nom: c.nom, site: c.site, forme: c.forme, ...(c.agenda ? { agenda: c.agenda } : {}), ...(c.plus || {}), ...(c.n && c.forme !== 'wp' ? { n: c.n } : {}) }));
+if (opts.includes('--detail')) for (const c of parSite.values()) if (c.note) console.log('VOIE |', c.insee, c.nom, '|', c.site, '|', c.forme, c.plus ? c.plus.voie : '', '|', c.note, '| commune reconnue par', c.sure);
+for (const c of parSite.values()) compte(bilan, `à ajouter, forme ${c.forme}${c.n ? '' : ' (agenda vide le jour du relevé)'}`);
 console.log('Liste actuelle :', liste.length, '· à ajouter :', neuves.length);
 console.log(JSON.stringify(bilan, null, 1));
 for (const c of douteux) console.log('COMMUNE NON RECONNUE |', c.insee, c.nom, '|', c.site, '|', c.forme);
