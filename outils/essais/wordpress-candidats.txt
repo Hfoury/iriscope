@@ -1,0 +1,2758 @@
+mairie|30344|5788|Vergèze|https://vergeze.fr
+mairie|78647|852|Vert|https://www.vert78930.fr
+mairie|16025|1254|Baignes-Sainte-Radegonde|http://www.baignes-sainte-radegonde.fr
+mairie|67179|671|Haegen|https://www.haegen.fr
+mairie|57627|426|Sanry-sur-Nied|https://sanrysurnied.fr
+mairie|80417|1640|Harbonnières|https://www.harbonnieres.fr
+mairie|38349|2346|Sablons|https://www.commune-sablons.fr
+mairie|87011|3537|Bellac|https://www.bellac.fr
+mairie|55155|365|Dombasle-en-Argonne|https://dombasle-en-argonne.fr
+mairie|41234|296|Santenay|https://santenay41.fr
+mairie|79101|2345|Coulonges-sur-l'Autize|http://www.coulonges-sur-lautize.fr
+mairie|49201|2079|La Ménitré|http://www.lamenitre.fr
+mairie|07207|1138|Saint-Alban-Auriolles|https://www.saintalbanauriolles.com
+mairie|27620|480|Selles|http://www.selles27.fr
+mairie|61077|844|Cerisé|https://www.commune-cerise.fr
+mairie|38013|3615|Apprieu|https://www.apprieu.fr
+mairie|67215|502|Huttendorf|http://www.mairie-huttendorf.fr
+mairie|76296|2548|Gainneville|http://www.gainneville.fr
+mairie|03301|1165|Vaux|https://mairie-vaux.fr
+mairie|31467|6534|Saint-Alban|https://saint-alban31.fr
+mairie|87064|2042|Eymoutiers|https://www.mairie-eymoutiers.fr
+mairie|56125|1857|Malguénac|https://malguenac.bzh
+mairie|11372|400|Salsigne|https://salsigne.fr
+mairie|44155|3500|Saint-Colomban|https://www.st-colomban.fr
+mairie|02598|682|Pernant|https://www.pernant.fr
+mairie|35216|1793|Parthenay-de-Bretagne|https://parthenaydebretagne.com
+mairie|49003|1746|Tuffalun|https://tuffalun.fr
+mairie|49140|1453|Fontevraud-l'Abbaye|https://www.fontevraud-abbaye.fr
+mairie|97420|25551|Sainte-Suzanne|https://ville-saintesuzanne.re
+mairie|37024|945|Benais|https://www.benais.fr
+mairie|44003|11600|Ancenis-Saint-Géréon|https://www.ancenis-saint-gereon.fr
+mairie|34135|3414|Lespignan|https://www.lespignan.fr
+mairie|64168|664|Carresse-Cassaber|http://www.mairie-carresse-cassaber.fr
+epci|33279|0|Communauté de communes - Sud Gironde|http://www.cdcsudgironde.fr
+mairie|97360|10306|Apatou|https://ville-apatou.fr
+mairie|22121|1969|Lanvollon|https://www.lanvollon.fr
+mairie|41248|1043|Couëtron-au-Perche|https://www.couetronauperche.fr
+mairie|72247|1329|Pruillé-le-Chétif|https://www.pruille-le-chetif.fr
+mairie|64463|639|Rébénacq|https://www.rebenacq.com
+mairie|54369|599|Millery|https://www.millery.com
+mairie|82002|3240|Albias|http://www.albias.fr
+mairie|57742|1459|Walscheid|https://walscheid.com
+mairie|77048|2774|Bourron-Marlotte|https://bourronmarlotte.fr
+mairie|44221|1569|La Chevallerais|https://www.lachevallerais.fr
+mairie|21630|217|Thoisy-le-Désert|http://www.mairiethoisyledesert.fr
+mairie|01063|592|Brion|https://www.brion01.fr
+epci|27629|0|Communauté de communes - Lieuvin Pays d'Auge|https://www.lieuvinpaysdauge.fr
+mairie|46053|455|Camburat|https://www.camburat.fr
+mairie|2B251|3880|Prunelli-di-Fiumorbo|https://prunellidifiumorbu.fr
+mairie|34123|14055|Juvignac|http://www.juvignac.fr
+mairie|71405|177|Saint-Didier-en-Bresse|https://www.saintdidierenbresse.fr
+mairie|19243|847|Saint-Sornin-Lavolps|https://www.saint-sornin-lavolps.fr
+mairie|67507|1799|Villé|https://ville67.fr
+mairie|13109|2391|Le Tholonet|https://letholonet.fr
+mairie|2A212|452|Piana|http://www.piana.fr
+mairie|91273|760|Gironville-sur-Essonne|http://www.gironville-sur-essonne.fr
+mairie|89025|6305|Avallon|https://ville-avallon.fr
+mairie|16261|506|Les Pins|http://www.mairielespins.com
+epci|55427|0|Communauté de communes - Pays de Revigny-sur-Ornain|https://www.copary.fr
+mairie|18086|555|Drevant|https://drevant.net
+mairie|39077|44|Bretenières|https://www.bretenieres.fr
+mairie|34290|775|Saint-Vincent-de-Barbeyrargues|https://saintvincentdebarbeyrargues.fr
+mairie|67090|675|Diebolsheim|http://www.diebolsheim.fr
+mairie|48088|130|La Malène|http://www.lamalene.fr
+mairie|09070|317|Les Cabannes|https://www.lescabannes.com
+mairie|01369|952|Saint-Just|https://www.saintjust01.fr
+mairie|64359|925|Lucq-de-Béarn|http://www.lucqdebearn.com
+mairie|45063|880|Cerdon|http://www.cerdonduloiret.fr
+mairie|78655|652|Vieille-Église-en-Yvelines|http://www.vieilleglise-yvelines.fr
+mairie|27469|4133|Pont-de-l'Arche|http://www.pontdelarche.fr
+mairie|72065|2256|La Chapelle-Saint-Aubin|http://www.lachapellesaintaubin.fr
+mairie|40234|869|Pouydesseaux|https://www.pouydesseaux.fr
+office|77022|0|Office de Tourisme du Pays de Fontainebleau -Bureau d'Informations Touristiques de Barbizon|https://www.fontainebleau-tourisme.com
+mairie|57205|2482|Falck|https://villedefalck.fr
+mairie|72089|1833|Conlie|https://www.conlie.fr
+mairie|73104|497|Dullin|https://www.dullin.fr
+mairie|22263|359|Le Quiou|https://www.le-quiou.fr
+mairie|80470|156|Léalvillers|https://www.lealvillers.fr
+mairie|54269|313|Hudiviller|https://www.hudiviller.fr
+mairie|44085|945|Louisfert|https://www.louisfert.fr
+mairie|95150|631|Chaussy|http://www.chaussy95.fr
+mairie|54073|925|Bicqueley|https://www.bicqueley.fr
+mairie|65323|67|Montsérié|http://www.montserie.com
+mairie|14406|1125|Moulins-en-Bessin|https://www.moulins-en-bessin.fr
+mairie|12118|531|Lacroix-Barrez|https://lacroix-barrezencarladez.fr
+mairie|2A146|47|Loreto-di-Tallano|https://loretoditallano.corsica
+mairie|21710|1054|Vitteaux|http://www.vitteaux.fr
+mairie|85160|3100|Nesmy|https://www.nesmy.fr
+mairie|86237|717|Saint-Pierre-d'Exideuil|https://www.saintpierredexideuil.fr
+mairie|46118|691|Gignac|https://www.gignac46.fr
+mairie|58226|143|Saint-Agnan-en-Morvan|https://saintagnanenmorvan.fr
+mairie|77289|345|Melz-sur-Seine|https://www.melzsurseine.fr
+mairie|38380|341|Saint-Didier-de-Bizonnes|https://www.saintdidierdebizonnes.fr
+mairie|59457|8455|Pérenchies|https://www.ville-perenchies.fr
+mairie|56198|1526|Rohan|https://communederohan.bzh
+mairie|66126|364|Oms|https://www.oms.fr
+mairie|45200|1370|Ménestreau-en-Villette|http://www.menestreau-en-villette.fr
+mairie|30084|597|Codolet|http://www.codolet.fr
+epci|23176|0|Communauté de communes - Pays Sostranien|https://www.pays-sostranien.fr
+mairie|85164|2420|Notre-Dame-de-Monts|https://villenotredamedemonts.fr
+mairie|33096|8331|Carbon-Blanc|https://www.carbon-blanc.fr
+mairie|16292|3449|Ruffec|https://www.mairie-ruffec.fr
+mairie|56053|6651|Elven|http://www.elven.fr
+mairie|02326|483|Fontenoy|https://www.fontenoy.fr
+epci|81099|0|Communauté d'agglomération - Gaillac-Graulhet|https://www.gaillac-graulhet.fr
+mairie|87116|1059|Peyrat-de-Bellac|https://peyratdebellac.fr
+mairie|62491|5044|Laventie|https://www.laventie.fr
+mairie|24211|437|Issac|https://issac.fr
+office|88383|0|Guide conférencière Petitpoisson Morgane|https://www.tourisme-remiremont-plombieres.com
+mairie|34147|3582|Magalas|https://www.ville-magalas.fr
+mairie|50592|2217|Tessy-Bocage|https://www.tessybocage.fr
+mairie|33268|2845|Margaux-Cantenac|https://www.margaux-cantenac.fr
+mairie|76034|2530|Val-de-Scie|https://valdescie.fr
+mairie|34329|2616|Vendres|https://www.vendres.com
+mairie|16146|2105|Garat|http://www.garat.fr
+mairie|21193|389|Corgengoux|http://www.corgengoux.fr
+mairie|14734|341|Vendes|http://www.mairievendes.fr
+mairie|01265|3568|Montréal-la-Cluse|http://www.montreal-lacluse.fr
+mairie|30331|1829|Tresques|https://www.tresques.fr
+mairie|87103|1580|Nantiat|https://nantiat.com
+mairie|76114|11590|Bolbec|http://www.bolbec.fr
+mairie|13008|555|Aurons|https://vivonsaurons.com
+mairie|11088|1664|Cazilhac|https://cazilhac.fr
+mairie|67022|222|Bassemberg|https://bassemberg.fr
+mairie|2B009|2267|Aléria|https://aleria.fr
+mairie|34214|1233|Pouzolles|http://www.pouzolles.fr
+mairie|71228|228|Guerfand|https://www.guerfand.fr
+mairie|01314|1842|Priay|https://priay.eu
+mairie|30012|4081|Aramon|https://aramon.fr
+office|13111|0|Maison du Grand Site Concors Sainte-Victoire|https://www.grandsitesaintevictoire.com
+mairie|80186|1969|Chaulnes|https://www.mairiechaulnes.fr
+mairie|45336|849|Viglain|http://www.viglain.fr
+epci|52247|0|Communauté de communes - Meuse Rognon|https://www.meuserognon.fr
+mairie|97601|5192|Acoua|https://mairie-acoua.yt
+mairie|51267|188|Germigny|https://www.germigny51.fr
+mairie|67309|5322|Mundolsheim|https://www.mundolsheim.fr
+mairie|55181|3375|Étain|https://www.ville-etain.fr
+mairie|22176|6933|Plédran|https://www.pledran.bzh
+mairie|45218|136|Le Moulinet-sur-Solin|https://www.lemoulinetsursolin.fr
+mairie|50237|1302|La Haye-Pesnel|https://lahayepesnel.fr
+mairie|67343|5857|Oberhausbergen|http://www.oberhausbergen.com
+mairie|54397|6524|Neuves-Maisons|https://www.neuves-maisons.fr
+mairie|13112|8941|Velaux|https://www.velaux.fr
+mairie|22055|7041|Binic-Étables-sur-Mer|https://www.binic-etables-sur-mer.fr
+mairie|28309|1164|Prunay-le-Gillon|https://www.prunay-le-gillon.fr
+mairie|36163|639|Pouligny-Notre-Dame|http://www.pouligny-notre-dame.fr
+mairie|61497|1678|Valframbert|https://www.communedevalframbert.fr
+mairie|47120|96|Jusix|https://jusix-47.fr
+mairie|03128|2536|Huriel|https://www.mairie-huriel.fr
+mairie|71054|667|Bragny-sur-Saône|https://www.bragny-sur-saone.fr
+mairie|29132|790|Locquénolé|http://www.locquenole.fr
+mairie|66161|1264|Ria-Sirach|http://www.riasirach.fr
+mairie|36070|1301|Éguzon-Chantôme|https://www.eguzon-chantome.fr
+mairie|83061|59719|Fréjus|https://www.ville-frejus.fr
+mairie|24070|516|Busserolles|https://www.busserolles.fr
+mairie|95176|27292|Cormeilles-en-Parisis|http://www.ville-cormeilles95.fr
+mairie|05166|1298|Serres|https://www.ville-serres05.fr
+mairie|45272|3467|Saint-Cyr-en-Val|https://www.mairie-saintcyrenval.fr
+mairie|43222|169|Saint-Privat-du-Dragon|http://www.saintprivatdudragon.com
+mairie|56213|1312|Saint-Gérand-Croixanvec|https://saint-gerand-croixanvec.bzh
+epci|45313|0|Communauté de communes - La Beauce Loirétaine|https://www.cc-beauceloiretaine.fr
+mairie|12263|746|Savignac|https://savignac-aveyron.com
+mairie|14643|831|Saint-Paul-du-Vernay|https://saintpaulduvernay.fr
+mairie|04155|172|Prads-Haute-Bléone|https://prads-haute-bleone.fr
+mairie|87025|861|Burgnac|https://www.burgnac.fr
+mairie|42225|3839|Genilac|http://www.genilac.fr
+mairie|82134|5917|Nègrepelisse|http://www.ville-negrepelisse.fr
+mairie|62474|1122|Isques|http://www.isques.fr
+mairie|02687|328|Saint-Pierre-Aigle|https://www.st-pierre-aigle.fr
+mairie|62874|748|Wanquetin|http://www.wanquetin.fr
+mairie|76754|652|Yport|https://ville-yport.fr
+office|88078|0|Office de tourisme Bruyères Vallons des Vosges|http://www.tourisme-bruyeres.com
+mairie|76477|490|Notre-Dame-du-Bec|https://notredamedubec.fr
+mairie|49012|347|Aubigné-sur-Layon|https://aubignesurlayon.com
+mairie|49364|1122|Vaudelnay|https://vaudelnay.fr
+mairie|34081|2814|Colombiers|https://www.ville-colombiers.fr
+mairie|34302|754|Siran|http://www.siran-minervois.fr
+mairie|50393|2641|Percy-en-Normandie|https://percyennormandie.fr
+mairie|33552|1124|Virelade|http://www.virelade.fr
+mairie|57132|2296|Château-Salins|https://www.chateau-salins.fr
+mairie|16175|1352|Val des Vignes|http://www.valdesvignes.fr
+mairie|30102|527|Dions|http://www.dions.fr
+epci|62767|0|Communauté de communes - Ternois|https://www.ternoiscom.fr
+mairie|67126|285|Erckartswiller|https://erckartswiller.hanau-lapetitepierre.alsace
+mairie|97306|10957|Mana|http://www.mairie-mana.fr
+mairie|72226|1322|Oizé|https://oize.fr
+mairie|44041|6539|La Chevrolière|http://www.mairie-lachevroliere.com
+mairie|73296|1919|Tignes|https://www.mairie-tignes.fr
+mairie|17271|326|Paillé|https://www.paille17.fr
+mairie|85119|2638|Les Landes-Genusson|https://www.leslandesgenusson.fr
+mairie|80696|1187|Sains-en-Amiénois|http://www.sainsenamienois.fr
+mairie|34039|1601|Bouzigues|http://www.bouzigues.fr
+mairie|31233|1017|Grépiac|https://grepiac.fr
+mairie|14252|245|Estrées-la-Campagne|https://estreeslacampagne-cingal.suisse-normande.com
+office|33119|0|2A Mobilité|https://www.2amobilite.fr
+epci|33535|0|Communauté de communes - Coteaux Bordelais|https://www.coteaux-bordelais.fr
+mairie|76594|1356|Saint-Jean-du-Cardonnay|https://www.saintjeanducardonnay.fr
+mairie|77269|1828|Maincy|http://www.maincy.fr
+epci|65258|0|Communauté de communes - Plateau de Lannemezan|https://www.ccplateaudelannemezan.fr
+mairie|49058|897|Les Cerqueux|https://www.lescerqueux.fr
+mairie|05165|242|Savournon|https://www.savournon.fr
+mairie|72337|826|Sougé-le-Ganelon|https://www.sougeleganelon.fr
+mairie|18159|748|Nançay|http://www.nancay-sologne.fr
+mairie|2B218|114|Piedicorte-di-Gaggio|https://piedicorte-di-gaggio.fr
+mairie|42081|1469|Cuzieu|http://www.cuzieu.fr
+mairie|30117|2680|Fourques|https://villedefourques.fr
+mairie|38065|2133|Châbons|https://www.chabons.fr
+mairie|60525|127|Raray|http://www.raray.fr
+epci|85092|0|Communauté de communes - Pays de Fontenay Vendée|https://www.fontenayvendee.fr
+mairie|32306|596|Pauilhac|http://www.mairiedepauilhac.fr
+mairie|85278|1741|Saint-Vincent-sur-Jard|http://www.mairiesaintvincentsurjard.fr
+mairie|54563|1346|Vézelise|https://vezelise.com
+mairie|62199|683|Camblain-l'Abbé|http://www.camblainlabbe.fr
+mairie|12135|435|Lunac|https://lunac-aveyron-rouergue.fr
+mairie|74133|11423|Gaillard|https://www.gaillard.fr
+mairie|62173|5283|Brebières|https://villedebrebieres.fr
+mairie|87104|450|Nedde|https://www.nedde.fr
+mairie|90032|3519|Danjoutin|https://www.mairiedanjoutin.fr
+mairie|02562|202|Nouvron-Vingré|https://www.nouvron-vingre.fr
+mairie|49223|6408|Mûrs-Erigné|http://www.murs-erigne.fr
+office|54528|0|Logan Mathiot - guide nature - Maison du tourisme Terres Touloises|https://tourisme-terrestouloises.com
+mairie|97422|82579|Le Tampon|https://www.letampon.fr
+epci|2A142|0|Communauté de communes - Alta Rocca|https://www.alta-rocca.com
+mairie|19246|1892|Saint-Viance|https://saintviance.fr
+mairie|06046|3409|Colomars|http://www.colomars.fr
+mairie|74020|1564|Armoy|https://armoy.fr
+mairie|60392|789|Mélicocq|https://melicocq.fr
+mairie|59293|1376|Haverskerque|https://www.haverskerque.fr
+mairie|76410|10957|Maromme|https://maromme.fr
+mairie|77285|19527|Le Mée-sur-Seine|https://www.lemeesurseine.fr
+mairie|35170|618|Mecé|https://mairiemece.fr
+mairie|72283|337|Saint-Germain-d'Arcé|https://www.saintgermaindarce.com
+mairie|80619|686|Pernois|https://www.pernois.fr
+mairie|79136|914|Alloinay|https://www.alloinay.fr
+mairie|30233|678|Saint-Bauzély|https://www.mairiesaintbauzely.fr
+mairie|85138|1229|Martinet|https://www.communedemartinet.fr
+mairie|49373|7748|Lys-Haut-Layon|http://www.lyshautlayon.fr
+mairie|58007|343|Annay|https://www.mairie-annay58.fr
+mairie|86141|672|Magné|http://www.magne86.fr
+mairie|17108|418|Clam|https://clam17.fr
+mairie|25293|1359|Granges-Narboz|https://grangesnarboz.fr
+mairie|60497|213|Le Plessier-sur-Bulles|http://www.leplessiersurbulles.fr
+mairie|79064|754|Fontivillié|https://www.fontivillie.fr
+mairie|74233|2439|Saint-Félix|https://saint-felix74.fr
+epci|77186|0|Communauté d'agglomération - Pays de Fontainebleau|https://www.pays-fontainebleau.fr
+mairie|31492|549|Saint-Julien-sur-Garonne|https://www.saintjuliensurgaronne.fr
+mairie|33548|1325|Villegouge|https://www.villegouge.fr
+mairie|61143|2446|Damigny|http://www.damigny.fr
+mairie|71126|607|Chevagny-les-Chevrières|https://chevagnyleschevrieres.fr
+mairie|84098|626|Roaix|https://mairie-roaix.fr
+mairie|17179|1740|Les Gonds|https://www.lesgonds.fr
+epci|32147|0|Communauté de communes - Coteaux Arrats Gimone|https://3cag.fr
+mairie|38332|3348|Renage|https://www.ville-renage.fr
+mairie|22106|7939|Langueux|https://www.langueux.fr
+mairie|28370|465|Saumeray|https://saumeray.fr
+mairie|08312|168|Murtin-et-Bogny|https://www.murtinetbogny.fr
+mairie|12029|206|Bor-et-Bar|https://boretbar.fr
+mairie|22266|3282|Rostrenen|https://rostrenn.bzh
+mairie|29098|2221|Lampaul-Plouarzel|https://lampaul-plouarzel.fr
+epci|87064|0|Communauté de communes - Portes de Vassivière|https://www.cc-portesdevassiviere.fr
+mairie|64040|1032|Arette|http://www.arette64.fr
+mairie|38126|4215|Corenc|http://www.ville-corenc.fr
+mairie|97205|4537|Case-Pilote|https://mairiecasepilote.fr
+mairie|62074|237|Bailleulval|http://www.bailleulval.fr
+mairie|02644|360|Retheuil|https://www.retheuil.fr
+mairie|72176|3983|Le Lude|https://ville-lelude.fr
+mairie|49002|2911|Allonnes|https://www.allonnes-49.fr
+office|88487|0|Bureau d'information touristique du Val-d'Ajol - maison de la randonnée|http://www.tourisme-remiremont-plombieres.com
+mairie|15024|78|Brageac|https://brageac.fr
+mairie|80554|921|Molliens-Dreuil|https://www.molliensdreuil.fr
+epci|72264|0|Communauté de communes - Pays-Sabolien|https://www.payssabolien.fr
+mairie|51440|1734|Pontfaverger-Moronvilliers|https://mairiepontfavergerm.fr
+mairie|04017|102|Auzet|https://auzet.fr
+mairie|72220|864|Nogent-le-Bernard|https://nogent-le-bernard.fr
+mairie|62200|1263|Cambrin|http://www.cambrin.fr
+epci|62364|0|Communauté de communes - Haut Pays du Montreuillois|https://www.cchpm.fr
+mairie|23264|52|La Villedieu|https://lavilledieu23.fr
+mairie|56195|746|La Roche-Bernard|http://www.laroche-bernard.com
+mairie|13110|10946|Trets|https://www.trets.fr
+epci|66050|0|Communauté de communes - Corbières Salanque Méditerranée|https://www.c3sm.fr
+mairie|17200|7802|Lagord|http://www.lagord.fr
+mairie|02719|2005|Sinceny|http://www.sinceny.fr
+mairie|16244|2246|Nersac|http://www.mairie-nersac.fr
+mairie|79307|2271|Sauzé-entre-Bois|https://www.mairie-sauze-vaussais.fr
+mairie|72319|743|Sainte-Sabine-sur-Longève|https://stesabine.fr
+mairie|72006|1902|Arçonnay|http://www.ville-arconnay.fr
+mairie|31144|689|Cierp-Gaud|http://www.cierpgaud.fr
+mairie|04104|385|Limans|http://www.limans.fr
+mairie|29106|1882|Landrévarzec|https://www.landrevarzec.bzh
+mairie|38063|430|Burcin|https://www.burcin.fr
+epci|09194|0|Communauté de communes - Pays de Mirepoix|https://www.cc-paysdemirepoix.fr
+mairie|56178|14640|Pontivy|https://ville-pontivy.bzh
+epci|24450|0|Communauté de communes - Domme Villefranche-du-Périgord|https://domme-villefranche-du-perigord.fr
+mairie|87079|793|La Jonchère-Saint-Maurice|https://www.jonchere-saint-maurice.fr
+epci|29058|0|Communauté de communes - Pays Fouesnantais|https://www.cc-paysfouesnantais.fr
+mairie|10223|706|Marcilly-le-Hayer|http://www.marcillylehayer.fr
+mairie|72268|710|Saint-Biez-en-Belin|http://www.saint-biez-en-belin.fr
+mairie|80650|626|Querrieu|https://www.querrieu.fr
+mairie|89281|281|Les Ormes|https://lesormes89110.fr
+mairie|60145|471|Chelles|https://villagedechelles.fr
+mairie|60125|741|Canly|https://www.canly.fr
+mairie|24225|2742|Lamonzie-Saint-Martin|https://www.lamonzie-saint-martin.fr
+mairie|50277|638|Longueville|https://www.longueville-manche.fr
+mairie|49306|1705|Saint-Martin-du-Fouilloux|https://www.saintmartindufouilloux49.fr
+mairie|45008|1997|Artenay|https://www.ville-artenay.fr
+mairie|97418|37093|Sainte-Marie|https://www.ville-saintemarie.re
+mairie|39352|146|Monteplain|http://www.monteplain.fr
+mairie|76319|9768|Grand-Couronne|https://www.grand-couronne.fr
+epci|14689|0|Communauté de communes - Cingal Suisse Normande|https://www.suisse-normande.com
+mairie|80774|288|Vaire-sous-Corbie|http://www.vaire-sous-corbie.fr
+mairie|42022|4557|Bonson|https://www.mairie-bonson.fr
+mairie|74208|10856|Passy|http://www.ville-passy-mont-blanc.fr
+mairie|31018|230|Arnaud-Guilhem|https://www.arnaud-guilhem.fr
+mairie|15079|356|Jaleyrac|https://www.jaleyrac.fr
+mairie|01454|1144|Virignin|https://www.virignin.fr
+mairie|66091|62|Lamanère|https://lamanere.fr
+mairie|01267|965|Nurieux-Volognat|http://www.nurieux-volognat.fr
+epci|01034|0|Communauté de communes - Bugey Sud|https://www.ccbugeysud.com
+mairie|77441|2126|Samois-sur-Seine|https://samois-sur-seine.fr
+mairie|67067|10499|Brumath|https://www.brumath.fr
+mairie|61141|436|Cuissai|http://www.cuissai.fr
+mairie|70118|180|Chambornay-lès-Bellevaux|http://www.chambornaylesbellevaux.fr
+mairie|17434|6897|Surgères|https://www.ville-surgeres.fr
+mairie|05016|304|La Bâtie-Montsaléon|https://labatiemontsaleon.fr
+epci|60245|0|Communauté de communes - Picardie Verte|https://www.picardieverte.com
+mairie|68035|331|Biederthal|https://www.biederthal.fr
+mairie|25439|252|Ougney-Douvot|http://www.ougney-douvot.com
+mairie|91122|9548|Bures-sur-Yvette|http://www.bsy.fr
+epci|12148|0|Communauté de communes - Plateau de Montbazens|https://plateau-de-montbazens.com
+epci|74037|0|Communauté de communes - La Vallée Verte|https://cc-valleeverte.fr
+mairie|19194|1386|Saint-Clément|https://saintclement19.net
+mairie|21548|174|Saint-Germain-de-Modéon|https://saintgermaindemodeon.com
+mairie|59120|1951|Caëstre|https://www.caestre.fr
+mairie|67538|1530|Wingen-sur-Moder|https://www.wingensurmoder.fr
+mairie|30122|789|Gajan|https://www.gajan.fr
+mairie|53267|1178|Vaiges|https://www.mairiedevaiges.fr
+mairie|25494|754|Rochejean|http://www.cclmhd.fr
+mairie|77354|983|Pamfou|https://www.pamfou-mairie77.fr
+mairie|56062|696|Gâvres|http://www.gavres.fr
+mairie|59586|7202|Templeuve-en-Pévèle|http://www.ville-templeuve.fr
+mairie|66188|260|Saint-Pierre-dels-Forcats|https://www.stpierreforcats.fr
+mairie|56153|2929|Péaule|https://www.peaule.fr
+mairie|87071|810|Glandon|https://mairie-glandon.fr
+mairie|01233|137|Marchamp|https://marchamp.fr
+mairie|85002|2277|L'Aiguillon-sur-Vie|http://www.laiguillonsurvie.fr
+mairie|66045|723|Catllar|https://catllar.fr
+mairie|13048|4547|Jouques|https://www.jouques.fr
+mairie|61165|709|La Ferrière-Bochard|https://www.laferrierebochard.fr
+office|24412|0|Périgord Welcome (BLB Tourisme)|http://www.perigord-welcome.com
+mairie|10325|4840|Rosières-près-Troyes|https://commune-rosieres10.fr
+epci|16230|0|Communauté de communes - Lavalette Tude Dronne|https://www.lavalette-tude-dronne.fr
+mairie|94073|32918|Thiais|https://www.ville-thiais.fr
+mairie|42120|1794|Lentigny|http://lentigny.fr
+mairie|38194|2134|Izeaux|https://www.izeaux.fr
+office|65388|0|PANAURAMA|https://www.panaurama-saintlary.com
+mairie|02231|926|Couvron-et-Aumencourt|http://www.couvron.fr
+mairie|16248|163|Oradour|https://oradour.fr
+mairie|59511|2022|Rosult|http://www.rosult.fr
+mairie|11233|750|Mirepeisset|https://mirepeisset.fr
+mairie|48061|2100|Florac Trois Rivières|https://www.floractroisrivieres.fr
+mairie|25406|558|Montrond-le-Château|https://montrond-le-chateau.fr
+mairie|30276|3690|Saint-Laurent-d'Aigouze|https://ville-saint-laurent-daigouze.fr
+mairie|35149|1841|Lassy|https://www.lassy35.fr
+office|12148|0|Office de tourisme du Plateau de Montbazens - BUREAU DE MONTBAZENS|https://www.plateau-de-montbazens.com
+mairie|87020|1631|Bonnac-la-Côte|https://www.bonnac-la-cote.fr
+mairie|80240|1389|Doingt|https://www.doingtflamicourt.fr
+mairie|09280|700|Saurat|https://www.mairie-saurat.fr
+mairie|38462|612|Saint-Théoffrey|https://www.saint-theoffrey.fr
+mairie|89218|1185|Laroche-Saint-Cydroine|https://www.laroche-saint-cydroine.fr
+mairie|01170|1048|Béard-Géovreissiat|http://beard-geovreissiat.fr
+mairie|14160|170|Cintheaux|https://cintheaux-cingal.suisse-normande.com
+mairie|02541|424|Neufchâtel-sur-Aisne|https://neufchatel-sur-aisne.fr
+mairie|10129|312|Dosches|https://doschesenchampagne.com
+mairie|51289|429|Heiltz-le-Maurupt|https://www.heiltz-le-maurupt.fr
+mairie|44096|4724|Mésanger|https://www.mesanger.fr
+mairie|22197|2924|Pleudihen-sur-Rance|https://pleudihen.fr
+mairie|83081|7183|Montauroux|https://www.montauroux.fr
+mairie|80410|4378|Ham|http://www.ville-ham.fr
+mairie|50029|1161|Barenton|https://www.barenton.fr
+mairie|74153|1819|Lucinges|https://www.lucinges.fr
+mairie|61464|4168|Sées|https://www.ville-sees.fr
+mairie|76446|1278|Montigny|https://villagedemontigny.fr
+mairie|69297|5596|Ternay|https://www.ternay.fr
+mairie|97609|5507|Kani-Kéli|https://kanikeli.com
+mairie|47260|377|Saint-Maurin|https://www.saint-maurin.fr
+mairie|16317|427|Saint-Fraigne|https://www.saint-fraigne.com
+mairie|18232|237|Saint-Priest-la-Marche|https://stpriestlamarche.fr
+mairie|86092|2959|Dangé-Saint-Romain|https://www.dangesaintromain.fr
+office|05061|0|Office de Tourisme Terres de Gap|https://terresdegap.fr
+mairie|73058|1202|La Bridoire|https://la-bridoire.fr
+epci|38118|0|Communauté de communes - Bièvre Est|https://www.bievre-est.fr
+mairie|76404|1292|Manéglise|https://www.maneglise.fr
+mairie|41087|342|Fontaine-les-Coteaux|https://www.fontaine-les-coteaux.fr
+mairie|58088|3688|Coulanges-lès-Nevers|https://www.coulanges-les-nevers.fr
+mairie|59249|11449|Fourmies|https://www.fourmies.fr
+mairie|01360|2096|Saint-Jean-de-Gonville|https://www.saint-jean-de-gonville.fr
+mairie|80299|204|La Faloise|https://www.la-faloise.fr
+mairie|03026|728|Besson|https://www.besson.fr
+mairie|51572|230|Tilloy-et-Bellay|https://www.tilloy-et-bellay.fr
+epci|54028|0|Communauté de communes - Orne Lorraine Confluences|https://olc54.fr
+mairie|79095|562|Clussais-la-Pommeraie|https://www.clussaislapommeraie79.org
+mairie|59627|1009|Villers-Sire-Nicole|https://www.villers-sire-nicole.fr
+mairie|05061|41293|Gap|https://www.ville-gap.fr
+mairie|57515|1844|Novéant-sur-Moselle|http://www.mairienoveant.fr
+mairie|34164|1014|Montaud|http://www.montaud34.fr
+mairie|50420|858|Quibou|https://quibou.fr
+mairie|77075|1584|Chalifert|https://www.chalifert.fr
+mairie|78686|17237|Viroflay|https://www.ville-viroflay.fr
+mairie|15037|1020|Champagnac|http://www.champagnac.org
+mairie|59304|425|Herrin|https://herrin.fr
+mairie|72308|2076|Saint-Paterne - Le Chevain|https://www.saintpaterne-lechevain.fr
+mairie|38054|1524|Bouvesse-Quirieu|https://bouvessequirieu.com
+mairie|2B194|25|Ortale|https://www.ortale.fr
+mairie|38030|1790|Beaucroissant|https://www.beaucroissant.com
+mairie|62571|3342|Merlimont|https://www.merlimont.fr
+mairie|91525|1319|Roinville|http://www.mairie-roinville.fr
+mairie|08419|1344|Signy-l'Abbaye|https://www.signy-abbaye.fr
+mairie|51380|3535|Montmirail|https://montmirail.fr
+mairie|12180|69|Peyreleau|https://peyreleau.fr
+mairie|80132|203|Braches|https://www.braches.fr
+mairie|97614|10203|Ouangani|https://ville-ouangani.yt
+mairie|68351|628|Vogelgrun|https://www.vogelgrun.fr
+mairie|53121|1314|Javron-les-Chapelles|https://www.javronleschapelles.fr
+mairie|91461|5455|Ollainville|https://www.mairie-ollainville91.fr
+mairie|07055|3143|Charmes-sur-Rhône|https://charmessurrhone.fr
+mairie|44199|1959|Soudan|http://www.communedesoudan44110.fr
+mairie|79144|382|Juscorps|https://www.juscorps.fr
+mairie|77047|1743|Bouleurs|https://www.bouleurs.fr
+mairie|02704|202|Selens|http://www.selens.fr
+mairie|02746|685|Travecy|http://www.travecy.fr
+mairie|74105|6796|Douvaine|https://douvaine.fr
+epci|80410|0|Communauté de communes - Est de la Somme|https://estdelasomme.fr
+mairie|03023|8943|Bellerive-sur-Allier|https://www.ville-bellerive-sur-allier.fr
+mairie|2B339|29|Vallica|https://vallica.info
+mairie|47070|839|Condezaygues|https://condezaygues.fr
+mairie|95051|9849|Beauchamp|https://www.ville-beauchamp.fr
+mairie|61275|1429|Merlerault-le-Pin|https://www.lemerlerault.fr
+mairie|57306|15806|Hayange|https://www.ville-hayange.fr
+mairie|81046|1547|Cadalen|https://www.cadalen.fr
+mairie|28423|621|Yermenonville|https://www.yermenonville.fr
+office|17218|0|Le Comptoir Local® à Marans - Office de Tourisme Aunis Marais Poitevin|https://www.aunis-maraispoitevin.com
+mairie|07339|2069|Vesseaux|http://www.vesseaux.fr
+office|33318|0|Driver Service Agency|https://www.driverserviceagency.com
+mairie|60005|821|Acy-en-Multien|https://www.mairie-acyenmultien.fr
+mairie|67495|4398|Truchtersheim|http://www.truchtersheim.fr
+mairie|38182|3083|Le Grand-Lemps|https://www.legrandlemps.fr
+mairie|88136|1521|Dogneville|https://www.dogneville.fr
+mairie|26250|3681|Pont-de-l'Isère|http://www.mairiedepontdelisere.fr
+mairie|42092|2879|L'Étrat|http://www.ville-letrat.fr
+mairie|2A114|1772|Figari|https://www.figari.fr
+mairie|51217|2890|Dormans|https://www.dormans.fr
+mairie|45146|7284|La Ferté-Saint-Aubin|https://www.lafertesaintaubin.fr
+mairie|27251|551|Fontaine-l'Abbé|http://www.fontaine-labbe.fr
+mairie|11304|2978|Quillan|https://www.quillan.fr
+mairie|62295|1594|Enquin-lez-Guinegatte|https://www.enquinlezguinegatte.fr
+mairie|66198|478|Sournia|https://www.mairiedesournia.fr
+mairie|95088|1185|Bonneuil-en-France|http://www.bonneuil-en-france.fr
+mairie|54099|8130|Val de Briey|https://www.valdebriey.fr
+mairie|91408|1294|Moigny-sur-École|https://www.moigny-sur-ecole.com
+mairie|57037|268|Aube|http://www.mairie-aube.fr
+mairie|77323|1469|Moussy-le-Vieux|http://www.moussy-le-vieux.fr
+mairie|80260|887|Drucat|https://drucat-le-plessiel.fr
+mairie|17380|3840|Saint-Palais-sur-Mer|https://www.stpalaissurmer.fr
+mairie|76007|708|Anceaumeville|https://www.mairie-anceaumeville.fr
+mairie|79013|3234|Argentonnay|https://www.argentonnay.fr
+mairie|54176|1053|Einville-au-Jard|https://einville-au-jard.fr
+mairie|77333|12889|Nemours|https://www.nemours.fr
+mairie|77226|2507|Héricy|http://www.hericy.fr
+mairie|61117|2494|Condé-sur-Sarthe|https://www.condesursarthe.fr
+mairie|27351|1353|Incarville|http://www.incarville.fr
+mairie|58193|1445|Neuvy-sur-Loire|https://www.neuvysurloire.com
+mairie|36185|355|Saint-Christophe-en-Bazelle|https://www.stchristopheenbazelle.fr
+mairie|38046|1028|Bizonnes|https://www.bizonnes.fr
+office|33284|0|Office de Tourisme Cœur du Bassin d'Arcachon - Bureau d'information de Mios|http://www.tourisme-coeurdubassin.com
+epci|18197|0|Communauté de communes - Coeur de France|https://cc-coeurdefrance.fr
+mairie|67250|765|Kriegsheim|https://www.kriegsheim.fr
+mairie|24499|849|Saint-Sauveur|http://www.la-cab.fr
+mairie|56061|3995|La Gacilly|https://www.la-gacilly.fr
+epci|97617|0|Communauté de communes - Centre Ouest (3CO) - Tsingoni (Mayotte)|https://www.3co-mayotte.fr
+mairie|30104|782|Domessargues|http://www.mairie-domessargues.fr
+mairie|35066|8880|Chartres-de-Bretagne|https://www.chartresdebretagne.fr
+mairie|2B107|124|Ersa|https://www.ersa.corsica
+mairie|17412|620|Saint-Vaize|https://www.commune-saint-vaize.fr
+epci|21038|0|Communauté de communes - Auxonne Pontailler Val de Saône|https://www.capvaldesaone.fr
+mairie|65189|264|Gayan|http://www.mairie-gayan.fr
+mairie|27403|236|Le Mesnil-Jourdain|https://www.mesniljourdain.fr
+epci|03010|0|Communauté de communes - Val de Cher|https://www.valdecher.fr
+mairie|86164|673|Monthoiron|http://www.monthoiron.fr
+office|29232|0|Office de Tourisme Quimper Cornouaille|http://www.quimper-tourisme.bzh
+mairie|64422|10684|Oloron-Sainte-Marie|https://www.oloron-ste-marie.fr
+mairie|50616|1898|Le Val-Saint-Père|https://www.levalsaintpere.fr
+mairie|61140|797|Crulai|http://www.mairiedecrulai.fr
+office|74276|0|Praz de Lys Sommand Tourisme - Espace accueil Praz de Lys|https://www.prazdelys-sommand.com
+mairie|38159|543|Eydoche|https://www.eydoche.com
+mairie|59363|899|Louvignies-Quesnoy|http://www.louvignies-quesnoy.fr
+mairie|80423|378|Havernas|http://www.havernas.fr
+office|33051|0|Office de Tourisme Coeur du Bassin d'Arcachon - Bureau d'information de Biganos|https://www.tourisme-coeurdubassin.com
+mairie|01209|912|Léaz|https://www.leaz.fr
+mairie|34025|2383|Bassan|http://www.bassan.fr
+mairie|02237|1472|Crécy-sur-Serre|https://www.crecysurserre.fr
+mairie|21447|87|Musigny|http://www.cc-pays-arnay.fr
+mairie|17137|223|La Croix-Comtesse|https://www.lacroixcomtesse.fr
+mairie|79135|884|Gourgé|http://www.gourge.fr
+mairie|31032|7997|Aussonne|https://www.aussonne.fr
+mairie|61474|3636|Gouffern en Auge|https://www.gouffernenauge.fr
+mairie|77177|1316|Favières|https://www.favieres77.fr
+mairie|79308|659|Sciecq|https://www.sciecq.fr
+mairie|25594|369|Velesmes-Essarts|https://velesmes-essarts.fr
+mairie|24115|2158|Château-l'Évêque|https://mairiechateauleveque.fr
+mairie|27477|686|Pressagny-l'Orgueilleux|http://www.pressagny-l-orgueilleux.fr
+mairie|64213|2155|Espelette|https://www.mairie-espelette.fr
+mairie|38055|614|Brangues|https://commune-brangues.fr
+mairie|72056|1282|Champfleur|https://www.champfleur.fr
+office|13048|0|Bureau Municipal de tourisme de Jouques - Maison de Pays|https://www.jouques-terredexception.fr
+office|33063|0|Réserver VTC Taxi Bordeaux|https://reservervtc.fr
+mairie|13106|11995|Septèmes-les-Vallons|http://www.ville-septemes.fr
+mairie|78344|639|Lommoye|https://www.lommoye.fr
+mairie|80806|468|Villers-sur-Authie|http://www.mairie-villers-sur-authie.com
+office|21520|0|Mairie de Remilly en Montagne|https://www.remilly-en-montagne.fr
+mairie|38042|1049|Bévenais|https://www.bevenais.fr
+office|33051|0|Cargo Location Biganos|https://tourisme-coeurdubassin.com
+mairie|48016|608|Balsièges|https://balsieges.fr
+mairie|86024|1528|Béruges|https://www.beruges.fr
+mairie|79166|902|Marigny|https://www.marigny79.fr
+mairie|79081|7221|Chauray|https://ville-de-chauray.fr
+epci|89003|0|Communauté de communes - Aillantais en Bourgogne|https://www.ccaillantais.fr
+mairie|85198|1394|Saint-Aubin-des-Ormeaux|http://www.saintaubindesormeaux.fr
+mairie|31282|9173|Launaguet|https://www.mairie-launaguet.fr
+mairie|74065|555|Chaumont|http://www.chaumont-74.fr
+mairie|80614|313|Outrebois|https://outrebois.fr
+mairie|95370|3594|Marines|https://www.marines.fr
+mairie|29278|1774|Spézet|https://www.spezet.bzh
+mairie|39364|485|Montrond|https://montrond39.fr
+mairie|50474|515|Saint-Georges-de-Rouelley|https://www.saintgeorgesderouelley.fr
+mairie|67089|2558|Dettwiller|https://www.dettwiller.fr
+mairie|54025|1700|Art-sur-Meurthe|https://artsurmeurthe.fr
+mairie|78031|671|Auffreville-Brasseuil|http://www.auffreville-brasseuil.fr
+mairie|77165|628|Les Écrennes|https://www.les-ecrennes.com
+mairie|07147|268|Malarce-sur-la-Thines|https://www.malarce-sur-la-thines.com
+office|63004|0|Bureau de Tourisme Combrailles Auvergne aux Ancizes Comps|https://www.combrailles-auvergne-tourisme.fr
+office|62193|0|Office de Tourisme de Calais XXL|http://www.calais-cotedopale.com
+mairie|38118|1890|Colombe|https://www.colombe.fr
+mairie|47152|421|Lougratte|https://www.lougratte.com
+epci|60612|0|Communauté de communes - Senlis Sud Oise|https://www.ccsso.fr
+mairie|16065|591|Brillac|https://www.brillac-16.com
+office|33013|0|Best Bordeaux Wine Tour|https://bestbordeauxwinetour.com
+mairie|41101|1133|Herbault|https://ville-herbault.fr
+mairie|18053|282|Charentonnay|https://www.charentonnay.fr
+mairie|80463|725|Lamotte-Warfusée|https://www.lamottewarfusee.fr
+epci|32464|0|Communauté de communes - Astarac Arros en Gascogne|https://www.cdcaag.fr
+epci|68297|0|Communauté d'agglomération - Saint-Louis Agglomération|https://www.agglo-saint-louis.fr
+mairie|28387|962|Thiron-Gardais|https://www.thiron-gardais.fr
+mairie|78189|1719|Crespières|http://www.crespieres.fr
+epci|61074|0|Communauté de communes - Pays Fertois et du Bocage Carrougien|https://www.ccpfbc.fr
+mairie|68128|645|Heimersdorf|https://www.heimersdorf.fr
+office|33529|0|Point accueil et informations touristiques Idune|http://www.ladunedupilat.com
+mairie|14145|564|Cauvicourt|https://cauvicourt-cingal.suisse-normande.com
+mairie|67248|1781|Krautergersheim|https://www.krautergersheim.com
+mairie|57724|2884|Vitry-sur-Orne|https://www.vitry-sur-orne.fr
+mairie|01380|580|Saint-Nizier-le-Bouchoux|https://www.saintnizierlebouchoux.com
+mairie|78283|300|Grandchamp|https://www.grandchamp78.fr
+mairie|17139|373|Dœuil-sur-le-Mignon|http://www.doeuil-sur-le-mignon.fr
+epci|17218|0|Communauté de communes - Aunis Atlantique|https://www.aunisatlantique.fr
+mairie|12131|1573|La Loubière|https://laloubiere.fr
+mairie|61234|1062|Lonrai|http://www.lonrai.fr
+mairie|57480|21718|Montigny-lès-Metz|https://www.montigny-les-metz.fr
+mairie|19287|222|Vitrac-sur-Montane|https://www.mairie-vitracsurmontane.fr
+mairie|38167|579|Flachères|https://www.flacheres.fr
+office|62447|0|Office de Tourisme des 7 vallées d'Opale|https://www.valleesdopale.com
+mairie|79335|840|Vallans|https://www.vallans.fr
+mairie|22124|216|Lescouët-Gouarec|https://www.lescouet-gouarec.fr
+mairie|39522|110|Supt|https://www.supt.fr
+mairie|91312|10833|Igny|https://www.igny.fr
+mairie|50551|2114|Saint-Sauveur-le-Vicomte|https://ville-saint-sauveur-le-vicomte.fr
+mairie|40280|1732|Saint-Perdon|https://saint-perdon.com
+mairie|16279|231|Rioux-Martin|https://www.rioux-martin.fr
+mairie|95250|10570|Fosses|https://ville-fosses95.fr
+mairie|80159|300|Cachy|http://www.cachy.fr
+mairie|17211|760|Loulay|http://www.loulay.fr
+mairie|64100|3414|Bassussarry|http://bassussarry.fr
+mairie|27446|451|Ormes|http://www.ormes27.fr
+mairie|50031|2223|Barneville-Carteret|http://www.barneville-carteret.fr
+mairie|77282|341|Mauregard|http://www.mauregard.fr
+mairie|80714|1252|Saint-Quentin-la-Motte-Croix-au-Bailly|https://www.saint-quentin-la-motte.fr
+epci|28051|0|Communauté de communes - Bonnevalais|https://www.comcomdubonnevalais.com
+mairie|31037|1573|Avignonet-Lauragais|https://avignonet-lauragais.fr
+mairie|2A070|571|Casaglione|https://casaglione-tiuccia.corsica
+mairie|88292|802|Mattaincourt|https://www.mairie-mattaincourt.fr
+epci|10323|0|Communauté de communes - Portes de Romilly-sur-Seine|https://ccprs.fr
+mairie|87205|2310|Le Vigen|https://www.le-vigen.fr
+mairie|86005|612|Angliers|https://www.angliers86.fr
+mairie|81163|10085|Mazamet|https://www.ville-mazamet.com
+mairie|17133|845|Cravans|https://www.cravans.fr
+mairie|14510|66|La Pommeraye|https://lapommeraye-cingal.suisse-normande.com
+mairie|61133|731|Courtomer|https://mairie-courtomer-orne.fr
+mairie|67291|3343|Mertzwiller|https://www.mertzwiller.fr
+mairie|32446|281|Tillac|https://tillac.fr
+mairie|85022|1319|Le Bernard|https://www.lebernard.fr
+mairie|66223|215|Villefranche-de-Conflent|https://villefranchedeconflent.fr
+mairie|97213|39400|Le Lamentin|https://www.mairie-lelamentin.fr
+mairie|89195|1288|Gron|https://gron89.fr
+mairie|59124|2518|Camphin-en-Pévèle|https://www.camphin-en-pevele.fr
+mairie|85179|1246|Poiroux|http://www.poiroux.fr
+mairie|45203|6670|Meung-sur-Loire|http://www.meung-sur-loire.com
+mairie|35175|1021|Mernel|https://www.mernel.fr
+mairie|77412|365|Saint-Germain-sur-École|https://www.saintgermainsurecole.fr
+mairie|60691|123|Villers-Vermont|http://picardieverte.com
+mairie|81286|584|Serviès|http://www.servies.fr
+mairie|80411|492|Le Hamel|https://www.lehamel.fr
+mairie|26006|2698|Allex|http://www.mairie-allex.fr
+mairie|24240|342|Limeuil|https://www.limeuil-en-perigord.com
+mairie|49070|734|Chanteloup-les-Bois|https://www.chantelouplesbois.fr
+epci|45025|0|Communauté de communes - La Plaine du Nord Loiret|https://cc-plaine-nord-loiret.fr
+mairie|25309|1216|Houtaud|https://houtaud.fr
+mairie|60572|301|Saint-Étienne-Roilaye|http://www.saint-etienne-roilaye.net
+office|33063|0|Bordeaux Limousine|http://www.bordeaux-limousine.fr
+mairie|57606|14755|Saint-Avold|https://www.saint-avold.fr
+mairie|42211|2415|Saint-Cyprien|https://www.saintcyprien.fr
+mairie|28027|1234|La Bazoche-Gouet|https://labazochegouet.fr
+mairie|78276|613|Gommecourt|http://www.gommecourt.fr
+epci|55351|0|Communauté de communes - Pays de Montmédy|https://www.montmedy.fr
+mairie|38287|1106|Oyeu|https://www.oyeu.fr
+mairie|74140|1488|Habère-Poche|https://www.habere-poche.fr
+mairie|95690|326|Wy-dit-Joli-Village|http://www.wy-dit-joli-village.fr
+mairie|57026|1072|Apach|https://apach57.fr
+mairie|76374|1121|Incheville|https://www.incheville.fr
+mairie|67525|1720|Westhoffen|https://westhoffen.com
+mairie|76682|812|Sotteville-sous-le-Val|http://www.sotteville-sous-le-val.fr
+mairie|02382|1343|Holnon|http://www.mairie-holnon.fr
+mairie|83069|55858|Hyères|https://hyeres.fr
+epci|74081|0|Communauté de communes - Cluses Arve et Montagnes|https://www.2ccam.fr
+mairie|16071|603|Chabrac|https://www.chabrac.fr
+mairie|79225|386|Reffannes|http://www.mairie-reffannes.fr
+mairie|59279|20715|Halluin|https://www.halluin.fr
+mairie|33011|6482|Arès|http://www.ville-ares.fr
+mairie|42261|947|Saint-Martin-Lestra|http://www.saintmartinlestra.fr
+mairie|80626|284|Pissy|https://www.ville-pissy.fr
+mairie|34310|3124|Thézan-lès-Béziers|http://www.ville-thezan-les-beziers.fr
+mairie|64382|325|Mesplède|https://www.mesplede64.fr
+epci|45146|0|Communauté de communes - Portes de Sologne|https://www.ccportesdesologne.fr
+mairie|86252|648|Sammarçolles|https://www.mairie-sammarcolles.fr
+mairie|60350|1469|Lassigny|https://www.lassigny.fr
+mairie|16359|1011|Salles-d'Angles|https://sallesdangles.com
+epci|62397|0|Communauté de communes - Pays d'Opale|https://paysdopale.fr
+mairie|79031|1765|Beauvoir-sur-Niort|https://www.beauvoir-sur-niort.fr
+mairie|14309|825|Gouvix|https://www.gouvix.fr
+mairie|49371|1758|Vezins|https://www.mairie-de-vezins.com
+mairie|33145|663|Cursan|http://www.cursan.fr
+mairie|30163|188|Mauressargues|http://www.mauressargues.fr
+mairie|22326|551|Saint-Rieul|https://www.saint-rieul.fr
+mairie|06028|441|Caille|https://www.ville-caille.net
+mairie|78591|2264|Septeuil|http://www.mairie-septeuil.fr
+mairie|91363|8618|Marcoussis|https://marcoussis.fr
+mairie|14384|3275|Luc-sur-Mer|http://www.luc-sur-mer.fr
+mairie|87100|249|Montrol-Sénard|https://montrol-senard.com
+mairie|80790|168|Verpillières|https://www.verpillieres.fr
+epci|67411|0|Communauté de communes - Portes de Rosheim|https://www.cc-portesderosheim.fr
+mairie|30299|1126|Saint-Siffret|http://www.mairiesaintsiffret.fr
+mairie|30313|853|Sauzet|https://www.sauzet-gard.fr
+mairie|72363|1680|Tuffé Val de la Chéronne|https://www.tuffe.fr
+mairie|50083|638|Bricquebosq|https://www.bricqueboscq.fr
+mairie|27666|557|La Vacherie|https://www.la-vacherie.fr
+mairie|14150|1411|Cesny-les-Sources|https://www.suisse-normande.com
+mairie|05133|1494|Saint-Chaffrey|http://www.saint-chaffrey.fr
+mairie|68224|104978|Mulhouse|https://www.mulhouse.fr
+epci|31135|0|Communauté de communes - Coeur de Garonne|https://www.cc-coeurdegaronne.fr
+mairie|02339|683|Gandelu|http://www.gandelu.com
+mairie|59025|1749|Aubers|http://www.aubers.fr
+mairie|81162|135|Maurens-Scopont|https://maurens-scopont.fr
+mairie|45180|91|Langesse|https://www.langesse.fr
+mairie|29068|2585|Guiclan|https://www.guiclan.fr
+office|53123|0|POINT I, MUSÉE DE L'ÉVOLUTION AGRICOLE|http://www.hautemayenne-tourisme.com
+mairie|34120|6924|Jacou|https://www.ville-jacou.fr
+mairie|97309|27723|Remire-Montjoly|https://remire-montjoly.fr
+mairie|71509|452|La Celle-en-Morvan|https://www.lacelleenmorvan.fr
+office|73296|0|Offices de tourisme|https://www.tignes.net
+office|33063|0|Bordeaux A Dream|https://www.bordeaux-a-dream.com
+mairie|80244|168|Dominois|https://mairiededominois.fr
+mairie|30191|1190|Orsan|http://www.orsan.fr
+mairie|30224|693|La Rouvière|https://www.mairielarouviere.fr
+office|86062|0|Bureau d'information touristique de Chasseneuil-du-Poitou|http://visitpoitiers.fr
+mairie|30255|3225|Saint-Geniès-de-Malgoirès|http://www.saintgeniesdemalgoires.fr
+mairie|60211|598|Éragny-sur-Epte|https://www.eragny-sur-epte.fr
+mairie|05145|1110|Saint-Jean-Saint-Nicolas|https://www.st-jean-st-nicolas.fr
+mairie|14719|779|Urville|https://urville-cingal.suisse-normande.com
+mairie|35311|610|Saint-Séglin|https://www.saint-seglin.fr
+mairie|34311|1936|Tourbes|http://www.tourbes.fr
+epci|30032|0|Communauté de communes - Beaucaire Terre d'Argence|http://www.laterredargence.fr
+mairie|45187|2996|Lorris|https://www.lorris.fr
+mairie|72134|528|Flée|https://fleeinfo.fr
+mairie|80067|193|Beaufort-en-Santerre|https://www.beaufortensanterre.fr
+mairie|30193|629|Parignargues|https://www.parignargues.fr
+mairie|85214|2717|Sainte-Foy|https://www.saintefoy85.fr
+mairie|77095|1585|Charny|http://www.charny77.fr
+mairie|67137|5780|Fegersheim|https://www.fegersheim.fr
+mairie|77244|730|Larchant|http://www.larchant.fr
+mairie|77240|2230|Jouy-sur-Morin|http://www.jouy-sur-morin.fr
+epci|25462|0|Communauté de communes - Grand Pontarlier|https://www.grandpontarlier.fr
+mairie|42259|3764|Saint-Martin-la-Plaine|http://www.saintmartinlaplaine.fr
+mairie|89142|887|Dixmont|https://www.dixmont-yonne.fr
+mairie|72256|804|Rouez|https://rouez.fr
+mairie|76442|551|Monchy-sur-Eu|https://www.monchy-sur-eu.fr
+mairie|14344|382|Janville|https://mairiejanville14.fr
+mairie|17197|3602|Jonzac|https://villedejonzac.fr
+mairie|41051|1100|Chissay-en-Touraine|http://www.chissay-en-touraine.fr
+mairie|60404|1487|Mogneville|https://www.mairie-de-mogneville60.fr
+mairie|30183|637|Moulézan|https://www.moulezan.fr
+mairie|57750|700|Wœlfling-lès-Sarreguemines|https://www.woelfling.fr
+mairie|38206|1029|Laval-en-Belledonne|https://www.laval-en-belledonne.fr
+office|33063|0|Passionnés d'Art|http://www.passionnes-d-art.fr
+mairie|25634|687|Vuillecin|https://vuillecin.fr
+office|33063|0|Comité Régional du Tourisme de Nouvelle-Aquitaine|https://www.nouvelle-aquitaine-tourisme.com
+mairie|14589|966|Saint-Germain-le-Vasson|https://saintgermainlevasson-cingal.suisse-normande.com
+office|33063|0|Terres Basques|http://www.nouvelle-aquitaine-tourisme.com
+office|33011|0|Office de Tourisme d'Arès|http://www.ares-tourisme.com
+mairie|67124|2544|Entzheim|https://www.entzheim.fr
+mairie|28254|801|Mittainvilliers-Vérigny|https://www.mittainvilliers-verigny.fr
+mairie|64428|140|Orriule|https://www.orriule.com
+mairie|69208|2246|Saint-Germain-Nuelles|http://www.st-germain-nuelles.fr
+mairie|17244|700|Montpellier-de-Médillan|http://www.montpellierdemedillan.fr
+mairie|80246|346|Dommartin|https://www.mairie-dommartin.fr
+mairie|07160|58|Monestier|https://www.monestier07.fr
+mairie|78245|460|Fontenay-Mauvoisin|http://www.fontenay-mauvoisin.fr
+epci|32160|0|Communauté de communes - La Gascogne Toulousaine|https://www.ccgascognetoulousaine.com
+mairie|86254|1011|Saulgé|https://www.saulge.fr
+mairie|51597|319|Vauciennes|https://www.vauciennes.fr
+mairie|13099|885|Saint-Paul-lès-Durance|https://www.stpaul.fr
+mairie|59331|3407|Landrecies|https://landrecies.com
+mairie|60533|1727|Ressons-sur-Matz|https://www.ressons-sur-matz.fr
+mairie|77446|617|Savins|https://www.mairie-savins.fr
+mairie|80740|288|Sourdon|https://www.mairie-sourdon.fr
+mairie|27483|450|Quatremare|https://www.quatremare.fr
+mairie|29279|2914|Taulé|https://commune-taule.fr
+mairie|30180|556|Montignargues|http://www.montignargues.fr
+mairie|02232|366|Coyolles|http://www.coyolles.fr
+mairie|69093|1226|Grandris|http://www.grandris.org
+mairie|80489|5680|Longueau|https://www.ville-longueau.fr
+mairie|03118|5610|Gannat|https://www.ville-gannat.fr
+mairie|89102|2137|Chevannes|http://chevannes-yonne.fr
+epci|57468|0|Communauté de communes - Pays de Phalsbourg|https://www.paysdephalsbourg.fr
+mairie|44153|1744|Saint-Aubin-des-Châteaux|https://www.saint-aubin-des-chateaux.fr
+mairie|61079|1734|Ceton|https://www.ceton.fr
+mairie|14689|3600|Thury-Harcourt-le-Hom|https://www.le-hom.fr
+mairie|29286|260|Tréflévénez|https://treflevenez.fr
+mairie|27287|838|Glisolles|http://www.glisolles.fr
+mairie|04108|2020|Malijai|http://www.malijai.fr
+office|58065|0|Office de tourisme Rives du Morvan - BIT de Châtillon-en-Bazois|https://www.rivesdumorvan.fr
+mairie|49352|1305|Toutlemonde|https://www.toutlemonde.fr
+mairie|61241|400|La Madeleine-Bouvet|http://www.lamadeleinebouvet.fr
+mairie|90019|319|Bretagne|https://www.mairie-bretagne.fr
+mairie|62309|1594|Esquerdes|https://esquerdes.fr
+mairie|89197|703|Guillon-Terre-Plaine|https://guillonterreplaine.fr
+mairie|83109|261|La Roque-Esclapon|https://laroque-esclapon.fr
+mairie|67119|1419|Eckwersheim|https://www.eckwersheim.fr
+mairie|18220|362|Saint-Léger-le-Petit|https://www.saint-leger-le-petit.fr
+mairie|76644|803|Saint-Rémy-Boscrocourt|https://www.saint-remy-boscrocourt.fr
+epci|73011|0|Communauté d'agglomération - Arlysère|https://www.arlysere.fr
+mairie|21413|410|Millery|http://www.millery21.fr
+mairie|74043|6343|Bons-en-Chablais|https://www.bons-en-chablais.fr
+office|33200|0|Bobazar|https://bordeaux.bobazar.fr
+mairie|23081|296|Flayat|https://www.flayat.fr
+mairie|79112|851|Épannes|https://www.epannes.fr
+mairie|25424|1587|Les Premiers Sapins|https://www.lespremierssapins.fr
+office|89418|0|Office de Tourisme de Chablis, Cure, Yonne & Tonnerrois - BIT Tonnerre|https://www.chablis-tonnerrois.fr
+mairie|26198|40595|Montélimar|https://www.montelimar.fr
+mairie|71540|2678|Torcy|https://torcy-71.fr
+mairie|11264|1286|Névian|https://www.mairie-nevian.fr
+office|64213|0|Mairie d'Espelette|https://www.mairie-espelette.fr
+mairie|39321|164|Menétru-le-Vignoble|https://menetru-le-vignoble.fr
+mairie|67324|4347|Niederbronn-les-Bains|https://www.niederbronn-les-bains.fr
+mairie|86275|573|Usseau|http://www.usseau86.fr
+mairie|24138|7832|Coulounieix-Chamiers|https://www.coulounieix-chamiers.fr
+mairie|64133|1341|Boeil-Bezing|http://www.boeil-bezing.fr
+mairie|78171|1279|Condé-sur-Vesgre|https://www.mairie-condesurvesgre.fr
+mairie|74314|1783|Vulbens|https://www.vulbens.fr
+office|21496|0|Office de Tourisme Cap Val de Saône Tourisme - BIT de Pontailler-sur-Saône|http://www.capvaldesaone-tourisme.fr
+mairie|16384|583|Touvérac|http://www.touverac.fr
+mairie|35274|1017|Saint-Germain-sur-Ille|https://saint-germain-sur-ille.fr
+mairie|62133|7937|Billy-Montigny|https://www.billy-montigny.fr
+mairie|68231|1895|Neuf-Brisach|https://www.neuf-brisach.fr
+mairie|17310|1272|Saint-André-de-Lidon|http://www.saint-andre-de-lidon.fr
+mairie|21534|740|Ruffey-lès-Beaune|https://www.ruffeylesbeaune.fr
+mairie|35289|1081|Saint-Malo-de-Phily|https://www.saintmalodephily.fr
+mairie|10165|339|Géraudot|http://www.geraudot.fr
+mairie|80488|1500|Longpré-les-Corps-Saints|https://www.mairie-longprelcs.fr
+mairie|83064|5835|Garéoult|https://www.gareoult.fr
+mairie|49127|3386|Durtal|https://www.ville-durtal.fr
+mairie|64284|7040|Jurançon|https://www.ville-jurancon.fr
+mairie|27697|334|Vironvay|https://www.vironvay.fr
+mairie|25575|812|Vaire|https://www.commune-vaire.fr
+mairie|31506|14646|Saint-Orens-de-Gameville|https://www.ville-saint-orens.fr
+office|25047|0|Office de Tourisme du Doubs Baumois|https://www.ot-doubsbaumois.fr
+mairie|24318|320|Paunat|http://www.paunat.fr
+mairie|56255|2572|Treffléan|http://www.trefflean.com
+mairie|17247|877|Mornac-sur-Seudre|https://mairie-mornac-sur-seudre.fr
+mairie|86055|354|La Chapelle-Bâton|https://www.lachapellebaton86.fr
+mairie|67037|349|Biblisheim|https://www.biblisheim.fr
+mairie|25148|549|La Chenalotte|https://chenalotte.org
+mairie|36103|1324|Luçay-le-Mâle|https://lucaylemale.fr
+mairie|17208|1052|Longèves|http://longeves-17.fr
+mairie|91274|1536|Gometz-la-Ville|https://www.mairie-gometzlaville.fr
+mairie|60234|2514|Fitz-James|https://www.commune-fitz-james.fr
+mairie|79298|1983|Saint-Symphorien|http://www.saint-symphorien79.fr
+mairie|46252|303|Les Pechs du Vers|http://www.lespechsduvers.fr
+office|65452|0|OFFICE DE TOURISME DU PAYS DE TRIE ET DU MAGNOAC|http://www.tourismecoteaux65.fr
+mairie|33112|133|Caumont|https://www.castelmorondalbret.fr
+mairie|77296|18511|Moissy-Cramayel|https://www.moissy-cramayel.fr
+mairie|71332|507|Ormes|http://www.commune-ormes.fr
+mairie|80315|531|Flers-sur-Noye|https://www.flers-sur-noye.fr
+mairie|19123|8239|Malemort|https://www.communedemalemort.fr
+mairie|32268|790|Monferran-Savès|http://www.monferran-saves.fr
+mairie|67367|1309|Otterswiller|https://www.otterswiller.fr
+epci|77053|0|Communauté de communes - L'Orée de la Brie|https://www.loreedelabrie.fr
+mairie|13052|2775|Maillane|https://maillane.fr
+mairie|87022|119|Breuilaufa|https://www.breuilaufa.fr
+mairie|60675|417|Vignemont|https://www.vignemont.fr
+epci|25047|0|Communauté de communes - Doubs Baumois|https://doubsbaumois.org
+epci|01091|0|Communauté de communes - Pays Bellegardien|https://terrevalserhone.fr
+mairie|66143|99|Planèzes|https://xn--planzes-5xa.com
+mairie|01153|2328|Échenevex|https://www.echenevex.fr
+mairie|87033|782|Chamboret|https://www.chamboret.fr
+mairie|80499|290|Mailly-Raineval|http://www.mailly-raineval.fr
+mairie|77415|1298|Saint-Jean-les-Deux-Jumeaux|http://www.st-jean-les-deux-jumeaux.fr
+mairie|91589|37601|Savigny-sur-Orge|https://www.savigny.org
+mairie|35245|4189|Romillé|https://romille.fr
+office|58046|0|Office de Tourisme Rives du Morvan - BIT de Cercy-La-Tour|http://www.rivesdumorvan.fr
+mairie|07328|636|Vagnas|https://vagnas-ardeche.com
+mairie|80176|250|Carrépuis|http://www.carrepuis.fr
+mairie|78545|21268|Saint-Cyr-l'École|https://www.saintcyr78.fr
+mairie|80025|322|Argoules|https://www.argoules.fr
+mairie|41167|3333|Veuzain-sur-Loire|https://www.veuzainsurloire.fr
+mairie|35250|2433|Saint-Armel|http://www.saint-armel-35.fr
+mairie|50200|824|Ger|https://www.commune-ger50.fr
+office|69246|0|Château de Rochebonne|https://chateauderochebonne.fr
+mairie|23211|428|Saint-Marc-à-Frongier|https://saint-marc-a-frongier.fr
+mairie|80235|1174|Dargnies|https://www.dargnies.fr
+mairie|01446|1638|Villeneuve|https://www.villeneuve01.fr
+epci|06004|0|Communauté d'agglomération - Sophia Antipolis|https://casa-infos.fr
+mairie|28226|941|Maillebois|https://www.maillebois.fr
+mairie|34108|24136|Frontignan|http://www.frontignan.fr
+mairie|46311|1328|Sousceyrac-en-Quercy|http://www.sousceyrac-en-quercy.fr
+mairie|62019|3902|Aix-Noulette|http://www.aix-noulette.fr
+mairie|76046|683|Auzouville-sur-Ry|https://www.auzouvillesurry.fr
+mairie|76640|8306|Saint-Pierre-lès-Elbeuf|http://www.ville-de-saint-pierre-les-elbeuf.fr
+mairie|72200|3697|Moncé-en-Belin|https://www.monce-en-belin.com
+mairie|80621|679|Hypercourt|https://hypercourt.fr
+mairie|73052|142|Bourget-en-Huile|https://www.bourgetenhuile.com
+mairie|16350|784|Saint-Séverin|https://www.saintseverin.fr
+mairie|31451|9762|Revel|https://www.mairie-revel.fr
+mairie|59403|705|Millonfosse|https://www.millonfosse.fr
+mairie|97311|54429|Saint-Laurent-du-Maroni|https://www.saintlaurentdumaroni.fr
+epci|77327|0|Communauté de communes - La Brie Nangissienne|https://www.brienangissienne.fr
+mairie|57076|551|Beyren-lès-Sierck|https://beyren-gandren.fr
+mairie|80141|350|Brie|http://www.brie80.fr
+mairie|43070|176|Chilhac|https://www.chilhac.fr
+mairie|58309|410|Villapourçon|https://www.xn--villapouron-u9a.fr
+mairie|34267|1745|Saint-Jean-de-Fos|https://mairie-saintjeandefos.fr
+office|24479|0|Office de tourisme du Périgord Nontronnais - Bureau d'été de Saint-Pardoux-La-Rivière|http://www.tourisme-perigord-nontronnais.fr
+mairie|80100|605|Bettencourt-Saint-Ouen|https://www.bettencourt-saint-ouen.fr
+mairie|32121|542|Endoufielle|http://endoufielle.fr
+mairie|30354|249|Montagnac|http://www.montagnac30.fr
+mairie|29008|1008|Beuzec-Cap-Sizun|https://www.beuzec-cap-sizun.fr
+epci|56178|0|Communauté de communes - Pontivy Communauté|https://www.pontivy-communaute.bzh
+mairie|19005|4081|Allassac|https://www.allassac.fr
+mairie|45261|1441|Rebréchien|https://www.rebrechien.fr
+mairie|44099|1990|Moisdon-la-Rivière|https://www.moisdon-la-riviere.fr
+mairie|91223|26857|Étampes|https://www.mairie-etampes.fr
+mairie|69166|293|Riverie|http://www.mairie-riverie.fr
+mairie|73070|675|Champagneux|https://champagneux.org
+mairie|58250|1646|Saint-Léger-des-Vignes|https://www.saintlegerdesvignes.fr
+mairie|17059|1463|Bourgneuf|http://www.bourgneuf.fr
+mairie|27282|652|Gauville-la-Campagne|https://www.gauville-la-campagne.fr
+mairie|14352|818|Landelles-et-Coupigny|https://landelles-et-coupigny.fr
+mairie|32105|387|Clermont-Savès|https://www.clermontsaves.fr
+mairie|63063|8953|Cébazat|https://www.cebazat.fr
+mairie|39353|162|Montfleur|https://montfleur39.fr
+mairie|63038|1442|Besse-et-Saint-Anastaise|https://mairiedebesse.fr
+mairie|37106|306|La Ferrière|https://www.mairielaferriere37110.fr
+mairie|02085|991|Bézu-Saint-Germain|https://bezusaintgermain.fr
+mairie|86106|106|Glénouze|https://glenouze-mairie.com
+mairie|80495|521|Lucheux|https://www.lucheux.fr
+mairie|80253|5751|Doullens|http://www.mairie-doullens.fr
+office|13110|0|Maison de la Culture et du Tourisme de Trets|http://trets.fr
+mairie|72154|14947|La Flèche|https://www.ville-lafleche.fr
+mairie|80718|1344|Saint-Sauveur|https://www.saint-sauveur80.fr
+office|62364|0|Communauté de Communes du Haut-Pays du Montreuillois|http://www.cchpm.fr
+mairie|60188|2042|Cuise-la-Motte|https://www.cuiselamotte.fr
+epci|47175|0|Communauté de communes - Bastides en Haut Agenais Périgord|https://www.ccbastides47.com
+mairie|28308|262|Prudemanche|https://communedeprudemanche.fr
+mairie|59052|5249|Bauvin|https://www.villedebauvin.fr
+mairie|76006|188|Amfreville-les-Champs|https://www.amfrevilleleschamps76.fr
+mairie|62443|6082|Hersin-Coupigny|http://www.ville-hersin-coupigny.fr
+mairie|11393|494|Tourouzelle|https://www.tourouzelle.fr
+mairie|28196|3210|Illiers-Combray|https://illiers-combray.com
+mairie|80387|321|Grattepanche|http://www.grattepanche-mairie.fr
+mairie|61066|98|Buré|http://www.ccvhs.fr
+mairie|36173|524|Rosnay|https://www.mairiederosnay.fr
+mairie|66094|3228|Latour-Bas-Elne|http://www.latour-bas-elne.com
+mairie|63233|972|Montaigut-en-Combraille|https://montaigutencombraille.fr
+mairie|83041|727|Claviers|https://mairie-claviers.fr
+mairie|80360|2045|Fressenneville|https://www.fressenneville.fr
+office|33063|0|Bordeaux Walking Tour|http://bordeauxwalkingtours.com
+mairie|59142|646|Cerfontaine|https://cerfontaine.fr
+mairie|97122|5607|Port-Louis|https://ville-portlouis.com
+office|74173|0|Megève Tourisme|https://spectacles-megeve.fr
+office|55502|0|Office de tourisme Monts et Vallées de Meuse : bureau d'information touristique de Stenay|http://www.montsetvalleesdemeuse.com
+mairie|34086|610|Courniou|http://www.mairie-courniou-34.com
+mairie|68016|947|Balgau|https://www.balgau.net
+office|89345|0|Office de Tourisme Serein et Armance|http://www.serein-armance.fr
+mairie|59179|10109|Douchy-les-Mines|https://douchy-les-mines.com
+mairie|80661|1123|Rainneville|https://www.mairie-rainneville.fr
+mairie|67259|904|Langensoultzbach|https://langensoultzbach.fr
+mairie|02360|2792|Villeneuve-sur-Aisne|http://www.villeneuve-sur-aisne.fr
+mairie|17064|3058|Breuillet|https://www.breuillet-17.fr
+epci|95658|0|Communauté de communes - Vexin Centre|https://ccvexincentre.fr
+mairie|63050|3412|Brassac-les-Mines|https://brassaclesmines.fr
+mairie|57630|12170|Sarrebourg|https://www.sarrebourg.fr
+mairie|80096|882|Béthencourt-sur-Mer|https://www.bethencourtsurmer.fr
+mairie|18130|305|Loye-sur-Arnon|https://loyesurarnon.net
+office|33243|0|Atlantic Tourisme|http://www.atlantic-tour.fr
+mairie|80426|438|Heilly|https://www.heilly.fr
+office|34192|0|Golden Key PJ|https://goldenkeypj.com
+mairie|95658|1137|Vigny|https://www.vigny.fr
+office|79202|0|Sortir des ronces|https://www.sortirdesronces.fr
+mairie|28418|162|Villiers-Saint-Orien|http://comcomdubonnevalais.com
+office|57463|0|Agence MisterSafar|https://mistersafar.com
+mairie|80351|250|Fréchencourt|https://www.frechencourt.fr
+mairie|33016|440|Asques|https://www.mairie-asques.com
+mairie|85029|2205|Bouin|https://www.bouin.fr
+mairie|01258|1196|Montceaux|http://www.mairie-montceaux.com
+mairie|67537|445|Wingen|https://www.wingen.fr
+office|26362|0|L'Esprit M - Voyages à moto|https://lespritm.fr
+mairie|80557|594|Estrées-Mons|https://www.mairie-estrees-mons.fr
+mairie|29140|3959|Loperhet|https://www.loperhet.bzh
+mairie|47190|566|Montpezat|https://montpezat-agenais.com
+office|13052|0|Bureau d'Information Touristique de Maillane|http://www.maillane.fr
+office|62038|0|Service Tourisme Pays d'Opale - Antenne d'Ardres|https://www.paysdopale.fr
+mairie|38005|971|Allemond|https://www.allemond.fr
+mairie|39029|393|Aumur|https://aumur.fr
+mairie|14699|3913|Touques|http://www.mairiedetouques.fr
+office|57163|0|Office de Tourisme Intercommunal du Pays de Phalsbourg - Site de Dabo|https://www.paysdephalsbourg.com
+mairie|80188|570|Chaussoy-Epagny|https://www.chaussoy-epagny-hainneville.fr
+mairie|60507|427|Pontoise-lès-Noyon|http://www.pontoise-les-noyon.fr
+mairie|26180|208|Mérindol-les-Oliviers|http://www.merindol-les-oliviers.fr
+office|88447|0|Gilles Gounant accompagnateur en montagne|https://gillesgounant.fr
+mairie|74224|11348|La Roche-sur-Foron|http://www.larochesurforon.fr
+office|41018|0|La fugue enchantée au Pays des Châteaux - Guide conférencière|https://www.lafugueenchantee.com
+mairie|47027|2977|Bias|https://mairie-de-bias.fr
+mairie|80580|261|Nampont|https://www.mairie-nampontstmartin.fr
+mairie|25060|2132|Val-d'Usiers|https://mairie-val-dusiers.fr
+mairie|69194|7435|Saint-Didier-au-Mont-d'Or|https://saintdidieraumontdor.fr
+mairie|95395|914|Le Mesnil-Aubry|http://www.le-mesnil-aubry.fr
+epci|41025|0|Communauté de communes - Grand Chambord|https://www.grandchambord.fr
+mairie|40104|1583|Gamarde-les-Bains|http://www.gamarde-les-bains.com
+epci|02037|0|Communauté d'agglomération - Pays de Laon|https://www.ca-paysdelaon.fr
+mairie|59592|4170|Thumeries|https://www.thumeries.fr
+mairie|80078|494|Bellancourt|https://www.bellancourt.fr
+mairie|39445|277|Publy|https://www.publy.fr
+mairie|80656|1102|Quevauvillers|http://www.quevauvillers.fr
+mairie|62037|2833|Anzin-Saint-Aubin|http://www.ville-anzin-saint-aubin.fr
+mairie|80566|339|Fieffes-Montrelet|https://www.fieffes-montrelet.fr
+mairie|31574|3381|Vernet|https://www.mairie-le-vernet-31.fr
+mairie|73061|441|Césarches|https://cesarches.fr
+mairie|45028|8024|Beaugency|https://www.beaugency.fr
+mairie|44052|8219|Donges|https://ville-donges.fr
+mairie|47078|1358|Damazan|https://damazan.fr
+mairie|38556|1175|Ville-sous-Anjou|https://ville-sous-anjou.fr
+mairie|24076|416|Campagne|https://www.campagne-en-perigord.fr
+mairie|62578|104|Monchiet|http://www.monchiet.fr
+mairie|14312|1522|Grandcamp-Maisy|https://www.grandcampmaisy.fr
+mairie|80092|815|Bertangles|http://www.ville-bertangles.fr
+mairie|67269|297|Littenheim|https://www.littenheim.fr
+mairie|34189|1693|Olonzac|https://www.olonzac.fr
+mairie|38324|686|Primarette|https://primarette.fr
+mairie|81257|6564|Saint-Juéry|http://www.ville-saint-juery.fr
+mairie|31381|2587|Montgiscard|http://www.ville-montgiscard.fr
+mairie|80093|1092|Berteaucourt-les-Dames|https://www.berteaucourtlesdames.fr
+mairie|62244|5438|Coulogne|http://www.ville-coulogne.fr
+mairie|68182|1271|Leymen|https://leymen.fr
+mairie|47151|407|Loubès-Bernac|https://loubes-bernac.fr
+mairie|79127|839|La Foye-Monjault|https://la-foye-monjault.fr
+mairie|01078|1632|Challex|https://www.challex.fr
+mairie|34173|1449|Montpeyroux|https://www.montpeyroux34.com
+mairie|80571|469|Morisel|https://www.morisel.fr
+mairie|45327|3402|Traînou|https://www.mairie-trainou.fr
+mairie|07130|212|Lanarce|https://lanarce.fr
+mairie|67177|633|Gunstett|https://www.gunstett.fr
+mairie|78285|533|Gressey|https://gressey.com
+mairie|42010|1701|Aveizieux|https://www.aveizieux.fr
+mairie|80595|263|La Neuville-Sire-Bernard|https://www.laneuvillesirebernard.fr
+mairie|73324|192|Villaroux|https://www.villaroux.fr
+mairie|27090|3872|Bosroumois|http://www.bosc-roger.fr
+mairie|66065|9511|Elne|https://ville-elne.fr
+mairie|40192|31592|Mont-de-Marsan|http://www.montdemarsan.fr
+mairie|18240|620|Sancergues|https://www.sancergues.fr
+mairie|80368|4306|Friville-Escarbotin|https://www.ville-friville-escarbotin.fr
+mairie|33376|7769|Saint-Aubin-de-Médoc|https://www.saintaubindemedoc.fr
+mairie|31205|3198|Gagnac-sur-Garonne|http://www.gagnac-sur-garonne.fr
+mairie|56024|2306|Bréhan|http://www.brehan.fr
+mairie|81130|1784|Lagarrigue|https://lagarrigue81.fr
+office|05093|0|Office de Tourisme des Hautes Vallées - Bureau d'Information Touristique de La Clarée|https://www.hautesvallees.com
+mairie|77470|8274|Tournan-en-Brie|http://www.tournan-en-brie.fr
+mairie|25084|1208|Boussières|http://www.boussieres.fr
+mairie|30185|1646|Mus|https://mairie-mus.fr
+mairie|59068|3159|Berlaimont|https://www.berlaimont.fr
+epci|42147|0|Agglomération - Loire - Forez|https://www.loireforez.fr
+office|33281|0|Pullman d'Aquitaine|http://www.pullmandaquitaine.com
+mairie|84084|1438|La Motte-d'Aigues|https://www.lamottedaigues.fr
+mairie|80465|192|Languevoisin-Quiquery|https://languevoisinquiquery.fr
+mairie|33039|31831|Bègles|https://www.mairie-begles.fr
+office|83027|0|Office de Tourisme Intercommunal Sud Sainte Baume|https://www.provencesudsaintebaume.com
+mairie|36006|4786|Argenton-sur-Creuse|https://www.argentonsurcreuse.fr
+mairie|66230|2260|Vinça|https://mairiedevinca.fr
+mairie|76179|1381|Clères|http://www.mairie-cleres.fr
+mairie|14020|3959|Argences|https://www.argences.com
+mairie|29187|789|Plougar|https://www.plougar.fr
+mairie|73269|747|Saint-Paul-sur-Yenne|https://stpaulsuryenne.fr
+mairie|97421|7268|Salazie|https://ville-salazie.fr
+office|87187|0|Voyages Villessot|https://www.voyages-villessot.com
+mairie|80256|1576|Dreuil-lès-Amiens|http://www.ville-dreuil-les-amiens.fr
+mairie|37028|733|Bossay-sur-Claise|https://www.bossay-sur-claise.net
+mairie|13033|5757|Ensuès-la-Redonne|https://mairie-ensues.fr
+office|33063|0|Vert Bordeaux|https://vertbordeaux.fr
+office|83112|0|Office de Tourisme de Saint-Cyr-sur-Mer|http://www.saintcyrsurmer.com
+epci|87041|0|Communauté de communes Gartempe Saint-Pardoux|https://gartempe-saint-pardoux.fr
+office|74063|0|Châtel Tourisme|https://www.chatel.com
+office|74014|0|Office de Tourisme des Carroz|https://www.lescarroz.com
+office|33063|0|Bwinetour|https://www.bwinetour.com
+mairie|24345|533|Queyssac|https://www.queyssac.fr
+office|62894|0|Logis de France Pas de Calais|http://www.pas-de-calais-tourisme.com
+office|33063|0|Bordeaux Business Travel|https://bordeauxbusinesstravel.com
+mairie|45290|1851|Saint-Martin-d'Abbat|https://www.saintmartindabbat.fr
+mairie|80730|1096|Saveuse|http://www.ville-saveuse.fr
+office|42222|0|Saint-Etienne Tourisme - Bureau d'information touristique de Saint-Galmier|https://www.saint-etienne-hors-cadre.fr
+mairie|49253|1084|Le Puy-Notre-Dame|http://www.ville-lepuynotredame.fr
+office|42094|0|Office de tourisme Forez-Est - Bureau d'information touristique de Feurs|https://www.rendezvousenforez.com
+mairie|77173|805|Étrépilly|https://www.etrepilly.fr
+mairie|87187|6830|Saint-Yrieix-la-Perche|https://saint-yrieix.fr
+mairie|41154|1077|Morée|https://moree41.fr
+mairie|44130|7093|Pont-Saint-Martin|http://www.mairie-pontsaintmartin.fr
+office|38544|0|Vienne Condrieu Tourisme|https://www.vienne-condrieu.com
+mairie|13032|8479|Éguilles|https://www.mairie-eguilles.fr
+mairie|35047|19683|Bruz|https://www.ville-bruz.fr
+office|69238|0|Office de Tourisme des Monts du Lyonnais - Bureau de Saint-Symphorien-sur-Coise|http://www.montsdulyonnaistourisme.fr
+mairie|17411|1121|Saint-Trojan-les-Bains|https://saint-trojan-les-bains.fr
+mairie|64316|179|Larrau|http://www.larrau.fr
+mairie|28391|2640|Toury|https://www.ville-toury.fr
+office|73008|0|Office de Tourisme Aix les Bains Riviera des Alpes / Accueil d'Aix-les-Bains|https://www.aixlesbains-rivieradesalpes.com
+mairie|60485|248|Oursel-Maison|http://www.oursel-maison.fr
+office|24372|0|Office de Tourisme Saint-Astier / Neuvic|http://www.tourisme-isleperigord.com
+office|68249|0|Office de Tourisme - Bureau du Lac Blanc|http://www.lac-blanc.com
+mairie|2A089|129|Ciamannacce|http://www.ciamannacce.com
+mairie|71520|1201|Sevrey|https://sevrey.fr
+mairie|31396|4211|Nailloux|http://www.nailloux.org
+mairie|80094|517|Berteaucourt-lès-Thennes|https://www.berteaucourtlesthennes.fr
+mairie|16192|3777|Terres-de-Haute-Charente|https://www.terresdehautecharente.fr
+office|57463|0|Centre de Loisirs de l'Est|http://www.centre-loisirs-est.com
+office|10323|0|Antenne de l'Office de Tourisme du Nogentais et de la Vallée de la Seine|https://ccprs.fr
+mairie|59481|4878|Le Quesnoy|https://www.lequesnoy.fr
+mairie|74099|801|Demi-Quartier|https://www.demi-quartier.fr
+office|33450|0|Mairie de Saint-Michel-de-Castelnau|http://www.cc-captieux-grignols.fr
+mairie|06145|147|Tourette-du-Château|http://www.touretteduchateau.fr
+mairie|70559|194|Villeparois|http://www.villeparois.fr
+mairie|41212|3180|Saint-Gervais-la-Forêt|https://stgervais41.fr
+mairie|80674|3636|Rivery|https://www.ville-rivery.fr
+mairie|56244|3429|Sérent|https://www.serent.bzh
+mairie|45273|3065|Saint-Denis-de-l'Hôtel|https://www.saintdenisdelhotel.fr
+epci|05065|0|Communauté de communes - Guillestrois et du Queyras|https://www.ccguillestroisqueyras.fr
+mairie|60396|604|Méry-la-Bataille|https://www.merylabataille.fr
+mairie|39200|210|Dompierre-sur-Mont|https://www.dompierresurmont.fr
+mairie|16203|125|Mainzac|https://mainzac16.fr
+mairie|42293|1141|Saint-Victor-sur-Rhins|http://www.stvictorsurrhins.fr
+mairie|81105|13129|Graulhet|http://www.ville-graulhet.fr
+epci|2A247|0|Communauté de communes - Sud Corse|https://www.cc-sudcorse.fr
+mairie|86256|1240|Savigny-Lévescault|https://savigny-levescault.fr
+mairie|80225|186|Creuse|https://www.ville-creuse.fr
+mairie|19002|352|Aix|https://aix19.fr
+mairie|72124|4868|Écommoy|https://ecommoy.fr
+mairie|80113|325|Bonneville|http://www.bonneville80.fr
+mairie|42028|422|Burdignes|http://www.burdignes.com
+mairie|66205|945|Tautavel|https://www.tautavel.com
+mairie|78516|970|Raizeux|https://www.mairie-raizeux.fr
+mairie|80066|278|Beaucourt-sur-l'Hallue|https://www.beaucourtsurlhallue.fr
+mairie|77192|5994|Fontenay-Trésigny|https://www.fontenay-tresigny.fr
+mairie|10081|12648|La Chapelle-Saint-Luc|https://ville-la-chapelle-st-luc.fr
+mairie|62626|2273|Noyelles-lès-Vermelles|https://www.noyelleslesvermelles.fr
+mairie|60626|643|Talmontiers|https://www.talmontiers.fr
+mairie|80308|2414|Feuquières-en-Vimeu|https://feuquieresenvimeu.fr
+epci|66187|0|Communauté de communes - Agly Fenouillèdes|http://www.cc-aglyfenouilledes.fr
+office|62894|0|Greeters 62|http://www.greeters62.com
+mairie|77317|5282|Mormant|https://www.ville-mormant.fr
+mairie|68159|897|Jungholtz|https://jungholtz.fr
+mairie|80130|425|Bovelles|https://ville-bovelles.fr
+epci|76312|0|Communauté de communes - 4 Rivières|https://cc4rivieres.com
+mairie|41239|971|Seigy|https://www.seigy.fr
+mairie|72135|599|La Fontaine-Saint-Martin|https://lafontainesaintmartin.fr
+mairie|24520|8763|Sarlat-la-Canéda|https://www.sarlat.fr
+mairie|80303|453|Favières|https://mairiedefavieres.com
+office|57463|0|Moselle Attractivité|https://www.mosl.fr
+mairie|31592|2273|Larra|https://www.larra.fr
+mairie|24463|546|Saint-Médard-d'Excideuil|https://stmedardexcideuil.fr
+mairie|68303|229|Schwoben|https://www.schwoben.com
+mairie|73025|544|Avressieux|https://www.avressieux.com
+mairie|27249|1056|Fontaine-Bellenger|https://www.fontainebellenger.fr
+mairie|46108|403|Fons|https://fons-lot.fr
+mairie|80364|695|Friaucourt|https://friaucourt.fr
+mairie|09185|3852|Mazères|https://www.ville-mazeres.fr
+office|37027|0|Point d'accueil la Gâtine - Office de Tourisme Autour de Chenonceaux|http://www.autourdechenonceaux.fr
+mairie|24008|598|Angoisse|https://angoisseperigord.fr
+mairie|13084|5459|La Roque-d'Anthéron|http://www.ville-laroquedantheron.fr
+mairie|38012|2876|Aoste|https://www.mairie-aoste.org
+mairie|16055|825|Bouëx|https://www.bouex.fr
+mairie|54145|935|Crévic|https://www.crevic54.fr
+mairie|73181|3487|Moûtiers|https://moutiers.org
+mairie|14301|5077|Giberville|https://www.giberville.fr
+office|33063|0|Sense Agency|https://senseagency.fr
+mairie|83019|8545|Bormes-les-Mimosas|https://www.ville-bormes.fr
+mairie|80152|144|Bus-la-Mésière|https://www.buslamesiere.fr
+mairie|18267|4055|Trouy|https://www.villedetrouy.fr
+mairie|79005|3306|Airvault|https://airvault.fr
+mairie|86200|544|Pressac|https://pressac.fr
+mairie|60694|542|Les Hauts-Talican|https://leshautstalican.fr
+mairie|33021|1072|Auros|https://auros.fr
+mairie|80565|93|Montonvillers|http://www.mairie-montonvillers.fr
+epci|63305|0|Communauté de communes - Dômes Sancy Artense|https://www.domes-sancyartense.fr
+office|44109|0|LE VOYAGE À NANTES - BUREAU D'ACCUEIL|https://www.levoyageanantes.fr
+mairie|44081|4817|Legé|https://www.ville-lege44.fr
+mairie|40224|3700|Peyrehorade|https://www.peyrehorade.fr
+mairie|04230|3137|Valensole|https://www.valensole.fr
+mairie|62516|10193|Lillers|http://www.mairie-lillers.fr
+mairie|80752|661|Thézy-Glimont|http://www.ville-thezyglimont.fr
+mairie|2A092|1175|Conca|https://conca.fr
+mairie|67239|1684|Kintzheim|http://www.mairie-kintzheim.fr
+mairie|69290|49229|Saint-Priest|https://www.ville-saint-priest.fr
+mairie|51188|237|Courmas|https://www.courmas.fr
+mairie|22239|1421|Plumaudan|https://www.plumaudan.fr
+mairie|59537|483|Saint-Martin-sur-Écaillon|https://www.monvillage.cafe
+mairie|60324|851|Jaulzy|https://www.jaulzy.fr
+mairie|80725|4179|Salouël|https://salouel.com
+mairie|30248|457|Saint-Dézéry|https://www.saint-dezery.fr
+mairie|80265|560|Embreville|https://mairie-embreville.fr
+mairie|54547|29942|Vandœuvre-lès-Nancy|https://www.vandoeuvre.fr
+mairie|01410|293|Sonthonnax-la-Montagne|https://www.sonthonnax-la-montagne.fr
+mairie|80027|33|Armancourt|https://www.armancourt80.fr
+epci|39470|0|Communauté de communes - La Station des Rousses|https://www.cc-stationdesrousses.fr
+mairie|86041|10289|Buxerolles|http://www.buxerolles.fr
+mairie|77225|352|La Haute-Maison|https://www.lahautemaison.fr
+mairie|30022|147|Aujac|http://www.aujac.fr
+mairie|63395|992|Saint-Sandoux|https://www.saint-sandoux.fr
+mairie|56003|5835|Arradon|https://www.arradon.com
+mairie|67143|635|Fouchy|https://fouchy.fr
+mairie|80215|214|Coulonvillers|https://www.coulonvillers.fr
+epci|80253|0|Communauté de communes - Territoire Nord Picardie|https://www.cctnp.fr
+mairie|72191|3187|Mayet|https://www.mairie-mayet.fr
+mairie|35203|362|La Nouaye|https://www.lanouaye.fr
+epci|27056|0|Communauté de communes - Intercom Bernay Terres de Normandie|https://bernaynormandie.fr
+mairie|45171|524|Isdes|http://www.isdes.fr
+mairie|33411|144|Saint-Germain-de-Grave|http://www.stgermaindegraves.fr
+mairie|30305|3648|Salindres|https://ville-salindres.fr
+mairie|30128|4046|Générac|http://www.generac.fr
+office|62397|0|Office de Tourisme du Pays d'Opale|http://www.paysdopale-tourisme.fr
+mairie|71133|1563|La Clayette|https://www.mairie-laclayette.fr
+mairie|80296|1128|L'Étoile|https://www.mairie-letoile.fr
+mairie|60077|356|Blicourt|https://www.blicourt.fr
+mairie|23142|279|Néoux|https://www.neoux.fr
+mairie|33393|5955|Saint-Denis-de-Pile|http://www.mairie-saintdenisdepile.fr
+mairie|34207|2299|Pomérols|https://www.ville-pomerols.fr
+office|33063|0|Bordeaux So You|http://www.bordeauxsoyou.fr
+mairie|87155|170|Saint-Junien-les-Combes|https://st-junien-les-combes.fr
+mairie|80316|1937|Flesselles|http://www.mairie-flesselles.fr
+mairie|51308|1822|Jonchery-sur-Vesle|http://www.joncherysurvesle.com
+epci|80688|0|Communauté de communes - Ponthieu Marquenterre|https://www.ponthieu-marquenterre.fr
+mairie|38542|328|Veyssilieu|https://veyssilieu.fr
+mairie|69292|7019|Sathonay-Camp|https://www.ville-sathonaycamp.fr
+office|13095|0|Kiosque d'information du Grand Site de France Concors Sainte-Victoire à Bimont|http://www.grandsitesaintevictoire.com
+mairie|39400|147|Our|https://our39.fr
+mairie|60101|627|Brégy|https://www.mairiedebregy.fr
+mairie|17194|3458|La Jarrie|https://lajarrie.fr
+mairie|2B314|341|Santo-Pietro-di-Tenda|http://www.santo-pietro-di-tenda.fr
+mairie|66059|2696|Corneilla-del-Vercol|https://www.corneilla-del-vercol.com
+mairie|89148|265|Druyes-les-Belles-Fontaines|https://druyes.fr
+mairie|60079|942|Boissy-Fresnoy|https://www.boissyfresnoy.fr
+mairie|33037|2488|Beautiran|https://www.mairie-beautiran.fr
+mairie|80288|379|Estrées-Deniécourt|https://www.estrees-deniecourt.fr
+mairie|59386|12622|Marquette-lez-Lille|https://www.marquettelezlille.fr
+epci|34114|0|Communauté de communes - Vallée de l'Hérault|https://www.cc-vallee-herault.fr
+mairie|80442|1111|Hombleux|https://hombleux.fr
+mairie|06044|8202|La Colle-sur-Loup|https://www.lacollesurloup.fr
+office|33063|0|Amythis|http://www.amythis.fr
+mairie|80379|791|Glisy|https://www.ville-glisy.fr
+mairie|80124|725|Bourseville|http://www.mairie-bourseville.fr
+mairie|80782|444|Vaux-en-Amiénois|http://www.vaux-en-amienois.net
+mairie|23220|559|Saint-Médard-la-Rochette|https://www.saint-medard-la-rochette.fr
+mairie|67436|508|Saulxures|https://mairie-saulxures.fr
+office|33063|0|Côte Ouest|http://www.coteouestfrance.com
+mairie|79256|261|Saint-Germier|http://www.saintgermier79.com
+mairie|80337|216|Fouencamps|https://www.fouencamps.fr
+mairie|22221|1747|Plouguiel|https://plouguiel.fr
+mairie|80182|2316|Cayeux-sur-Mer|https://www.cayeux-sur-mer.fr
+mairie|95241|2219|Fontenay-en-Parisis|https://www.fontenay-en-parisis.fr
+office|86194|0|Ekitour|http://www.ekitour.fr
+mairie|15174|246|Saint-Bonnet-de-Salers|https://www.saintbonnetdesalers.fr
+mairie|80173|513|Cardonnette|https://www.mairie-cardonnette.fr
+epci|31232|0|Communauté de communes - Hauts Tolosans|https://www.hautstolosans.fr
+mairie|62527|253|Longvilliers|http://www.longvilliers.fr
+mairie|80746|1085|Talmas|https://www.talmas.fr
+mairie|21127|493|Chaignay|https://www.mairie-chaignay.fr
+mairie|24210|806|Hautefort|https://www.hautefort.fr
+office|13032|0|Office municipal de Tourisme d'Eguilles|http://www.eguilles.fr
+mairie|49219|408|Montsoreau|https://ville-montsoreau.fr
+mairie|73213|9332|La Ravoire|https://www.laravoire.fr
+mairie|78050|721|Bazoches-sur-Guyonne|https://www.bazoches-sur-guyonne.fr
+mairie|2B043|1584|Brando|https://www.commune-brando.fr
+mairie|80678|755|Rollot|https://mairie-rollot.fr
+mairie|80424|576|Hébécourt|http://www.hebecourt80.fr
+mairie|60325|2243|Jaux|https://www.jaux.fr
+mairie|36152|437|Paudy|http://www.paudy.fr
+mairie|40310|8701|Soustons|https://www.mairie-soustons.fr
+mairie|80479|346|Lignières-Châtelain|https://www.lignieres-chatelain.fr
+office|33009|0|Union des Bateliers Arcachonnais|http://www.bateliers-arcachon.com
+mairie|60089|382|Boubiers|http://www.boubiers.fr
+mairie|73067|1221|La Chambre|https://la-chambre.fr
+mairie|60332|687|Labruyère|https://www.labruyere60140.fr
+mairie|04143|6155|Oraison|https://oraison.fr
+mairie|01311|49|Prémillieu|https://www.mairie-premillieu01.fr
+mairie|38239|7818|Moirans|https://www.ville-moirans.fr
+mairie|80341|380|Fourdrinoy|https://www.fourdrinoy.fr
+mairie|80016|9521|Albert|http://www.ville-albert.fr
+mairie|60164|870|Le Coudray-Saint-Germer|https://coudraysaintgermer.fr
+mairie|06025|1446|Le Broc|https://www.lebroc.fr
+mairie|72168|2156|Loué|http://www.ville-loue.fr
+mairie|77055|5196|Brou-sur-Chantereine|http://www.brousurchantereine.info
+office|33063|0|Agence La Route des Vins|https://www.routedesvins.fr
+mairie|80827|1302|Woincourt|https://www.commune-woincourt.fr
+mairie|34337|10872|Villeneuve-lès-Maguelone|https://www.villeneuvelesmaguelone.fr
+mairie|37050|12720|Chambray-lès-Tours|https://www.ville-chambray-les-tours.fr
+mairie|33344|524|Pujols|https://www.pujolssurdordogne.fr
+mairie|89255|1078|Michery|https://www.commune-michery.fr
+mairie|04069|112|Demandolx|http://www.demandolx.fr
+mairie|45160|654|Greneville-en-Beauce|https://www.greneville-en-beauce.com
+mairie|60067|996|Béthisy-Saint-Martin|https://www.mairie-bethisy-saint-martin.com
+mairie|80031|759|Arvillers|https://www.arvillers.fr
+mairie|78497|957|Poigny-la-Forêt|https://www.poigny-la-foret.fr
+mairie|22223|2007|Plouisy|https://www.mairie-plouisy.fr
+mairie|80546|604|Miannay|https://www.miannay-lambercourt.fr
+mairie|74074|757|Chevrier|http://www.chevrier.fr
+mairie|80578|693|Moyenneville|https://www.moyenneville80.fr
+office|77186|0|Office de Tourisme du Pays de Fontainebleau -Bureau d'Informations Touristiques de Fontainebleau|http://www.fontainebleau-tourisme.com
+mairie|62275|296|Douriez|https://www.douriez.fr
+mairie|80444|679|Huchenneville|http://www.huchenneville.fr
+mairie|09166|114|Leychert|https://www.leychert.fr
+mairie|60326|588|Jonquières|https://www.jonquieres60.fr
+mairie|69206|4677|Saint-Georges-de-Reneins|https://saintgeorgesdereneins.fr
+mairie|80137|707|Breilly|http://www.breilly.fr
+mairie|16382|740|Torsac|https://www.torsac.fr
+mairie|89033|386|Beauvoir|https://www.beauvoir89.fr
+mairie|84135|1699|Uchaux|https://uchaux.fr
+mairie|2B152|872|Luri|http://www.luri.fr
+mairie|52058|1833|Bologne|https://www.mairie-bologne.fr
+epci|60678|0|Communauté de communes - Sablons|https://cc-sablons.com
+mairie|43102|1152|Grazac|https://www.grazac.fr
+mairie|91340|7373|Lisses|http://www.ville-lisses.fr
+mairie|80791|929|Vers-sur-Selle|https://www.vers-sur-selle.fr
+mairie|91191|9610|Crosne|https://www.crosne.fr
+mairie|14174|5985|Condé-en-Normandie|https://www.condenormandie.fr
+epci|48092|0|Communauté de communes - Gévaudan|https://www.cc-gevaudan.fr
+mairie|29239|3334|Roscoff|https://roscoff.bzh
+mairie|80058|340|Bayonvillers|https://www.bayonvillers.fr
+mairie|80202|387|Coisy|https://www.coisymairie.fr
+mairie|34010|2979|Aniane|https://www.ville-aniane.com
+mairie|34124|303|Lacoste|https://www.commune-lacoste34.fr
+mairie|23221|198|Saint-Merd-la-Breuille|https://saint-merd-la-breuille.fr
+mairie|60156|2208|Clairoix|https://www.clairoix.fr
+mairie|60510|677|Porcheux|https://www.porcheux.fr
+mairie|95203|26211|Eaubonne|https://www.eaubonne.fr
+mairie|33498|8208|Salles|http://www.ville-de-salles.com
+mairie|80086|1042|Bernaville|https://www.bernaville.fr
+mairie|11055|250|Bugarach|https://www.bugarach.fr
+mairie|36026|582|Brion|https://www.brion36.fr
+mairie|80162|704|Caix|http://www.caix.fr
+mairie|79235|1422|Saint-Amand-sur-Sèvre|https://saint-amand-sur-sevre.fr
+mairie|67289|598|Menchhoffen|https://menchhoffen.hanau-lapetitepierre.alsace
+mairie|80632|2425|Pont-de-Metz|http://www.pontdemetz.fr
+mairie|86161|976|Moncontour|http://www.moncontour-de-poitou.fr
+mairie|80438|527|Heudicourt|https://heudicourt80.fr
+mairie|86132|297|Liglet|http://www.poitou-brenne.fr
+mairie|19202|2081|Sainte-Féréole|https://sainte-fereole.fr
+mairie|72231|5358|Parigné-l'Évêque|https://www.parigneleveque.fr
+mairie|48092|4764|Marvejols|http://www.ville-marvejols.fr
+mairie|80627|897|Plachy-Buyon|https://www.plachy-buyon.fr
+mairie|80545|521|Mézières-en-Santerre|https://www.mezieres-en-santerre.fr
+mairie|72035|1972|Bessé-sur-Braye|https://www.besse-sur-braye.fr
+mairie|21330|375|Labergement-Foigney|https://labergement-foigney.fr
+mairie|60432|834|Mortefontaine|https://www.mortefontaine60.fr
+mairie|63135|666|Davayat|https://www.davayat.fr
+mairie|80582|1013|Namps-Maisnil|http://www.namps-maisnil.fr
+mairie|36202|3537|Saint-Maur|https://www.saint-maur36.fr
+mairie|50102|774|Carolles|http://www.carolles.fr
+mairie|28051|4868|Bonneval|http://www.ville-bonneval.eu
+mairie|80373|2397|Gamaches|https://www.gamaches.fr
+mairie|80390|409|Grivesnes|https://www.mairiegrivesnes.fr
+epci|67348|0|Communauté de communes - Pays de Sainte Odile|https://www.cc-paysdesainteodile.fr
+epci|36006|0|Communauté de communes - Éguzon Argenton Vallée de la Creuse|https://lavalleedelacreuse.fr
+mairie|80171|548|Caours|https://www.caours.fr
+mairie|06026|1450|Cabris|https://www.cabris.fr
+mairie|66037|13227|Canet-en-Roussillon|https://www.canetenroussillon.fr
+mairie|60680|724|Villeneuve-sur-Verberie|https://www.mairie-villeneuvesurverberie.fr
+mairie|80688|2987|Rue|https://villederue.fr
+mairie|95313|12493|L'Isle-Adam|https://ville-isle-adam.fr
+mairie|24488|373|Saint-Pompon|http://www.saintpompon-commune.fr
+mairie|2B298|1694|Saint-Florent|https://www.mairiedesaintflorent.fr
+mairie|17168|4148|Fouras|http://www.fouras-les-bains.fr
+epci|80288|0|Communauté de communes - Terre de Picardie|https://terredepicardie.fr
+mairie|26085|2917|Châteauneuf-du-Rhône|https://www.chateauneufdurhone.fr
+mairie|80279|751|Ercheu|https://www.ercheu.fr
+mairie|41025|1343|Bracieux|http://www.grandchambord.fr
+mairie|27529|431|Saint-Cyr-la-Campagne|https://www.saintcyrlacampagne.fr
+mairie|47065|2606|Clairac|https://clairac.com
+mairie|35181|1524|Le Minihic-sur-Rance|https://www.le-minihic-sur-rance.fr
+mairie|48121|226|Prunières|http://www.prunieres-apcher.fr
+mairie|94021|19826|Chevilly-Larue|https://www.ville-chevilly-larue.fr
+mairie|80089|279|Berneuil|http://www.cctnp.fr
+mairie|03207|506|Pierrefitte-sur-Loire|https://www.pierrefitte03.fr
+mairie|71285|406|Martigny-le-Comte|https://martigny-le-comte.fr
+mairie|80285|270|Essertaux|http://www.essertaux.fr
+mairie|91086|10767|Bondoufle|https://www.ville-bondoufle.fr
+mairie|72213|5244|Mulsanne|https://www.mulsanne.fr
+mairie|71293|412|Ménetreuil|https://www.menetreuil.fr
+mairie|35188|6810|Montfort-sur-Meu|https://www.montfort-sur-meu.bzh
+mairie|87147|46|Saint-Gilles-les-Forêts|http://www.cc-briance-combade.com
+mairie|44016|1106|La Boissière-du-Doré|https://www.mairie-laboissieredudore.fr
+mairie|80399|386|Guignemicourt|https://www.ville-guignemicourt.fr
+mairie|69076|2687|Dommartin|https://www.mairiedommartin.fr
+epci|39131|0|Communauté de communes - La Grandvallière|https://www.lagrandvalliere.fr
+mairie|84009|1760|La Bastide-des-Jourdans|https://bastidedesjourdans.com
+mairie|80416|760|Hangest-sur-Somme|https://www.hangestsursomme.fr
+mairie|63186|228|Landogne|https://www.landogne.fr
+mairie|23093|1558|Gouzon|https://www.gouzon23.com
+mairie|80034|614|Athies|http://www.commune-athies.fr
+mairie|29202|1297|Plounéour-Ménez|https://www.plouneour-menez.bzh
+mairie|89067|1070|Cézy|https://cezy-themes.fr
+mairie|78615|1023|Thiverval-Grignon|https://www.thiverval-grignon.com
+mairie|19264|526|Soursac|https://www.soursac.fr
+mairie|31559|8|Trébons-de-Luchon|https://trebonsdeluchon.fr
+mairie|30120|1102|Gagnières|https://mairie-gagnieres.fr
+mairie|80338|1723|Fouilloy|http://www.mairiefouilloy.fr
+mairie|34303|40|Sorbs|http://www.sorbs.org
+epci|29160|0|Communauté de communes - Pays des Abers|https://www.paysdesabers.bzh
+mairie|34153|2068|Les Matelles|https://www.mairiedesmatelles.fr
+mairie|60012|3434|Andeville|https://www.andeville.fr
+mairie|80611|998|Oresmaux|https://www.oresmaux.fr
+mairie|76307|1338|Gonneville-la-Mallet|https://www.gonneville-la-mallet.com
+mairie|80711|1772|Saint-Ouen|http://www.mairie-saint-ouen.com
+mairie|19029|279|Branceilles|https://www.branceilles.fr
+mairie|80670|530|Revelles|http://www.ville-revelles.fr
+mairie|03196|198|Neuilly-en-Donjon|https://www.neuillyendonjon03.fr
+mairie|19063|3044|Cosnac|http://www.cosnac.fr
+mairie|79148|2024|Lezay|https://www.mairie-lezay.fr
+mairie|84090|664|Peypin-d'Aigues|https://peypindaigues.fr
+mairie|80652|764|Le Quesnel|https://www.lequesnelensanterre.fr
+mairie|80643|572|Prouzel|https://www.prouzel.fr
+mairie|65223|1287|Horgues|https://horgues.com
+mairie|31173|296|Esperce|https://www.mairie-esperce.fr
+epci|60175|0|Communauté d'agglomération - Creil Sud Oise|https://www.creilsudoise.fr
+mairie|80690|613|Rumigny|https://www.rumigny.fr
+mairie|31005|292|Alan|https://www.alan-village.fr
+mairie|01196|1261|Jayat|http://www.jayat.fr
+mairie|62239|2638|Coquelles|http://www.coquelles.fr
+mairie|80149|514|Buigny-Saint-Maclou|https://www.buignystmaclou.fr
+mairie|44032|3467|La Chapelle-Heulin|https://www.mairie-lachapelleheulin.fr
+mairie|80112|247|Bonnay|http://www.commune-bonnay.fr
+mairie|67255|481|Lalaye|https://www.lalaye.fr
+mairie|67528|509|Weyer|https://www.mairieweyer.fr
+mairie|80403|161|Guyencourt-sur-Noye|https://www.guyencourt-sur-noye.fr
+epci|21559|0|Communauté de communes - Ouche et Montagne|https://ouche-montagne.fr
+mairie|92032|24070|Fontenay-aux-Roses|http://www.fontenay-aux-roses.fr
+mairie|80729|178|Sauvillers-Mongival|https://www.mairie-sauvillers-mongival.fr
+mairie|11279|2895|Pennautier|https://www.pennautier.fr
+mairie|24408|252|Saint-Front-d'Alemps|https://www.perigord-limousin.fr
+mairie|17003|4677|Aigrefeuille-d'Aunis|http://www.mairie-aigrefeuille.fr
+mairie|80400|386|Guillaucourt|https://www.guillaucourt.fr
+mairie|85024|2256|Bois-de-Céné|https://www.boisdecene.fr
+mairie|24569|135|Vendoire|https://vendoire.fr
+mairie|73236|3095|Saint-Genix-les-Villages|https://saint-genix.fr
+mairie|80282|504|Érondelle|https://www.erondelle.fr
+mairie|38492|724|Sinard|https://sinard.fr
+mairie|34322|795|Valflaunès|http://www.valflaunes.fr
+mairie|47189|137|Montignac-Toupinerie|https://montignac-toupinerie.fr
+epci|80368|0|Communauté de communes - Vimeu|https://ccvimeu.fr
+mairie|12208|7941|Saint-Affrique|https://ville-saintaffrique.fr
+mairie|25245|1207|Fontain|https://fontain.fr
+mairie|53175|1378|Parné-sur-Roc|https://www.parne-sur-roc.fr
+mairie|66175|3059|Saint-Génis-des-Fontaines|https://www.saint-genis-des-fontaines.fr
+mairie|34110|752|Galargues|https://www.galargues.fr
+mairie|51115|620|Champfleury|https://www.champfleury.fr
+mairie|39006|412|Aiglepierre|https://aiglepierre.fr
+mairie|32290|1171|Montréal|http://www.montrealdugers.fr
+mairie|23029|226|Le Bourg-d'Hem|https://lebourgdhem.fr
+mairie|79257|1498|Saint-Hilaire-la-Palud|https://www.st-hilaire-la-palud.fr
+mairie|34226|1776|Quarante|https://ville-quarante.fr
+mairie|38553|19445|Villefontaine|https://villefontaine.fr
+mairie|80281|159|Ergnies|https://www.ergnies.fr
+mairie|34004|240|Agel|https://agel34.fr
+mairie|07338|1982|Vernoux-en-Vivarais|http://www.vernoux-en-vivarais.fr
+mairie|16066|482|Brossac|https://www.brossac.fr
+office|33069|0|Gérard Pons Voyages|http://www.gerard-pons-voyages.fr
+mairie|45055|528|Bricy|https://www.bricy.fr
+mairie|42110|4806|L'Horme|https://www.ville-horme.fr
+mairie|80242|403|Domart-sur-la-Luce|http://www.domart-sur-la-luce.fr
+mairie|36093|2797|Levroux|https://www.levroux.fr
+mairie|80024|543|Argœuves|https://www.argoeuves.fr
+mairie|60070|495|Bienville|https://www.bienville60.fr
+mairie|87002|5556|Ambazac|https://mairie-ambazac.fr
+mairie|33298|1068|Moulon|https://mairie-moulon.fr
+epci|80570|0|Communauté de communes - Avre Luce Noye|https://www.avrelucenoye.fr
+mairie|74002|2664|Alby-sur-Chéran|https://mairie-alby-sur-cheran.fr
+mairie|62456|738|Houchin|https://communedehouchin.fr
+mairie|60165|554|Le Coudray-sur-Thelle|https://www.lecoudraysurthelle.fr
+mairie|11217|1333|Marcorignan|https://marcorignan.fr
+mairie|36244|886|Villentrois-Faverolles-en-Berry|https://www.villentrois-faverollesenberry.fr
+mairie|80123|376|Bourdon|https://www.ville-bourdon.fr
+mairie|41104|2290|Huisseau-sur-Cosson|https://www.huisseausurcosson.fr
+mairie|46232|955|Le Vignon-en-Quercy|http://www.levignonenquercy.fr
+mairie|63014|10459|Aubière|https://ville-aubiere.fr
+mairie|80119|389|Bougainville|https://www.bougainville.fr
+mairie|33203|4045|Hourtin|http://www.mairie-hourtin.fr
+mairie|80205|865|Condé-Folie|https://conde-folie.fr
+mairie|22117|1814|Lantic|https://lantic.bzh
+mairie|80507|1302|Marcelcave|https://www.marcelcave.fr
+mairie|60402|2327|Le Meux|http://www.lemeux.fr
+mairie|87042|407|Le Châtenet-en-Dognon|https://lechatenetendognon.fr
+mairie|72023|2273|Ballon-Saint Mars|https://www.ballonsaintmars.fr
+mairie|91631|2465|Varennes-Jarcy|https://www.varennesjarcy.fr
+mairie|80793|2263|Vignacourt|http://www.vignacourt.fr
+mairie|66187|1742|Saint-Paul-de-Fenouillet|http://www.st-paul66.com
+mairie|80717|976|Saint-Sauflieu|https://www.saintsauflieu.fr
+mairie|26183|1198|Mirabel-et-Blacons|https://www.mirabel-et-blacons.fr
+mairie|36155|792|Pellevoisin|https://www.pellevoisin.fr
+mairie|30044|78|Bonnevaux|https://www.bonnevaux.com
+mairie|80376|627|Gentelles|https://www.gentelles.fr
+mairie|09194|3172|Mirepoix|https://www.mairie-mirepoix.fr
+mairie|67174|1113|Gumbrechtshoffen|http://www.mairie-gumbrechtshoffen.fr
+mairie|80724|2739|Saleux|https://www.saleux.fr
+mairie|03300|528|Vaumas|https://www.vaumas03.fr
+mairie|29171|3904|Plomeur|https://plomeur.com
+epci|34079|0|Communauté de communes - Clermontais|https://www.cc-clermontais.fr
+mairie|91081|690|Boissy-le-Sec|https://www.boissylesec.fr
+mairie|50582|3026|Sourdeval|https://sourdeval.fr
+mairie|76266|729|Flocques|https://www.flocques.fr
+mairie|04197|3558|Sainte-Tulle|https://www.ville-sainte-tulle.fr
+epci|43137|0|Communauté de communes - Marches du Velay Rochebaron|https://www.marchesduvelayrochebaron.fr
+mairie|35327|4152|Servon-sur-Vilaine|https://www.ville-servonsurvilaine.fr
+mairie|03289|520|Treteau|https://www.treteau03.fr
+mairie|18050|3681|La Chapelle-Saint-Ursin|https://www.lachapelle-saint-ursin.fr
+mairie|01250|2008|Misérieux|http://www.miserieux.fr
+mairie|15117|600|Marcolès|https://marcoles.fr
+mairie|77053|19003|Brie-Comte-Robert|https://www.briecomterobert.fr
+mairie|47233|3171|Sainte-Bazeille|https://www.mairie-saintebazeille.fr
+mairie|60191|620|Cuvilly|https://cuvilly.fr
+mairie|95252|37754|Franconville|https://www.ville-franconville.fr
+mairie|23115|236|Magnat-l'Étrange|https://magnatletrange23.fr
+mairie|28380|1959|Sours|https://www.sours.fr
+mairie|80799|4647|Villers-Bretonneux|https://www.villers-bretonneux.fr
+mairie|80198|376|Clairy-Saulchoix|http://www.commune-clairysaulchoix.fr
+mairie|71567|222|Vergisson|https://vergisson.fr
+mairie|02049|752|Barisis-aux-Bois|http://www.barisisauxbois.fr
+mairie|60215|589|Erquery|https://www.erquery.fr
+mairie|11311|262|Ribaute|http://www.ribaute.net
+epci|14228|0|Communauté de communes - Coeur de Nacre|https://www.coeurdenacre.fr
+mairie|80716|1279|Saint-Riquier|https://www.saint-riquier.fr
+mairie|60489|1224|Péroy-les-Gombries|https://www.peroylesgombries.fr
+mairie|80785|531|Vecquemont|https://www.vecquemont.fr
+mairie|83115|14118|Sainte-Maxime|https://www.sainte-maxime.fr
+mairie|60541|350|Roberval|https://roberval.fr
+mairie|22379|1603|Trévou-Tréguignec|https://trevou-treguignec.bzh
+mairie|80751|552|Thennes|http://www.thennes.fr
+mairie|35227|3543|Pleumeleuc|https://www.pleumeleuc.bzh
+mairie|68006|1205|Bernwiller|https://ammertzwiller-bernwiller.fr
+mairie|60449|280|Neufvy-sur-Aronde|https://www.neufvysuraronde.fr
+mairie|60337|805|Lachelle|https://www.lachelle.fr
+mairie|87075|7995|Isle|https://www.ville-isle.fr
+mairie|80234|737|Daours|http://www.commune-daours.fr
+mairie|80010|2648|Ailly-sur-Noye|https://www.aillysurnoye.fr
+mairie|57566|2280|Réding|http://www.reding.fr
+mairie|2A041|3344|Bonifacio|http://www.bonifacio-mairie.fr
+mairie|78396|6332|Le Mesnil-le-Roi|http://www.lemesnilleroi.com
+mairie|80160|1191|Cagny|http://www.ville-cagny.fr
+mairie|80050|461|Bacouel-sur-Selle|https://www.bacouel-sur-selle.fr
+mairie|77275|152|Les Marêts|https://lesmarets.com
+mairie|07296|1872|Saint-Sernin|https://www.saint-sernin.fr
+epci|43077|0|Communauté de communes - Pays de Cayres Pradelles|https://www.ccpcp.fr
+epci|28199|0|Communauté de communes - Coeur de Beauce|https://www.coeurdebeauce.fr
+mairie|80442|1111|Hombleux|https://www.hombleux.fr
+mairie|77397|1878|Saâcy-sur-Marne|http://www.saacy-sur-marne.fr
+mairie|26332|2139|Saint-Uze|http://www.saintuze.fr
+mairie|80211|1660|Conty|http://www.ville-conty.fr
+mairie|78092|9134|Bougival|https://www.ville-bougival.fr
+mairie|03132|559|Jaligny-sur-Besbre|https://www.jaligny-sur-besbre.fr
+mairie|24471|648|Sainte-Nathalène|https://www.saintenathalene.com
+mairie|11005|1395|Alairac|https://www.mairie-alairac.fr
+mairie|85062|1140|Châteauneuf|https://www.chateauneuf85.fr
+mairie|80443|1622|Hornoy-le-Bourg|https://www.hornoylebourg.fr
+mairie|60452|472|Neuville-Bosc|https://www.neuville-bosc.fr
+epci|56023|0|Communauté de communes - Auray Quiberon Terre Atlantique|https://www.auray-quiberon.fr
+mairie|60527|140|Réez-Fosse-Martin|https://www.reezfossemartin.fr
+mairie|78034|1020|Auteuil|https://www.auteuil-le-roi.fr
+mairie|34022|7829|Baillargues|https://www.baillargues.fr
+mairie|37018|8477|Ballan-Miré|https://www.mairie-ballan-mire.fr
+mairie|80229|374|Crouy-Saint-Pierre|https://www.crouysaintpierre.fr
+mairie|65408|546|Sarrancolin|https://sarrancolin.fr
+mairie|91016|4428|Angerville|https://www.mairie-angerville.fr
+mairie|80020|778|Allonville|https://www.ville-allonville.fr
+mairie|80524|546|Méharicourt|https://www.meharicourt.fr
+mairie|14754|2440|Villers-sur-Mer|https://www.villers-sur-mer.fr
+mairie|67201|303|Hirschland|https://www.hirschland.org
+mairie|80598|1196|Nouvion|https://www.nouvion80.fr
+mairie|78043|3731|Bailly|https://www.mairie-bailly.fr
+epci|60223|0|Communauté de communes - Plaine d'Estrées|https://www.ccplaine-estrees.com
+mairie|89150|457|Égleny|https://www.egleny.fr
+mairie|80071|1929|Beauval|https://www.beauval.fr
+mairie|60136|467|Cempuis|https://www.cempuis.fr
+mairie|33186|687|Gensac|https://gensac.fr
+office|33318|0|TeamResa|https://teamresa.com
+epci|01427|0|Communauté de communes - Dombes Saône Vallée|https://www.ccdsv.fr
+epci|38509|0|Communauté de communes - Les Vals du Dauphiné|https://www.valsdudauphine.fr
+office|80010|0|Office de Tourisme Avre Luce Noye|http://www.tourisme-avrelucenoye.fr
+mairie|53209|567|Saint-Cyr-le-Gravelais|https://www.saintcyrlegravelais.fr
+mairie|10417|201|Villemoiron-en-Othe|https://mairiedevillemoiron.fr
+mairie|09313|169|Tourtouse|https://mairie-tourtouse.fr
+mairie|34326|95|Vélieux|https://www.velieux34.fr
+mairie|87059|1529|Le Dorat|https://ledorat.fr
+mairie|21540|7544|Saint-Apollinaire|http://www.ville-st-apollinaire.fr
+mairie|11254|2136|Montréal|https://www.montrealdelaude.fr
+mairie|77040|3941|Boissise-le-Roi|https://www.mairie-boissise-le-roi.fr
+mairie|45035|1151|Boiscommun|https://www.boiscommun.fr
+mairie|60517|877|Puiseux-le-Hauberger|https://puiseuxlehauberger.fr
+mairie|50523|2896|Sainte-Mère-Église|https://www.saintemereeglise.fr
+mairie|16132|982|Étagnac|https://www.etagnac.fr
+mairie|63212|1426|Marsat|https://marsat.fr
+mairie|71384|523|Saint-Ambreuil|https://www.saintambreuil.fr
+mairie|63066|1627|Celles-sur-Durolle|https://www.celles-sur-durolle.fr
+mairie|60169|809|Courcelles-lès-Gisors|https://www.courcelleslesgisors.fr
+mairie|67001|2637|Achenheim|https://achenheim.fr
+mairie|42294|968|Saint-Vincent-de-Boisset|https://stvincentdeboisset.fr
+mairie|22366|409|Trémel|https://www.tremel.bzh
+mairie|39415|1056|Petit-Noir|https://petitnoir.fr
+mairie|60662|495|Le Vauroux|https://www.le-vauroux.fr
+mairie|54123|1686|Chavigny|http://www.ville-chavigny.fr
+mairie|64491|206|Saint-Médard|https://www.saintmedard64.fr
+mairie|67135|734|Ettendorf|https://www.ettendorf.fr
+mairie|17219|6163|Marennes-Hiers-Brouage|https://www.marenneshiersbrouage.fr
+mairie|14645|163|Saint-Pierre-Azif|https://www.saint-pierre-azif.fr
+mairie|41129|649|Maslives|https://www.maslives.fr
+mairie|26148|1904|Hauterives|https://www.mairie-hauterives.fr
+mairie|78343|1645|Les Loges-en-Josas|https://www.mairieleslogesenjosas.fr
+mairie|02563|132|Noyales|https://www.noyales.com
+mairie|49138|2525|Les Bois d'Anjou|https://www.boisdanjou.fr
+epci|17347|0|Communauté de communes - Vals de Saintonge Communauté|https://www.valsdesaintonge.fr
+mairie|69040|6311|Champagne-au-Mont-d'Or|http://www.mairiedechampagne.fr
+epci|32107|0|Communauté de communes - La Tenarèze|https://www.cc-tenareze.fr
+mairie|03235|963|Saint-Gérand-le-Puy|https://www.saint-gerand-le-puy.fr
+epci|39173|0|Communauté de communes - Porte du Jura|https://www.ccportedujura.fr
+mairie|45147|21804|Fleury-les-Aubrais|https://www.fleurylesaubrais.fr
+mairie|88134|648|Dinozé|https://dinoze.fr
+mairie|07024|648|Banne|https://banne.fr
+mairie|79175|480|Melleran|https://www.melleran.fr
+mairie|24171|541|Eyzerac|https://www.eyzerac.fr
+mairie|03291|391|Trézelles|https://www.trezelles03.fr
+mairie|17028|9746|Aytré|https://www.aytre.fr
+mairie|73040|341|Bessans|http://www.mairie-bessans.fr
+mairie|44143|43556|Rezé|https://www.reze.fr
+mairie|62718|1381|Rœux|http://www.roeux62.fr
+mairie|21027|1310|Asnières-lès-Dijon|https://asniereslesdijon.fr
+mairie|44184|74568|Saint-Nazaire|https://www.saintnazaire.fr
+mairie|63388|736|Saint-Priest-des-Champs|https://www.saint-priest-des-champs.fr
+mairie|23096|12955|Guéret|https://www.ville-gueret.fr
+mairie|74118|2679|Étrembières|https://www.etrembieres.fr
+mairie|40117|2398|Grenade-sur-l'Adour|https://www.grenadesuradour.fr
+mairie|66180|9898|Saint-Laurent-de-la-Salanque|https://www.saintlaurentdelasalanque.fr
+mairie|78262|1298|Galluis|https://galluis.fr
+mairie|28317|588|Roinville|https://www.commune-roinville.com
+mairie|01384|2190|Saint-Rambert-en-Bugey|https://www.saintrambertenbugey.fr
+mairie|60017|1134|Ansauvillers|https://www.ansauvillers.fr
+mairie|68307|480|Sewen|https://mairie-sewen.fr
+epci|28196|0|Communauté de communes - Entre Beauce et Perche|https://entrebeauceetperche.fr
+mairie|57445|700|Marieulles|https://marieulles.com
+mairie|76157|14402|Canteleu|http://www.ville-canteleu.fr
+mairie|22118|4291|Lanvallay|https://www.lanvallay.fr
+mairie|79184|1652|La Mothe-Saint-Héray|https://www.la-mothe-saint-heray.fr
+mairie|32045|424|Berdoues|https://mairie-berdoues.com
+mairie|13041|21597|Gardanne|http://www.ville-gardanne.fr
+mairie|34288|972|Saint-Sériès|https://www.saint-series.com
+mairie|86085|266|Coussay|https://coussay.fr
+mairie|16402|307|Vibrac|https://vibrac16.fr
+mairie|33289|1579|Monségur|https://www.mairie.monsegur.eu
+mairie|73248|7524|Saint-Jean-de-Maurienne|https://www.saintjeandemaurienne.fr
+mairie|60090|423|Bouconvillers|https://bouconvillers.fr
+mairie|41207|1153|Saint-Dyé-sur-Loire|https://www.saint-dye-sur-loire.fr
+epci|46138|0|Communauté de communes - Causse de Labastide Murat|https://www.cc-labastide-murat.fr
+mairie|60074|1189|Blaincourt-lès-Précy|https://www.blaincourtlesprecy.fr
+mairie|21185|527|Combertault|http://www.combertault.com
+mairie|61397|3636|Saint-Germain-du-Corbéis|http://www.stgermainducorbeis.fr
+mairie|28055|594|Le Boullay-Thierry|https://www.le-boullay-thierry.com
+mairie|79351|1806|Villiers-en-Plaine|https://www.villiersenplaine.fr
+mairie|60290|385|Guignecourt|https://guignecourt.fr
+mairie|28106|387|Conie-Molitard|https://www.conie-molitard.fr
+epci|87187|0|Communauté de communes - Pays de Saint-Yrieix|https://www.communaute-saint-yrieix.fr
+mairie|59670|1387|Don|https://www.villededon.fr
+mairie|01133|380|Cressin-Rochefort|http://www.cressin-rochefort.com
+mairie|23208|401|Saint-Léger-le-Guérétois|https://saintlegerlegueretois.fr
+mairie|59513|456|Roucourt|http://www.roucourt.fr
+mairie|03239|258|Saint-Léger-sur-Vouzance|https://www.saintleger03.fr
+mairie|60639|1258|Tillé|https://www.tille.fr
+mairie|41106|4504|Lamotte-Beuvron|https://www.lamotte-beuvron.fr
+mairie|37172|4515|Notre-Dame-d'Oé|https://www.ville-notre-dame-doe.fr
+epci|12177|0|Communauté de communes - Causses à l'Aubrac|https://www.caussesaubrac.fr
+mairie|34280|625|Saint-Nazaire-de-Pézan|http://www.saintnazairedepezan.fr
+epci|29042|0|Communauté de communes - Presqu'île de Crozon Aulne Maritime|https://www.comcom-crozon.com
+epci|85234|0|Communauté de communes - Océan Marais de Monts|https://www.omdm.fr
+mairie|74282|10075|Fillière|https://www.commune-filliere.fr
+mairie|49218|15726|Montrevault-sur-Èvre|https://www.montrevaultsurevre.fr
+mairie|73021|861|Arvillard|http://www.arvillard.fr
+epci|89309|0|Communauté de communes - Yonne Nord|https://yonne-nord.fr
+mairie|65479|362|Visker|http://www.mairie-visker.fr
+epci|34145|0|Communauté d'Agglomération - Lunel Agglomération|https://www.lunelagglo.fr
+mairie|22343|3821|Trébeurden|https://www.trebeurden.bzh
+mairie|23112|711|Lourdoueix-Saint-Pierre|https://lourdoueix.fr
+epci|76384|0|Agglomération - Caux - Seine|https://www.cauxseine.fr
+mairie|23077|443|Faux-la-Montagne|https://fauxlamontagne.fr
+mairie|67352|386|Obersoultzbach|https://obersoultzbach.hanau-lapetitepierre.alsace
+mairie|49125|11029|Doué-en-Anjou|https://www.doue-en-anjou.fr
+mairie|21319|907|Izeure|https://www.mairie-izeure21.fr
+mairie|28321|802|Rouvres|https://rouvres.fr
+epci|52121|0|Communauté d'agglomération - Chaumont Bassin Nogentais et Bassin de Bologne Vignory Froncles|https://www.agglo-chaumont.fr
+mairie|66168|3388|Saint-André|https://www.saint-andre66.fr
+epci|19276|0|Communauté de communes - Pays d'Uzerche|https://www.paysduzerche.fr
+mairie|76035|1996|Aumale|https://aumale.fr
+mairie|14030|1707|Authie|https://www.mairieauthie.fr
+mairie|87001|5890|Aixe-sur-Vienne|https://www.mairie-aixesurvienne.fr
+mairie|17011|399|Annepont|https://www.annepont.com
+mairie|53141|1193|Louvigné|https://www.louvigne.fr
+mairie|42339|212|Chausseterre|http://www.chausseterre.fr
+mairie|31575|1230|Vieille-Toulouse|https://www.vieille-toulouse.fr
+mairie|60151|3449|Choisy-au-Bac|https://www.choisyaubac.fr
+mairie|45096|530|Les Choux|https://www.leschoux45.fr
+mairie|60548|604|Rosoy-en-Multien|https://www.rosoy-en-multien.fr
+mairie|41150|3386|Mont-près-Chambord|https://www.montpreschambord.fr
+mairie|60088|4832|Bornel|https://www.bornel.fr
+epci|41106|0|Communauté de communes - Coeur de Sologne|https://www.coeurdesologne.com
+mairie|85256|1253|Saint-Michel-le-Cloucq|https://www.saintmichellecloucq.fr
+epci|2B043|0|Communauté de communes - Cap Corse|https://destination-cap-corse.corsica
+mairie|91114|25643|Brunoy|https://www.brunoy.fr
+mairie|35210|11703|Pacé|https://www.ville-pace.bzh
+mairie|16058|1387|Boutiers-Saint-Trojan|https://www.boutiers-saint-trojan.fr
+mairie|17010|4240|Angoulins|http://www.angoulins.fr
+mairie|16024|564|Aussac-Vadalle|https://www.aussac-vadalle.fr
+epci|86177|0|Communauté de communes - Haut-Poitou|https://cc-hautpoitou.fr
+mairie|21003|1718|Ahuy|https://ahuy.fr
+mairie|03234|408|Saint-Gérand-de-Vaux|https://www.saintgeranddevaux.fr
+mairie|74108|1078|Duingt|https://duingt.fr
+epci|25056|0|Communauté urbaine - Grand Besançon Métropole|https://www.grandbesancon.fr
+mairie|16393|2841|La Boixe|https://mairie-laboixe.fr
+mairie|74056|8705|Chamonix-Mont-Blanc|https://www.chamonix.fr
+mairie|36149|785|Palluau-sur-Indre|https://www.palluausurindre.fr
+mairie|27226|3670|Étrépagny|http://www.etrepagny.fr
+mairie|24133|1278|La Coquille|http://www.ville-lacoquille.fr
+mairie|38304|1475|Pierre-Châtel|https://www.pierre-chatel.fr
+mairie|46088|830|Douelle|http://www.douelle.fr
+mairie|60406|947|Monceaux|https://www.monceaux.fr
+mairie|42330|7664|Villars|https://villars.fr
+mairie|42005|10425|Andrézieux-Bouthéon|https://www.andrezieux-boutheon.com
+mairie|91035|368|Authon-la-Plaine|https://mairiedauthonlaplaine.fr
+epci|40217|0|Communauté de communes - Grands Lacs|https://www.ccgrandslacs.fr
+mairie|72016|1445|Auvers-le-Hamon|https://auverslehamon.fr
+mairie|29188|3192|Plougasnou|https://www.mairie-plougasnou.fr
+mairie|34286|461|Saint-Privat|https://www.saint-privat34.fr
+mairie|01224|3554|Loyettes|https://commune-loyettes.fr
+mairie|54159|9424|Dombasle-sur-Meurthe|https://www.ville-dombasle.fr
+mairie|64035|2447|Arbonne|https://www.arbonne.fr
+mairie|03084|2006|Cosne-d'Allier|https://www.cosnedallier.fr
+mairie|15128|112|La Monselie|https://lamonselie.fr
+epci|2B033|0|Communauté d'agglomération - Bastia|https://www.bastia-agglomeration.corsica
+epci|14220|0|Communauté de communes - Coeur Côte Fleurie|https://www.coeurcotefleurie.org
+mairie|78668|665|La Villeneuve-en-Chevrie|https://www.lavilleneuveenchevrie.fr
+mairie|27191|2490|Clef Vallée d'Eure|https://www.clefvalleedeure.fr
+mairie|41237|1142|Sassay|https://www.sassay41.fr
+mairie|2B236|187|Poggio-di-Nazza|https://www.upoghjudinazza.corsica
+mairie|36154|1744|Le Pêchereau|https://www.lepechereau.fr
+mairie|69253|653|Tupin-et-Semons|https://tupinetsemons.fr
+mairie|59340|4078|Leffrinckoucke|https://leffrinckoucke.fr
+mairie|66196|3512|Sorède|https://sorede.fr
+mairie|46093|97|Espagnac-Sainte-Eulalie|https://www.espagnac-ste-eulalie.fr
+mairie|60006|1153|Les Ageux|http://www.lesageux.fr
+mairie|84092|18386|Le Pontet|https://www.ville-lepontet.com
+mairie|34246|2200|Entre-Vignes|https://www.entre-vignes.fr
+mairie|54495|4344|Saulxures-lès-Nancy|https://www.mairie-saulxures-les-nancy.fr
+epci|77153|0|Communauté de communes - Plaines et Monts de France|http://www.cc-pmf.fr
+mairie|86074|922|Chiré-en-Montreuil|https://www.chireenmontreuil.fr
+mairie|70312|836|Luze|https://www.luze70.com
+mairie|11280|1118|Pépieux|http://www.mairie-pepieux.fr
+mairie|22113|20315|Lannion|https://www.lannion.bzh
+mairie|35064|1114|La Chapelle-de-Brain|https://www.lachapelledebrain.fr
+mairie|86234|362|Saint-Martin-l'Ars|https://www.saint-martin-lars.fr
+mairie|66199|105|Taillet|https://www.mairie-taillet.com
+mairie|02165|1568|Charmes|https://www.charmes-aisne.fr
+epci|83130|0|Communauté de communes - Vallée du Gapeau|https://www.ccvg.fr
+mairie|78269|1492|Gazeran|https://www.mairie-gazeran.fr
+mairie|74121|1327|Excenevex|https://www.excenevex.fr
+mairie|74305|9514|Ville-la-Grand|https://www.ville-la-grand.fr
+mairie|15228|467|Siran|https://siran-cantal.fr
+mairie|60689|1421|Villers-sur-Coudun|https://www.villerssurcoudun.fr
+mairie|91292|923|Guibeville|http://www.guibeville.fr
+mairie|60523|895|Rainvillers|https://rainvillers.fr
+mairie|16148|974|Genac-Bignac|https://www.genac-bignac.fr
+mairie|11309|89|Rennes-le-Château|https://www.rennes-le-chateau.fr
+mairie|27438|2321|Nonancourt|https://www.nonancourt.fr
+mairie|24458|279|Saint-Martin-le-Pin|https://saintmartinlepin.fr
+epci|02361|0|Communauté de communes - Thiérache Sambre et Oise|https://www.cctso.fr
+mairie|60281|515|Gournay-sur-Aronde|https://www.gournaysuraronde.com
+mairie|33447|2438|Saint-Médard-de-Guizières|https://www.saintmedarddeguizieres.fr
+mairie|34276|4979|Saint-Mathieu-de-Tréviers|https://www.ville-saint-mathieu-de-treviers.fr
+mairie|31424|21079|Plaisance-du-Touch|http://www.plaisancedutouch.fr
+epci|30350|0|Communauté de communes - Pays Viganais|https://www.cc-paysviganais.fr
+mairie|31157|20662|Cugnaux|http://www.ville-cugnaux.fr
+mairie|43212|1038|Saint-Pal-de-Chalencon|https://www.saint-pal-de-chalencon.fr
+mairie|67446|407|Schillersdorf|https://schillersdorf.hanau-lapetitepierre.alsace
+epci|40001|0|Communauté de communes - Aire sur l'Adour|https://www.cdcaire.org
+mairie|91471|16498|Orsay|https://www.mairie-orsay.fr
+mairie|85047|22943|Challans|https://www.challans.fr
+mairie|33357|1810|Roaillan|https://roaillan.fr
+mairie|60504|1163|Ponchon|https://ponchon.fr
+mairie|44087|7689|Machecoul-Saint-Même|https://www.machecoul-saint-meme.fr
+mairie|09004|123|Albiès|https://albies.fr
+mairie|74014|1764|Arâches-la-Frasse|https://www.aracheslafrasse.fr
+mairie|2A048|516|Calcatoggio|https://www.calcatoggio.fr
+mairie|76554|341|Saint-Aignan-sur-Ry|https://www.staignansurry.fr
+mairie|32107|6473|Condom|https://www.condom.org
+mairie|69191|6327|Saint-Cyr-au-Mont-d'Or|https://www.stcyraumontdor.fr
+mairie|01303|1803|Poncin|https://www.poncin.fr
+mairie|38057|663|Bresson|https://www.village-bresson.fr
+mairie|52456|598|Saint-Urbain-Maconcourt|https://www.saint-urbain-maconcourt.fr
+mairie|56258|1845|La Trinité-sur-Mer|http://www.la-trinite-sur-mer.fr
+mairie|60351|115|Lataule|https://www.lataule.fr
+mairie|30129|727|Générargues|https://www.mairie-generargues.fr
+mairie|37131|1252|Limeray|https://ville-limeray.fr
+epci|66008|0|Communauté de communes - Albères Côte Vermeille et de l'Illibéris|https://www.cc-acvi.com
+mairie|60441|647|Moyvillers|https://www.moyvillers.fr
+office|33449|0|Hexavis - Désirs de rêves|http://www.hexavis.com
+mairie|30147|1561|Lézan|http://www.lezan.fr
+mairie|30195|30|Peyrolles-en-Cévennes|https://www.peyrolles-en-cevennes.fr
+mairie|78576|1689|Saint-Rémy-l'Honoré|http://www.saintremylhonore.fr
+office|33214|0|La Loge de l'Océan - agence de voyage|https://www.lalogedelocean.com
+mairie|17274|8877|Périgny|https://www.perigny.fr
+mairie|2A004|76320|Ajaccio|https://ajaccio.corsica
+mairie|38395|2433|Plateau-des-Petites-Roches|https://www.petites-roches.org
+mairie|01363|1839|Saint-Jean-le-Vieux|https://www.saintjeanlevieux01.fr
+mairie|71497|2151|Sancé|http://www.sance.fr
+mairie|04031|571|Bras-d'Asse|https://brasdasse.com
+mairie|28089|2641|Châteauneuf-en-Thymerais|https://www.chateauneuf-en-thymerais.fr
+mairie|53049|682|Châlons-du-Maine|https://chalonsdumaine.fr
+mairie|60087|367|Borest|https://www.borest.fr
+mairie|60600|654|Saint-Vaast-de-Longmont|https://www.saintvaastdelongmont.fr
+mairie|33162|24825|Eysines|https://www.eysines.fr
+mairie|34089|1436|Creissan|http://www.creissan.com
+mairie|60317|704|Hondainville|https://www.mairie-hondainville.fr
+epci|35223|0|Communauté de communes - Brocéliande|https://www.cc-broceliande.bzh
+mairie|60366|359|Litz|https://www.litz.fr
+mairie|91657|31466|Vigneux-sur-Seine|https://www.vigneux91.fr
+mairie|17291|6765|Puilboreau|https://www.ville-puilboreau.fr
+epci|21231|0|Métropole - Dijon|https://www.dijon-metropole.fr
+epci|60141|0|Communauté de communes - Aire Cantilienne|https://www.ccac.fr
+mairie|62015|261|Airon-Notre-Dame|https://www.aironnotredame.fr
+mairie|81204|2198|Payrin-Augmontel|https://mairie-payrin-augmontel.fr
+mairie|03299|228|Varennes-sur-Tèche|https://www.varennes-sur-teche.fr
+mairie|60187|987|Cuigy-en-Bray|https://www.communedecuigyenbray.fr
+mairie|60102|2105|Brenouille|https://www.brenouille.fr
+mairie|60086|2135|Boran-sur-Oise|https://www.boran-sur-oise.fr
+mairie|17441|1148|Tesson|https://www.mairie-tesson.fr
+mairie|60013|1345|Angicourt|https://www.angicourt.fr
+mairie|60178|3462|Crèvecœur-le-Grand|https://crevecoeur-le-grand.fr
+mairie|67441|335|Schalkendorf|https://www.hanau-lapetitepierre.alsace
+mairie|58286|530|Tannay|https://www.tannay58.com
+mairie|60505|905|Pontarmé|https://pontarme.fr
+mairie|2B193|595|Omessa|https://www.omessa.corsica
+mairie|60391|211|Maysel|https://maysel.fr
+mairie|69231|2616|Saint-Pierre-la-Palud|https://www.saintpierrelapalud.fr
+mairie|32082|329|Castéra-Lectourois|https://castera-lectourois.fr
+mairie|50045|640|Benoîtville|https://www.benoistville.com
+mairie|71182|1472|Dracy-le-Fort|https://www.mairie-dracy-le-fort.fr
+mairie|27355|2609|Ivry-la-Bataille|https://www.ville-ivry-la-bataille.fr
+mairie|77171|6072|Esbly|https://www.esbly.fr
+mairie|29208|1268|Plourin|https://www.plourin.fr
+mairie|24274|829|Monbazillac|https://www.monbazillac.fr
+mairie|66133|3329|Palau-del-Vidre|https://www.palaudelvidre.com
+mairie|17373|2396|Saint-Médard-d'Aunis|http://www.saint-medard-daunis.fr
+mairie|60356|631|Lavilletertre|https://www.lavilletertre.com
+mairie|60060|730|Belle-Église|https://www.belle-eglise.fr
+mairie|41013|270|Bauzy|https://www.bauzy.fr
+mairie|41172|226|Ouzouer-le-Doyen|https://ouzouerledoyen.com
+mairie|60014|155|Angivillers|https://angivillers.fr
+mairie|16052|223|Bors (Canton de Tude-et-Lavalette)|https://borsdemontmoreau.fr
+mairie|45134|1459|Épieds-en-Beauce|https://www.epiedsenbeauce.fr
+mairie|05153|373|Saint-Michel-de-Chaillol|https://www.mairie-chaillol.fr
+mairie|68271|12200|Riedisheim|https://www.riedisheim.fr
+mairie|19271|268|Tudeils|https://www.mairie-tudeils.fr
+mairie|26160|1253|Laveyron|https://www.laveyron.fr
+mairie|66127|1239|Opoul-Périllos|http://www.opoul-perillos.fr
+epci|97306|0|Communauté de communes - Ouest Guyanais|https://ouestguyane.fr
+epci|18058|0|Communauté de communes - Arnon Boischaut Cher|https://www.comcomabc.fr
+mairie|49283|3836|Saint-Georges-sur-Loire|https://www.saint-georges-sur-loire.fr
+mairie|11021|479|Axat|https://www.axat.fr
+mairie|02738|13045|Tergnier|https://www.ville-tergnier.fr
+mairie|27448|5027|Pacy-sur-Eure|http://www.ville-pacy-sur-eure.fr
+mairie|60630|217|Thibivillers|http://www.thibivillers.com
+mairie|94079|33162|Villiers-sur-Marne|https://www.villiers94.fr
+mairie|03298|3549|Varennes-sur-Allier|http://www.varennes-sur-allier.fr
+mairie|60201|248|Dompierre|https://www.dompierre60.fr
+mairie|11253|829|Montolieu|https://www.montolieu.fr
+mairie|17303|997|La Ronde|https://www.laronde17.fr
+epci|19275|0|Communauté de communes - Haute Corrèze|https://hautecorreze.fr
+mairie|55340|358|Mognéville|http://www.mogneville.fr
+mairie|60218|1623|Esches|https://www.esches.fr
+mairie|16150|1627|Gensac-la-Pallue|https://www.gensaclapallue.fr
+mairie|56251|8500|Theix-Noyalo|https://www.theix-noyalo.fr
+mairie|60556|215|Royaucourt|http://www.royaucourt.fr
+mairie|78362|22332|Mantes-la-Ville|https://www.manteslaville.fr
+mairie|53245|923|Saint-Pierre-des-Landes|https://www.saintpierredeslandes.fr
+epci|38242|0|Communauté de communes - Trièves|https://www.cdctrieves.fr
+mairie|60382|8677|Margny-lès-Compiègne|https://www.mairie-margnylescompiegne.fr
+mairie|86255|1256|Savigné|https://savigne.fr
+mairie|94044|27406|Limeil-Brévannes|https://www.limeil-brevannes.fr
+mairie|18138|1963|Marmagne|https://www.marmagne.fr
+mairie|16123|480|Échallat|https://www.echallat.fr
+epci|76495|0|Communauté de communes - Caux Austreberthe|https://www.caux-austreberthe.fr
+mairie|44022|2884|Boussay|https://www.boussay.fr
+mairie|16213|314|Mazerolles|https://mazerolles16.fr
+epci|2A004|0|Communauté d'agglomération - Pays Ajaccien|https://www.ca-ajaccien.corsica
+mairie|12056|3173|Baraqueville|https://www.baraqueville.fr
+mairie|60040|645|Bailleul-le-Soc|https://www.bailleul-le-soc.fr
+mairie|01165|1597|Francheleins|https://francheleins.fr
+mairie|60166|1050|Coudun|https://coudun.fr
+mairie|11248|70|Montirat|https://www.montirat-aude.fr
+mairie|72143|1949|Le Grand-Lucé|https://www.mairie-legrandluce.fr
+mairie|44131|18745|Pornic|https://www.pornic.fr
+mairie|57180|344|Dolving|https://www.dolving.fr
+mairie|35062|2451|La Chapelle-Fleurigné|https://www.lachapelle-fleurigne.fr
+mairie|01243|1338|Messimy-sur-Saône|http://www.messimysursaone.fr
+mairie|29230|1645|Querrien|https://www.querrien.bzh
+mairie|60563|638|Sacy-le-Petit|https://sacy-le-petit.fr
+mairie|14394|437|Maizières|https://maizieres14.fr
+mairie|53056|970|La Chapelle-Anthenaise|https://lachapelleanthenaise.fr
+mairie|33311|1175|Paillet|https://mairiepaillet.fr
+mairie|66005|542|Angoustrine-Villeneuve-des-Escaldes|https://www.angoustrine.info
+mairie|18218|656|Saint-Just|https://ville-stjust.fr
+mairie|32160|9537|L'Isle-Jourdain|https://www.mairie-islejourdain.com
+mairie|39441|1265|Prémanon|https://www.premanon.com
+mairie|31281|1335|Launac|http://www.mairie-launac.fr
+mairie|35133|4609|Iffendic|https://www.iffendic.bzh
+mairie|64453|2925|Pontacq|http://www.ville-pontacq.fr
+mairie|07035|633|Boffres|https://www.boffres.fr
+mairie|25056|118489|Besançon|https://www.besancon.fr
+mairie|43118|254|Lavoûte-Chilhac|https://www.lavoute-chilhac.fr
+mairie|01325|1180|Rignieux-le-Franc|https://www.rignieux-le-franc.fr
+mairie|60252|519|Fournival|https://www.fournival.fr
+mairie|85250|2496|Saint-Mathurin|https://www.saintmathurin.com
+mairie|69042|565|La Chapelle-sur-Coise|https://lachapellesurcoise.com
+mairie|11009|1586|Alzonne|https://www.alzonne.fr
+mairie|22166|2584|Penvénan|https://ville-penvenan.com
+mairie|39475|2349|Saint-Amour|https://www.saintamourjura.com
+mairie|42209|384|Sainte-Colombe-sur-Gand|http://www.saintecolombesurgand.fr
+mairie|62863|3839|Violaines|https://villedeviolaines.fr
+mairie|60213|906|Ermenonville|https://www.ermenonville.fr
+mairie|95452|903|Nointel|http://www.nointel95.fr
+mairie|34064|460|Le Caylar|https://le-caylar-en-larzac.fr
+mairie|88135|856|Docelles|http://www.docelles.fr
+mairie|50168|2784|Ducey-Les Chéris|https://ducey.fr
+mairie|31328|349|Mauremont|https://mairie-mauremont.fr
+mairie|2B159|81|Meria|http://www.destination-cap-corse.corsica
+mairie|39345|387|Monnières|https://www.monnieres39.fr
+epci|45155|0|Communauté de communes - Giennoises|https://www.cc-giennoises.fr
+mairie|33484|1878|Saint-Symphorien|https://mairie-saint-symphorien-gironde.fr
+epci|56130|0|Communauté de communes - Blavet Bellevue Océan|https://www.bbo-communaute.bzh
+mairie|22232|2155|Plourhan|https://www.plourhan.fr
+mairie|76235|1967|Envermeu|https://www.envermeu.fr
+mairie|29150|6749|Moëlan-sur-Mer|http://www.moelan-sur-mer.bzh
+epci|83042|0|Communauté de communes - Golfe de Saint-Tropez|https://www.golfe-sainttropez.fr
+mairie|22056|1784|Évran|https://www.evran.bzh
+mairie|81099|16162|Gaillac|http://www.ville-gaillac.fr
+mairie|93014|29354|Clichy-sous-Bois|https://clichy-sous-bois.fr
+mairie|42279|15764|Saint-Just-Saint-Rambert|https://www.stjust-strambert.fr
+mairie|60414|14257|Montataire|https://mairie-montataire.fr
+mairie|68075|836|Durmenach|https://www.durmenach.fr
+mairie|77058|27498|Bussy-Saint-Georges|https://www.bussysaintgeorges.fr
+mairie|16329|720|Saint-Laurent-de-Céris|https://www.saint-laurent-de-ceris.fr
+mairie|86084|230|Coulonges-les-Hérolles|https://www.poitou-brenne.fr
+mairie|23025|1357|Bonnat|https://mairiedebonnat.portesdelacreuseenmarche.fr
+mairie|68143|1971|Porte du Ried|https://www.porteduried.fr
+epci|57630|0|Communauté de communes - Sarrebourg Moselle Sud|https://www.cc-sms.fr
+mairie|60245|2097|Formerie|https://www.formerie.fr
+mairie|89055|3032|Brienon-sur-Armançon|https://www.ville-brienon.fr
+mairie|42302|8116|Sorbiers|https://www.mairie-sorbiers.fr
+mairie|14191|4268|Courseulles-sur-Mer|https://www.courseulles-sur-mer.com
+mairie|27698|557|Vitot|http://www.vitot.fr
+mairie|06071|587|Guillaumes|https://www.guillaumes.fr
+mairie|16323|500|Saint-Germain-de-Montbron|https://www.saintgermaindemontbron.fr
+mairie|59520|1431|Rumilly-en-Cambrésis|https://www.rumilly-en-cambresis.fr
+mairie|26276|482|Roche-Saint-Secret-Béconne|https://www.roche-saint-secret.com
+mairie|47110|1638|Gontaud-de-Nogaret|http://gontaud-de-nogaret.fr
+mairie|17394|915|Saint-Saturnin-du-Bois|https://saintsaturnindubois.fr
+mairie|60259|871|Fresnoy-en-Thelle|https://www.fresnoy-en-thelle.fr
+mairie|11288|1611|Pezens|https://www.pezens.fr
+mairie|83004|8109|Les Arcs|https://www.mairie-les-arcs-sur-argens.fr
+mairie|09334|599|Val-de-Sos|https://val-de-sos.fr
+mairie|37243|3392|Savonnières|https://www.savonnieres.fr
+mairie|22240|1160|Plumaugat|https://plumaugat.fr
+mairie|16353|844|Saint-Sornin|https://www.saint-sornin.com
+mairie|09232|54|Prades|https://prades-ariege.fr
+mairie|28411|179|Villars|https://www.mairievillars28150.fr
+mairie|2B286|904|Sorbo-Ocagnano|https://www.sorbo-ocagnano.fr
+mairie|22034|1571|Cavan|https://www.cavan.bzh
+mairie|60152|252|Choisy-la-Victoire|https://www.choisylavictoire.fr
+mairie|47263|633|Saint-Pardoux-du-Breuil|https://www.saintpardouxdubreuil.fr
+mairie|44084|8552|Le Loroux-Bottereau|https://www.loroux-bottereau.fr
+mairie|60045|528|Barbery|https://www.communedebarbery.fr
+mairie|60334|827|Lachapelle-Saint-Pierre|http://www.lachapelle-saint-pierre.fr
+mairie|66164|9270|Rivesaltes|http://www.rivesaltes.fr
+mairie|86190|717|Persac|https://persac.fr
+mairie|60682|726|Villers-Saint-Frambourg-Ognon|https://villerssaintframbourgognon.fr
+mairie|03303|217|Venas|https://www.venas.fr
+mairie|14341|11937|Ifs|https://ville-ifs.fr
+mairie|41086|661|Fontaines-en-Sologne|https://www.fontaines-en-sologne.fr
+mairie|38067|1822|Chamagnieu|https://www.chamagnieu.com
+mairie|67059|378|Bourg-Bruche|https://mairie-bourg-bruche.fr
+epci|08105|0|Communauté d'agglomération - Ardenne Métropole|https://ardenne-metropole.fr
+mairie|60654|254|Vandélicourt|https://www.vandelicourt.fr
+mairie|23177|1039|Saint-Agnant-de-Versillat|http://versillat.fr
+epci|56143|0|Communauté de communes - Arc Sud Bretagne|https://www.arc-sud-bretagne.fr
+mairie|64165|293|Cardesse|https://cardesse.fr
+mairie|60412|672|Montagny-en-Vexin|https://www.montagnyenvexin.fr
+mairie|19233|293|Saint-Pardoux-le-Vieux|https://saint-pardoux-le-vieux.fr
+mairie|47293|387|Sauveterre-Saint-Denis|https://sauveterre-saint-denis.fr
+epci|34284|0|Communauté de communes - Minervois au Caroux|https://www.cc-minervois-caroux.fr
+mairie|62895|8720|Wingles|https://wingles.fr
+mairie|69127|3778|Marcy-l'Étoile|https://www.marcyletoile.fr
+mairie|16418|1591|Vœuil-et-Giget|https://www.commune-voeuiletgiget.fr
+mairie|40185|342|Miramont-Sensacq|https://miramont-sensacq.fr
+mairie|03181|295|Montcombroux-les-Mines|https://www.montcombrouxlesmines.fr
+mairie|68067|343|Courtavon|https://www.mairie-courtavon.fr
+mairie|59330|2518|Landas|https://www.mairie-landas.fr
+mairie|84032|527|Caseneuve|https://www.caseneuve.fr
+mairie|16260|243|Pillac|https://pillac.fr
+mairie|71309|1923|Montcenis|https://www.montcenis.fr
+mairie|60429|412|Morangles|https://www.morangles.fr
+mairie|60534|647|Rethondes|https://www.rethondes.fr
+mairie|60184|203|Croutoy|https://www.croutoy.fr
+mairie|57666|7801|Terville|https://www.terville.fr
+mairie|86276|1217|Usson-du-Poitou|https://ussondupoitou.fr
+mairie|59080|2861|Beuvry-la-Forêt|https://www.beuvry-la-foret.fr
+mairie|43224|6097|Sainte-Sigolène|https://www.sainte-sigolene.fr
+mairie|36052|140|Chouday|http://www.chouday.fr
+mairie|37245|2200|Semblançay|https://www.semblancay.com
+epci|67061|0|Communauté de communes - Hanau - La Petite-Pierre|https://www.hanau-lapetitepierre.alsace
+mairie|16400|580|Verteuil-sur-Charente|https://www.verteuil-charente.fr
+epci|89068|0|Communauté de communes - Chablis Villages et Terroirs|https://www.3cvt.fr
+mairie|91457|4268|La Norville|http://www.lanorville91.fr
+mairie|62288|2181|Ecques|http://www.mairie-ecques.fr
+mairie|76720|969|Varengeville-sur-Mer|https://varengeville-sur-mer.fr
+mairie|38173|260|Le Freney-d'Oisans|https://lefreneydoisans.fr
+mairie|56054|4008|Erdeven|http://www.erdeven.fr
+mairie|11202|4562|Leucate|https://www.leucate.fr
+mairie|89385|75|Sennevoy-le-Bas|https://www.sennevoy-le-bas.fr
+mairie|62447|4480|Hesdin-la-Forêt|https://hesdinlaforet.fr
+mairie|34146|4507|Lunel-Viel|http://www.ville-lunelviel.fr
+mairie|43188|469|Saint-Georges-d'Aurac|http://www.saint-georges-d-aurac.fr
+mairie|21370|874|Magny-sur-Tille|https://www.magny-sur-tille.fr
+mairie|24336|491|Prats-de-Carlux|https://www.pratsdecarlux.fr
+epci|36093|0|Communauté de communes - Levroux-Boischaut-Champagne|https://www.ville-levroux.fr
+mairie|60100|110|Brasseuse|https://brasseuse.fr
+mairie|56169|5400|Plouhinec|https://www.plouhinec.com
+mairie|60301|133|Haucourt|http://www.mairie-haucourt.fr
+mairie|35131|4730|L'Hermitage|https://www.ville-lhermitage.fr
+mairie|68274|216|Rimbach-près-Guebwiller|https://www.rimbach.fr
+epci|35257|0|Communauté de communes - Couesnon Marches de Bretagne|https://www.couesnon-marchesdebretagne.fr
+mairie|02706|576|Septmonts|https://septmonts.fr
+mairie|60173|803|Cramoisy|https://www.cramoisy.fr
+mairie|63129|171|Cros|https://cros-la-tartiere.fr
+mairie|13065|3527|Mouriès|https://www.mouries.fr
+mairie|19255|1805|Seilhac|http://www.ville-seilhac.com
+mairie|21520|146|Remilly-en-Montagne|https://ouche-montagne.fr
+mairie|86131|898|Lhommaizé|http://www.lhommaize.fr
+epci|03254|0|Communauté de communes - Saint-Pourçain Sioule Limagne|https://www.comcom-ccspsl.fr
+mairie|11357|211|Saint-Martin-le-Vieil|https://www.saintmartinlevieil.fr
+mairie|28424|1677|Yèvres|http://www.yevres.fr
+mairie|85204|2727|Saint-Christophe-du-Ligneron|http://www.saint-christophe-du-ligneron.fr
+mairie|95436|1693|Mours|https://www.mours.fr
+mairie|34033|2185|Boisseron|https://www.boisseron.fr
+mairie|57453|297|Maxstadt|http://www.maxstadt.fr
+mairie|79129|1757|Fressines|https://fressines.com
+mairie|60570|1637|Saint-Crépin-Ibouvillers|https://stcrepin-ibouvillers.fr
+epci|41232|0|Communauté de communes - La Sologne des Rivières|https://sologne-des-rivieres.fr
+mairie|56050|892|La Croix-Helléan|https://www.lacroixhellean.bzh
+mairie|16415|1045|Vindelle|https://www.vindelle16.fr
+mairie|95323|17854|Jouy-le-Moutier|https://www.jouylemoutier.fr
+mairie|69133|4299|Millery|https://mairie-millery.fr
+mairie|74260|1041|Savigny|https://www.savigny74.fr
+mairie|60369|1895|Longueil-Sainte-Marie|https://www.mairiedelongueilsaintemarie.fr
+mairie|63259|331|Olloix|https://www.olloix.fr
+mairie|60189|949|Cuts|https://cuts.fr
+mairie|16124|579|Écuras|https://www.ecuras.fr
+mairie|24328|1180|Piégut-Pluviers|https://www.piegut-pluviers.fr
+mairie|09295|96|Siguer|https://mairie-siguer.fr
+mairie|89188|200|Girolles|https://girolles.fr
+mairie|11027|805|Barbaira|https://www.mairie-barbaira.fr
+mairie|14055|376|Beaumont-en-Auge|https://www.beaumont-en-auge.com
+mairie|89395|439|Les Sièges|https://www.lessieges.fr
+mairie|19128|271|Margerides|http://www.margerides.fr
+mairie|12161|560|Mouret|https://mouret-aveyron.fr
+mairie|46202|577|Montdoumerc|https://montdoumerc.fr
+epci|72154|0|Communauté de communes - Pays Fléchois|https://www.paysflechois.fr
+mairie|60447|670|Néry|https://nery.fr
+mairie|52121|20827|Chaumont|https://www.ville-chaumont.fr
+mairie|45075|11017|La Chapelle-Saint-Mesmin|https://www.ville-lachapellesaintmesmin.fr
+mairie|60225|844|Étouy|https://www.etouy.fr
+epci|81271|0|Communauté de communes - Tarn Agout|https://www.cc-tarnagout.fr
+epci|74056|0|Communauté de communes - La Vallée de Chamonix Mont-Blanc|https://www.cc-valleedechamonixmontblanc.fr
+mairie|07340|1505|Veyras|https://www.veyras.fr
+mairie|23196|251|Saint-Frion|https://www.saint-frion.fr
+mairie|56207|1197|Saint-Barthélemy|https://saint-barthelemy56.fr
+mairie|86213|2533|Rouillé|https://www.rouille.fr
+mairie|10211|975|Macey|https://macey.fr
+mairie|60540|639|Rivecourt|http://www.rivecourt.fr
+mairie|03157|1053|Magnet|https://magnet03.fr
+mairie|60617|271|Sermaize|https://www.sermaize.fr
+mairie|35204|3911|Nouvoitou|https://www.nouvoitou.fr
+epci|95428|0|Communauté d'agglomération - Plaine Vallée|https://www.agglo-plainevallee.fr
+mairie|06033|13803|Carros|https://www.ville-carros.fr
+mairie|60103|4029|Bresles|https://bresles.fr
+mairie|72161|933|Lhomme|https://www.lhomme-72.fr
+mairie|60309|925|Hénonville|https://www.mairiehenonville.fr
+mairie|38303|664|La Pierre|https://mairie-lapierre.fr
+mairie|30156|8346|Marguerittes|https://marguerittes.fr
+mairie|76041|1331|Les Hauts-de-Caux|https://les-hauts-de-caux.fr
+mairie|67409|1031|Roppenheim|https://www.roppenheim.eu
+mairie|60674|593|Vieux-Moulin|https://vieux-moulin.fr
+mairie|29274|5178|Scaër|https://www.scaer.bzh
+mairie|72241|2939|Montfort-le-Gesnois|http://www.montfort-le-gesnois.fr
+mairie|63344|148|Saint-Gal-sur-Sioule|https://www.saint-gal-sur-sioule.fr
+epci|02810|0|Communauté de communes - Retz en Valois|https://www.cc-retz-en-valois.fr
+mairie|42285|4142|Saint-Romain-le-Puy|https://www.saintromainlepuy.fr
+mairie|24098|3126|Champcevinel|http://www.champcevinel.fr
+mairie|01004|15934|Ambérieu-en-Bugey|https://ville-amberieuenbugey.fr
+epci|97602|0|Communauté d'Agglomération du Grand Nord de Mayotte  CAGNM|https://www.cagnm.yt
+mairie|60196|1080|La Drenne|https://www.ladrenne.fr
+mairie|18039|296|Bué|https://bue-sancerre.fr
+mairie|04178|1286|Saint-Étienne-les-Orgues|https://www.saint-etienne-les-orgues.fr
+mairie|27112|4282|Breteuil|http://www.villedebreteuilsuriton.fr
+mairie|35023|4662|Bédée|https://www.ville-bedee.bzh
+mairie|16093|1543|Chazelles|https://www.chazelles.fr
+mairie|03226|245|Saint-Didier-en-Donjon|https://www.saintdidierendonjon.fr
+mairie|43120|1293|Lempdes-sur-Allagnon|https://lempdes-sur-allagnon.net
+epci|18207|0|Communauté de communes - Fercher Pays Florentais|https://www.ccfercher.fr
+epci|56124|0|Communauté de communes - Oust à Brocéliande Communauté|https://www.oust-broceliande.bzh
+mairie|83054|10014|La Farlède|https://www.lafarlede.fr
+mairie|47142|735|Lauzun|https://www.ville-lauzun.fr
+mairie|34251|517|Saint-Étienne-de-Gourgas|http://www.saint-etienne-de-gourgas.com
+mairie|85143|1063|Mervent|http://www.mervent.fr
+mairie|31248|6585|Labarthe-sur-Lèze|https://labarthesurleze.com
+mairie|72246|188|Prévelles|https://mairie-de-prevelles.com
+mairie|11332|1488|Saint-André-de-Roquelongue|https://www.st-andre-roquelongue.com
+mairie|17140|3199|Dolus-d'Oléron|https://ville-dolus-oleron.fr
+mairie|03067|130|Châtelperron|https://www.chatelperron03.fr
+mairie|89086|4900|Charny Orée de Puisaye|https://www.ccop.fr
+mairie|19156|162|Palazinges|https://palazinges.fr
+mairie|2A288|1893|Sotta|http://www.sotta.fr
+mairie|54339|7820|Malzéville|https://www.villedemalzeville.fr
+mairie|09017|134|Arrien-en-Bethmale|https://arrienenbethmale.fr
+epci|74276|0|Communauté de communes - Montagnes du Giffre|https://www.montagnesdugiffre.fr
+mairie|53146|1902|Martigné-sur-Mayenne|https://www.martigne.com
+mairie|60379|616|Mareuil-la-Motte|https://www.mareuil-la-motte.fr
+mairie|31568|255|Varennes|https://varennes31450.fr
+mairie|35027|1804|Boisgervilly|https://boisgervilly.fr
+mairie|78431|3120|Morainvilliers|https://www.morainvilliers-bures.fr
+mairie|69097|723|Les Haies|https://www.leshaies.fr
+mairie|73116|473|Fontcouverte-la-Toussuire|https://www.fontcouverte-latoussuire.com
+mairie|80013|2204|Airaines|https://airaines.fr
+mairie|85145|999|Monsireigne|https://www.monsireigne.fr
+mairie|28218|15921|Lucé|https://www.xn--luc-dma.fr
+mairie|88366|271|Rainville|https://www.online.mairierainville.fr
+mairie|78030|1963|Auffargis|https://www.mairie-auffargis.com
+mairie|19053|268|Chaveroche|https://chaveroche19.fr
+mairie|74137|4082|Groisy|https://www.groisy.fr
+mairie|14077|828|Blangy-le-Château|https://www.blangy-le-chateau.fr
+mairie|22282|3371|Saint-Cast-le-Guildo|https://villedesaintcastleguildo.fr
+mairie|59088|1775|Bois-Grenier|https://www.mairieboisgrenier.fr
+mairie|11261|719|Moux|https://www.mairie-moux.fr
+mairie|74112|8925|Epagny Metz-Tessy|https://www.epagnymetztessy.fr
+mairie|72024|3796|La Bazoge|https://www.labazoge.fr
+mairie|2A247|11198|Porto-Vecchio|https://www.portivechju.corsica
+mairie|84024|946|Cabrières-d'Aigues|http://www.cabrieresdaigues.com
+epci|45030|0|Communauté de communes - Pithiverais-Gâtinais|https://www.pithiveraisgatinais.fr
+mairie|33449|32910|Saint-Médard-en-Jalles|https://www.saint-medard-en-jalles.fr
+mairie|59238|1685|Flines-lès-Mortagne|https://flines-lez-mortagne.fr
+mairie|29136|1177|Locunolé|https://www.locunole.fr
+mairie|77294|20456|Mitry-Mory|https://www.mitry-mory.fr
+mairie|08327|2249|Nouvion-sur-Meuse|https://www.nouvionsurmeuse.com
+mairie|66025|1182|Bourg-Madame|https://www.bourg-madame.fr
+mairie|35040|3675|Breteil|https://www.breteil.bzh
+mairie|36071|998|Étrechet|https://www.mairie-etrechet.fr
+mairie|68212|518|Mœrnach|https://www.moernach.fr
+mairie|21355|8896|Longvic|https://ville-longvic.fr
+mairie|21263|1708|Fénay|https://www.fenay.fr
+mairie|38193|17515|L'Isle-d'Abeau|https://www.mairie-ida.fr
+mairie|45099|501|Coinces|https://coinces.fr
+mairie|24479|1166|Saint-Pardoux-la-Rivière|https://saint-pardoux-la-riviere.fr
+mairie|67068|281|Buswiller|https://buswiller.hanau-lapetitepierre.alsace
+mairie|41055|2385|Valloire-sur-Cisse|https://valloire-sur-cisse.fr
+mairie|22050|14764|Dinan|https://www.dinan.fr
+mairie|89420|1083|Treigny-Perreuse-Sainte-Colombe|https://www.treigny.fr
+mairie|94055|10977|Ormesson-sur-Marne|https://www.ormesson.fr
+mairie|28263|256|Montigny-sur-Avre|https://www.montigny-sur-avre.fr
+mairie|03019|1649|Beaulon|https://www.beaulon.com
+mairie|35193|2080|Montreuil-le-Gast|https://montreuil-le-gast.bzh
+mairie|27582|1792|Saint-Ouen-du-Tilleul|http://www.saint-ouen-du-tilleul.fr
+mairie|83023|17850|Brignoles|https://www.brignoles.fr
+epci|81257|0|Communauté d'agglomération - Albigeois|https://www.grand-albigeois.fr
+mairie|76305|8916|Gonfreville-l'Orcher|http://www.gonfreville-l-orcher.fr
+mairie|01021|1528|Ars-sur-Formans|https://www.ars-sur-formans.fr
+mairie|76602|604|Saint-Maclou-de-Folleville|https://smfolleville.fr
+mairie|22312|218|Saint-Maden|https://saintmaden.fr
+mairie|27507|3829|Saint-André-de-l'Eure|https://ville-st-andre-eure.fr
+mairie|18081|375|Crosses|https://www.mairie-de-crosses.com
+mairie|60514|251|Prévillers|https://previllers.fr
+mairie|69241|2686|Taluyers|https://www.mairie-taluyers.fr
+mairie|2B353|3215|Ville-di-Pietrabugno|http://www.pietrabugno.com
+epci|78481|0|Communauté d'agglomération - Saint-Germain Boucles de Seine|https://www.saintgermainbouclesdeseine.fr
+mairie|35173|7541|Melesse|https://www.melesse.fr
+mairie|05148|580|Saint-Laurent-du-Cros|https://mairiestlaurentducros.fr
+mairie|19022|224|Benayes|https://benayes.fr
+mairie|84138|9224|Valréas|https://valreas.net
+mairie|76660|799|Sandouville|http://www.sandouville.fr
+mairie|62004|7873|Achicourt|https://achicourt.fr
+mairie|62826|4224|Le Touquet-Paris-Plage|https://lestouquettois.fr
+mairie|05004|1017|Ancelle|https://mairieancelle.fr
+mairie|42163|1088|La Pacaudière|https://www.la-pacaudiere.fr
+mairie|21605|2151|Sennecey-lès-Dijon|https://www.commune-sennecey-les-dijon.fr
+mairie|84014|1130|Beaumont-de-Pertuis|https://beaumontdepertuis.fr
+mairie|60509|12361|Pont-Sainte-Maxence|https://pontsaintemaxence.fr
+epci|54176|0|Communauté de communes - Pays du Sanon|https://www.ccsanon.fr
+mairie|41155|1264|Muides-sur-Loire|https://www.muides.fr
+mairie|60185|1092|Crouy-en-Thelle|https://www.crouyenthelle.fr
+epci|60350|0|Communauté de communes - Pays des Sources|https://www.cc-pays-sources.fr
+mairie|56220|1303|Sainte-Hélène|https://saintehelenesurmer.bzh
+mairie|06003|665|Andon|http://www.ville-andon.com
+epci|2B123|0|Communauté de communes - Fium'Orbu Castellu|https://www.ccfiumorbucastellu.corsica
+mairie|35318|996|Saint-Thual|https://saint-thual.fr
+mairie|91225|3105|Étiolles|https://www.etiolles.fr
+mairie|08403|1900|Sault-lès-Rethel|https://mairie-saultlesrethel.fr
+epci|35188|0|Communauté de communes - Montfort communauté|https://www.montfortcommunaute.bzh
+mairie|21200|1103|Couchey|https://www.mairie-de-couchey.fr
+mairie|27025|941|Autheuil-Authouillet|http://www.autheuil-authouillet.fr
+mairie|34299|8588|Sérignan|https://www.ville-serignan.fr
+mairie|45280|1038|Saint-Gondon|https://saintgondon.fr
+mairie|62755|3353|Saint-Léonard|https://www.ville-stleonard.fr
+mairie|16131|518|Esse|https://esse-16.fr
+mairie|33214|5739|Lacanau|http://www.lacanau.fr
+mairie|78558|350|Saint-Illiers-la-Ville|https://saintillierslaville.fr
+mairie|60700|1218|Warluis|https://www.warluis.fr
+mairie|23266|163|La Villetelle|http://www.lavilletelle.fr
+mairie|84123|1343|Sault|https://mairie-sault-84.fr
+mairie|25220|590|Épeugney|https://epeugney.fr
+mairie|66009|2815|Arles-sur-Tech|http://www.ville-arles-sur-tech.fr
+mairie|03035|192|Le Bouchaud|https://www.lebouchaud.fr
+mairie|78152|1723|Chavenay|http://www.chavenay.fr
+mairie|07297|513|Saint-Sylvestre|https://mairie.st-sylvestre07.fr
+mairie|78334|1603|Lévis-Saint-Nom|http://www.levis-saint-nom.fr
+mairie|37129|1068|Ligré|https://www.ligre37.fr
+mairie|41241|1334|Selles-Saint-Denis|https://www.sellessaintdenis.com
+mairie|60676|741|Ville|https://www.villinfos.fr
+mairie|14209|510|Crouay|https://crouay.fr
+mairie|25482|730|Recologne|https://recologne.fr
+mairie|19055|272|Chirac-Bellevue|https://www.chiracbellevue.com
+mairie|33233|2811|Laruscade|https://www.mairie-laruscade.fr
+mairie|93050|39800|Neuilly-sur-Marne|https://www.neuillysurmarne.fr
+mairie|36032|670|Ceaulmont|http://www.ceaulmont.fr
+mairie|79077|735|Beugnon-Thireuil|https://www.beugnonthireuil.fr
+mairie|62525|10548|Longuenesse|https://www.ville-longuenesse.fr
+mairie|60115|830|Bulles|http://www.mairie-bulles.fr
+mairie|88435|518|Saint-Remy|https://saint-remy-vosges.fr
+mairie|85227|1917|Saint-Hilaire-des-Loges|http://www.st-hilaire-des-loges.fr
+mairie|02095|5605|Bohain-en-Vermandois|https://www.bohainenvermandois.fr
+mairie|72071|5641|Montval-sur-Loir|https://www.montvalsurloir.fr
+mairie|50531|762|Saint-Ovin|https://www.saint-ovin.fr
+mairie|67418|2025|Rountzenheim-Auenheim|https://www.rountzenheim-auenheim.fr
+mairie|74225|16442|Rumilly|https://www.mairie-rumilly74.fr
+mairie|72219|756|Bernay-Neuvy-en-Champagne|https://bernayneuvy.fr
+mairie|60116|2838|Bury|https://mairie-de-bury.fr
+mairie|68289|2519|Ruelisheim|http://ruelisheim.fr
+mairie|60435|506|Morvillers|https://www.morvillers.fr
+mairie|53122|747|Jublains|https://www.jublains.fr
+epci|49283|0|Communauté de communes - Loire Layon Aubance|https://loire-layon-aubance.fr
+mairie|51171|1500|Cormicy|https://www.cormicy.fr
+mairie|07280|968|Saint-Paul-le-Jeune|https://www.mairiedesaintpaullejeune.fr
+mairie|94070|3913|Santeny|http://www.mairie-santeny.fr
+epci|22050|0|Agglomération - Dinan|https://www.dinan-agglomeration.fr
+mairie|64438|553|Ouillon|https://www.mairie-ouillon.fr
+mairie|05009|102|Aspres-lès-Corps|https://aspreslescorps.fr
+mairie|15264|268|Vitrac|https://www.commune-vitrac-cantal.fr
+mairie|86293|4550|Vivonne|http://www.vivonne.fr
+mairie|60367|329|Loconville|https://loconville.com
+mairie|68298|4851|Sainte-Marie-aux-Mines|https://www.saintemarieauxmines.fr
+mairie|86261|2394|Sèvres-Anxaumont|http://www.sevresanxaumont.fr
+epci|60143|0|Communauté de communes - Vexin Thelle|https://www.vexinthelle.fr
+mairie|79057|1440|Brioux-sur-Boutonne|https://brioux-sur-boutonne.fr
+mairie|44114|28534|Orvault|https://www.orvault.fr
+mairie|53271|2671|Villaines-la-Juhel|https://www.villaines-la-juhel.fr
+mairie|42119|359|Leigneux|https://www.leigneux.fr
+mairie|88369|1815|Ramonchamp|https://www.ramonchamp.fr
+mairie|18015|5451|Aubigny-sur-Nère|https://www.aubigny.net
+mairie|01155|142|Évosges|https://evosges.fr
+mairie|66189|5698|Saleilles|https://www.saleilles.fr
+mairie|35331|2571|Talensac|https://www.talensac.fr
+mairie|54549|3536|Varangéville|https://www.varangeville.fr
+mairie|35117|1613|Gaël|https://www.mairie-gael.bzh
+epci|27203|0|Communauté d'agglomération - Seine Normandie Agglomération|https://www.sna27.fr
+mairie|76285|554|Fresne-le-Plan|https://fresneleplan.fr
+mairie|25160|777|Les Combes|https://www.lescombes.fr
+mairie|60142|3084|La Chapelle-en-Serval|http://la-chapelle-en-serval.fr
+mairie|38422|5587|Saint-Martin-d'Uriage|http://mairie.saintmartinduriage.fr
+mairie|79290|949|Saint-Pompain|https://www.saint-pompain.fr
+mairie|37205|1403|Saché|https://www.sache.fr
+mairie|21374|171|Maligny|https://maligny21.fr
+mairie|60481|572|Orrouy|https://orrouy.fr
+mairie|79270|7595|Saint-Maixent-l'École|https://www.saint-maixent-lecole.fr
+epci|62447|0|Communauté de communes - 7 Vallées|https://7vallees.fr
+mairie|69170|1170|Rontalon|http://www.rontalon.fr
+mairie|77018|6980|Bailly-Romainvilliers|https://www.bailly-romainvilliers.fr
+mairie|77268|9060|Magny-le-Hongre|http://www.magnylehongre.fr
+mairie|69094|6472|Grézieu-la-Varenne|https://www.grezieulavarenne.fr
+mairie|03137|280|Langy|https://www.langy.label-destination.com
+mairie|68232|525|Neuwiller|https://www.neuwiller.fr
+epci|77182|0|Communauté de communes - Deux Morin|https://www.cc2morin.fr
+mairie|33540|2838|Vendays-Montalivet|https://www.vendays-montalivet.fr
+mairie|71414|435|Saint-Forgeot|https://www.mairie-saint-forgeot.fr
+mairie|83009|8267|Bandol|https://www.bandol.fr
+mairie|86111|1709|Ingrandes|https://www.ingrandes-sur-vienne.fr
+mairie|04025|384|Beauvezer|https://www.beauvezer.fr
+mairie|03253|371|Saint-Pourçain-sur-Besbre|https://www.saintpourcainsurbesbre.fr
+mairie|41145|793|Monthou-sur-Bièvre|http://www.monthou-sur-bievre.fr
+epci|54585|0|Communauté de communes - Meurthe Mortagne Moselle|http://www.cc3m.fr
+mairie|84146|507|Villedieu|https://www.villedieu-vaucluse.fr
+mairie|91421|24022|Montgeron|https://www.montgeron.fr
+mairie|37217|1579|Saint-Étienne-de-Chigny|https://www.saintetiennedechigny.fr
+mairie|28373|3045|Senonches|https://www.senonches.fr
+mairie|21059|918|Bellefond|https://mairie-bellefond21.fr
+mairie|58303|9146|Varennes-Vauzelles|https://www.ville-varennes-vauzelles.fr
+mairie|09261|6008|Saint-Girons|https://www.ville-st-girons.fr
+mairie|47174|745|Moncrabeau|https://www.mairie-moncrabeau.fr
+mairie|67371|586|La Petite-Pierre|https://la-petite-pierre.fr
+mairie|44157|1782|Saint-Étienne-de-Mer-Morte|https://www.saintetiennedemermorte.fr
+mairie|38253|1910|Les Deux Alpes|https://www.mairie2alpes.fr
+mairie|47101|1293|Fourques-sur-Garonne|https://www.fourquessurgaronne.fr
+mairie|35326|2592|Sens-de-Bretagne|https://www.sens-de-bretagne.fr
+mairie|87024|869|Bujaleuf|https://www.bujaleuf.fr
+mairie|31460|4280|Roquettes|https://www.roquettes.fr
+mairie|01427|7013|Trévoux|https://www.mairie-trevoux.fr
+mairie|33239|504|Lerm-et-Musset|https://lermetmusset.fr
+epci|63178|0|Communauté d'agglomération - Agglo Pays d'Issoire (API)|https://www.capissoire.fr
+mairie|26368|443|Vercheny|https://www.vercheny.fr
+mairie|11433|979|Villeneuve-Minervois|https://www.villeneuve-minervois.com
+epci|21107|0|Communauté de communes - Norge et Tille|https://www.norgeettille.fr
+mairie|22294|307|Saint-Gilles-Pligeaux|https://www.saintgillespligeaux.com
+mairie|33139|89|Coutures|https://coutures-sur-drot.fr
+mairie|77168|2186|Égreville|http://www.egreville.fr
+epci|44036|0|Communauté de communes - Châteaubriant Derval|https://www.cc-chateaubriant-derval.fr
+mairie|43135|1784|Le Monastier-sur-Gazeille|https://lemonastiersurgazeille.fr
+mairie|01202|7411|Lagnieu|https://www.lagnieu.fr
+mairie|21390|5433|Marsannay-la-Côte|https://www.ville-marsannay-la-cote.fr
+mairie|31171|273|Espanès|http://www.espanes.fr
+mairie|81019|151|Assac|https://assac.fr
+mairie|41085|1093|La Ferté-Saint-Cyr|https://www.lafertesaintcyr.fr
+mairie|60345|196|Lamécourt|https://lamecourt.fr
+mairie|89346|3151|Saint-Georges-sur-Baulche|https://www.saint-georges-sur-baulche.fr
+mairie|16015|41908|Angoulême|https://www.angouleme.fr
+mairie|63124|19951|Cournon-d'Auvergne|https://www.cournon-auvergne.fr
+mairie|11111|936|Cruscades|https://cruscades.fr
+mairie|77517|2132|Villevaudé|https://www.villevaude.fr
+mairie|24356|1678|Rouffignac-Saint-Cernin-de-Reilhac|http://www.rouffignac-perigordnoir.fr
+mairie|71371|1570|La Roche-Vineuse|https://www.larochevineuse-mairie.fr
+mairie|34114|6651|Gignac|http://www.ville-gignac.fr
+epci|22113|0|Communauté - Lannion - Trégor|https://www.lannion-tregor.com
+mairie|03236|3579|Saint-Germain-des-Fossés|https://www.ville-saint-germain.com
+mairie|66023|951|Bouleternère|https://www.bouleternere.fr
+mairie|35308|4492|Mesnil-Roc'h|https://mesnilroch.bzh
+mairie|48178|274|Saint-Privat-de-Vallongue|https://stprivatdevallongue.fr
+mairie|78146|30598|Chatou|https://www.chatou.fr
+epci|85047|0|Communauté de communes - Challans Gois communauté|https://www.challansgois.fr
+mairie|65029|501|Arras-en-Lavedan|http://www.arrasenlavedan.fr
+mairie|60134|2649|Cauffry|https://mairiecauffry.fr
+epci|12300|0|Communauté de communes - Ouest Aveyron Communauté|https://www.ouestaveyron.fr
+mairie|60068|3111|Béthisy-Saint-Pierre|https://www.bethisysaintpierre.fr
+mairie|86120|1214|Lathus-Saint-Rémy|https://www.lathus-saint-remy.fr
+mairie|60628|1225|Therdonne|https://mairietherdonne.fr
+mairie|66225|1976|Villelongue-dels-Monts|http://www.villelongue-dels-monts.com
+mairie|12092|515|Durenque|https://durenque.fr
+mairie|17205|381|Loire-les-Marais|https://loire-les-marais.fr
+mairie|87193|59|Surdoux|https://www.commune-surdoux.fr
+mairie|34106|194|Fozières|https://fozieres.fr
+mairie|23197|355|Saint-Georges-la-Pouge|https://www.saint-georges-la-pouge.fr
+mairie|77088|2170|La Chapelle-la-Reine|https://www.lachapellelareine.fr
+mairie|42198|912|Saint-Alban-les-Eaux|https://www.saintalbanleseaux.fr
+mairie|72068|1370|La Chartre-sur-le-Loir|http://www.lachartresurleloir.fr
+mairie|26308|171|Saint-Julien-en-Quint|https://www.saint-julien-en-quint.fr
+mairie|66003|3529|Amélie-les-Bains-Palalda|https://www.mairie-amelie.com
+mairie|46035|185|Boussac|https://www.mairie-boussac46.fr
+mairie|33433|10027|Saint-Loubès|https://www.saint-loubes.fr
+mairie|94003|22200|Arcueil|https://www.arcueil.fr
+mairie|78506|808|Prunay-en-Yvelines|https://prunay-en-yvelines.fr
+mairie|41220|4236|Saint-Laurent-Nouan|https://www.stlaurentnouan.fr
+mairie|30069|537|Carnas|http://www.carnas.fr
+mairie|97229|19478|Schœlcher|https://www.mairie-schoelcher.fr
+mairie|59004|1338|Aix-en-Pévèle|https://www.aixenpevele.fr
+mairie|33252|957|Loupes|https://www.loupes.fr
+mairie|2B305|3056|San-Martino-di-Lota|https://www.san-martino-di-lota.fr
+mairie|43091|321|Les Estables|https://www.lesestables.fr
+mairie|42186|15242|Rive-de-Gier|https://www.rivedegier.fr
+mairie|60010|1805|Amblainville|https://www.amblainville.fr
+mairie|22147|3139|Merdrignac|https://www.mairie-merdrignac.fr
+mairie|25410|1303|Morre|http://morre-village.fr
+mairie|26291|82|Saint-Andéol|https://www.st-andeol26.fr
+mairie|21231|161830|Dijon|https://www.dijon.fr
+mairie|50639|3903|Villedieu-les-Poêles-Rouffigny|https://www.villedieu-les-poeles.fr
+mairie|19028|2483|Bort-les-Orgues|http://www.bort-les-orgues.com
+mairie|45036|860|Boismorand|https://www.boismorand.fr
+mairie|60547|622|Rosoy|http://rosoy60.fr
+epci|42094|0|Communauté de communes - Forez Est|https://www.forez-est.fr
+epci|87011|0|Communauté de communes - Haut Limousin en Marche|https://hautlimousinenmarche.fr
+mairie|2B074|384|Casanova|https://www.mairie-casanova.corsica
+mairie|16003|891|Agris|https://www.agris.fr
+mairie|60232|435|Ferrières|https://www.ferrieres60.fr
+mairie|60550|227|Rothois|https://www.rothois.fr
+mairie|68229|164|Murbach|https://www.murbach.fr
+mairie|22250|1002|Pontrieux|https://www.pontrieux.bzh
+mairie|06152|11939|Valbonne|https://www.ville-valbonne.fr
+mairie|09303|340|Surba|https://surba.fr
+mairie|17192|878|Jarnac-Champagne|https://jarnac-champagne.fr
+mairie|33437|2165|Saint-Magne-de-Castillon|http://www.saintmagnedecastillon.fr
+mairie|74172|1528|Maxilly-sur-Léman|http://www.maxilly-sur-leman.fr
+epci|40088|0|Communauté d'agglomération - Grand Dax|https://www.grand-dax.fr
+epci|30210|0|Communauté de communes - Piémont Cévenol|https://www.piemont-cevenol.fr
+mairie|67247|1022|Kolbsheim|https://kolbsheim.fr
+epci|66049|0|Communauté de communes - Vallespir|https://www.vallespir.com
+epci|02173|0|Communauté d'agglomération - Chauny Tergnier La Fère|https://ctlf.fr
+mairie|2B283|736|Solaro|https://www.solaro.fr
+mairie|16406|821|Moulins-sur-Tardoire|https://www.moulins-sur-tardoire.fr
+mairie|39297|1139|Longchaumois|https://longchaumois.fr
+mairie|03055|938|La Chapelaude|https://www.lachapelaude03.fr
+mairie|36063|7600|Déols|https://www.deols.fr
+mairie|54357|10090|Maxéville|https://maxeville.fr
+mairie|41045|1096|Chaumont-sur-Loire|https://chaumontsurloire.fr
+mairie|37177|712|Orbigny|https://www.orbigny.fr
+mairie|67110|1101|Durrenbach|https://durrenbach.fr
+mairie|42178|918|Pradines|https://pradines-loire.fr
+mairie|12007|184|Ambeyrac|https://mairieambeyrac.fr
+mairie|30334|8519|Uzès|https://www.uzes.fr
+mairie|42059|5543|Chazelles-sur-Lyon|https://www.chazelles-sur-lyon.fr
+mairie|57574|524|Basse-Rentgen|http://www.basse-rentgen.com
+mairie|77086|1400|La Chapelle-Gauthier|http://www.lachapellegauthier77.fr
+mairie|16090|3550|Châteauneuf-sur-Charente|https://www.chateauneufsurcharente.fr
+mairie|30046|991|Boucoiran-et-Nozières|http://www.boucoiranetnozieres.fr
+mairie|42095|17060|Firminy|https://www.ville-firminy.fr
+mairie|18206|1581|Saint-Éloy-de-Gy|https://www.saint-eloy-de-gy.fr
+mairie|22272|2169|Saint-Agathon|http://www.ville-saintagathon.fr
+mairie|34243|1766|Saint-Bauzille-de-Putois|https://www.saintbauzilledeputois.fr
+mairie|38406|165|Saint-Julien-de-l'Herms|https://mairie-st-juliendelherms.com
+mairie|54265|2066|Houdemont|https://www.houdemont.fr
+mairie|18241|1269|Sancerre|https://ville-sancerre.com
+mairie|18110|958|Herry|https://herry.fr
+mairie|60567|1174|Saint-Aubin-en-Bray|https://www.saintaubinenbray.fr
+mairie|2A271|3278|Sarrola-Carcopino|https://www.sarrola-carcopino.com
+mairie|73156|354|Meyrieux-Trouet|http://www.meyrieux-trouet.fr
+mairie|08026|306|Aubigny-les-Pothées|http://www.aubignylespothees.com
+mairie|33321|2195|Peujard|http://peujard.com
+epci|28134|0|Communauté d'agglomération - Pays de Dreux|https://www.dreux-agglomeration.fr
+mairie|05047|151|Éourres|https://eourres.fr
+mairie|60426|239|Montreuil-sur-Thérain|https://montreuil-therain.fr
+mairie|24513|307|Saint-Vincent-sur-l'Isle|https://saintvincentsurlisle.fr
+mairie|53140|4344|Louverné|https://www.louverne.fr
+mairie|42305|7133|La Talaudière|https://www.mairie-la-talaudiere.fr
+mairie|34266|531|Saint-Jean-de-Cuculles|http://www.saint-jean-de-cuculles.fr
+mairie|14492|306|Pennedepie|https://www.mairiepennedepie.fr
+mairie|50260|1674|Juvigny les Vallées|https://www.juvigny-les-vallees.fr
+mairie|27422|861|Muids|https://muids.fr
+mairie|40088|22109|Dax|https://www.dax.fr
+mairie|55351|2052|Montmédy|https://www.montmedy.fr
+mairie|27543|880|Saint-Georges-Motel|http://www.mairiesaintgeorgesmotel.fr
+mairie|51413|884|Oiry|http://www.oiry.fr
+mairie|11404|962|Ventenac-Cabardès|https://mairie-ventenac-cabardes.fr
+mairie|85081|4625|Dompierre-sur-Yon|https://www.dompierre-sur-yon.fr
+mairie|2A098|737|Coti-Chiavari|http://www.coti-chiavari.corsica
+mairie|32208|3670|Lectoure|https://lectoure.fr
+mairie|36128|1624|Montierchaume|https://www.montierchaume.fr
+mairie|12177|1026|Palmas d'Aveyron|https://palmasdaveyron.fr
+mairie|13105|6925|Sénas|https://www.senas.fr
+mairie|45284|23147|Saint-Jean-de-Braye|https://www.saintjeandebraye.fr
+mairie|03091|428|Créchy|https://www.crechy.fr
+mairie|68072|1385|Dietwiller|https://www.mairie-dietwiller.fr
+mairie|03149|397|Louchy-Montfand|https://louchy-montfand.fr
+mairie|77467|208|La Tombe|https://www.latombe77.fr
+mairie|69117|3181|Lissieu|http://www.lissieu.fr
+mairie|92047|1752|Marnes-la-Coquette|https://www.marnes-la-coquette.fr
+mairie|73182|2311|Mouxy|https://www.mouxy.fr
+mairie|27511|759|Saint-Aubin-d'Écrosville|http://www.saintaubindecrosville.fr
+mairie|2B261|530|Rogliano|https://www.commune-rogliano.fr
+mairie|22319|447|Saint-Michel-en-Grève|https://saintmichelengreve.com
+mairie|67044|251|Bischholtz|https://bischholtz.hanau-lapetitepierre.alsace
+mairie|11086|875|Caves|https://www.mairie-caves.fr
+mairie|26164|57|Lesches-en-Diois|https://lesches-en-diois.fr
+mairie|26139|2428|Génissieux|http://www.genissieux.fr
+mairie|35037|6391|Bréal-sous-Montfort|https://www.brealsousmontfort.fr
+mairie|67039|535|Bilwisheim|https://www.bilwisheim.fr
+mairie|60575|3505|Sainte-Geneviève|http://www.saintegenevieveoise.fr
+mairie|03014|144|Avrilly|https://www.avrilly03.fr
+mairie|03034|507|Boucé|https://www.bouce03.fr
+mairie|16046|1013|Coteaux-du-Blanzacais|https://www.coteauxdublanzacais.fr
+mairie|59638|1338|Wannehain|https://www.wannehain.fr
+mairie|60665|2758|Venette|https://www.venette.fr
+mairie|37012|534|Avon-les-Roches|https://www.avon-les-roches.com
+epci|56260|0|Communauté d'agglomération - Golfe du Morbihan Vannes agglomération|https://www.golfedumorbihan-vannesagglomeration.bzh
+mairie|60308|463|Hémévillers|https://www.hemevillers.fr
+mairie|10246|247|Montceaux-lès-Vaudes|https://mairiemontceauxlesvaudes.fr
+mairie|51326|1074|Livry-Louvercy|https://www.livrylouvercy.fr
+mairie|77022|1261|Barbizon|http://www.barbizon.fr
+mairie|03102|2959|Dompierre-sur-Besbre|https://www.dompierre-sur-besbre.fr
+mairie|64430|10881|Orthez|http://www.mairie-orthez.fr
+mairie|77042|3346|Boissy-le-Châtel|https://www.boissy-le-chatel.com
+mairie|37242|1541|Savigny-en-Véron|https://mairie-savignyenveron.fr
+mairie|36241|2583|Villedieu-sur-Indre|https://www.villedieu-sur-indre.fr
+mairie|60487|313|Parnes|https://parnes.fr
+mairie|46064|921|Catus|http://www.catus.fr
+mairie|03071|268|Chavroches|https://www.chavroches.fr
+mairie|43213|2358|Saint-Pal-de-Mons|http://www.mairie-saintpaldemons.fr
+mairie|83124|2941|Seillans|https://www.seillans.fr
+mairie|65262|379|Larreule|http://www.larreule.fr
+mairie|09049|173|Bénac|https://www.commune-benac.fr
+mairie|17414|5677|Saint-Xandre|http://www.saint-xandre.fr
+mairie|65133|220|Castéra-Lou|https://castera-lou.com
+mairie|97106|6127|Bouillante|https://www.ville-bouillante.fr
+mairie|54328|5843|Ludres|https://www.ludres.com
+epci|83071|0|Communauté de communes - Méditerranée Porte des Maures|https://www.ccmpm.fr
+mairie|34199|7797|Pézenas|https://www.ville-pezenas.fr
+epci|23089|0|Communauté de communes - Portes de la Creuse en Marche|https://www.portesdelacreuseenmarche.fr
+mairie|60424|294|Montmartin|https://www.commune-montmartin.fr
+mairie|25284|5873|Grand-Charmont|https://www.grand-charmont.com
+mairie|33316|923|Pellegrue|https://www.pellegrue.com
+mairie|45068|12677|Châlette-sur-Loing|https://ville-chalette.com
+mairie|54427|90|Pierre-Percée|https://pierre-percee-54.fr
+mairie|60513|3332|Précy-sur-Oise|https://precy.fr
+mairie|77132|3066|Coupvray|https://www.coupvray.fr
+mairie|51291|1419|Hermonville|https://hermonville.fr
+mairie|16330|832|Saint-Laurent-de-Cognac|https://saintlaurentdecognac.fr
+mairie|37186|1214|Pont-de-Ruan|https://www.villepontderuan.fr
+mairie|51058|5039|Bezannes|https://www.bezannes.fr
+mairie|60078|125|Blincourt|http://www.blincourt.fr
+mairie|54391|1602|Moutiers|https://www.moutiers54.fr
+mairie|60099|174|Braisnes-sur-Aronde|https://www.mairie-braisnes-sur-aronde.fr
+mairie|65314|198|Monfaucon|https://www.monfaucon65.fr
+mairie|66227|4470|Villeneuve-de-la-Raho|https://www.villeneuvedelaraho.fr
+mairie|89125|900|Courson-les-Carrières|https://www.coursonlescarrieres.fr
+epci|24551|0|Communauté de communes - Périgord Limousin|https://www.perigord-limousin.fr
+mairie|64112|428|Bérenx|https://mairie-berenx.fr
+mairie|24269|628|Mialet|https://www.miallet.fr
+mairie|14365|2486|Lion-sur-Mer|https://www.lionsurmer.com
+mairie|05118|1354|Val Buëch-Méouge|https://mairie-vbm.fr
+mairie|59259|505|Ghissignies|https://www.ghissignies.fr
+mairie|06127|1337|Saint-Martin-Vésubie|https://www.saintmartinvesubie.fr
+mairie|64129|14384|Billère|https://www.billere.fr
+mairie|31463|250|Roumens|https://www.mairie-roumens.fr
+mairie|93032|42313|Gagny|https://www.gagny.fr
+mairie|64536|898|Thèze|https://www.theze64.fr
+mairie|60498|521|Le Plessier-sur-Saint-Just|https://www.leplessiersursaintjust.fr
+mairie|46209|180|Nadaillac-de-Rouge|http://www.nadaillac-de-rouge.fr
+mairie|31291|9945|Léguevin|https://www.ville-leguevin.fr
+mairie|29210|2916|Plouvorn|https://plouvorn.com
+mairie|84027|2493|Caderousse|https://www.caderousse.fr
+mairie|60552|254|Rouville|https://www.rouville60.fr
+mairie|67333|299|Niedersoultzbach|https://niedersoultzbach.hanau-lapetitepierre.alsace
+epci|43200|0|Communauté de communes - Mézenc Loire Meygal|https://www.mezencloiremeygal.fr
+mairie|89118|783|Coulanges-la-Vineuse|https://www.coulangeslavineuse.fr
+mairie|11392|292|Tournissan|http://www.tournissan.com
+mairie|67373|329|Pfalzweyer|https://pfalzweyer.hanau-lapetitepierre.alsace
+mairie|59029|1599|Auchy-lez-Orchies|https://www.auchy.fr
+mairie|78586|52763|Sartrouville|https://www.sartrouville.fr
+mairie|81083|258|Durfort|https://www.durfort-village.com
+mairie|19031|47095|Brive-la-Gaillarde|https://www.brive.fr
+mairie|45176|450|Juranville|https://www.pithiveraisgatinais.fr
+mairie|35032|4804|Bourgbarré|https://www.bourgbarre.fr
+mairie|14117|3725|Cabourg|https://www.cabourg.fr
+mairie|60531|1928|Remy|https://www.remy60.fr
+mairie|23092|625|Glénic|http://www.glenic.fr
+mairie|44187|4894|Saint-Père-en-Retz|http://www.saintpereenretz.fr
+epci|91223|0|Communauté d'agglomération - Étampois Sud-Essonne|https://www.caese.fr
+epci|68287|0|Communauté de communes - Pays de Rouffach Vignobles et Châteaux|https://www.cc-paysderouffach-vignobles-chateaux.fr
+mairie|60065|1564|Berthecourt|http://www.ville-berthecourt.fr
+mairie|67191|1829|Herbitzheim|https://www.herbitzheim.fr
+mairie|95205|7202|Écouen|https://www.ecouen.fr
+mairie|19235|232|Saint-Paul|http://saintpaul19.fr
+mairie|78481|16059|Le Pecq|https://www.ville-lepecq.fr
+mairie|03110|995|Espinasse-Vozelle|https://www.espinasse-vozelle.fr
+mairie|23139|558|Moutier-Malcard|https://www.moutiermalcard.com
+mairie|62261|5129|Cucq|https://www.cucq.fr
+mairie|06073|642|Isola|https://www.mairieisola.com
+mairie|13031|4133|La Destrousse|http://www.ladestrousse.fr
+mairie|03101|8622|Domérat|https://www.domerat.fr
+mairie|60433|958|Mortefontaine-en-Thelle|https://www.mortefontaine-en-thelle.fr
+mairie|79200|249|Pamplie|https://www.mairie-pamplie.fr
+mairie|55291|3677|Ligny-en-Barrois|https://www.lignyenbarrois.com
+mairie|35278|9957|Saint-Grégoire|https://www.saint-gregoire.fr
+mairie|38130|4873|La Côte-Saint-André|http://www.lacotesaintandre.fr
+mairie|66208|2126|Théza|https://www.villetheza.fr
+mairie|23193|2566|Sainte-Feyre|https://www.saintefeyre.fr
+mairie|78297|29778|Guyancourt|https://www.ville-guyancourt.fr
+epci|68112|0|Communauté de communes - La région de Guebwiller|https://www.cc-guebwiller.fr
+mairie|34096|548|Faugères|http://www.faugeres34.fr
+mairie|21270|232|Flavignerot|https://www.flavignerot.fr
+mairie|26304|218|Saint-Ferréol-Trente-Pas|https://www.saint-ferreol-trente-pas.fr
+mairie|59094|6931|Bourbourg|https://www.bourbourg.fr
+mairie|16070|1589|Chabanais|http://www.chabanais.fr
+mairie|01249|10395|Miribel|https://www.miribel.fr
+epci|76259|0|Communauté d'agglomération - Fécamp Caux Littoral|https://www.agglo-fecampcauxlittoral.fr
+mairie|06117|1397|Saint-Blaise|http://www.mairie-saint-blaise06.fr
+mairie|60383|531|Margny-sur-Matz|https://www.margnysurmatz.fr
+mairie|38107|1729|Chonas-l'Amballan|https://www.mairie-chonaslamballan.fr
+epci|44184|0|Communauté d'agglomération - La région Nazairienne et de l'Estuaire (CARENE)|https://www.saintnazaireagglo.fr
+mairie|78321|6039|Jouars-Pontchartrain|http://www.jouars-pontchartrain.fr
+mairie|45278|1054|Sainte-Geneviève-des-Bois|http://saintegenevievedesbois.fr
+mairie|43256|341|Venteuges|https://venteuges.fr
+mairie|56083|15910|Hennebont|https://www.hennebont.bzh
+mairie|18020|845|Bannay|https://mairie-bannay18.fr
+mairie|42266|655|Saint-Nizier-de-Fornas|http://saint-nizier-de-fornas.fr
+mairie|24466|336|Saint-Michel-de-Montaigne|https://saintmicheldemontaigne.fr
+mairie|37130|2105|Ligueil|https://www.ville-ligueil.fr
+mairie|56184|8133|Questembert|https://www.questembert.bzh
+mairie|69026|533|Le Breuil|https://lebreuil69.fr
+mairie|31169|6924|Escalquens|https://www.escalquens.fr
+mairie|60024|832|Arsy|https://arsy.fr
+mairie|27672|306|Vascœuil|https://vascoeuil.com
+mairie|41262|1140|Tour-en-Sologne|https://www.tourensologne.fr
+mairie|54379|93|Mont-l'Étroit|http://www.montletroit.fr
+mairie|64116|255|Bescat|https://bescat.fr
+mairie|21018|51|Arcey|http://www.ouche-montagne.fr
+mairie|93010|50595|Bondy|https://www.ville-bondy.fr
+mairie|02243|3049|Crouy|https://www.crouy.fr
+epci|40192|0|Agglomération - Mont-de-Marsan|http://www.montdemarsan-agglo.fr
+mairie|85238|3550|Saint-Laurent-sur-Sèvre|http://www.saintlaurentsursevre.fr
+mairie|22071|701|Guitté|https://guitte.fr
+mairie|66206|95|Le Tech|https://www.le-tech-village.fr
+mairie|2B058|305|Canari|http://www.canarivillage.com
+mairie|41071|507|Crouy-sur-Cosson|https://www.crouysurcosson.fr
+mairie|26113|4844|Die|https://www.mairie-die.fr
+mairie|29135|4075|Loctudy|https://www.loctudy.fr
+mairie|11441|2662|Vinassan|https://vinassan.fr
+mairie|67106|5388|Drusenheim|https://www.drusenheim.fr
+mairie|01357|507|Saint-Germain-de-Joux|https://saintgermaindejoux.fr
+mairie|60491|1877|Pierrefonds|http://www.mairie-pierrefonds.fr
+mairie|22119|608|Lanvellec|https://www.lanvellec.fr
+mairie|60651|1941|Ully-Saint-Georges|https://www.ullysaintgeorges.fr
+mairie|60256|1326|Montchevreuil|https://mairie-montchevreuil.fr
+mairie|78575|7747|Saint-Rémy-lès-Chevreuse|http://www.ville-st-remy-chevreuse.fr
+mairie|45271|962|Saint-Brisson-sur-Loire|https://www.saintbrissonsurloire.fr
+mairie|34230|150|Les Rives|https://les-rives.fr
+mairie|67490|623|Thanvillé|https://thanville.fr
+mairie|60434|220|Mortemer|https://www.commune-mortemer.fr
+mairie|49214|7808|Montreuil-Juigné|https://www.ville-montreuil-juigne.fr
+mairie|69139|1400|Montrottier|https://montrottier.fr
+mairie|34227|2612|Restinclières|https://restinclieres.com
+mairie|38160|2285|Eyzin-Pinet|https://www.eyzin-pinet.fr
+mairie|24519|428|Sarlande|https://mairiesarlande.fr
+mairie|11052|365|Brousses-et-Villaret|https://www.brousses-et-villaret.fr
+mairie|01273|1794|Neuville-sur-Ain|https://www.neuvillesurain.fr
+mairie|64216|1223|Espoey|https://espoey.fr
+mairie|22188|1123|Plerneuf|https://www.plerneuf.fr
+mairie|03122|235|Gipcy|https://www.gipcy.fr
+mairie|30258|14734|Saint-Gilles|https://saint-gilles.fr
+mairie|69085|1597|Fleurieu-sur-Saône|http://www.mairie-fleurieusursaone.fr
+mairie|37213|1067|Saint-Christophe-sur-le-Nais|http://www.mairie-saintchristophesurlenais.fr
+mairie|66190|3965|Salses-le-Château|https://www.salses-le-chateau.fr
+mairie|60365|423|Lihus|https://www.lihus.fr
+mairie|37092|649|Crotelles|https://crotelles.fr
+mairie|18091|256|Farges-Allichamps|https://farges-allichamps.fr
+mairie|01320|3956|Replonges|https://www.replonges.fr
+mairie|71522|1750|Simandre|https://www.simandre.fr
+mairie|31118|7003|Castelnau-d'Estrétefonds|http://www.castelnau-estretefonds.fr
+mairie|73069|966|Chamoux-sur-Gelon|https://chamoux-sur-gelon.fr
+mairie|83104|4223|Rians|https://www.ville-rians.fr
+mairie|60494|1786|Plailly|https://www.plailly.fr
+mairie|67131|5878|Eschau|https://www.eschau.fr
+mairie|28141|311|Ermenonville-la-Grande|http://www.ermenonville-la-grande.fr
+epci|72231|0|Communauté de communes - Sud Est du Pays Manceau|https://www.cc-sudestmanceau.fr
+mairie|35240|9839|Le Rheu|https://www.lerheu.fr
+mairie|59551|1704|Saméon|https://www.mairie-sameon.fr
+mairie|60212|1603|Ercuis|http://www.ercuis-village.net
+mairie|67421|826|Saales|https://saales.fr
+mairie|81280|259|Le Ségur|https://lesegur.fr
+mairie|79355|3566|Vouillé|https://www.vouille.fr
+epci|41136|0|Communauté de communes - Beauce Val de Loire|https://www.beaucevaldeloire.fr
+mairie|24255|588|Marquay|https://www.marquayenperigord.fr
+mairie|04090|196|Le Fugeret|http://www.lefugeret.com
+mairie|41295|8064|Vineuil|https://www.vineuil41.fr
+mairie|60288|478|Grémévillers|https://www.gremevillers.fr
+mairie|16224|730|Montmérac|https://www.montmerac.fr
+mairie|35277|377|Saint-Gonlay|https://www.saintgonlay.bzh
+mairie|21452|3588|Neuilly-Crimolois|https://www.neuilly-crimolois.fr
+mairie|16420|244|Voulgézac|https://voulgezac16.fr
+mairie|02456|311|Manicamp|https://manicamp.fr
+mairie|74220|8464|Reignier-Ésery|https://www.reignier-esery.com
+mairie|71074|569|Chaintré|https://www.chaintre.fr
+mairie|83016|10219|Le Beausset|https://www.ville-lebeausset.fr
+mairie|60652|941|Valdampierre|https://www.valdampierre.fr
+mairie|36230|1994|Vatan|https://www.vatan.fr
+mairie|23090|398|Gentioux-Pigerolles|https://gentioux-pigerolles.fr
+mairie|73019|959|Argentine|https://www.argentine-savoie.fr
+mairie|31526|8511|La Salvetat-Saint-Gilles|http://www.lasalvetat31.com
+mairie|85095|2208|Froidfond|https://www.froidfond.fr
+mairie|60291|1749|Guiscard|https://www.guiscard.fr
+mairie|78643|9699|Vernouillet|https://www.mairie-vernouillet.fr
+mairie|74311|4681|Viuz-en-Sallaz|https://www.viuz-en-sallaz.fr
+mairie|24286|511|Montagrier|https://montagrier.fr
+mairie|60203|412|Duvy|https://duvy.fr
+mairie|68334|7762|Thann|https://www.ville-thann.fr
+mairie|76618|9513|Petit-Caux|https://www.petitcaux.fr
+mairie|40217|7586|Parentis-en-Born|https://www.parentis.fr
+mairie|22127|1623|Lézardrieux|https://www.mairie-lezardrieux.fr
+mairie|59431|7764|Nieppe|http://www.nieppe.fr
+mairie|22069|215|Guenroc|https://www.guenroc.fr
+epci|33005|0|Communauté d'agglomération - Bassin d'Arcachon Nord|https://coban-atlantique.fr
+mairie|84081|9019|Morières-lès-Avignon|https://www.ville-moriereslesavignon.fr
+mairie|69263|922|Villechenève|https://www.villecheneve.com
+mairie|67454|366|Schœnbourg|https://schoenbourg.hanau-lapetitepierre.alsace
+mairie|05029|964|Chabottes|http://chabottes.fr
+mairie|39220|392|Falletans|https://www.falletans.fr
+mairie|43240|270|Solignac-sous-Roche|https://solignacsousroche.fr
+mairie|16153|1195|Mainxe-Gondeville|http://www.commune-de-mainxe-gondeville.fr
+mairie|25541|371|Septfontaines|http://www.septfontaines.fr
+mairie|60411|765|Monneville|https://monneville.fr
+mairie|42332|5172|Villerest|https://www.villerest.fr
+mairie|16223|2000|Montbron|http://www.montbron.fr
+mairie|41276|2584|Villebarou|http://www.villebarou.fr
+mairie|77326|6350|Nandy|https://www.nandy.fr
+mairie|59646|20726|Wasquehal|https://www.ville-wasquehal.fr
+mairie|35059|4738|La Chapelle-des-Fougeretz|https://www.lachapelledesfougeretz.bzh
+mairie|60247|143|Fouilleuse|https://fouilleuse.fr
+mairie|76484|12317|Oissel-sur-Seine|https://www.ville-oissel.fr
+mairie|41148|1293|Montlivault|https://www.montlivault.fr
+mairie|70541|206|Velorcey|https://www.velorcey.fr
+mairie|61339|2093|Putanges-le-Lac|https://www.putangeslelac.fr
+mairie|23247|1718|Saint-Vaury|http://www.saint-vaury.fr
+mairie|24534|1280|Sigoulès-et-Flaugeac|https://sigoules-et-flaugeac.fr
+mairie|60047|729|Baron|https://www.mairiedebaron.fr
+mairie|05032|144|Champoléon|https://mairiedechampoleon.com
+mairie|59359|5952|Loon-Plage|https://www.ville-loonplage.org
+mairie|85113|4883|L'Île-d'Yeu|http://mairie.ile-yeu.fr
+mairie|18128|166|Limeux|https://www.limeux-berry.fr
+mairie|73256|298|Saint-Martin-d'Arc|https://stmartindarc.com
+epci|60509|0|Communauté de communes - Pays d'Oise et d'Halatte|https://www.ccpoh.fr
+mairie|03240|530|Saint-Léon|https://www.mairiesaintleon.fr
+mairie|22365|183|Trémargat|https://tremargat.fr
+mairie|64348|13606|Lons|https://www.mairie-lons.fr
+mairie|11049|3233|Bram|http://www.villedebram.fr
+office|46138|0|Office de Tourisme du Causse de Labastide-Murat|https://www.tourisme-labastide-murat.fr
+office|14117|0|Office de Tourisme de Cabourg|https://www.cabourg.fr
+office|87085|0|Massy Voyages (autocariste)|https://massy-voyage.com
+office|40209|0|Ocean Adventure|https://oceanadventure.surf
+office|40304|0|MC Box Evenement|http://www.mcboxevents.com
+office|33063|0|Bordeaux With Elodie|http://www.bordeauxwithelodie.com
+office|33075|0|Bordeaux Vertigo|http://www.bordeauxvertigo.com
+office|33199|0|Bordeaux Travel|http://www.bordeaux.travel
+office|33200|0|Tourism & City Tours|https://www.bordeaux-citytours.com
+office|86281|0|Tourisme en Haut-Poitou - Antenne de Saint-Martin-la-Pallu|http://www.tourisme-hautpoitou.fr
+office|33009|0|Sandrine BOUC - guide conférencière|https://www.delta-visites.fr
+office|64102|0|Office de Tourisme de Bayonne|https://www.visitbayonne.com
+office|47175|0|Jean Rocher - Janouille|http://www.janouille.com
+office|41173|0|Pakkap, créateur d'évènements|http://www.pakkap.fr
+office|74266|0|Odyssée Montagne|http://www.odyssee-montagne.fr
+office|07343|0|Ardèche Sport Nature & Co|https://www.ardeche-sport-nature.fr
+office|73150|0|Syndicat d'Initiative de La Côte d'Aime Valezan|http://www.lacotedaime.com
+office|83152|0|Bureau d'information touristique du Rayol-Canadel sur Mer|https://www.golfe-sainttropez-tourisme.fr
+office|74042|0|Faucigny Glières Tourisme|https://www.tourisme-faucigny-glieres.fr
+office|34153|0|Terra Immers'|https://terra-immers.com
+office|83063|0|Bureau d'information touristique de La Garde-Freinet|http://www.golfe-sainttropez-tourisme.fr
+office|10018|0|Domaine du Moulin Blanc|https://tourisme-chaource-othe-armance.com
+office|67322|0|Point d'accueil touristique saisonnier|http://www.patrimoine-neuwiller.fr
+office|10140|0|Office de Tourisme Othe Armance - Bureau d'Information Touristique d'Ervy-le-Châtel|https://www.tourisme-chaource-othe-armance.com
+office|67371|0|Office de Tourisme Intercommunal Hanau-La Petite Pierre|http://www.tourisme.hanau-lapetitepierre.alsace
+office|33049|0|Aquitaine Tourisme - S.A.R.L Graziella Voyages|https://www.aquitainetourisme-receptif.net
+office|33394|0|Passion Tourisme|https://www.passiontourisme.fr
+office|33030|0|Octopus|https://www.octopuswine.fr
+office|10003|0|Office de Tourisme Othe Armance - Bureau d'Information Touristique à Aix-en-Othe|http://www.tourisme-chaource-othe-armance.com
+office|33049|0|Transcom Voyages|http://www.transcom-voyages.fr
+office|33243|0|Office de Tourisme du Libournais|http://www.tourisme-libournais.com
+office|64405|0|Syndicat du tourisme Coteaux Béarn Madiran - Antenne de Morlaàs|https://www.bearnmadiran-tourisme.fr
+office|64445|0|Excursio|https://excursio-pau.com
+office|06127|0|Office de Tourisme Nice Côte d'Azur - Bureau de Saint-Martin-Vésubie|https://www.saintmartinvesubie.fr
+office|88531|0|Bike Tours Vosges|https://biketoursvosges.com
+office|64445|0|Explor'in France|https://www.explore-in-france.com
+office|64445|0|Guide épicurieuse|http://guidepicurieuse.fr
+office|88284|0|Accompagnatrice en montagne Vanessa Savignard|http://www.rando-la-vaness.fr
+office|88196|0|Bureau Montagne Gérardmer - Accompagnateurs en Montagne|http://www.rando-gerardmer.fr
+office|88115|0|Tchizz voyages|http://www.tchizz-voyages.com
+office|73235|0|Saint François Longchamp Tourisme|https://www.saintfrancoislongchamp.com
+office|57447|0|Metz Evasion|http://www.metzevasion.fr
+office|06138|0|Office de Tourisme de Théoule-sur-Mer|http://www.theoule-sur-mer.org
+office|43157|0|L'Autre Chemin - Treks & voyages à vélo|https://www.lautre-chemin.com
+office|62261|0|Mairie de Cucq|http://www.cucq.fr
+office|62588|0|Institution Sainte-Austreberthe - Ecole|http://www.institution-sainte-austreberthe.fr
+office|62527|0|Mairie|http://www.longvilliers.fr
+office|04171|0|Maison de Site du Point Sublime|https://www.parcduverdon.fr
+office|33484|0|Mairie de Saint-Symphorien|http://www.mairie-saint-symphorien-gironde.fr
+office|49063|0|Destination Anjou Vignoble et Villages - Chalonnes-sur-Loire|https://www.anjou-vignoble-villages.com
+office|02408|0|Office de Tourisme du Pays de Laon|https://www.tourisme-paysdelaon.com
+office|52411|0|BIRDER, Guide Ornithologue|http://www.birder.fr
+office|37261|0|Détours de Loire|http://www.detoursdeloire.com
+office|07042|0|Point-Voyages|http://www.point-voyages.com
+office|66088|0|OFFICE DE TOURISME INTERCOMMUNAL ROUSSILLON CONFLENT|https://www.tourisme-roussillon-conflent.fr
+office|84088|0|Ride & More Travel|https://www.rideandmore.com
+office|38509|0|Office de Tourisme Les Vals du Dauphiné|http://www.tourisme-valsdudauphine.fr
+office|36230|0|Galilé Conciergerie|https://www.galile-conciergerie.com
+office|64260|0|Hendaye Tourisme et Commerce|http://www.hendaye-tourisme.fr
+office|36168|0|Samuel Exley|http://www.lestrobadors.fr
+office|26113|0|Office de Tourisme du Pays Diois - bureau de Die|http://www.diois-tourisme.com
+office|60509|0|Office de Tourisme des Pays d'Oise et d'Halatte|https://www.oisehalatte-tourisme.eu
+office|26252|0|Faure Valence|https://www.faurevalence.fr
+office|62516|0|Conservatoires des sites naturels du Nord-Pas-de-Calais|http://www.conservatoiresitesnpc.org
+office|41106|0|Office de Tourisme • Sologne Tourisme|https://www.coeurdesologne.com
+office|10141|0|Office de Tourisme d'Essoyes|https://renoir-essoyes.fr
+office|44175|0|OFFICE DE TOURISME DE BRIERE - MAISON DU PARC|http://www.parc-naturel-briere.com
+office|03298|0|Office de tourisme Entr'Allier Besbre et Loire - Site de Varennes-sur-Allier|https://www.tourisme.label-destination.com
+office|88520|0|Rand'astro montreur d'étoiles et guide de randonnée|https://randastro.com
+office|2B033|0|OFFICE DE TOURISME INTERCOMMUNAL DE BASTIA|http://www.bastia-tourisme.com
+office|13105|0|Bureau d'Information Touristique|https://www.senas.fr
+office|30210|0|Office de Tourisme Intercommunal du Piémont Cévenol|https://piemont-cevenol-tourisme.com
+office|66009|0|BUREAU D'INFORMATION TOURISTIQUE D'ARLES SUR TECH|http://www.tourisme-haut-vallespir.com
+office|64513|0|Office de Tourisme Béarn des Gaves à Sauveterre|http://www.tourisme-bearn-gaves.com
+office|64024|0|Office de Tourisme et de Loisirs d'Anglet - Bureau de la Chambre d'Amour|https://www.anglet-cotebasque.com
+office|64430|0|Office de Tourisme Coeur de Béarn à Orthez|http://www.coeurdebearn.com
+office|44051|0|BUREAU D'INFORMATION TOURISTIQUE DE DERVAL|http://www.tourisme-chateaubriant.fr
+office|18207|0|Point d'informations touristiques de Saint-Florent-sur-Cher|https://ccfercher.fr
+mairie|07026|254|Le Béage|https://lebeage.fr
+mairie|07006|159|Albon-d'Ardèche|https://www.albondardeche.fr
+mairie|07009|1192|Andance|https://www.andance.fr
+mairie|39022|713|Asnans-Beauvoisin|https://www.asnans-beauvoisin.fr
+mairie|97610|32156|Koungou|https://villedekoungou.fr
+mairie|2A130|3900|Grosseto-Prugna|https://mairie-grosseto-prugna-porticcio.corsica
+mairie|76507|783|Ponts-et-Marais|https://pontsetmarais.fr
+mairie|80800|138|Villers-Campsart|https://www.villers-campsart.fr
+mairie|80213|566|Cottenchy|http://www.mairie-cottenchy.fr
+mairie|11194|144|Lastours|https://www.commune-lastours.fr
+office|48094|0|BUREAU D'INFORMATION TOURISTIQUE DES VIGNES|http://www.gorgesdutarn-sauveterre.com
+mairie|66084|1347|Fourques|http://www.fourques66.fr
