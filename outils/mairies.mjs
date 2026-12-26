@@ -263,10 +263,14 @@ export async function lireCreasitPages(m, from, to, lirePage = page, autorise = 
 }
 
 // Extension WordPress « The Events Calendar » : API publique /wp-json/tribe/events/v1/events (faits seuls, même règle).
-export async function lireTribe(m, from, to) {
+// Un site dont le serveur plante (erreur 500) sur les grandes pages est relu par pages de 10 (Vittefleur, 27 déc 2026).
+export async function lireTribe(m, from, to, lirePage = page) {
   const events = [], ecartes = {};
-  for (let n = 1; n <= 10; n++) {
-    const txt = await page(`${m.site}/wp-json/tribe/events/v1/events?per_page=50&page=${n}&start_date=${from}&end_date=${to}`);
+  let taille = 50;
+  for (let n = 1; n <= 500 / taille; n++) {
+    let txt;
+    try { txt = await lirePage(`${m.site}/wp-json/tribe/events/v1/events?per_page=${taille}&page=${n}&start_date=${from}&end_date=${to}`); }
+    catch (e) { if (taille === 50 && n === 1 && /\(500\)/.test(e.message)) { taille = 10; n = 0; continue; } throw e; }
     let j = null; try { j = JSON.parse(txt); } catch { break; }
     for (const x of (j && j.events) || []) {
       const titre = ent(x.title), v = x.venue && !Array.isArray(x.venue) ? x.venue : {};
@@ -490,6 +494,16 @@ export async function chargerFiches(url = 'https://raw.githubusercontent.com/Hfo
   try { const r = await fetch(url, { signal: AbortSignal.timeout(20000) }); if (r.ok) FICHES.lues = await r.json(); } catch { /* première nuit : rien à reprendre */ }
   return Object.keys(FICHES.lues).length;
 }
+// Secours quand un site ne répond pas : les sorties de sa dernière lecture réussie sont reprises pendant 7 jours au plus, pour celles
+// qui ne sont pas passées. Elles sont gardées avec les fiches (clé « sec-<mairie> », vu = jour de cette lecture).
+export function garderSecours(cle, jour, events) {
+  if (events.length) FICHES.lues[`sec-${cle}`] = { vu: jour, ev: events }; else delete FICHES.lues[`sec-${cle}`];
+}
+export function reprendreSecours(cle, jour) {
+  const g = FICHES.lues[`sec-${cle}`], limite = new Date(Date.parse(`${jour}T12:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
+  return g && g.vu >= limite ? g.ev.filter(e => e.p.some(p => p.e >= jour)) : [];
+}
+
 // Ce qu'on garde pour la nuit suivante : les fiches des sorties encore à venir ou finies depuis moins d'une semaine.
 export function fichesAGarder(today) {
   const limite = new Date(Date.parse(`${today}T12:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
@@ -1210,7 +1224,7 @@ export const AGENDAS_MAIRIES = [{
   id: 'mairies', s: 'Agendas des mairies (informations publiques)',
   async lire(from, to, garde = () => true) {
     const tout = [], autres = [], bilan = {}, ecartes = {}, suivi = {}, file = LISTE.filter(garde);
-    if (file.some(l => ['neopse', 'fiches', 'creasit'].includes(l.forme || 'creasit'))) console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
+    console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
     // Politesse par HÉBERGEUR, pas par site (politesse.mjs) : douze mairies à la fois, chacune à son rythme (une page par seconde),
     // mais jamais plus de deux à la fois sur un même groupe de 256 adresses, ni plus de quatre sur un même groupe de 65 536.
     // Les plus gros hébergeurs passent en premier, pour que le passage ne s'allonge pas en les attendant à la fin.
@@ -1221,12 +1235,17 @@ export const AGENDAS_MAIRIES = [{
         const m = { ...l, ...(await commune(l.insee)), nomSource: l.source || nomMairie(l.nom) };
         const r = await (LECTEURS[l.forme] || lireMairie)(m, from, to);
         (l.cle ? autres : tout).push(...r.events); bilan[cle] = r.events.length;
+        garderSecours(cle, from, r.events);
         if (r.suivi) suivi[cle] = r.suivi;
         for (const [k, n] of Object.entries(r.ecartes || {})) ecartes[k] = (ecartes[k] || 0) + n;
       } catch (e) {
         // Un site que son fichier robots.txt ferme aux robots n'est pas une erreur : il compte à zéro, et il est compté à part
         if (e.robots) { bilan[cle] = 0; ecartes['site fermé aux robots (robots.txt)'] = (ecartes['site fermé aux robots (robots.txt)'] || 0) + 1; }
-        else bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`;
+        else {
+          bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`;
+          const reprises = reprendreSecours(cle, from);
+          if (reprises.length) { (l.cle ? autres : tout).push(...reprises); ecartes['site en panne : sorties reprises de sa dernière lecture'] = (ecartes['site en panne : sorties reprises de sa dernière lecture'] || 0) + reprises.length; }
+        }
       }
     });
     // Une intercommunalité partage parfois l'agenda d'une de ses villes : la même fiche n'est gardée qu'une fois, sous le nom de la ville.
