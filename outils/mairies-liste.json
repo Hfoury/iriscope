@@ -86,6 +86,13 @@
 "n": 7
 },
 {
+"insee": "01183",
+"nom": "Guéreins",
+"site": "https://guereins.fr",
+"forme": "neopse",
+"agenda": "https://guereins.fr/fr/ev/317085/agenda-270"
+},
+{
 "insee": "01192",
 "nom": "Izernore",
 "site": "https://www.izernore.fr",
@@ -1717,6 +1724,13 @@
 "agenda": "https://www.corcelles-les-monts.fr/fr/ev/1884300/agenda-1293"
 },
 {
+"insee": "21196",
+"nom": "Corpeau",
+"site": "https://commune-de-corpeau.neopse-site.com",
+"forme": "neopse",
+"agenda": "https://commune-de-corpeau.neopse-site.com/fr/ev/2531063/agenda-1645"
+},
+{
 "insee": "21261",
 "nom": "Fauverney",
 "site": "https://mairie-de-fauverney.fr",
@@ -2104,6 +2118,13 @@
 "forme": "wp",
 "type": "lsvr_event",
 "voie": "fiches"
+},
+{
+"insee": "24585",
+"nom": "Villefranche-du-Périgord",
+"site": "https://www.villefrancheduperigord.fr",
+"forme": "neopse",
+"agenda": "https://www.villefrancheduperigord.fr/fr/ev/1948481/numeros-utiles-17"
 },
 {
 "insee": "25040",
@@ -2782,6 +2803,14 @@
 "forme": "ical",
 "agenda": "https://guipavas.bzh/events.ics",
 "n": 47
+},
+{
+"insee": "29079",
+"nom": "Henvic",
+"site": "https://www.henvic.fr",
+"forme": "neopse",
+"agenda": "https://www.henvic.fr/fr/ev/1712011/agenda-1172",
+"n": 3
 },
 {
 "insee": "29097",
@@ -3566,6 +3595,14 @@
 "site": "https://www.lesparre-medoc.fr",
 "forme": "tribe",
 "n": 2
+},
+{
+"insee": "33262",
+"nom": "Macau",
+"site": "https://www.ville-macau.fr",
+"forme": "neopse",
+"agenda": "https://www.ville-macau.fr/fr/ev/1634180/agenda-432",
+"n": 3
 },
 {
 "insee": "33273",
@@ -4611,6 +4648,13 @@
 "forme": "tribe"
 },
 {
+"insee": "38015",
+"nom": "Artas",
+"site": "https://artas-mairie.neopse-site.com",
+"forme": "neopse",
+"agenda": "https://artas-mairie.neopse-site.com/fr/ev/2207857/agenda-1434"
+},
+{
 "insee": "38017",
 "nom": "Assieu",
 "site": "https://www.mairie-assieu.com",
@@ -5193,6 +5237,14 @@
 "nom": "Sainte-Croix-en-Jarez",
 "site": "https://saintecroixenjarez.fr",
 "forme": "tribe"
+},
+{
+"insee": "42215",
+"nom": "Saint-Denis-de-Cabanne",
+"site": "https://mairie-de-saint-denis-de-cabanne.neopse-site.com",
+"forme": "neopse",
+"agenda": "https://mairie-de-saint-denis-de-cabanne.neopse-site.com/fr/ev/2487331/agenda-1614",
+"n": 1
 },
 {
 "insee": "42223",
@@ -6616,6 +6668,13 @@
 "n": 4
 },
 {
+"insee": "56122",
+"nom": "Loyat",
+"site": "https://www.loyat.fr",
+"forme": "neopse",
+"agenda": "https://www.loyat.fr/fr/ev/1515893/agenda-1051"
+},
+{
 "insee": "56132",
 "nom": "Meucon",
 "site": "https://www.meucon.fr",
@@ -6691,6 +6750,14 @@
 "nom": "Saint-Gildas-de-Rhuys",
 "site": "https://www.saint-gildas-de-rhuys.fr",
 "forme": "tribe",
+"n": 2
+},
+{
+"insee": "56215",
+"nom": "Saint-Gonnery",
+"site": "https://stgonnery.bzh",
+"forme": "neopse",
+"agenda": "https://stgonnery.bzh/fr/ev/1244453/agenda-878",
 "n": 2
 },
 {
@@ -6869,6 +6936,14 @@
 "voie": "flux"
 },
 {
+"insee": "57678",
+"nom": "Tressange",
+"site": "https://tressange.fr",
+"forme": "neopse",
+"agenda": "https://tressange.fr/fr/ev/1035751/agenda-759",
+"n": 2
+},
+{
 "insee": "57738",
 "nom": "Waldhouse",
 "site": "https://www.waldhouse.fr",
@@ -7004,6 +7079,13 @@
 "site": "https://www.bousbecque.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "59120",
+"nom": "Caëstre",
+"site": "https://www.caestre.fr",
+"forme": "neopse",
+"agenda": "https://www.caestre.fr/fr/ev/1805156/agenda-1236"
 },
 {
 "insee": "59133",
@@ -7241,6 +7323,13 @@
 "agenda": "https://www.ville-tcv.fr/?feed=event_feed"
 },
 {
+"insee": "59590",
+"nom": "Thiennes",
+"site": "https://www.thiennes.fr",
+"forme": "neopse",
+"agenda": "https://www.thiennes.fr/fr/ev/2390793/agenda-1548"
+},
+{
 "insee": "59598",
 "nom": "Toufflers",
 "site": "https://toufflers.fr",
@@ -7413,6 +7502,14 @@
 "n": 1
 },
 {
+"insee": "60233",
+"nom": "Feuquières",
+"site": "https://feuquieres.fr",
+"forme": "neopse",
+"agenda": "https://feuquieres.fr/fr/ev/2425399/les-evenements-a-venir-4",
+"n": 3
+},
+{
 "insee": "60239",
 "nom": "Fleury",
 "site": "https://www.fleury60.fr",
@@ -7468,6 +7565,13 @@
 "site": "https://luchy.fr",
 "forme": "neopse",
 "agenda": "https://luchy.fr/fr/ev/2449527/les-evenements-a-venir-6"
+},
+{
+"insee": "60377",
+"nom": "Maisoncelle-Tuilerie",
+"site": "https://maisoncelletuilerie.fr",
+"forme": "neopse",
+"agenda": "https://maisoncelletuilerie.fr/fr/ev/1588394/lagenda-de-la-commune"
 },
 {
 "insee": "60451",
@@ -7539,6 +7643,14 @@
 "site": "https://www.saintjeanauxbois.fr",
 "forme": "tribe",
 "n": 1
+},
+{
+"insee": "60581",
+"nom": "Saint-Just-en-Chaussée",
+"site": "https://saintjustenchaussee.fr",
+"forme": "neopse",
+"agenda": "https://saintjustenchaussee.fr/fr/ev/1333360/agenda-936",
+"n": 7
 },
 {
 "insee": "60585",
@@ -7891,6 +8003,14 @@
 "n": 1
 },
 {
+"insee": "62684",
+"nom": "Racquinghem",
+"site": "https://www.mairie-racquinghem.fr",
+"forme": "neopse",
+"agenda": "https://www.mairie-racquinghem.fr/fr/ev/618217/agenda-494",
+"n": 6
+},
+{
 "insee": "62711",
 "nom": "Rinxent",
 "site": "https://www.ville-rinxent.fr",
@@ -8073,6 +8193,13 @@
 "n": 1
 },
 {
+"insee": "63236",
+"nom": "Mont-Dore",
+"site": "https://mairie-mont-dore.fr",
+"forme": "neopse",
+"agenda": "https://mairie-mont-dore.fr/fr/ev/199539/agenda-181"
+},
+{
 "insee": "63244",
 "nom": "Chambaron sur Morge",
 "site": "https://mairiechambaronsurmorge.fr",
@@ -8085,6 +8212,13 @@
 "nom": "Mozac",
 "site": "https://www.ville-mozac.com",
 "forme": "tribe"
+},
+{
+"insee": "63273",
+"nom": "Pérignat-ès-Allier",
+"site": "https://www.perignat-es-allier.fr",
+"forme": "neopse",
+"agenda": "https://www.perignat-es-allier.fr/fr/ev/1828023/agenda-1252"
 },
 {
 "insee": "63276",
@@ -8784,6 +8918,13 @@
 "n": 3
 },
 {
+"insee": "68043",
+"nom": "Bollwiller",
+"site": "https://www.bollwiller.fr",
+"forme": "neopse",
+"agenda": "https://www.bollwiller.fr/fr/ev/1071371/evenements-3"
+},
+{
 "insee": "68055",
 "nom": "Bruebach",
 "site": "https://bruebach.fr",
@@ -8962,6 +9103,13 @@
 "nom": "Cailloux-sur-Fontaines",
 "site": "https://www.mairie-caillouxsurfontaines.fr",
 "forme": "creasit"
+},
+{
+"insee": "69036",
+"nom": "Cercié",
+"site": "https://www.cercie.fr",
+"forme": "neopse",
+"agenda": "https://www.cercie.fr/fr/ev/1956710/agenda-1344"
 },
 {
 "insee": "69055",
@@ -9154,6 +9302,14 @@
 "forme": "tribe"
 },
 {
+"insee": "69248",
+"nom": "Thizy-les-Bourgs",
+"site": "https://thizylesbourgs.fr",
+"forme": "neopse",
+"agenda": "https://thizylesbourgs.fr/fr/ev/1749659/agenda-1200",
+"n": 4
+},
+{
 "insee": "69254",
 "nom": "Valsonne",
 "site": "https://www.valsonne.fr",
@@ -9318,6 +9474,13 @@
 "site": "https://romaneche-thorins.fr",
 "forme": "neopse",
 "agenda": "https://romaneche-thorins.fr/fr/ev/1896559/agenda-1302"
+},
+{
+"insee": "71383",
+"nom": "Saint-Albain",
+"site": "https://www.saint-albain71.fr",
+"forme": "neopse",
+"agenda": "https://www.saint-albain71.fr/fr/ev/2336440/agenda-1512"
 },
 {
 "insee": "71416",
@@ -9549,6 +9712,13 @@
 "agenda": "https://notre-dame-des-millieres.fr/fr/ev/1352327/agenda-946"
 },
 {
+"insee": "73190",
+"nom": "Notre-Dame-du-Pré",
+"site": "https://commune-de-notre-dame-du-pre.neopse-site.com",
+"forme": "neopse",
+"agenda": "https://commune-de-notre-dame-du-pre.neopse-site.com/fr/ev/2362258/agenda-1529"
+},
+{
 "insee": "73233",
 "nom": "Saint-Franc",
 "site": "https://mairiedesaintfranc.com",
@@ -9663,6 +9833,13 @@
 "site": "https://massingy74.fr",
 "forme": "neopse",
 "agenda": "https://massingy74.fr/fr/ev/1830675/agenda-1254"
+},
+{
+"insee": "74174",
+"nom": "Mégevette",
+"site": "https://communedemegevette.com",
+"forme": "neopse",
+"agenda": "https://communedemegevette.com/fr/ev/551579/agenda-451"
 },
 {
 "insee": "74189",
@@ -10155,6 +10332,13 @@
 "agenda": "https://www.jouylechatel.fr/fr/ev/1131327/agenda-812"
 },
 {
+"insee": "77241",
+"nom": "Juilly",
+"site": "https://www.juilly77.fr",
+"forme": "neopse",
+"agenda": "https://www.juilly77.fr/fr/ev/2044291/agenda-600"
+},
+{
 "insee": "77248",
 "nom": "Lesches",
 "site": "https://mairie-lesches.fr",
@@ -10340,6 +10524,13 @@
 "agenda": "https://vauxsurlunain.fr/fr/ev/2085813/agenda-1383"
 },
 {
+"insee": "77531",
+"nom": "Voulx",
+"site": "https://www.voulx.fr",
+"forme": "neopse",
+"agenda": "https://www.voulx.fr/fr/ev/1959726/agenda-1346"
+},
+{
 "insee": "77533",
 "nom": "Vulaines-sur-Seine",
 "site": "https://www.vulaines-sur-seine.fr",
@@ -10469,6 +10660,13 @@
 "forme": "neopse",
 "agenda": "https://www.saintarnoultenyvelines.fr/fr/ev/563422/agenda-460",
 "n": 9
+},
+{
+"insee": "78557",
+"nom": "Saint-Hilarion",
+"site": "https://www.saint-hilarion.fr",
+"forme": "neopse",
+"agenda": "https://www.saint-hilarion.fr/fr/ev/2234208/agenda-1449"
 },
 {
 "insee": "78569",
@@ -10735,6 +10933,13 @@
 "nom": "Puygouzon",
 "site": "https://www.puygouzon.fr",
 "forme": "tribe"
+},
+{
+"insee": "81232",
+"nom": "Rouffiac",
+"site": "https://www.rouffiac81.fr",
+"forme": "neopse",
+"agenda": "https://www.rouffiac81.fr/fr/ev/1802634/agenda-80"
 },
 {
 "insee": "81274",
@@ -11558,6 +11763,13 @@
 "voie": "fiches"
 },
 {
+"insee": "91579",
+"nom": "Saint-Vrain",
+"site": "https://www.saint-vrain91.fr",
+"forme": "neopse",
+"agenda": "https://www.saint-vrain91.fr/fr/ev/1305696/agenda-916"
+},
+{
 "insee": "91599",
 "nom": "Soisy-sur-École",
 "site": "https://soisysurecole.fr",
@@ -11841,6 +12053,14 @@
 "nom": "Piscop",
 "site": "https://www.piscop.fr",
 "forme": "tribe"
+},
+{
+"insee": "95504",
+"nom": "Presles",
+"site": "https://www.ville-presles.fr",
+"forme": "neopse",
+"agenda": "https://www.ville-presles.fr/fr/ev/1691354/agenda-1159",
+"n": 2
 },
 {
 "insee": "95509",
