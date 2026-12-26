@@ -145,7 +145,7 @@ export async function lireMairie(m, from, to, lirePage = page) {
 // Les catégories d'un bout de page : leur nom et l'adresse de leur page
 const rubriquesCreasit = (x, base) => [...String(x).matchAll(/<a\s[^>]*?href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
   .map(([, href, nom]) => { try { return { nom: ent(nom).replace(/^[\s/]+/, ''), lien: new URL(href.replace(/&amp;/g, '&'), base).href }; } catch { return null; } })
-  .filter(r => r && r.nom && /\/categorie-agenda\/[^/?#]+\/?$/.test(r.lien));
+  .filter(r => r && r.nom && /\/categorie-agenda\/[^?#]+$/.test(r.lien)); // une sous-catégorie a sa page aussi (« /categorie-agenda/culture/cinema/ »)
 export function lireListeCreasit(html, base) {
   const h = String(html), arts = [];
   for (const [, liste] of h.matchAll(/<ul class="liste-publication[^"]*">([\s\S]*?)<\/ul>/g)) for (const [, c] of liste.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)) {
@@ -167,30 +167,32 @@ export function lireListeCreasit(html, base) {
 }
 export function lireFicheCreasit(html, base = 'https://site.invalid/') {
   const h = String(html), etiquette = nom => ent((h.match(new RegExp(`<span class="label">\\s*${nom}\\s*:\\s*</span>([^<]*)`)) || [])[1]);
-  const lignes = lignesDe((h.match(/<div class="date-evenement">([\s\S]*?)<\/div>/) || [])[1] || '');
+  const lignes = lignesDe((h.match(/<(div|p) class="date-evenement">([\s\S]*?)<\/\1>/) || [])[2] || '');
   const rub = rubriquesCreasit((h.match(/<p class="categorie-evenement">([\s\S]*?)<\/p>/) || [])[1] || '', base);
-  // Les heures, écrites sous la date (« de 20h00 à 05h00 », « à 19h00 ») : converties comme celles du flux
-  const hs = [...lignes.slice(1).join(' ').matchAll(/(\d{1,2}) ?h ?(\d{2})?/gi)].map(g => heure(`${g[1]}h${g[2] || ''}`));
+  // Les heures, écrites sous la date ou à la ligne « Horaires : » selon le dessin (« de 20h00 à 05h00 », « à 19h00 ») : converties
+  // comme celles du flux
+  const hs = [...(lignes.slice(1).join(' ') || etiquette('Horaires')).matchAll(/(\d{1,2}) ?h ?(\d{2})?/gi)].map(g => heure(`${g[1]}h${g[2] || ''}`));
   return { num: (h.match(/<body\b[^>]*\bpostid-(\d+)/) || h.match(/\/wp-json\/wp\/v2\/agenda\/(\d+)/) || [])[1] || '',
     quand: lignes.join(' '), st: hs[0] || '', et: hs[1] || '',
     titre: ent((h.match(/<h1 class="entry-title">([\s\S]*?)<\/h1>/) || [])[1]), lieu: etiquette('Lieu'), adresse: etiquette('Adresse'),
     cats: [...new Set(rub.map(r => r.nom))], rubriques: [...new Set(rub.map(r => r.lien))] };
 }
 // Lit l'agenda d'un site Créasit par ses pages : la liste (3 pages au plus, celles que le site laisse lire ; quand il ferme la suite,
-// la page de chaque catégorie connue, 12 au plus), puis la fiche de chaque sortie gardée, si elle n'a pas déjà été lue (40 fiches au
+// la page de chaque catégorie connue, 16 au plus), puis la fiche de chaque sortie gardée, si elle n'a pas déjà été lue (40 fiches au
 // plus par mairie et par passage ; une fiche est relue quand la liste annonce d'autres dates, et au bout d'une semaine).
 // Même conversion que le flux (enSortie) : mêmes tris, mêmes identifiants.
 export async function lireCreasitPages(m, from, to, lirePage = page, autorise = permis) {
   const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), doubles = new Set(), illisibles = [];
   const vieux = new Date(Date.parse(`${from}T12:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
   const rubriques = new Map(), noter = liens => { for (const u of liens) if (!rubriques.has(u)) rubriques.set(u, false); };
-  let n = 0, cartes = 0, lues = 0, parCategorie = 0;
+  let n = 0, cartes = 0, lues = 0, parCategorie = 0, introuvable = false;
   // Une page de liste (la liste générale ou celle d'une catégorie) : ses cartes ; rend l'adresse de la page suivante quand elle
   // peut encore annoncer des sorties de la période
   const unePage = async url => {
     let html = await lirePage(url);
     // « /agenda/ » introuvable sur quelques sites : la liste est alors à son adresse longue
     if (!html && url === `${m.site}/agenda/` && (await autorise(`${m.site}/systeme/agenda/`)).ok) { await sleep(1000); url = `${m.site}/systeme/agenda/`; html = await lirePage(url); }
+    if (!html && !n) introuvable = true;
     const l = lireListeCreasit(html, url);
     let apres = 0; n++;
     for (const c of l.arts) {
@@ -232,9 +234,17 @@ export async function lireCreasitPages(m, from, to, lirePage = page, autorise = 
     url = '';
     if (suite && (await autorise(suite)).ok) { url = suite; await sleep(1000); } else if (suite) fermee = true;
   }
-  // La suite de la liste est fermée aux robots : chaque catégorie a sa page, ouverte, qui annonce ses propres sorties à venir.
-  // Les catégories se découvrent sur les cartes et sur les fiches, au fil de la lecture.
-  while (fermee && parCategorie < 12) {
+  // La suite de la liste est fermée aux robots (ou la liste est introuvable) : chaque catégorie a sa page, ouverte, qui annonce ses
+  // propres sorties à venir. Les catégories se découvrent sur les cartes et sur les fiches, au fil de la lecture, et le site en
+  // donne la liste (les dix premières) à une adresse ouverte.
+  if (fermee || introuvable) {
+    const u = `${m.site}/wp-json/wp/v2/agenda_categorie`;
+    if ((await autorise(u)).ok) {
+      await sleep(1000);
+      try { noter(JSON.parse(await lirePage(u)).filter(c => c && c.count > 0 && /\/categorie-agenda\/[^?#]+$/.test(c.link || '')).map(c => c.link)); } catch (e) { if (e.robots) throw e; /* pas de liste des catégories */ }
+    }
+  }
+  while ((fermee || introuvable) && parCategorie < 16) {
     const [u] = [...rubriques].find(([, lu]) => !lu) || [];
     if (!u) break;
     rubriques.set(u, true);
@@ -242,7 +252,7 @@ export async function lireCreasitPages(m, from, to, lirePage = page, autorise = 
     await sleep(1000); parCategorie++;
     await unePage(u);
   }
-  return { events, ecartes, suivi: { pages: n, fiches: cartes, lues, ...(fermee ? { 'suite fermée, pages de catégorie lues': parCategorie } : {}), ...(illisibles.length ? { 'dates illisibles': illisibles } : {}) } };
+  return { events, ecartes, suivi: { pages: n, fiches: cartes, lues, ...(fermee ? { 'suite fermée, pages de catégorie lues': parCategorie } : introuvable ? { 'liste introuvable, pages de catégorie lues': parCategorie } : {}), ...(illisibles.length ? { 'dates illisibles': illisibles } : {}) } };
 }
 
 // Extension WordPress « The Events Calendar » : API publique /wp-json/tribe/events/v1/events (faits seuls, même règle).
