@@ -144,7 +144,7 @@ async function visite(s, dernier = false) {
   if (!r.html && /^http:/.test(s.site) && !['ENOTFOUND', 'TimeoutError', 'AbortError'].includes(r.err)) r = await get(s.site.replace(/^http:/, 'https:'));
   if (!r.html) {
     const cause = r.code || r.err || 0;
-    if (!dernier && PASSAGER(cause)) { aRevoir.push(s); return; }
+    if (!dernier && PASSAGER(cause)) { aRevoir.push(s); if (!r.code) sansReponse++; return; }
     compte(bilan, 'muet'); compte(bilanType, `${s.type} muet`); compte(causes, cause);
     if (r.serveur || r.titre) compte(refus, `${cause} ${r.serveur || '?'} « ${r.titre || ''} »`);
     console.log(['S', s.type, s.id, s.pop, net(s.nom), s.site, cause, s.ip || '', 'muet', r.serveur || '', r.titre || ''].join('|'));
@@ -165,14 +165,15 @@ async function visite(s, dernier = false) {
 const TEMPS_MIN = +(process.env.TEMPS_MIN || 60), TEMPS_REPASSE = +(process.env.TEMPS_REPASSE || 30);
 // Garde-fou (relevé du 26 déc 2026, perdu en entier) : quand presque toutes les visites échouent, ce n'est pas la faute des sites,
 // c'est le réseau du passage qui ne répond plus. On s'arrête tout de suite, au lieu de frapper 90 minutes pour rien.
-let panne = false;
+// Seules comptent les visites restées sans aucune réponse : un site qui répond « 503, revenez plus tard » prouve que le réseau marche.
+let panne = false, sansReponse = 0;
 const suivi = (faits, total) => {
-  if (faits >= 300 && aRevoir.length > faits * 0.9) panne = true;
+  if (faits >= 300 && sansReponse > faits * 0.9) panne = true;
   if (faits % 1600 === 0) console.log(`… ${faits}/${total}`, JSON.stringify(bilan), `à revoir ${aRevoir.length}`);
 };
 const sur = dernier => async s => { try { await visite(s, dernier); } catch (x) { compte(bilan, 'erreur'); } };
 const oublies = await passe(sites, { par: PAR, max24: 2, max16: 4, ecart: 150 }, sur(false), { finAvant: Date.now() + TEMPS_MIN * 60000, suivi, arret: () => panne });
-if (panne) console.log(`LE RÉSEAU DE CE PASSAGE NE RÉPOND PLUS (${aRevoir.length} visites sans réponse sur les ${sites.length - oublies} premières) : relevé arrêté, à relancer.`);
+if (panne) console.log(`LE RÉSEAU DE CE PASSAGE NE RÉPOND PLUS (${sansReponse} visites sans réponse sur les ${sites.length - oublies} premières) : relevé arrêté, à relancer.`);
 else if (oublies) console.log(`ARRÊT AU BOUT DE ${TEMPS_MIN} MINUTES : ${oublies} sites non visités sur ${sites.length}`);
 
 // ——— 1 bis) Les sites refusés ou sans réponse au premier passage : on y revient, un seul à la fois par groupe de 256 adresses ———
