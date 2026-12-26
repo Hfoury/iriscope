@@ -33,9 +33,10 @@ export async function reperer(sites, par = 80) {
 // Une passe : « par » visites à la fois, chacune à son rythme (un site lent ne retient pas les autres), sans jamais dépasser max24
 // visites à la fois dans un groupe de 256 adresses ni max16 dans un groupe de 65 536, avec « ecart » millisecondes entre deux départs
 // vers le même groupe de 256. Les plus gros hébergeurs passent en premier, pour ne pas rester seuls à la fin.
-// options.finAvant = heure limite (les sites pas encore partis sont laissés) ; options.suivi(faits, total) après chaque visite.
+// options.finAvant = heure limite (les sites pas encore partis sont laissés) ; options.suivi(faits, total) après chaque visite ;
+// options.arret() = vrai pour tout arrêter (par exemple quand le réseau du passage ne répond plus).
 // Rend le nombre de sites restés sans visite. « chaque » ne doit pas lever d'erreur (une erreur est comptée et la passe continue).
-export async function passe(sites, { par = 16, max24 = 2, max16 = 4, ecart = 0 }, chaque, { finAvant = Infinity, suivi = null } = {}) {
+export async function passe(sites, { par = 16, max24 = 2, max16 = 4, ecart = 0 }, chaque, { finAvant = Infinity, suivi = null, arret = null } = {}) {
   const files = new Map();
   for (const s of sites) { if (!files.has(s.r16)) files.set(s.r16, []); files.get(s.r16).push(s); }
   let cles = [...files.keys()].sort((a, b) => files.get(b).length - files.get(a).length), tour = 0, reste = sites.length, faits = 0;
@@ -56,7 +57,7 @@ export async function passe(sites, { par = 16, max24 = 2, max16 = 4, ecart = 0 }
     return null;
   };
   await Promise.all(Array.from({ length: par }, async () => {
-    while (reste > 0 && Date.now() < finAvant) {
+    while (reste > 0 && Date.now() < finAvant && !(arret && arret())) {
       const s = prendre();
       if (!s) { await sleep(40); continue; }
       try { await chaque(s); } catch (x) { /* comptée par l'appelant s'il le veut */ }
@@ -65,4 +66,32 @@ export async function passe(sites, { par = 16, max24 = 2, max16 = 4, ecart = 0 }
     }
   }));
   return reste;
+}
+
+// Le fichier robots.txt d'un site : ce que le site demande aux robots (26 déc 2026). « texte » = le fichier, « chemin » = ce que le
+// robot veut lire (avec ses paramètres), « agent » = le nom sous lequel il se présente. Lecture selon l'usage (RFC 9309) : le groupe
+// qui nomme le robot l'emporte sur le groupe « * » ; dans le groupe, la règle la plus longue qui correspond au chemin décide, et à
+// longueur égale « Allow » l'emporte ; « * » vaut n'importe quelle suite de signes, « $ » la fin du chemin ; sans règle, c'est permis.
+// Rend { ok, regle, delai } : regle = la ligne qui interdit ('' si c'est permis), delai = « Crawl-delay » demandé, en secondes (0 = aucun).
+export function robotsPermet(texte, chemin, agent = 'iriscope-sources') {
+  const t = String(texte || '');
+  if (/<html|<!doctype/i.test(t.slice(0, 2000))) return { ok: true, regle: '', delai: 0 }; // une page à la place du fichier : rien n'est demandé
+  const groupes = []; let g = null, apres = false;
+  for (const brut of t.split(/\r?\n/)) {
+    const l = brut.replace(/#.*$/, '').trim(), i = l.indexOf(':');
+    if (i < 0) continue;
+    const k = l.slice(0, i).trim().toLowerCase(), v = l.slice(i + 1).trim();
+    if (k === 'user-agent') { if (!g || apres) { g = { agents: [], regles: [], delai: 0 }; groupes.push(g); apres = false; } g.agents.push(v.toLowerCase()); }
+    else if (g && (k === 'allow' || k === 'disallow')) { apres = true; if (v) g.regles.push({ ok: k === 'allow', motif: v }); }
+    else if (g && k === 'crawl-delay') { apres = true; g.delai = Math.max(g.delai, parseFloat(v.replace(',', '.')) || 0); }
+  }
+  const a = agent.toLowerCase(), nomme = groupes.filter(x => x.agents.some(n => n && n !== '*' && a.includes(n)));
+  const pris = nomme.length ? nomme : groupes.filter(x => x.agents.includes('*'));
+  const re = m => { const fin = m.endsWith('$'), c = (fin ? m.slice(0, -1) : m).replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*'); return new RegExp(`^${c}${fin ? '$' : ''}`); };
+  let mieux = null;
+  for (const r of pris.flatMap(x => x.regles)) {
+    let va = false; try { va = re(r.motif).test(chemin); } catch { /* règle illisible : ignorée */ }
+    if (va && (!mieux || r.motif.length > mieux.motif.length || (r.motif.length === mieux.motif.length && r.ok))) mieux = r;
+  }
+  return { ok: !mieux || mieux.ok, regle: mieux && !mieux.ok ? `Disallow: ${mieux.motif}` : '', delai: Math.max(0, ...pris.map(x => x.delai)) };
 }

@@ -4,12 +4,12 @@
 // Repris même si les mentions légales du site l'interdisent, mais FAITS SEULS : titre, date, heure, lieu, nom de la source, lien.
 // Ni texte (d vide), ni photo, ni affiche (droits des tiers, L. 321-2). Retrait dès que la mairie ou l'office le demande : on enlève sa ligne.
 // Offices de tourisme en ASSOCIATION et sources privées : jamais ici, accord écrit obligatoire (accords-ecrits-sources).
-// Un lecteur par modèle de site (voir LECTEURS, en bas) : flux Créasit, The Events Calendar, Eolas (Quimper).
+// Un lecteur par modèle de site (voir LECTEURS, en bas) : Créasit (flux, ou pages ouvertes), The Events Calendar, Eolas (Quimper), Neopse…
 // Premier lecteur : sites WordPress qui exposent leur agenda en flux (« /feed/?post_type=agenda&paged=N »), comme Saint-Gilles-Croix-de-Vie.
 // Le flux ne donne pas de coordonnées : la sortie est posée au centre de la commune, le lieu écrit par la mairie va dans « a ».
 // Un lieu situé dans une AUTRE commune (code postal différent) est écarté : on ne devine pas une adresse.
 import fs from 'node:fs';
-import { reperer, passe } from './politesse.mjs';
+import { reperer, passe, robotsPermet } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 export const ent = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
@@ -36,6 +36,10 @@ export function horsSortie(titre, cats = []) {
   const t = norm(titre);
   if (ANNULEE.test(t)) return 'annulée ou reportée';
   if (PRATIQUE.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
+  if (/^\W*(?:la |le |l.)?(?:bibliotheque|mediatheque|mairie|dechett?erie|agence postale|ludotheque)(?: municipale| communale)?\W*$/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  // Exemples livrés avec une extension d'agenda et jamais effacés (« Daily each 3 days », « Yearly on August 20th and 21st »)
+  if (/^(?:daily each|weekly on|monthly on|yearly on|every (?:day|week|month|year)|one day event|multiple days? event|hello world)\b/.test(t)) return 'exemple laissé par le logiciel du site';
   // « Plats à emporter pour les fêtes », huîtres vendues par le club : on passe chercher une commande, ce n'est pas une sortie.
   if (/\bplats? a emporter\b|\bvente a emporter\b/.test(t) || cats.some(c => /vente a emporter/.test(norm(c)))) return 'vente à emporter';
   return '';
@@ -67,13 +71,42 @@ export function enSortie(m, a, from, to) {
   const cpLieu = (a.lieu.match(/\b\d{5}\b/) || [])[0];
   if (cpLieu && !m.cps.includes(cpLieu)) return { motif: 'lieu dans une autre commune' };
   const k = a.cats.map(norm).filter(x => x.length < 25 && !/^agenda /.test(x)).slice(0, 3);
+  // « à 00h00 » sans heure de fin : la mairie n'a pas donné d'heure (le formulaire met minuit de lui-même)
+  const sansHeure = a.st === '00:00' && (!a.et || a.et === '00:00');
   const ev = { id: `mairie-${m.insee}-${a.num || a.lien.replace(/\W+/g, '-').slice(-40)}`, t: a.titre.slice(0, 140), lat: m.lat, lon: m.lon, c: m.nom, a: a.lieu.replace(/\s*-?\s*\b\d{5}\b.*$/, '').slice(0, 80), cp: m.cps[0],
-    p: [{ s: a.s, e, st: a.st, et: a.et }], d: '', k, u: a.lien, s: m.nomSource };
+    p: [{ s: a.s, e, st: sansHeure ? '' : a.st, et: sansHeure ? '' : a.et }], d: '', k, u: a.lien, s: m.nomSource };
   // Aucune image : les affiches appartiennent souvent à des tiers (règle du 22 déc 2026).
   return { ev };
 }
 
+// Fichiers robots.txt. Aujourd'hui le robot ne les lit pas (choix d'Hervé en attente au 26 déc 2026, réglé sur « Plus tard »).
+// Avec ROBOTS=1, chaque site est lu comme son fichier le demande : le fichier est lu une fois par passage, aucune adresse qu'il ferme
+// aux robots n'est lue (la mairie compte alors comme « fermée aux robots », sans erreur) et le délai qu'il demande entre deux lectures
+// est tenu (20 secondes au plus). Pas de fichier (réponse 4xx) : tout est permis. Fichier injoignable : rien n'est lu (RFC 9309).
+const FICHIERS_ROBOTS = new Map(), DERNIERE = new Map();
+async function fichierRobots(origine) {
+  if (!FICHIERS_ROBOTS.has(origine)) FICHIERS_ROBOTS.set(origine, (async () => {
+    try {
+      const r = await fetch(`${origine}/robots.txt`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) });
+      return r.ok ? await r.text() : r.status >= 500 ? null : '';
+    } catch { return null; }
+  })());
+  return FICHIERS_ROBOTS.get(origine);
+}
+export async function permis(url, lireFichier = fichierRobots) {
+  if (process.env.ROBOTS !== '1') return { ok: true, regle: '', delai: 0 };
+  const u = new URL(url), texte = await lireFichier(u.origin);
+  return texte === null ? { ok: false, regle: 'fichier robots.txt injoignable', delai: 0 } : robotsPermet(texte, u.pathname + u.search);
+}
+
 async function page(url) {
+  const r = await permis(url);
+  if (!r.ok) { const e = new Error(`fermé aux robots (${r.regle})`); e.robots = true; throw e; }
+  if (r.delai > 1) {
+    const o = new URL(url).origin, attente = (DERNIERE.get(o) || 0) + Math.min(r.delai, 20) * 1000 - Date.now();
+    if (attente > 0) await sleep(attente);
+    DERNIERE.set(o, Date.now());
+  }
   for (let k = 0; k < 3; k++) {
     try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return ''; if (r.ok) return await r.text(); } catch (e) { /* nouvel essai */ }
     await sleep(3000 * (k + 1));
@@ -82,10 +115,13 @@ async function page(url) {
 }
 
 // Lit toutes les pages du flux Créasit d'une mairie (30 au plus, une seconde entre deux pages). Renvoie { events, ecartes: { motif: n } }.
-export async function lireMairie(m, from, to) {
+// Quand le fichier robots.txt du site ferme le flux aux robots et que le robot respecte ces fichiers (ROBOTS=1), l'agenda est lu par
+// ses pages ouvertes (lireCreasitPages) ; CREASIT=pages force cette voie, pour les essais.
+export async function lireMairie(m, from, to, lirePage = page) {
   const flux = `${m.site}/feed/?post_type=agenda`, vus = new Set(), events = [], ecartes = {};
+  if (process.env.CREASIT === 'pages' || !(await permis(flux)).ok) return lireCreasitPages(m, from, to, lirePage);
   for (let n = 1; n <= 30; n++) {
-    const arts = lireFlux(await page(n === 1 ? flux : `${flux}&paged=${n}`));
+    const arts = lireFlux(await lirePage(n === 1 ? flux : `${flux}&paged=${n}`));
     if (!arts.length) break;
     for (const a of arts) {
       const cle = `${norm(a.titre)}|${a.s}|${a.st}`; // même titre, même jour, même heure = doublon du site
@@ -97,6 +133,130 @@ export async function lireMairie(m, from, to) {
     await sleep(1000);
   }
   return { events, ecartes };
+}
+
+// ——— Créasit par ses pages ouvertes (26 déc 2026) ———
+// Le fichier robots.txt que l'éditeur pose sur ses sites écarte les robots du flux (« Disallow: */feed ») et de toute adresse à
+// paramètres (« Disallow: /*? ») ; la page de l'agenda, la page de chaque catégorie et la page de chaque sortie restent ouvertes.
+// LISTE : <site>/agenda/ : les sorties en cours et à venir, de la plus proche à la plus lointaine, 10 ou 30 par page selon le site.
+//   Chaque carte donne le lien, le titre, les dates (« 07 janvier 2027 », « Du 06 janvier au 27 mars 2027 ») et une catégorie ; deux
+//   dessins de carte existent (avec ou sans le lieu). Les pages suivantes (« ?&pages=2 ») portent un paramètre : elles ne sont lues
+//   que si le fichier robots.txt du site le permet. Quand il les ferme, la suite se lit par la page de chaque catégorie
+//   (« /categorie-agenda/culture/ »), qui est ouverte et rangée de la même façon.
+// FICHE : le numéro de la sortie (le même que dans le flux : la sortie garde son identité par les deux voies), son titre entier, ses
+//   heures (« de 09h00 à 12h00 »), son lieu, son adresse et toutes ses catégories. Elle est lue une fois, puis gardée d'une nuit à
+//   l'autre (FICHES).
+// Les catégories d'un bout de page : leur nom et l'adresse de leur page
+const rubriquesCreasit = (x, base) => [...String(x).matchAll(/<a\s[^>]*?href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
+  .map(([, href, nom]) => { try { return { nom: ent(nom).replace(/^[\s/]+/, ''), lien: new URL(href.replace(/&amp;/g, '&'), base).href }; } catch { return null; } })
+  .filter(r => r && r.nom && /\/categorie-agenda\/[^?#]+$/.test(r.lien)); // une sous-catégorie a sa page aussi (« /categorie-agenda/culture/cinema/ »)
+export function lireListeCreasit(html, base) {
+  const h = String(html), arts = [];
+  for (const [, liste] of h.matchAll(/<ul class="liste-publication[^"]*">([\s\S]*?)<\/ul>/g)) for (const [, c] of liste.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)) {
+    let fiche = null;
+    for (const [balise, href] of c.matchAll(/<a\s[^>]*?href="([^"]+)"[^>]*>/g)) {
+      let lien = ''; try { lien = new URL(href.replace(/&amp;/g, '&'), base).href; } catch { /* lien illisible */ }
+      if (/\/agenda\/[^/?#]+\/?$/.test(lien)) { fiche = { lien, balise }; break; }
+    }
+    if (!fiche) continue;
+    const rub = rubriquesCreasit(c, base);
+    // Le titre entier est dans l'attribut « title » du lien ; celui qu'on voit sur la carte est parfois coupé (« … »)
+    arts.push({ lien: fiche.lien, titre: ent((fiche.balise.match(/\stitle="([^"]*)"/) || [])[1] || (c.match(/<span class="title">([\s\S]*?)<\/span>/) || c.match(/<h\d\b[^>]*>([\s\S]*?)<\/h\d>/) || [])[1]),
+      quand: ent((c.match(/<span class="date">([\s\S]*?)<\/span>/) || c.match(/<p class="date-evenement">([\s\S]*?)<\/p>/) || [])[1]),
+      lieu: ent((c.match(/<span class="lieu">\s*(?:<span class="txt-lieu">[^<]*<\/span>)?([^<]*)/) || [])[1]),
+      cats: [...new Set(rub.map(r => r.nom))], rubriques: [...new Set(rub.map(r => r.lien))] });
+  }
+  const suite = (h.match(/<a class="next page-numbers" href="([^"]+)"/) || [])[1] || '';
+  return { arts, suite: suite.replace(/&amp;/g, '&') };
+}
+export function lireFicheCreasit(html, base = 'https://site.invalid/') {
+  const h = String(html), etiquette = nom => ent((h.match(new RegExp(`<span class="label">\\s*${nom}\\s*:\\s*</span>([^<]*)`)) || [])[1]);
+  const lignes = lignesDe((h.match(/<(div|p) class="date-evenement">([\s\S]*?)<\/\1>/) || [])[2] || '');
+  const rub = rubriquesCreasit((h.match(/<p class="categorie-evenement">([\s\S]*?)<\/p>/) || [])[1] || '', base);
+  // Les heures, écrites sous la date ou à la ligne « Horaires : » selon le dessin (« de 20h00 à 05h00 », « à 19h00 ») : converties
+  // comme celles du flux
+  const hs = [...(lignes.slice(1).join(' ') || etiquette('Horaires')).matchAll(/(\d{1,2}) ?h ?(\d{2})?/gi)].map(g => heure(`${g[1]}h${g[2] || ''}`));
+  return { num: (h.match(/<body\b[^>]*\bpostid-(\d+)/) || h.match(/\/wp-json\/wp\/v2\/agenda\/(\d+)/) || [])[1] || '',
+    quand: lignes.join(' '), st: hs[0] || '', et: hs[1] || '',
+    titre: ent((h.match(/<h1 class="entry-title">([\s\S]*?)<\/h1>/) || [])[1]), lieu: etiquette('Lieu'), adresse: etiquette('Adresse'),
+    cats: [...new Set(rub.map(r => r.nom))], rubriques: [...new Set(rub.map(r => r.lien))] };
+}
+// Lit l'agenda d'un site Créasit par ses pages : la liste (3 pages au plus, celles que le site laisse lire ; quand il ferme la suite,
+// la page de chaque catégorie connue, 16 au plus), puis la fiche de chaque sortie gardée, si elle n'a pas déjà été lue (40 fiches au
+// plus par mairie et par passage ; une fiche est relue quand la liste annonce d'autres dates, et au bout d'une semaine).
+// Même conversion que le flux (enSortie) : mêmes tris, mêmes identifiants.
+export async function lireCreasitPages(m, from, to, lirePage = page, autorise = permis) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), doubles = new Set(), illisibles = [];
+  const vieux = new Date(Date.parse(`${from}T12:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
+  const rubriques = new Map(), noter = liens => { for (const u of liens) if (!rubriques.has(u)) rubriques.set(u, false); };
+  let n = 0, cartes = 0, lues = 0, parCategorie = 0, introuvable = false;
+  // Une page de liste (la liste générale ou celle d'une catégorie) : ses cartes ; rend l'adresse de la page suivante quand elle
+  // peut encore annoncer des sorties de la période
+  const unePage = async url => {
+    let html = await lirePage(url);
+    // « /agenda/ » introuvable sur quelques sites : la liste est alors à son adresse longue
+    if (!html && url === `${m.site}/agenda/` && (await autorise(`${m.site}/systeme/agenda/`)).ok) { await sleep(1000); url = `${m.site}/systeme/agenda/`; html = await lirePage(url); }
+    if (!html && !n) introuvable = true;
+    const l = lireListeCreasit(html, url);
+    let apres = 0; n++;
+    for (const c of l.arts) {
+      noter(c.rubriques);
+      if (vus.has(c.lien)) continue;
+      vus.add(c.lien); cartes++;
+      // « Du 05 juin 2027 au 06 juin 2026 » (fin avant le début, faute de saisie) : comme le flux, on garde le jour du début
+      const p = periodeFr(c.quand, from) || periodeFr(c.quand.replace(/\s+au\s.*$/i, ''), from);
+      if (!p) { non('date illisible'); if (illisibles.length < 3) illisibles.push(c.quand.slice(0, 60)); continue; }
+      if (p.s > to) apres++;
+      // Écartée sans lire sa fiche quand la liste suffit à le dire
+      const avant = enSortie(m, { ...c, titre: c.titre || '…', s: p.s, e: p.e, st: '', et: '', num: '0' }, from, to);
+      if (!avant.ev) { non(avant.motif); continue; }
+      const cle = `${m.insee}-c${new URL(c.lien).pathname.replace(/^.*\/agenda\/|\/$/g, '')}`;
+      let f = FICHES.lues[cle];
+      if ((!f || f.q !== c.quand || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < 40) {
+        await sleep(1000); FICHES.reste--; lues++;
+        try {
+          const x = lireFicheCreasit(await lirePage(c.lien), c.lien);
+          if (x.num) f = FICHES.lues[cle] = { num: x.num, st: x.st, et: x.et, lieu: x.lieu, adresse: x.adresse, t: x.titre, k: x.cats,
+            r: x.rubriques.map(u => u.replace(/^.*\/categorie-agenda\/|\/$/g, '')), q: c.quand, vu: from };
+        } catch (e) { if (e.robots) throw e; /* fiche illisible : on garde l'ancienne lecture */ }
+      }
+      if (!f) { non(lues >= 40 ? 'fiche pas encore lue (40 par passage)' : 'fiche illisible'); continue; }
+      f.fin = p.e;
+      noter((f.r || []).map(x => `${m.site}/categorie-agenda/${x}/`));
+      const titre = f.t || c.titre, double = `${norm(titre)}|${p.s}|${f.st}`; // même titre, même jour, même heure = doublon du site
+      if (doubles.has(double)) { non('doublon'); continue; }
+      doubles.add(double);
+      const r = enSortie(m, { titre, lien: c.lien, cats: f.k && f.k.length ? f.k : c.cats, s: p.s, e: p.e, st: f.st, et: f.et, lieu: c.lieu || f.lieu || f.adresse || '', num: f.num }, from, to);
+      if (r.ev) events.push(r.ev); else non(r.motif);
+    }
+    let suite = ''; try { suite = l.suite ? new URL(l.suite, url).href : ''; } catch { /* lien illisible */ }
+    return suite && l.arts.length && apres < l.arts.length ? suite : '';
+  };
+  let url = `${m.site}/agenda/`, fermee = false;
+  for (let k = 0; url && k < 3; k++) {
+    const suite = await unePage(url);
+    url = '';
+    if (suite && (await autorise(suite)).ok) { url = suite; await sleep(1000); } else if (suite) fermee = true;
+  }
+  // La suite de la liste est fermée aux robots (ou la liste est introuvable) : chaque catégorie a sa page, ouverte, qui annonce ses
+  // propres sorties à venir. Les catégories se découvrent sur les cartes et sur les fiches, au fil de la lecture, et le site en
+  // donne la liste (les dix premières) à une adresse ouverte.
+  if (fermee || introuvable) {
+    const u = `${m.site}/wp-json/wp/v2/agenda_categorie`;
+    if ((await autorise(u)).ok) {
+      await sleep(1000);
+      try { noter(JSON.parse(await lirePage(u)).filter(c => c && c.count > 0 && /\/categorie-agenda\/[^?#]+$/.test(c.link || '')).map(c => c.link)); } catch (e) { if (e.robots) throw e; /* pas de liste des catégories */ }
+    }
+  }
+  while ((fermee || introuvable) && parCategorie < 16) {
+    const [u] = [...rubriques].find(([, lu]) => !lu) || [];
+    if (!u) break;
+    rubriques.set(u, true);
+    if (!(await autorise(u)).ok) continue;
+    await sleep(1000); parCategorie++;
+    await unePage(u);
+  }
+  return { events, ecartes, suivi: { pages: n, fiches: cartes, lues, ...(fermee ? { 'suite fermée, pages de catégorie lues': parCategorie } : introuvable ? { 'liste introuvable, pages de catégorie lues': parCategorie } : {}), ...(illisibles.length ? { 'dates illisibles': illisibles } : {}) } };
 }
 
 // Extension WordPress « The Events Calendar » : API publique /wp-json/tribe/events/v1/events (faits seuls, même règle).
@@ -524,8 +684,12 @@ export function periodeFr(texte, repere = '') {
     if (s > e && !m[3] && !m[4]) s = `${+s.slice(0, 4) - 1}${s.slice(4)}`; // « du 28 décembre au 3 janvier 2027 » : le début est de l'année d'avant
     if (!s || !vraie(s) || s > e) return null;
     const st = hhmm(m[7], m[8]), et = hhmm(m[15], m[16]);
-    if (st || et) return { s, e, st, et: et > st ? et : '' };
-    return { s, e, ...heuresApres(t.slice(m[0].length)) };
+    // Une heure seule après la plage (« du 4 décembre au 6 février à 18h00 ») est celle du début : une fin sans début ne dit rien.
+    // Sur plusieurs jours, la fin peut tomber plus tôt dans la journée que le début (« du 31 décembre 20h00 au 1er janvier 05h00 »).
+    if (!st && et) return { s, e, st: et === '00:00' ? '' : et, et: '' };
+    if (st === '00:00' && (!et || et === '00:00')) return { s, e, st: '', et: '' };
+    if (st) return { s, e, st, et: et && (et > st || e > s) ? et : '' };
+    return { s, e, ...heuresApres(t.slice(m[0].length), e > s) };
   }
   m = t.match(new RegExp(`${pre}${UNE}`));
   if (!m) return null;
@@ -533,10 +697,10 @@ export function periodeFr(texte, repere = '') {
   return s ? { s, e: s, ...heuresApres(t.slice(m[0].length)) } : null;
 }
 // Les heures qui suivent une date : « de 09h00 à 11h00 », « 09h00 | 11h00 », « à 19h30 ». Deux séances (« à 14h et 16h ») ne sont pas devinées.
-function heuresApres(reste) {
+function heuresApres(reste, plusieursJours = false) {
   const r = reste.replace(/^[\s,;:.-]+/, '');
   let m = r.match(new RegExp(`^(?:de |entre )?${HM} ?(?:a|-|–|\\|) ?${HM}(?![0-9])`));
-  if (m) { const st = hhmm(m[1], m[2]), et = hhmm(m[3], m[4]); return st === '00:00' && (!et || et === '00:00') ? { st: '', et: '' } : { st, et: et > st ? et : '' }; }
+  if (m) { const st = hhmm(m[1], m[2]), et = hhmm(m[3], m[4]); return st === '00:00' && (!et || et === '00:00') ? { st: '', et: '' } : { st, et: et > st || (plusieursJours && et && et !== st) ? et : '' }; }
   m = r.match(new RegExp(`^(?:a |des |a partir de )?${HM}(?![0-9])(?! ?(?:et|,|/) ?\\d)`));
   const st = m ? hhmm(m[1], m[2]) : '';
   return { st: st === '00:00' ? '' : st, et: '' };
@@ -642,6 +806,268 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   return { titre: T.t, cats: cat ? [cat] : [], p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)), ...ou, ...(pt && +pt[1] > 40 && +pt[1] < 52 && Math.abs(+pt[2]) < 10 ? { lat: +pt[1], lon: +pt[2] } : {}) };
 }
 
+// ——— Calendriers au format iCal (26 déc 2026) ———
+// Plusieurs extensions d'agenda publient toutes leurs sorties à venir dans un calendrier (Events Manager : /events.ics) : une seule
+// lecture par site donne le titre, les dates, les heures, le lieu et le lien de chaque sortie.
+// lireIcal rend, pour chaque sortie du calendrier : { uid, titre, s, e, st, et, lieu, lien, lat, lon, cats, annule, revient }.
+//   Heures : une heure écrite en temps universel (« …Z ») est ramenée à l'heure du « fuseau » ; les autres sont déjà à l'heure du lieu.
+//   Journée entière : pas d'heure, et la fin, que le format donne au lendemain, est ramenée au dernier jour. Pareil pour une sortie
+//   qui finit à minuit pile.
+//   Une sortie qui revient (règle RRULE) n'est pas dépliée : seule sa première date est rendue, avec « revient », et le lecteur la
+//   laisse (ce sont surtout des cours et des marchés à l'année).
+const texteIcal = v => String(v || '').replace(/\\n/gi, ' ').replace(/\\([,;\\])/g, '$1').replace(/\s+/g, ' ').trim();
+function ligneIcal(l) {
+  let i = 0, q = false;
+  for (; i < l.length; i++) { if (l[i] === '"') q = !q; else if (l[i] === ':' && !q) break; }
+  if (i >= l.length) return null;
+  return { nom: l.slice(0, i).split(';')[0].trim().toUpperCase(), v: l.slice(i + 1) };
+}
+const veille = j => new Date(Date.parse(`${j}T12:00:00Z`) - 86400000).toISOString().slice(0, 10);
+function quandIcal(x, fuseau) {
+  const m = x && x.v.trim().match(/^(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(?:\d{2})?(Z)?)?$/);
+  if (!m || !vraie(`${m[1]}-${m[2]}-${m[3]}`)) return null;
+  if (!m[4] || !m[6]) return { j: `${m[1]}-${m[2]}-${m[3]}`, h: m[4] ? `${m[4]}:${m[5]}` : '' };
+  const t = new Intl.DateTimeFormat('sv-SE', { timeZone: fuseau, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+    .format(new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5])));
+  return { j: t.slice(0, 10), h: t.slice(11, 16) };
+}
+export function lireIcal(texte, fuseau = 'Europe/Paris') {
+  const bruts = []; let ev = null;
+  for (const l of String(texte || '').replace(/\r?\n[ \t]/g, '').split(/\r?\n/)) {
+    if (/^BEGIN:VEVENT\s*$/i.test(l)) ev = {};
+    else if (/^END:VEVENT\s*$/i.test(l)) { if (ev) bruts.push(ev); ev = null; }
+    else if (ev) { const x = ligneIcal(l); if (x && !(x.nom in ev)) ev[x.nom] = x; }
+  }
+  return bruts.map(x => {
+    const a = quandIcal(x.DTSTART, fuseau), b = quandIcal(x.DTEND, fuseau);
+    if (!a) return null;
+    let fin = b && b.j >= a.j ? b.j : a.j;
+    if (b && fin > a.j && (!b.h || b.h === '00:00')) fin = veille(fin);
+    const st = a.h && a.h !== '00:00' ? a.h : '', et = st && b && b.h && b.h !== '23:59' && (fin > a.j || b.h > st || b.h === '00:00') ? b.h : '';
+    const geo = x.GEO ? x.GEO.v.split(/[;,]/).map(Number) : [];
+    return {
+      uid: x.UID ? x.UID.v.trim() : '', titre: ent(texteIcal(x.SUMMARY && x.SUMMARY.v)), s: a.j, e: fin, st, et, lieu: ent(texteIcal(x.LOCATION && x.LOCATION.v)), lien: x.URL ? x.URL.v.trim() : '',
+      ...(geo.length === 2 && geo.every(Number.isFinite) && (geo[0] || geo[1]) ? { lat: geo[0], lon: geo[1] } : {}),
+      cats: x.CATEGORIES ? x.CATEGORIES.v.split(',').map(texteIcal).filter(Boolean) : [], annule: !!(x.STATUS && /CANCELLED/i.test(x.STATUS.v)), revient: !!x.RRULE,
+    };
+  }).filter(Boolean);
+}
+// Un numéro court et stable pour une sortie qui n'en porte pas (calendriers) : il ne change pas d'une nuit à l'autre.
+const numCourt = s => { let h = 2166136261; for (const c of String(s)) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619) >>> 0; } return h.toString(36); };
+const FUSEAUX = { 971: 'America/Guadeloupe', 972: 'America/Martinique', 973: 'America/Cayenne', 974: 'Indian/Reunion', 975: 'America/Miquelon', 976: 'Indian/Mayotte' };
+// Lit le calendrier d'une mairie (m.agenda = son adresse) : une seule lecture. Le lieu écrit dans le calendrier (« Salle des fêtes,
+// 3 rue de la Mairie, 12345 Ville ») est rangé par lieuLibre, comme celui d'une fiche ; la conversion est celle des fiches.
+export async function lireCalendrier(m, from, to, lirePage = page) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set();
+  for (const x of lireIcal(await lirePage(m.agenda), FUSEAUX[m.dep] || 'Europe/Paris')) {
+    if (!x.titre) { non('sans titre'); continue; }
+    if (x.annule) { non('annulée ou reportée'); continue; }
+    if (x.revient) { non('rendez-vous qui revient (calendrier non déplié)'); continue; }
+    const cle = `${norm(x.titre)}|${x.s}|${x.st}`; // même titre, même jour, même heure = doublon du site
+    if (vus.has(cle)) { non('doublon'); continue; }
+    vus.add(cle);
+    const ou = x.lieu ? lieuLibre(x.lieu.split(/\s*,\s*/).filter(Boolean)) : {};
+    const r = enSortieFiche(m, { num: numCourt(`${x.uid || x.titre}|${x.s}`), titre: x.titre, ps: [{ s: x.s, e: x.e, st: x.st, et: x.et }], lien: /^https?:\/\//.test(x.lien) ? x.lien : m.site },
+      { cats: x.cats, ...ou, ...(x.lat != null ? { lat: x.lat, lon: x.lon } : {}) }, from, to, 'c');
+    if (r.ev) events.push(r.ev); else non(r.motif);
+  }
+  return { events, ecartes };
+}
+
+// ——— Autres agendas WordPress (26 déc 2026) ———
+// Beaucoup de mairies tiennent leur agenda dans WordPress sans l'extension « The Events Calendar » ni le modèle Créasit : un type
+// d'articles « agenda », « evenement »…, ou une autre extension (Modern Events Calendar, WP Event Manager). Relevé du 26 déc 2026
+// (outils/diag-wordpress-types.mjs) : deux voies donnent des dates sûres, sans lire les fiches une à une.
+//   voie « interface » : /wp-json/wp/v2/<type> rend les articles avec leurs champs ; la date de la sortie est dans un champ au nom
+//     parlant (« debut », « date_debut », « start_date », « event_date_from »…), sa fin dans le champ jumeau (« fin », « end_date »…).
+//   voie « flux » : /feed/?post_type=<type> porte des balises de dates (« mec:startDate », « ev:startdate », « event_listing:start_date »).
+// Les champs sont reconnus à leur NOM, puis à leur valeur : un champ de publication, d'affichage, d'expiration ou d'inscription
+// n'est jamais pris pour la date d'une sortie.
+
+// Une date comme ces sites l'écrivent : « 20261217 », « 2026-12-17 », « 2026-12-12 11:00:00 », « 2027-01-30T20:00:00+01:00 »,
+// « 21/12/2026 », « Sat, 15 May 2027 10:00:00 », un nombre de secondes (WordPress y range l'heure du lieu comme si elle était
+// universelle) ou une date en clair (« Jeu. 14 janv. ») → { j, h } ou rien.
+const MOIS_EN = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+export function dateWp(v, repere = '') {
+  const s = String(v ?? '').trim();
+  // Une heure à la seconde près (« 15:11:29 », « 23:59:59 ») est une heure de saisie ou une fin de journée, pas celle de la sortie
+  const rend = (j, h = '', sec = '') => (vraie(j) ? { j, h: sec && sec !== '00' ? '' : h } : null);
+  let m = s.match(/^(\d{4})(\d{2})(\d{2})(?:[T ](\d{2}):(\d{2}))?$/);
+  if (m) return rend(`${m[1]}-${m[2]}-${m[3]}`, m[4] ? `${m[4]}:${m[5]}` : '');
+  m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?)?/);
+  if (m) return rend(`${m[1]}-${m[2]}-${m[3]}`, m[4] ? `${m[4]}:${m[5]}` : '', m[6]);
+  m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})(?:\D{1,3}(\d{1,2}) ?[:h] ?(\d{2}))?/);
+  if (m) return rend(iso(m[3], +m[2], +m[1]), m[4] ? hhmm(m[4], m[5]) : '');
+  if (/^\d{10}$/.test(s) && +s > 1420070400 && +s < 2082758400) { const d = new Date(+s * 1000).toISOString(); return rend(d.slice(0, 10), d.slice(11, 16)); }
+  // « Sat, 15 May 2027 10:00:00 », « sam, 14 Nov 2026 20:30:00 » : le jour de la semaine, abrégé, ne sert à rien
+  const sansJour = s.replace(/^[A-Za-zéû]{2,4}\.?,? (?=\d)/, '');
+  m = sansJour.match(/^(\d{1,2}) ([A-Za-z]{3}) (\d{4})(?: (\d{2}):(\d{2})(?::(\d{2}))?)?/);
+  if (m && MOIS_EN[m[2].toLowerCase()]) return rend(iso(m[3], MOIS_EN[m[2].toLowerCase()], +m[1]), m[4] ? `${m[4]}:${m[5]}` : '', m[6]);
+  const p = s.length < 60 ? periodeFr(sansJour, repere) : null;
+  return p ? { j: p.s, h: p.st } : null;
+}
+// « 14h30 », « 9 h 30 min », « 14:30 », « 2:30 pm » → « 14:30 » ; « Journée entière », « Toute la journée », vide → ''
+export function heureWp(v) {
+  const m = String(v ?? '').match(/(\d{1,2}) ?(?:h|:) ?(\d{2})?(?: ?min)? ?([ap]m)?/i);
+  if (!m) return '';
+  const h = +m[1] % 12 + (m[3] && /pm/i.test(m[3]) ? 12 : 0);
+  return hhmm(String(m[3] ? h : +m[1]), m[2]);
+}
+// Les heures d'une période, nettoyées : minuit (ou 1 h, 2 h : minuit rangé en heure universelle) sans vraie fin = heure non donnée ;
+// une fin à 23 h 59, ou avant le début le même jour, n'est pas une heure de fin.
+function heuresWp(st, et, memeJour) {
+  const nuit = h => /^0[0-2]:00$/.test(h);
+  if (nuit(st) && (!et || et === st || nuit(et) || et === '23:59')) return { st: '', et: '' };
+  return { st, et: !st || et === '23:59' || (memeJour && et <= st) ? '' : et };
+}
+// Le lien d'un article est-il sur le site de la mairie (avec ou sans « www. ») ?
+const surLeSite = (lien, site) => { try { return new URL(lien).hostname.replace(/^www\./, '') === new URL(site).hostname.replace(/^www\./, ''); } catch { return false; } };
+const WP_SAUTE = new Set(['_links', '_embedded', 'content', 'excerpt', 'title', 'guid', 'class_list', 'yoast_head', 'yoast_head_json']);
+// Les valeurs simples d'un article, avec leur chemin (« acf.dates[1].start_date ») et le chemin de leur groupe (« acf.dates[1] »)
+function feuillesWp(o, chemin = '', out = [], prof = 0) {
+  if (o == null || prof > 6 || out.length > 900) return out;
+  if (Array.isArray(o)) { o.slice(0, 40).forEach((v, i) => feuillesWp(v, `${chemin}[${i}]`, out, prof + 1)); return out; }
+  if (typeof o === 'object') { for (const [k, v] of Object.entries(o)) if (!WP_SAUTE.has(k)) feuillesWp(v, chemin ? `${chemin}.${k}` : k, out, prof + 1); return out; }
+  const i = Math.max(chemin.lastIndexOf('.'), 0), cle = chemin.slice(chemin.lastIndexOf('.') + 1).replace(/\[\d+\]$/, '').toLowerCase();
+  out.push({ chemin, groupe: chemin.slice(0, i), cle, v: o }); return out;
+}
+const WP_PAS_UNE_DATE = /publi|affich|expir|creat|modif|update|inscri|reserv|billet|vente|limit|absolute|aioseo|yoast|seo|future|rappel|relance|naissance|deces/i;
+const WP_DEBUT = /debut|start|begin|(?:^|_)from(?:$|_)|(?:^|_)deb(?:$|_)|date_?(?:de_?l_?)?evenement|date_?event|(?:^|_)date$/;
+const WP_FIN = /(?:^|_)fin(?:$|_)|defin$|datefin|(?:^|_)end(?:$|_)|enddate|(?:^|_)to(?:$|_)/;
+const WP_HEURE = /heure|hour|horaire|time/;
+// Les périodes et le lieu d'un article de l'interface, ou rien quand aucun champ ne porte la date de la sortie.
+// Rend { ps: [{ s, e, st, et }], lieu, adresse, cp, commune, lat, lon, champs } ; « champs » dit d'où viennent les dates (pour le suivi).
+// « cleDebut » = le nom du champ de début relevé pour ce site (mairies-liste.json, « debut ») : quand il est donné, lui seul porte la
+// date de la sortie, pour qu'un autre champ au nom voisin ne soit jamais pris à sa place une nuit suivante.
+export function quandOuWp(article, repere = '', cleDebut = '') {
+  // Les dates de l'article lui-même (publication, dernière modification) ne sont jamais celles de la sortie
+  const f = feuillesWp(article).filter(x => !WP_PAS_UNE_DATE.test(x.chemin) && !/^(?:date|date_gmt|modified|modified_gmt)$/.test(x.chemin)), ps = [], vus = new Set();
+  let champs = '';
+  for (const g of new Set(f.map(x => x.groupe))) {
+    const dans = f.filter(x => x.groupe === g), date = x => (typeof x.v === 'string' || typeof x.v === 'number' ? dateWp(x.v, repere) : null);
+    const debuts = dans.filter(x => (cleDebut ? x.cle === cleDebut : WP_DEBUT.test(x.cle) && !WP_FIN.test(x.cle))).map(x => ({ ...x, d: date(x) })).filter(x => x.d);
+    if (!debuts.length) continue;
+    const d = debuts.find(x => x.d.h) || debuts[0], fins = dans.filter(x => WP_FIN.test(x.cle)).map(x => ({ ...x, d: date(x) })).filter(x => x.d && x.d.j >= d.d.j);
+    const fin = fins.find(x => x.d.h) || fins[0];
+    // Les heures : celles de la date elle-même, sinon les champs d'heure voisins (« heure_ouvert_1 », « heure_fin_2 », « hour »)
+    const autour = f.filter(x => x.groupe === g || g.startsWith(`${x.groupe}.`) || g.startsWith(`${x.groupe}[`));
+    const heures = autour.filter(x => WP_HEURE.test(x.cle) && !/^\d{4}-\d{2}-\d{2}|^\d{8}$|^\d{10}$|^\d{1,2}\/\d{1,2}\/\d{4}/.test(String(x.v).trim())).map(x => ({ ...x, h: heureWp(x.v) })).filter(x => x.h);
+    const hd = heures.filter(x => !WP_FIN.test(x.cle) && !/ferm/.test(x.cle)), hf = heures.filter(x => WP_FIN.test(x.cle) || /ferm/.test(x.cle));
+    const e = fin ? fin.d.j : d.d.j, h0 = d.d.h || (hd[0] && hd[0].h) || '';
+    // Deux créneaux dans la journée (« heure_fin_1 », « heure_fin_2 ») : la fin est celle du dernier créneau qui suit le début
+    const apres = hf.filter(x => e > d.d.j || x.h > h0);
+    const { st, et } = heuresWp(h0, (fin && fin.d.h) || (apres.length ? apres[apres.length - 1].h : ''), e === d.d.j);
+    const cle = `${d.d.j}|${e}|${st}`;
+    if (vus.has(cle)) continue;
+    // La même période écrite deux fois (« meta.start_date » et « acf.start_date ») : on garde celle qui dit l'heure
+    const jumelle = ps.findIndex(p => p.s === d.d.j && p.e === e && (!p.st || !st));
+    if (jumelle >= 0) { if (st) ps[jumelle] = { s: d.d.j, e, st, et }; continue; }
+    vus.add(cle); ps.push({ s: d.d.j, e, st, et });
+    champs = champs || `${d.chemin}${fin ? ` → ${fin.chemin}` : ''}${!d.d.h && hd[0] ? ` ; heure ${hd[0].chemin}` : ''}`;
+  }
+  if (!ps.length) return null;
+  // Le lieu : un champ au nom parlant, qui porte un vrai texte (pas un numéro de fiche, pas « false »)
+  const texte = re => { const x = f.find(y => re.test(y.cle) && typeof y.v === 'string' && /\p{L}{2}/u.test(y.v) && y.v.length < 120 && !/^(?:true|false|null|a:\d|https?:)/i.test(y.v.trim())); return x ? ent(x.v) : ''; };
+  const nombre = re => { const x = f.find(y => re.test(y.cle) && Number.isFinite(+y.v) && +y.v !== 0 && String(y.v).trim() !== ''); return x ? +x.v : null; };
+  const cp = (String((f.find(y => /(?:^|_)(?:cp|code_?postal|zip|postal_?code)(?:$|_)/.test(y.cle) && /^\d{5}$/.test(String(y.v).trim())) || {}).v || '')).trim();
+  const lat = nombre(/(?:^|_)lat(?:itude)?$/), lon = nombre(/(?:^|_)(?:lng|lon|long|longitude)$/);
+  // « Route de Courseulles, 14990, Bernières-sur-Mer » : une adresse entière est rangée comme celle d'une fiche (lieuLibre)
+  const brute = texte(/(?:^|_)(?:adresse|address)$/), rangee = /\b\d{5}\b/.test(brute) ? lieuLibre(brute.split(/\s*,\s*/).filter(Boolean)) : null;
+  return { ps, lieu: texte(/^_?(?:[a-z0-9]+_)*(?:lieu|place|venue|salle|location)(?:_(?:text|nom|name|evenement|event))?$/) || (rangee && rangee.adresse ? rangee.lieu : ''),
+    adresse: rangee ? rangee.adresse || rangee.lieu : brute, cp: cp || (rangee ? rangee.cp : ''),
+    commune: texte(/(?:^|_)(?:ville|city|commune)$/) || (rangee ? rangee.commune : ''), ...(lat != null && lon != null ? { lat, lon } : {}), champs };
+}
+// Voie « interface » : les 300 articles publiés en dernier (trois pages de cent), avec leurs catégories. Quand le fichier robots.txt
+// du site ferme les adresses à paramètres, l'interface est lue sans paramètre : elle rend alors les dix derniers articles.
+export async function lireWpInterface(m, from, to, lirePage = page, autorise = permis) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), base = `${m.site}/wp-json/wp/v2/${m.type}`;
+  const demande = ['id', 'link', 'title', 'meta', 'acf', ...(m.plus || [])].join(',');
+  // « riche » : avec le nom des catégories de chaque article. Sur quelques sites cette réponse est si lourde qu'elle revient vide :
+  // la page est alors redemandée sans les catégories, et la suite aussi.
+  const adresse = (k, riche) => `${base}?per_page=100&page=${k}${riche ? '&_embed=wp:term' : ''}&_fields=${demande}${riche ? ',_links,_embedded' : ''}`;
+  const tableau = txt => { try { const j = JSON.parse(txt); return Array.isArray(j) ? j : null; } catch { return null; } };
+  let lus = 0, dates = 0, champs = '', pages = 0, riche = true;
+  for (let k = 1; k <= 3; k++) {
+    let url = adresse(k, riche), j = null;
+    if (!(await autorise(url)).ok) { if (k > 1) break; url = base; }
+    try {
+      j = tableau(await lirePage(url));
+      if (!j && riche && url !== base) { riche = false; await sleep(1000); j = tableau(await lirePage(adresse(k, false))); }
+    } catch (e) { if (e.robots || k === 1) throw e; break; }
+    if (!j && k === 1) throw new Error(`interface vide ou illisible ${base}`);
+    if (!j || !j.length) break;
+    pages++;
+    for (const a of j) {
+      const titre = ent(a.title && a.title.rendered), lien = String(a.link || '');
+      if (!titre || !a.id || !surLeSite(lien, m.site)) { non('sans titre ou lien hors du site'); continue; }
+      lus++;
+      const q = quandOuWp(a, from, m.debut || '');
+      if (!q) { non('sans date'); continue; }
+      dates++; champs = champs || q.champs;
+      const cle = `${norm(titre)}|${q.ps[0].s}|${q.ps[0].st}`; // même titre, même jour, même heure = doublon du site
+      if (vus.has(cle)) { non('doublon'); continue; }
+      vus.add(cle);
+      const cats = ((a._embedded && a._embedded['wp:term']) || []).flat().map(t => ent(t && t.name)).filter(Boolean).slice(0, 6);
+      const r = enSortieFiche(m, { num: a.id, titre, ps: q.ps, lien }, { cats, ...q }, from, to, 'w');
+      if (r.ev) events.push(r.ev); else non(r.motif);
+    }
+    if (j.length < 100 || url === base) break;
+    await sleep(1000);
+  }
+  return { events, ecartes, suivi: { voie: 'interface', pages, articles: lus, 'avec date': dates, champs, ...(riche ? {} : { 'sans les catégories': 1 }) } };
+}
+// Un article du flux → { titre, lien, num, cats, s, e, st, et, lieu } ; les balises de dates sont reconnues à leur nom
+export function lireFluxWp(xml, repere = '') {
+  return [...String(xml).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/g)].map(([, it]) => {
+    const sans = it.replace(/<(description|content:encoded)\b[^>]*>[\s\S]*?<\/\1>/g, '');
+    const bal = [...sans.matchAll(/<([A-Za-z_][\w:.-]*)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/g)].map(x => [x[1].replace(/^.*:/, '').toLowerCase(), ent(x[2])]);
+    const une = re => (bal.find(([k, v]) => re.test(k) && v) || [])[1] || '';
+    const d = dateWp(une(/^start_?date$/), repere), f = dateWp(une(/^end_?date$/), repere);
+    const e = d && f && f.j >= d.j ? f.j : d ? d.j : '';
+    const { st, et } = heuresWp(heureWp(une(/^start_?hour$/)) || (d && d.h) || '', heureWp(une(/^end_?hour$/)) || (f && f.h) || '', !!d && e === d.j);
+    const lien = champ(it, 'link'), guid = ent((it.match(/<guid\b[^>]*>([\s\S]*?)<\/guid>/) || [])[1]);
+    return { titre: champ(it, 'title'), lien, num: (guid.match(/[?&]p=(\d+)/) || [])[1] || une(/^post-id$/) || numCourt(lien), s: d ? d.j : '', e, st, et, lieu: une(/^location$/),
+      // « mec:category » range toutes les catégories dans une seule balise, séparées par des virgules
+      cats: [...it.matchAll(/<((?:[a-z_]+:)?category)\b[^>]*>([\s\S]*?)<\/\1>/g)].flatMap(x => (x[1].startsWith('mec:') ? ent(x[2]).split(/\s*,\s*/) : [ent(x[2])])).filter(Boolean) };
+  });
+}
+// Voie « flux » : dix articles par page, cinq pages au plus (les derniers publiés). Un rendez-vous qui revient est annoncé une fois
+// par date, sous le même numéro : ses dates sont réunies en une seule sortie.
+export async function lireWpFlux(m, from, to, lirePage = page) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vues = new Set(), parNum = new Map(), doubles = new Set();
+  const flux = m.agenda || `${m.site}/feed/?post_type=${m.type}`;
+  let lus = 0, dates = 0, pages = 0;
+  for (let k = 1; k <= 5; k++) {
+    let arts = [];
+    try { arts = lireFluxWp(await lirePage(k === 1 ? flux : `${flux}${flux.includes('?') ? '&' : '?'}paged=${k}`), from); } catch (e) { if (e.robots || k === 1) throw e; break; }
+    const neufs = arts.filter(a => !vues.has(`${a.num}|${a.s}|${a.st}`));
+    if (!neufs.length) break;
+    pages++;
+    for (const a of neufs) {
+      vues.add(`${a.num}|${a.s}|${a.st}`);
+      const deja = parNum.get(a.num), quand = { s: a.s, e: a.e, st: a.st, et: a.et };
+      if (deja) { if (a.s) deja.ps.push(quand); continue; }
+      lus++;
+      if (!a.titre || !surLeSite(a.lien, m.site)) { non('sans titre ou lien hors du site'); continue; }
+      if (!a.s) { non('sans date'); continue; }
+      dates++; parNum.set(a.num, { ...a, ps: [quand] });
+    }
+    if (arts.length < 10) break;
+    await sleep(1000);
+  }
+  for (const a of parNum.values()) {
+    const cles = a.ps.map(q => `${norm(a.titre)}|${q.s}|${q.st}`); // même titre, même jour, même heure = doublon du site
+    if (cles.every(c => doubles.has(c))) { non('doublon'); continue; }
+    cles.forEach(c => doubles.add(c));
+    const ou = a.lieu && a.lieu !== '-' ? lieuLibre(a.lieu.split(/\s*,\s*/).filter(Boolean)) : {};
+    const r = enSortieFiche(m, { num: a.num, titre: a.titre, ps: a.ps, lien: a.lien }, { cats: a.cats, ...ou }, from, to, 'w');
+    if (r.ev) events.push(r.ev); else non(r.motif);
+  }
+  return { events, ecartes, suivi: { voie: 'flux', pages, articles: lus, 'avec date': dates } };
+}
+// La forme « wp » de mairies-liste.json : « voie » dit par où le site se lit, « type » le nom de son type d'articles
+export const lireWp = (m, from, to) => (m.voie === 'flux' ? lireWpFlux(m, from, to) : lireWpInterface(m, from, to));
+
 // Le site déclaré dans l'annuaire n'est pas toujours celui de la commune : un village renvoie parfois au site du bourg voisin ou de
 // son intercommunalité. Avant de ranger un agenda sous une mairie, les relevés vérifient donc que le nom de la commune se lit dans le
 // titre du site ou sur ses cartes (mots entiers : « Chenoise » dans « Chenoise-Cucharmoy », « Crocq » dans « Mairie du Crocq ») ou,
@@ -656,7 +1082,7 @@ export function nommeLaCommune(nom, texte, colle = false) {
 
 // Un lecteur par MODÈLE de site (« forme » dans mairies-liste.json). Ajouter un modèle = écrire son lecteur et l'inscrire ici,
 // puis ranger sous cette forme toutes les mairies qui ont ce modèle (relevé : outils/diag-modeles-agendas.mjs).
-const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches };
+const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, ical: lireCalendrier, wp: lireWp };
 
 // Le nom affiché sous chaque sortie : « Mairie d'Aurillac », « Mairie des Andelys », « Mairie du Portel », « Mairie de La Tronche ».
 // Devant un H, on garde « de » (Hendaye, Honfleur et bien d'autres ne s'élident pas) ; devant un Y suivi d'une voyelle aussi (Yutz).
@@ -674,7 +1100,7 @@ export const AGENDAS_MAIRIES = [{
   id: 'mairies', s: 'Agendas des mairies (informations publiques)',
   async lire(from, to, garde = () => true) {
     const tout = [], autres = [], bilan = {}, ecartes = {}, suivi = {}, file = LISTE.filter(garde);
-    if (file.some(l => l.forme === 'neopse' || l.forme === 'fiches')) console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
+    if (file.some(l => ['neopse', 'fiches', 'creasit'].includes(l.forme || 'creasit'))) console.log('Mairies : fiches déjà lues, reprises de la nuit dernière :', await chargerFiches());
     // Politesse par HÉBERGEUR, pas par site (politesse.mjs) : douze mairies à la fois, chacune à son rythme (une page par seconde),
     // mais jamais plus de deux à la fois sur un même groupe de 256 adresses, ni plus de quatre sur un même groupe de 65 536.
     // Les plus gros hébergeurs passent en premier, pour que le passage ne s'allonge pas en les attendant à la fin.
@@ -687,7 +1113,11 @@ export const AGENDAS_MAIRIES = [{
         (l.cle ? autres : tout).push(...r.events); bilan[cle] = r.events.length;
         if (r.suivi) suivi[cle] = r.suivi;
         for (const [k, n] of Object.entries(r.ecartes || {})) ecartes[k] = (ecartes[k] || 0) + n;
-      } catch (e) { bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`; }
+      } catch (e) {
+        // Un site que son fichier robots.txt ferme aux robots n'est pas une erreur : il compte à zéro, et il est compté à part
+        if (e.robots) { bilan[cle] = 0; ecartes['site fermé aux robots (robots.txt)'] = (ecartes['site fermé aux robots (robots.txt)'] || 0) + 1; }
+        else bilan[cle] = `erreur ${String(e.message).slice(0, 60)}`;
+      }
     });
     // Une intercommunalité partage parfois l'agenda d'une de ses villes : la même fiche n'est gardée qu'une fois, sous le nom de la ville.
     const ids = new Set(tout.map(e => e.id));
