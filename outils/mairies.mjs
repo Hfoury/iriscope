@@ -675,7 +675,8 @@ export async function lireFiches(m, from, to, lirePage = page) {
       let f = FICHES.lues[cle];
       // Une fiche finie ou sans date ne se relit que toutes les trois semaines : les vieux agendas gardent des centaines de fiches passées
       const morte = f && (!f.p.length || f.p.every(x => x.e < from));
-      if ((!f || (f.vu || '') < (morte ? tresVieux : vieux)) && FICHES.reste > 0 && lues < plafond) {
+      // « relire » (mairies-liste.json) : le lecteur de ce site a été corrigé ce jour-là, les lectures plus anciennes sont à refaire
+      if ((!f || (f.vu || '') < (morte ? tresVieux : vieux) || (f.vu || '') < (m.relire || '')) && FICHES.reste > 0 && lues < plafond) {
         await sleep(1000); FICHES.reste--; lues++;
         try { const x = (m.liens ? lireFicheFamille : lireFicheLibre)(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: net(a.lien) }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
@@ -917,7 +918,52 @@ export function texteFiche(html, titre) {
   const t = norm(titre || ''), i = t ? l.findIndex((x, n) => n > 0 && norm(x).startsWith(t.slice(0, 40))) : -1, pied = l.findIndex((x, n) => n > Math.max(i, 0) && /^(?:[àa] lire aussi|voir aussi|autres? (?:[ée]v[ée]nements?|dates?)|vous aimerez|[ée]v[ée]nements? (?:similaires|suivants?)|retour)/i.test(x));
   return l.slice(Math.max(i - 6, 0), Math.max(i, 0) + 40 < pied || pied < 0 ? Math.max(i, 0) + 40 : pied).join(' ').replace(/\s+/g, ' ');
 }
+// Fiches « SIT » : la base du tourisme affichée par le site d'une ville (Les Sables-d'Olonne). La page porte aussi les données
+// de plusieurs AUTRES sorties (suggestions) : on ne lit que le bloc « Dates (Horaires) » de la fiche, et pour le lieu la seule donnée
+// qui porte le même nom que le titre. Rien n'est deviné : sans date lue dans ce bloc ou dans l'en-tête, la fiche n'a pas de date.
+export function lireFicheSit(html) {
+  const h = String(html), titre = ent((h.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '').replace(/\s+/g, ' ').trim();
+  const i = h.search(/<div id="horaires" class="bloc-sit/i), bloc = i < 0 ? '' : h.slice(i).split(/<h2 class="sit-title"|<div id="(?:carte|tarifs|galerie|video|contact)"/i)[0];
+  const heures = x => [...String(x).matchAll(/\b(\d{1,2}) ?[:h] ?(\d{2})?/g)].map(m => `${m[1].padStart(2, '0')}:${m[2] || '00'}`);
+  const p = [], vus = new Set(), pose = (s, e, v) => { const [st = '', et = ''] = heures(v), k = `${s} ${e} ${st} ${et}`; if (!vus.has(k)) { vus.add(k); p.push({ s, e, st, et }); } };
+  // 1. Une ligne par jour : « dimanche 27 décembre 2026 » puis « de 10:00 à 12:00 »
+  for (const m of bloc.matchAll(/<strong>\s*(?:[a-zéû]+ )?(\d{1,2})(?:er)? ([a-zéûô]+) (\d{4})\s*<\/strong>\s*<\/span>\s*<span class="item-row__value">([^<]*)/gi)) {
+    const mo = MOIS[norm(m[2])]; if (!mo) continue;
+    const j = `${m[3]}-${String(mo).padStart(2, '0')}-${m[1].padStart(2, '0')}`; pose(j, j, ent(m[4]));
+  }
+  // 2. Des périodes (« Du 28/12/26 au 30/12/26 ») et, pour chacune, les heures par jour de la semaine
+  if (!p.length) {
+    const SEM = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'], iso = (j, m, a) => `${a.length === 2 ? '20' + a : a}-${m}-${j}`;
+    for (const m of bloc.matchAll(/data-index="(\d+)">\s*<div class="horaires">\s*(?:Du|Le) (\d{2})\/(\d{2})\/(\d{2,4})(?: au (\d{2})\/(\d{2})\/(\d{2,4}))?/gi)) {
+      const s = iso(m[2], m[3], m[4]), e = m[5] ? iso(m[5], m[6], m[7]) : s;
+      const elm = (bloc.match(new RegExp(`<div class="elm[^"]*" data-index="${m[1]}">([\\s\\S]*?)(?=<div class="elm|$)`, 'i')) || [])[1] || '';
+      const rangs = [...elm.matchAll(/<strong>\s*([a-zéû]+)\s*:?\s*<\/strong>\s*<\/span>\s*<span class="item-row__value">([^<]*)/gi)].map(r => [SEM.indexOf(norm(r[1])), ent(r[2])]).filter(r => r[0] >= 0);
+      if (!rangs.length) { pose(s, e, ''); continue; }
+      for (let d = new Date(s + 'T12:00:00Z'), n = 0; d.toISOString().slice(0, 10) <= e && n < 62; d.setUTCDate(d.getUTCDate() + 1), n++) {
+        const j = d.toISOString().slice(0, 10); for (const [w, v] of rangs) if (w === d.getUTCDay()) pose(j, j, v);
+      }
+    }
+  }
+  // 3. Sinon la date de l'en-tête, sans heure
+  if (!p.length) {
+    const t = h.match(/<time class="dtstart" datetime="(\d{4}-\d{2}-\d{2})"/i), f = h.match(/<time class="dtend" datetime="(\d{4}-\d{2}-\d{2})"/i);
+    if (t) pose(t[1], f ? f[1] : t[1], '');
+  }
+  const ou = {};
+  for (const m of h.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    let d; try { d = JSON.parse(m[1]); } catch { continue; }
+    for (const x of [].concat(d)) {
+      if (!x || x['@type'] !== 'Event' || norm(ent(x.name || '')) !== norm(titre) || ou.fait) continue;
+      const l = x.location || {}, a = l.address || {}, cp = String(a.postalCode || '');
+      ou.adresse = ent(String(a.streetAddress || '')).replace(new RegExp(`\\s*${cp}\\s.*$`), '').trim().slice(0, 80); ou.cp = cp; ou.fait = 1;
+      const la = +(l.geo || {}).latitude, lo = +(l.geo || {}).longitude; if (la > 40 && la < 52 && Math.abs(lo) < 10) { ou.lat = la; ou.lon = lo; }
+    }
+  }
+  delete ou.fait;
+  return { titre, cats: [], p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)), lieu: '', adresse: '', cp: '', commune: '', ...ou };
+}
 export function lireFicheFamille(html, lien = '', repere = '') {
+  if (/class="bloc-sit\b/.test(String(html)) && /class="sit-title"/.test(String(html))) return lireFicheSit(html);
   const h = String(html), f = lireFicheLibre(h, lien, repere);
   const mots = x => norm(ent(x)).replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w.length > 2), adr = new Set(mots(decodeURIComponent(String(lien).split('?')[0].replace(/\/$/, '').split('/').pop())));
   const part = x => { const w = mots(x); return w.length ? w.filter(k => adr.has(k)).length / w.length : 0; };
