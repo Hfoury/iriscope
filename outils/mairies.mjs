@@ -892,6 +892,16 @@ export function lireFicheLibre(html, lien = '', repere = '') {
     if (!t.length && periodeFr(ent(b.html), repere)) break;
     if (t.length === 1 || t.length === 2) { const z = t[t.length - 1]; const ecrit = periodeFr(ent(b.html), repere); if (ecrit && ecrit.st && ecrit.s === t[0][1] && ecrit.e === z[1]) p.push(ecrit); else if (z[1] >= t[0][1]) p.push({ s: t[0][1], e: z[1], st: t[0][2] && t[0][2] !== '00:00' ? t[0][2] : '', et: '' }); break; }
   }
+  // L'heure manquante de ce jour-là : écrite à côté pour les machines (« <time datetime="14:00"> - <time datetime="17:00"> », Limoges), ou la
+  // fin écrite dans le texte juste après la même heure de début (« 11:00 - 12:00 », Toulouse ; « de 10h à 12h », Épernay)
+  if (p.length === 1 && p[0].s === p[0].e && !seances.length) {
+    const q = p[0], hm = [...h.slice(Math.max(0, Math.min(T.i, d0) - 1500), fin).matchAll(/<time\b[^>]*datetime="(\d{2}:\d{2})(?::\d{2})?"/gi)].map(m => m[1]);
+    if (!q.st && (hm.length === 1 || hm.length === 2) && hm[0] !== '00:00') { q.st = hm[0]; if (hm[1] > hm[0]) q.et = hm[1]; }
+    if (q.st && !q.et) {
+      const [a, b] = q.st.split(':'), f = [...ent(zone).matchAll(new RegExp(`(?<!\\d)0?${+a} ?(?::|h) ?${b === '00' ? '(?:00)?' : b} ?(?:-|–|à) ?(\\d{1,2}) ?[:h] ?(\\d{2})?`, 'gi'))].map(m => `${m[1].padStart(2, '0')}:${m[2] || '00'}`);
+      if (f.length && new Set(f).size === 1 && f[0] > q.st && f[0] < '24:00') q.et = f[0];
+    }
+  }
   if (!p.length) for (const b of blocs(zone, /(?:^|[\s_-])(?:dates?|periode?s?|horaires?|agendasidebardate)(?:$|[\s_-])|date\b/i)) {
     // « 22 oct. → 31 déc. » : la flèche est un dessin, on la lit « au »
     const bh = b.html.replace(/<[a-z]+\b[^>]*class="[^"]*(?:separator|arrow|fleche)[^"]*"[^>]*>/gi, ' au '), lis = [...bh.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map(m => m[1]);
@@ -911,6 +921,7 @@ export function lireFicheLibre(html, lien = '', repere = '') {
     const tx = ent(m[1]).replace(/\s+/g, ' ').trim(); if (tx.length < 6 || tx.length > 90) continue;
     const jours = joursListe(tx, repere); if (jours.length) { jours.forEach(ajoute); continue; }
     const x = periodeFr(tx, repere); if (!x) continue;
+    if (x.e > x.s && !p.some(y => y.s <= x.e && y.e >= x.s)) continue; // une autre période, sans rapport : fermetures écrites dans la colonne (Villefranche-de-Rouergue)
     if (!x.st && x.s === x.e) {
       const hs = [...norm(tx).matchAll(/\b(?:de |a )?(\d{1,2}) ?h ?(\d{2})?(?: ?(?:a|-) ?(\d{1,2}) ?h ?(\d{2})?)?(?![a-z0-9])/g)].filter(k => +k[1] < 24);
       if (hs.length === 1 && !/dur[ée]e/i.test(tx)) { const h2 = (a, b) => `${a.padStart(2, '0')}:${b || '00'}`; x.st = h2(hs[0][1], hs[0][2]); if (hs[0][3] && h2(hs[0][3], hs[0][4]) > x.st) x.et = h2(hs[0][3], hs[0][4]); }
@@ -922,7 +933,9 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   for (let i = p.length - 1; i >= 0; i--) if (!p[i].st && p[i].s === p[i].e && p.some(y => y !== p[i] && y.st && y.s === p[i].s)) p.splice(i, 1);
   // Une période et « tous les dimanches de 9h45 à 12h » : un jour par semaine, pas tous les jours. Avec une exception écrite (« sauf
   // pendant les vacances »), rien n'est deviné : seul le premier jour est gardé.
-  if (p.length === 1 && p[0].e > p[0].s) {
+  // Une exposition reste ouverte tous les jours : ses visites et ateliers datés ne la remplacent pas (Lyon, Vannes)
+  const expo = /\bexpos?(?:itions?)?\b/.test(norm(`${lien} ${T.t} ${ent(zone).slice(0, 2500)}`));
+  if (!expo && p.length === 1 && p[0].e > p[0].s) {
     const hebdo = [...zone.matchAll(/<(li|p)\b[^>]*>([\s\S]{6,400}?)<\/\1>/gi)].map(m => norm(ent(m[2])).replace(/\s+/g, ' ')).map(x => x.match(/\b(?:tous les|chaque) (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)s?\b(?! ?(?:et|,|au|\/))(.{0,120})/)).filter(Boolean);
     if (hebdo.length && new Set(hebdo.map(x => x[1])).size === 1) { // écrit une fois ou redit, mais un seul jour de la semaine
       const q = p[0], [, j] = hebdo[0], suite = hebdo.map(x => x[2]).join(' ; '), n = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'].indexOf(j), h1 = heuresApres(suite), hh = h1.st ? h1 : { st: q.st, et: q.et }, jours = [];
@@ -935,9 +948,15 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   for (let i = p.length - 1; i >= 0; i--) if (!p[i].st && p[i].e > p[i].s && p.some((y, n) => n !== i && y.s <= p[i].s && y.e >= p[i].e && (y.st || y.s < p[i].s || y.e > p[i].e))) p.splice(i, 1);
   // Une période et des jours dedans : si les jours vont de son début à sa fin, ce sont les séances et la période s'efface ; sinon les
   // jours sans heure n'ajoutent rien à la période
+  // La période porte l'heure et ses jours sont écrits un par un, jusqu'au dernier (Cergy, atelier d'écriture) : une séance par jour écrit
+  if (!expo) for (const q of p.filter(x => x.st && x.e > x.s)) {
+    const j = p.filter(x => x.s === x.e && !x.st && x.s >= q.s && x.e <= q.e);
+    if (j.length > 2 && j.some(x => x.s === q.e)) { for (const x of j) { x.st = q.st; x.et = q.et; } p.splice(p.indexOf(q), 1); }
+  }
   for (const q of p.filter(x => !x.st && x.e > x.s)) {
     const j = p.filter(x => x.s === x.e && x.s >= q.s && x.e <= q.e); if (!j.length) continue;
     const st = j.filter(x => x.st); // au moins deux séances avec leur heure, dont celle du premier jour : ce sont les vraies dates
+    if (expo) { for (const x of j) if (!x.st) p.splice(p.indexOf(x), 1); continue; }
     if ((st.length > 1 && st.some(x => x.s === q.s)) || (j.some(x => x.s === q.s) && j.some(x => x.s === q.e))) p.splice(p.indexOf(q), 1); else for (const x of j) if (!x.st) p.splice(p.indexOf(x), 1);
   }
   const isoJ = v => (String(v || '').match(/^(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/) || []);
