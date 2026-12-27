@@ -15679,7 +15679,8 @@
 "site": "https://www.cergy.fr",
 "forme": "fiches",
 "agenda": "https://www.cergy.fr/actualites-agenda/agenda/",
-"liens": "/evenement/"
+"liens": "/evenement/",
+"relire": "2026-12-29"
 },
 {
 "insee": "59009",
@@ -15809,7 +15810,8 @@
 "site": "https://www.ville-rodez.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-rodez.fr/agenda",
-"liens": "/fiche/agenda/"
+"liens": "/fiche/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "85194",
@@ -16006,7 +16008,8 @@
 "forme": "fiches",
 "agenda": "https://epernay.fr/agenda",
 "liens": "/agenda/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "94079",
@@ -16429,7 +16432,8 @@
 "site": "https://www.ville-castres.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-castres.fr/agendas/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "33550",
@@ -16519,7 +16523,8 @@
 "site": "https://www.mitry-mory.fr",
 "forme": "fiches",
 "agenda": "https://www.mitry-mory.fr/agenda/",
-"liens": "/evenement/"
+"liens": "/evenement/",
+"relire": "2026-12-29"
 },
 {
 "insee": "95428",
@@ -16889,7 +16894,8 @@
 "forme": "fiches",
 "agenda": "https://www.morangis91.com/agenda",
 "liens": "/agenda/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "44190",
@@ -17101,7 +17107,8 @@
 "site": "https://www.ville-saintes.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-saintes.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "62215",
@@ -17388,7 +17395,8 @@
 "site": "https://www.neuville-de-poitou.com",
 "forme": "fiches",
 "agenda": "https://www.neuville-de-poitou.com/agenda-des-evenements",
-"liens": "/agenda-des-evenements/detailevenement/9/-/"
+"liens": "/agenda-des-evenements/detailevenement/9/-/",
+"relire": "2026-12-29"
 },
 {
 "insee": "08362",
@@ -17641,7 +17649,8 @@
 "site": "https://lutterbach.fr",
 "forme": "fiches",
 "agenda": "https://station.illiwap.com/fr/public/68195/evenements/",
-"liens": "/fr/public/9/evenements/"
+"liens": "/fr/public/9/evenements/",
+"relire": "2026-12-29"
 },
 {
 "insee": "38563",
@@ -17665,7 +17674,8 @@
 "site": "https://www.yerres.fr",
 "forme": "fiches",
 "agenda": "https://www.yerres.fr/agenda/",
-"liens": "/l-agenda/"
+"liens": "/l-agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "49246",
@@ -17713,7 +17723,8 @@
 "site": "http://www.saint-leu-la-foret.fr",
 "forme": "fiches",
 "agenda": "https://www.saint-leu-la-foret.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "49244",
@@ -17914,7 +17925,8 @@
 "site": "https://boueni.fr",
 "forme": "fiches",
 "agenda": "https://boueni.fr/pratique/o-agenda-culturel-et-sportif",
-"liens": "/pratique/o-agenda-culturel-et-sportif/"
+"liens": "/pratique/o-agenda-culturel-et-sportif/",
+"relire": "2026-12-29"
 },
 {
 "insee": "95480",
@@ -18570,7 +18582,8 @@
 "site": "https://www.tregueux.bzh",
 "forme": "fiches",
 "agenda": "https://www.tregueux.bzh/systeme/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "45146",
@@ -18674,7 +18687,8 @@
 "site": "https://www.pithiviers.fr",
 "forme": "fiches",
 "agenda": "https://www.pithiviers.fr/systeme/evenements/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "56008",
@@ -18746,7 +18760,8 @@
 "site": "https://www.fontenay-tresigny.fr",
 "forme": "fiches",
 "agenda": "https://fontenay-tresigny.fr/agenda-du-prochain-mois/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "80620",
@@ -18973,7 +18988,8 @@
 "site": "https://www.horbourg-wihr.fr",
 "forme": "fiches",
 "agenda": "https://www.horbourg-wihr.fr/mon-quotidien/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "56036",
@@ -19447,7 +19463,8 @@
 "site": "https://www.ville-feytiat.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-feytiat.fr/agenda/",
-"liens": "/event/"
+"liens": "/event/",
+"relire": "2026-12-29"
 },
 {
 "insee": "68315",
@@ -19479,7 +19496,8 @@
 "site": "https://www.morcenxlanouvelle.fr",
 "forme": "fiches",
 "agenda": "https://www.morcenxlanouvelle.fr/au-quotidien/a-noter-sur-vos-agendas",
-"liens": "/au-quotidien/a-noter-sur-vos-agendas/"
+"liens": "/au-quotidien/a-noter-sur-vos-agendas/",
+"relire": "2026-12-29"
 },
 {
 "insee": "31584",
@@ -19980,7 +19998,8 @@
 "site": "https://www.ville-bougival.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-bougival.fr/bouger-sortir/culture/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "77055",
@@ -20092,7 +20111,8 @@
 "site": "https://www.terville.fr",
 "forme": "fiches",
 "agenda": "https://www.terville.fr/vie-culturelle-et-sportive/agenda/",
-"liens": "/blog/evenement/"
+"liens": "/blog/evenement/",
+"relire": "2026-12-29"
 },
 {
 "insee": "83004",
@@ -20341,7 +20361,8 @@
 "site": "https://www.plouhinec.com",
 "forme": "fiches",
 "agenda": "https://www.plouhinec.com/mes-loisirs/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "72213",
@@ -20745,7 +20766,8 @@
 "site": "https://www.ville-ballancourt.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-ballancourt.fr/evenements/",
-"liens": "/evenements/"
+"liens": "/evenements/",
+"relire": "2026-12-29"
 },
 {
 "insee": "59663",
@@ -20964,7 +20986,8 @@
 "site": "https://www.lannion.bzh",
 "forme": "fiches",
 "agenda": "https://www.lannion.bzh/agenda/",
-"liens": "/evenements/"
+"liens": "/evenements/",
+"relire": "2026-12-29"
 },
 {
 "insee": "59032",
@@ -20988,7 +21011,8 @@
 "site": "https://www.saintcyr78.fr",
 "forme": "fiches",
 "agenda": "https://www.saintcyr78.fr/systeme/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "38249",
@@ -21309,7 +21333,8 @@
 "site": "https://www.mene.fr",
 "forme": "fiches",
 "agenda": "https://www.mene.fr/systeme/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "54439",
