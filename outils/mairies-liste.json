@@ -16238,7 +16238,7 @@
 "site": "https://www.amiens.fr",
 "forme": "fiches",
 "agenda": "https://www.amiens.fr/Les-evenements",
-"liens": "/Les-evenements/(organisateur)/"
+"liens": "/Les-evenements/"
 },
 {
 "insee": "66136",
@@ -16785,14 +16785,6 @@
 "liens": "/agenda/"
 },
 {
-"insee": "75056",
-"nom": "Paris",
-"site": "https://www.paris.fr",
-"forme": "fiches",
-"agenda": "https://www.paris.fr/quefaire",
-"liens": "/evenements/"
-},
-{
 "insee": "60175",
 "nom": "Creil",
 "site": "https://www.creil.fr",
@@ -16824,15 +16816,6 @@
 "forme": "fiches",
 "agenda": "https://www.champignysurmarne.fr/agenda",
 "liens": "/agenda/",
-"page0": true
-},
-{
-"insee": "44109",
-"nom": "Nantes",
-"site": "https://metropole.nantes.fr",
-"forme": "fiches",
-"agenda": "https://metropole.nantes.fr/que-faire-a-nantes/agenda",
-"liens": "/que-faire-a-nantes/agenda/",
 "page0": true
 },
 {
@@ -21598,5 +21581,14 @@
 "agenda": "https://www.hauts-de-seine.fr/agenda",
 "liens": "/agenda/detail/",
 "source": "Département des Hauts-de-Seine"
+},
+{
+"insee": "67482",
+"nom": "Strasbourg",
+"site": "https://www.culture.strasbourg.eu",
+"forme": "fiches",
+"agenda": "https://www.culture.strasbourg.eu/agenda",
+"liens": "/agenda/",
+"source": "Ville de Strasbourg, agenda culturel"
 }
 ]
