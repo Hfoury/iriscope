@@ -888,7 +888,9 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   // Deux dates pour les machines dans le bloc de dates (<time datetime="2026-12-12"> … <time datetime="2027-01-02">, La Teste-de-Buch)
   if (!p.length) for (const b of blocs(h.slice(Math.max(0, Math.min(T.i, d0) - 1500), fin), /(?:^|[\s_-])dates?(?:$|[\s_-])/i)) {
     const t = [...b.html.matchAll(/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/gi)].filter(m => vraie(m[1]));
-    if (t.length === 1 || t.length === 2) { const z = t[t.length - 1]; if (z[1] >= t[0][1]) p.push({ s: t[0][1], e: z[1], st: t[0][2] && t[0][2] !== '00:00' ? t[0][2] : '', et: '' }); break; }
+    // Un bloc de dates écrit en toutes lettres passe d'abord : les dates pour machines plus bas sont celles d'autres sorties proposées (Cergy)
+    if (!t.length && periodeFr(ent(b.html), repere)) break;
+    if (t.length === 1 || t.length === 2) { const z = t[t.length - 1]; const ecrit = periodeFr(ent(b.html), repere); if (ecrit && ecrit.st && ecrit.s === t[0][1] && ecrit.e === z[1]) p.push(ecrit); else if (z[1] >= t[0][1]) p.push({ s: t[0][1], e: z[1], st: t[0][2] && t[0][2] !== '00:00' ? t[0][2] : '', et: '' }); break; }
   }
   if (!p.length) for (const b of blocs(zone, /(?:^|[\s_-])(?:dates?|periode?s?|horaires?|agendasidebardate)(?:$|[\s_-])|date\b/i)) {
     // « 22 oct. → 31 déc. » : la flèche est un dessin, on la lit « au »
