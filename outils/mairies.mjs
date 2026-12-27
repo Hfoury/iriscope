@@ -935,6 +935,7 @@ export function lireFicheFamille(html, lien = '', repere = '') {
   }
   // « de 1 h à 23 h 55 » : toute la journée, écrit par un logiciel ; aucune heure à annoncer
   for (const x of f.p) if (x.st && x.st <= '01:00' && x.et >= '23:50') { x.st = ''; x.et = ''; }
+  for (const x of f.p) if (x.st >= '23:58') { x.st = ''; x.et = ''; } // minuit moins une : « jusqu'au bout de la journée », pas une heure de début
   for (const k of ['lieu', 'adresse', 'commune']) { f[k] = ent(f[k] || ''); if (INTITULE.test(f[k]) || /^<|^https?:/.test(f[k])) f[k] = ''; }
   if (!f.p.length) {
     const t = texteFiche(h, f.titre), n = norm(t).replace(/[\s ]+/g, ' '), re = new RegExp(`(?:\\b(?:du|le|les) )?(?:${JSEM} )?\\b\\d{1,2}(?:er)?(?: (?:au|-|–) (?:${JSEM} )?\\d{1,2}(?:er)?)? ?(?:/ ?\\d{1,2} ?/ ?\\d{4}|(?:${Object.keys(MOIS).join('|')}|janv|fevr|avr|juil|sept|oct|nov|dec)\\b)`, 'g');
