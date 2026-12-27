@@ -21562,5 +21562,20 @@
 "site": "https://www.infoculture-reims.fr",
 "forme": "alphamosa",
 "agenda": "https://www.infoculture-reims.fr/index.php"
+},
+{
+"insee": "18033",
+"nom": "Bourges",
+"site": "https://www.sortirabourges.com",
+"forme": "bourges",
+"agenda": "https://www.sortirabourges.com/index/ajax_do_search?data[all_dates]=1"
+},
+{
+"insee": "59183",
+"nom": "Dunkerque",
+"site": "https://www.dunkerque-sorties.fr",
+"forme": "dunkerque",
+"agenda": "https://api.dunkerque-sorties.fr/api/events",
+"source": "Dunkerque sorties"
 }
 ]

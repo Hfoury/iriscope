@@ -1330,9 +1330,68 @@ export async function lireAlphamosa(m, from, to, lirePage = page) {
   return { events, ecartes, suivi: { pages: 1, fiches: liste.length } };
 }
 
+// « Sortir à Bourges » (site de la Ville) : un seul fichier de données donne toutes les sorties à venir. Les cours et permanences annoncés pour
+// des mois (« du 5 octobre au 30 juin, tous les jours ») n'ont pas leurs vraies dates : seules les expositions gardent une longue période.
+export function lireDonneesBourges(texte) {
+  const heures = t => [...String(t || '').matchAll(/(\d{1,2})\s*[hH:]\s*(\d{2})?/g)].filter(x => +x[1] < 24).map(x => `${x[1].padStart(2, '0')}:${x[2] || '00'}`);
+  return (JSON.parse(texte).values || []).flatMap(v => v.Events || []).map(({ Agenda: a, Commune: c, AgendaCategorie: k }) => {
+    const s = String(a.date_debut_evenement || '').slice(0, 10), e = String(a.date_fin_evenement || '').slice(0, 10) || s, h = heures(a.info_heure);
+    const deux = h.length === 2 && h[1] > h[0], st = s === e && h.length && h.length <= 2 ? h[0] : '', cat = (k && k.libelle) || '';
+    return { num: String(a.id), titre: ent(a.titre), cat, ps: /^\d{4}-/.test(s) ? [{ s, e, st, et: st && deux ? h[1] : '' }] : [], lieu: ent(a.lieu), adresse: ent(a.adresse), cp: (c && c.code_postal) || '', commune: ent((c && c.libelle) || ''), lat: a.lat || null, lon: a.lng || null };
+  });
+}
+export async function lireBourges(m, from, to, lirePage = page) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, liste = lireDonneesBourges(await lirePage(m.agenda));
+  for (const a of liste) {
+    const x = a.ps[0];
+    if (!x) { non('sans date lisible'); continue; }
+    if (Date.parse(x.e) - Date.parse(x.s) > 12 * 86400000 && !/expo/i.test(a.cat)) { non('période longue sans dates précises'); continue; }
+    const r = enSortieFiche(m, { ...a, lien: m.site + '/' }, { ...a, cats: [a.cat] }, from, to, 'b');
+    if (r.ev) events.push(r.ev); else non(r.motif);
+  }
+  return { events, ecartes, suivi: { pages: 1, fiches: liste.length } };
+}
+
+// « Dunkerque sorties » (agglomération) : la liste en données, puis la fiche de chaque sortie, qui écrit ses séances en clair :
+// « Du 27/12/2026 au 03/01/2027 - À 14h - Sam, Dim ». Chaque sortie est posée dans la commune de son lieu.
+export function seancesDunkerque(label) {
+  const d = [...String(label).matchAll(/(\d{2})\/(\d{2})\/(\d{4})/g)].map(x => `${x[3]}-${x[2]}-${x[1]}`), t = norm(label);
+  if (!d.length) return [];
+  const h = [...t.replace(/\d{2}\/\d{2}\/\d{4}/g, '').matchAll(/\b(\d{1,2})\s*h\s*(\d{2})?/g)].filter(x => +x[1] < 24).map(x => `${x[1].padStart(2, '0')}:${x[2] || '00'}`);
+  const JS = ['dim', 'lun', 'mar', 'mer', 'jeu', 'ven', 'sam'], jours = JS.map((j, i) => (new RegExp(`\\b${j}\\b`).test(t) ? i : -1)).filter(i => i >= 0);
+  const st = h[0] === '00:00' ? '' : h[0] || '', et = h[1] > st ? h[1] : '', fin = d[1] || d[0];
+  if (!jours.length || jours.length === 7) return d[0] === fin ? [[d[0], st, et]] : [[d[0], st, et, fin]];
+  const out = [];
+  for (let x = Date.parse(`${d[0]}T12:00:00Z`); x <= Date.parse(`${fin}T12:00:00Z`) && out.length < 400; x += 86400000) if (jours.includes(new Date(x).getUTCDay())) out.push([new Date(x).toISOString().slice(0, 10), st, et]);
+  return out;
+}
+export async function lireDunkerque(m, from, to, lirePage = page) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vieux = new Date(Date.parse(`${from}T12:00:00Z`) - 3 * 86400000).toISOString().slice(0, 10);
+  const liste = JSON.parse(await lirePage(m.agenda)).filter(e => e.dateRange && e.dateRange.end >= from && e.dateRange.start <= to);
+  let lues = 0;
+  for (const e of liste) {
+    const cle = `${m.cle || m.insee}-d${e.id}`; let f = FICHES.lues[cle];
+    if ((!f || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < 200) {
+      await sleep(1000); FICHES.reste--; lues++;
+      try {
+        const x = JSON.parse(await lirePage(`${m.agenda}/${e.id}`)), o = (x.organizers || [])[0] || {};
+        f = FICHES.lues[cle] = { titre: ent(x.title), seances: (x.occurrences || []).flatMap(q => seancesDunkerque(q.label)), lieu: ent(((x.occurrences || [])[0] || {}).organizer || o.name || ''), adresse: ent(o.address || ''),
+          commune: ent(o.commune || '').split(',')[0], cp: o.zipCode || '', lat: o.latitude || null, lon: o.longitude || null, cats: [ent((x.thematic || {}).name || '')], u: `${m.site}/programme/${x.slug}`, p: [{ s: e.dateRange.start, e: e.dateRange.end, st: '', et: '' }], vu: from };
+      } catch { /* fiche illisible : on garde l'ancienne lecture */ }
+    }
+    if (!f) { non('fiche pas encore lue'); continue; }
+    const ou = await communeDuLieu(f.cp, f.commune, m.dep, f.lat, f.lon);
+    if (!ou) { non('lieu sans commune reconnue'); continue; }
+    const ps = regrouper(f.seances.filter(([j, , , fin]) => (fin || j) >= from && j <= to));
+    const r = enSortieFiche({ ...m, ...ou }, { num: e.id, titre: f.titre, lien: f.u, ps, cp: '' }, { ...f, cp: '' }, from, to, 'd');
+    if (r.ev) events.push(r.ev); else non(r.motif);
+  }
+  return { events, ecartes, suivi: { pages: 1, fiches: liste.length, lues } };
+}
+
 // Un lecteur par MODÈLE de site (« forme » dans mairies-liste.json). Ajouter un modèle = écrire son lecteur et l'inscrire ici,
 // puis ranger sous cette forme toutes les mairies qui ont ce modèle (relevé : outils/diag-modeles-agendas.mjs).
-const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, alphamosa: lireAlphamosa, ical: lireCalendrier, wp: lireWp };
+const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, alphamosa: lireAlphamosa, bourges: lireBourges, dunkerque: lireDunkerque, ical: lireCalendrier, wp: lireWp };
 
 // Le nom affiché sous chaque sortie : « Mairie d'Aurillac », « Mairie des Andelys », « Mairie du Portel », « Mairie de La Tronche ».
 // Devant un H, on garde « de » (Hendaye, Honfleur et bien d'autres ne s'élident pas) ; devant un Y suivi d'une voyelle aussi (Yutz).
