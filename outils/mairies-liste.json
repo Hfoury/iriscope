@@ -21577,5 +21577,26 @@
 "forme": "dunkerque",
 "agenda": "https://api.dunkerque-sorties.fr/api/events",
 "source": "Dunkerque sorties"
+},
+{
+"insee": "92012",
+"nom": "Boulogne-Billancourt",
+"site": "https://albert-kahn.hauts-de-seine.fr",
+"cle": "epci-albert-kahn",
+"forme": "fiches",
+"agenda": "https://albert-kahn.hauts-de-seine.fr/agenda",
+"liens": "/agenda/detail/",
+"source": "Musée départemental Albert-Kahn"
+},
+{
+"insee": "92050",
+"nom": "Nanterre",
+"site": "https://www.hauts-de-seine.fr",
+"cle": "epci-hauts-de-seine",
+"territoire": true,
+"forme": "fiches",
+"agenda": "https://www.hauts-de-seine.fr/agenda",
+"liens": "/agenda/detail/",
+"source": "Département des Hauts-de-Seine"
 }
 ]

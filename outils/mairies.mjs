@@ -600,6 +600,7 @@ const PAS_FICHE = /^(?:\d{1,2}|page.*|listes?|list|categor.*|button.*|mois|semai
 export function ficheDeFamille(u, famille) {
   const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop(), chemin = seg.join('/').replace(/\d+/g, '9') + '/', dossier = famille.endsWith('**');
   if (dossier ? !(chemin.startsWith(famille.slice(0, -2)) && chemin.length > famille.length - 2) : chemin !== famille) return false;
+  if (/^20\d{2}(?:[01]\d(?:[0-3]\d)?)?$/.test(der)) return false; // jour ou mois d'un calendrier (« 20261129 », Perpignan), pas une sortie
   if (PAS_FICHE.test(norm(decodeURI(der.replace(/%(?![0-9a-f]{2})/gi, ''))))) return false;
   return D_AGENDA.test(famille) ? der.length >= 3 : der.length >= 8 && /[-_]|\d{3}/.test(der);
 }
