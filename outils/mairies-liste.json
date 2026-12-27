@@ -15623,7 +15623,8 @@
 "site": "https://www.drancy.fr",
 "forme": "fiches",
 "agenda": "https://www.drancy.fr/agenda-133.html",
-"liens": "/agenda-9/"
+"liens": "/agenda-9/",
+"relire": "2026-12-29"
 },
 {
 "insee": "78646",
@@ -15892,7 +15893,8 @@
 "site": "https://www.thionville.fr",
 "forme": "fiches",
 "agenda": "https://www.thionville.fr/agenda",
-"liens": "/agenda/evenement/"
+"liens": "/agenda/evenement/",
+"relire": "2026-12-29"
 },
 {
 "insee": "78311",
@@ -15900,7 +15902,8 @@
 "site": "https://www.ville-houilles.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-houilles.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "69264",
@@ -16072,7 +16075,8 @@
 "site": "https://www.montsaintaignan.fr",
 "forme": "fiches",
 "agenda": "https://www.montsaintaignan.fr/agenda-culturel",
-"liens": "/agenda/evenement/"
+"liens": "/agenda/evenement/",
+"relire": "2026-12-29"
 },
 {
 "insee": "31069",
@@ -16272,7 +16276,8 @@
 "forme": "fiches",
 "agenda": "https://www.mairie-perpignan.fr/fetes-et-manifestations",
 "liens": "/fetes-et-manifestations/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "04112",
@@ -16348,7 +16353,8 @@
 "site": "https://www.vitry94.fr",
 "forme": "fiches",
 "agenda": "https://www.vitry94.fr/listes/agenda/",
-"liens": "/evenements/"
+"liens": "/evenements/",
+"relire": "2026-12-29"
 },
 {
 "insee": "81004",
@@ -16637,7 +16643,8 @@
 "site": "https://www.perigueux.fr",
 "forme": "fiches",
 "agenda": "https://www.perigueux.fr/agenda.html",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "85109",
@@ -16784,7 +16791,8 @@
 "forme": "fiches",
 "agenda": "https://www.ville-balaruc-les-bains.com/agenda",
 "liens": "/agenda/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "13113",
@@ -16832,7 +16840,8 @@
 "site": "https://www.laval.fr",
 "forme": "fiches",
 "agenda": "https://www.laval.fr/decouvrir-sortir/agenda",
-"liens": "/decouvrir-sortir/agenda/"
+"liens": "/decouvrir-sortir/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "78029",
@@ -16918,7 +16927,8 @@
 "site": "https://www.ville-creteil.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-creteil.fr/agenda/2026-12-27",
-"liens": "/agenda/9-9-9/"
+"liens": "/agenda/9-9-9/",
+"relire": "2026-12-29"
 },
 {
 "insee": "60176",
@@ -16926,7 +16936,8 @@
 "site": "https://crepyenvalois.fr",
 "forme": "fiches",
 "agenda": "https://crepyenvalois.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "77131",
@@ -16943,7 +16954,8 @@
 "forme": "fiches",
 "agenda": "https://www.ville-dumbea.nc/evenements",
 "liens": "/evenements/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "45338",
@@ -17171,7 +17183,8 @@
 "site": "http://www.ville-de-salles.com",
 "forme": "fiches",
 "agenda": "https://www.villedesalles.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "77495",
@@ -17328,7 +17341,8 @@
 "site": "https://www.trelaze.fr",
 "forme": "fiches",
 "agenda": "https://www.trelaze.fr/evenements",
-"liens": "/evenements/"
+"liens": "/evenements/",
+"relire": "2026-12-29"
 },
 {
 "insee": "94022",
@@ -17541,7 +17555,8 @@
 "site": "https://www.bourg-les-valence.fr",
 "forme": "fiches",
 "agenda": "https://www.bourg-les-valence.fr/notre-agenda/",
-"liens": "/categorie-agenda/"
+"liens": "/categorie-agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "10387",
@@ -17581,7 +17596,8 @@
 "site": "http://www.ville-aucamville.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-aucamville.fr/mes-loisirs/culture/agenda-culturel/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "29174",
@@ -17686,7 +17702,8 @@
 "site": "https://saintandredelaroche.fr",
 "forme": "fiches",
 "agenda": "https://saintandredelaroche.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "45286",
@@ -17694,7 +17711,8 @@
 "site": "https://www.saintjeanleblanc.com",
 "forme": "fiches",
 "agenda": "https://www.saintjeanleblanc.com/Liste_agenda_1/",
-"liens": "/Liste_agenda_9/Ress_9/"
+"liens": "/Liste_agenda_9/Ress_9/",
+"relire": "2026-12-29"
 },
 {
 "insee": "81105",
@@ -17814,7 +17832,8 @@
 "site": "https://www.bourgsaintmaurice.fr",
 "forme": "fiches",
 "agenda": "https://www.bourgsaintmaurice.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "34142",
@@ -17871,7 +17890,8 @@
 "site": "https://www.ville-saintmandrier.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-saintmandrier.fr/acces-rapide/agenda-programme-cinema/",
-"liens": "/acces-rapide/agenda-programme-cinema/"
+"liens": "/acces-rapide/agenda-programme-cinema/",
+"relire": "2026-12-29"
 },
 {
 "insee": "56165",
@@ -18009,7 +18029,8 @@
 "site": "https://www.ville-fontenilles.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-fontenilles.fr/culture/evenements/",
-"liens": "/culture/evenements/"
+"liens": "/culture/evenements/",
+"relire": "2026-12-29"
 },
 {
 "insee": "49015",
@@ -18033,7 +18054,8 @@
 "site": "https://www.belley.fr",
 "forme": "fiches",
 "agenda": "https://www.belley.fr/agenda/",
-"liens": "/events/"
+"liens": "/events/",
+"relire": "2026-12-29"
 },
 {
 "insee": "83112",
@@ -18542,7 +18564,8 @@
 "site": "https://ville-sciez.fr",
 "forme": "fiches",
 "agenda": "https://ville-sciez.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "44036",
@@ -18623,7 +18646,8 @@
 "site": "https://www.queven.com",
 "forme": "fiches",
 "agenda": "https://www.queven.com/evenements/",
-"liens": "/programmation/"
+"liens": "/programmation/",
+"relire": "2026-12-29"
 },
 {
 "insee": "38547",
@@ -19010,7 +19034,8 @@
 "site": "https://www.wissous.fr",
 "forme": "fiches",
 "agenda": "https://www.wissous.fr/agenda-manifestations-wissous91",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "56177",
@@ -19293,7 +19318,8 @@
 "site": "https://www.peypin.fr",
 "forme": "fiches",
 "agenda": "https://www.peypin.fr/ca-bouge-a-peypin-",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "81021",
@@ -19511,7 +19537,8 @@
 "forme": "fiches",
 "agenda": "https://www.ville-tullins.fr/agenda",
 "liens": "/agenda/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "02738",
@@ -19592,7 +19619,8 @@
 "site": "https://www.mairie-chatillon-sur-seine.fr",
 "forme": "fiches",
 "agenda": "https://chatillon-mairie.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "68271",
@@ -19818,7 +19846,8 @@
 "site": "https://www.ploemeur.com",
 "forme": "fiches",
 "agenda": "https://www.ploemeur.com/agenda/",
-"liens": "/evenement/"
+"liens": "/evenement/",
+"relire": "2026-12-29"
 },
 {
 "insee": "45075",
@@ -19916,7 +19945,8 @@
 "site": "http://www.ville-pont-eveque.fr",
 "forme": "fiches",
 "agenda": "https://ponteveque.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "49373",
@@ -20490,7 +20520,8 @@
 "site": "https://remire-montjoly.fr",
 "forme": "fiches",
 "agenda": "https://remire-montjoly.fr/agenda/",
-"liens": "/crb_event/"
+"liens": "/crb_event/",
+"relire": "2026-12-29"
 },
 {
 "insee": "85234",
@@ -20659,7 +20690,8 @@
 "site": "https://www.ville-hoenheim.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-hoenheim.fr/events/",
-"liens": "/event/"
+"liens": "/event/",
+"relire": "2026-12-29"
 },
 {
 "insee": "34032",
@@ -20691,7 +20723,8 @@
 "site": "http://www.talange.com",
 "forme": "fiches",
 "agenda": "http://www.talange.com/fr/evenements",
-"liens": "/fr/evenement/9/"
+"liens": "/fr/evenement/9/",
+"relire": "2026-12-29"
 },
 {
 "insee": "57306",
@@ -20901,7 +20934,8 @@
 "forme": "fiches",
 "agenda": "https://www.ville-revin.fr/evenements",
 "liens": "/evenements/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "76216",
@@ -20926,7 +20960,8 @@
 "site": "http://www.saintsebastiendemorsent.fr",
 "forme": "fiches",
 "agenda": "http://www.saintsebastiendemorsent.fr/fr/evenements",
-"liens": "/fr/evenement/9/"
+"liens": "/fr/evenement/9/",
+"relire": "2026-12-29"
 },
 {
 "insee": "95555",
@@ -21408,7 +21443,8 @@
 "site": "http://www.mairie-villetaneuse.fr",
 "forme": "fiches",
 "agenda": "https://www.mairie-villetaneuse.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "21355",

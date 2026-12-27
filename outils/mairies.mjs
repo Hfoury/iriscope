@@ -644,7 +644,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
   const tresVieux = new Date(Date.parse(`${from}T12:00:00Z`) - 21 * 86400000).toISOString().slice(0, 10);
   let url = m.filtre ? `${m.agenda}${m.agenda.includes('?') ? '&' : '?'}${m.filtre.replace('{d}', j2(from)).replace('{f}', j2(to))}` : m.agenda;
   // Une intercommunalité a plus de sorties qu'une commune : son plafond est plus haut, elle reste lue en moins de trois minutes
-  const plafond = m.territoire ? 150 : 60, pagesMax = m.territoire ? 40 : 15, perdus = [], prefixe = `${m.cle || m.insee}-f`;
+  const plafond = m.territoire ? 150 : 60, pagesMax = m.territoire ? 40 : 15, perdus = [], toutes = [], prefixe = `${m.cle || m.insee}-f`;
   let lues = 0, apres = 0, n = 0, reprises = 0;
   const net = lien => (m.liens || '').startsWith('?') ? lien : lien.split('?')[0];
   // Une fiche lue → sa sortie, posée dans sa commune ; rend vrai quand toutes ses dates tombent après la période
@@ -677,6 +677,11 @@ export async function lireFiches(m, from, to, lirePage = page) {
       vus.add(num);
       try { liens.push({ num, lien: new URL(lien.replace(/&amp;/g, '&'), url).href }); } catch { /* lien illisible */ }
     }
+    // Où est chaque lien dans la page, pour lire la date écrite sur la carte de la sortie
+    if (m.liens) {
+      const places = [...h.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)].map(x => { try { return [x.index, new URL(x[1].replace(/&amp;/g, '&'), url).href]; } catch { return null; } }).filter(x => x && liens.some(a => a.lien === x[1]));
+      for (const a of liens) { const ici = places.find(x => x[1] === a.lien); if (ici) a.carte = dateDeCarte(h, ici[0], places.filter(x => x[1] !== a.lien).map(x => x[0]), from); }
+    }
     for (const a of liens) {
       if (!a.lien.startsWith(new URL(m.agenda).origin)) { non('lien hors du site'); continue; }
       const cle = prefixe + a.num;
@@ -689,6 +694,8 @@ export async function lireFiches(m, from, to, lirePage = page) {
         try { const x = (m.liens ? lireFicheFamille : lireFicheLibre)(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: net(a.lien) }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
       if (!f) { non(lues >= plafond ? `fiche pas encore lue (${plafond} par passage)` : 'fiche illisible'); continue; }
+      if (!f.p.length && a.carte) f = { ...f, p: [a.carte] }; // la fiche ne dit pas sa date, la liste oui
+      toutes.push([a, f]);
       apres = (await garder(a.num, net(a.lien), f)) ? apres + 1 : 0;
       if (apres >= 8) break pages;
     }
@@ -712,7 +719,13 @@ export async function lireFiches(m, from, to, lirePage = page) {
   const fausses = datesRepetees(Object.entries(FICHES.lues).filter(([k]) => k.startsWith(prefixe)).map(([, f]) => f.p));
   if (fausses.size && !m.sur) for (let i = events.length - 1; i >= 0; i--) {
     events[i].p = events[i].p.filter(x => !fausses.has(`${x.s}|${x.e}`));
-    if (!events[i].p.length) { events.splice(i, 1); non('même date sur presque toutes les fiches du site'); }
+    if (!events[i].p.length) events.splice(i, 1);
+  }
+  // Leur vraie date : celle de leur carte dans la liste, sinon la première écrite sous leur titre. Sans l'une ni l'autre, rien n'est annoncé.
+  if (fausses.size && !m.sur) for (const [a, f] of toutes) {
+    if (!f.p.length || !f.p.every(x => fausses.has(`${x.s}|${x.e}`))) continue;
+    const vrai = [a.carte, f.pres].find(x => x && !fausses.has(`${x.s}|${x.e}`));
+    if (vrai) await garder(a.num, net(a.lien), { ...f, p: [vrai] }); else non('même date sur presque toutes les fiches du site');
   }
   return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues, ...(reprises ? { 'liste vide, fiches reprises des nuits passées': reprises } : {}), ...(perdus.length ? { 'lieux sans commune reconnue': perdus } : {}) } };
 }
@@ -1065,6 +1078,30 @@ export function lireFicheSit(html) {
   delete ou.fait;
   return { titre, cats: [], p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)), lieu: '', adresse: '', cp: '', commune: '', ...ou };
 }
+function dateDuTexte(h, titre, repere) {
+  const t = texteFiche(h, titre), n = norm(t).replace(/[\s ]+/g, ' '), re = new RegExp(`(?:\\b(?:du|le|les) )?(?:${JSEM} )?\\b\\d{1,2}(?:er)?(?: (?:au|-|–) (?:${JSEM} )?\\d{1,2}(?:er)?)? ?(?:/ ?\\d{1,2} ?/ ?\\d{4}|(?:${Object.keys(MOIS).join('|')}|janv|fevr|avr|juil|sept|oct|nov|dec)\\b)`, 'g');
+  for (const m of n.matchAll(re)) {
+    if (/(?:publi|mis[e]? a jour|modifi|poste|mise en ligne)[^.\d]{0,25}$/.test(n.slice(0, m.index))) continue;
+    const x = periodeFr(n.slice(m.index, m.index + 160), repere);
+    if (x) return x;
+  }
+  return null;
+}
+// La date écrite sur la carte d'une sortie, dans la page de liste : le plus grand bloc qui ne contient que son lien. « pos » = place du
+// lien dans la page, « autres » = places des liens vers les autres sorties.
+export function dateDeCarte(h, pos, autres, repere) {
+  let carte = '';
+  const deb = Math.max(0, pos - 6000);
+  for (const m of [...h.slice(deb, pos + 1).matchAll(/<(?:div|li|article|section|tr|a|td)\b[^>]*>/gi)].reverse()) {
+    const i = deb + m.index, c = contenu(h, i), fin = i + m[0].length + c.length;
+    if (fin < pos) continue; // déjà refermé avant le lien
+    if (autres.some(x => x >= i && x < fin) || c.length > 9000) break;
+    carte = c;
+  }
+  if (!carte) return null;
+  for (const b of blocs(carte, /(?:^|[\s_-])(?:dates?|jour|when)(?:$|[\s_-])|date\b/i)) { const x = periodeFr(ent(b.html), repere); if (x) return x; }
+  return dateDuTexte(`<h1>-</h1>${carte}`, '-', repere);
+}
 export function lireFicheFamille(html, lien = '', repere = '') {
   if (/class="daysD"/.test(String(html)) && /class="showtheme"/.test(String(html))) return lireFicheScenes(String(html), repere);
   if (/class="bloc-sit\b/.test(String(html)) && /class="sit-title"/.test(String(html))) return lireFicheSit(html);
@@ -1087,14 +1124,10 @@ export function lireFicheFamille(html, lien = '', repere = '') {
   for (const x of f.p) if (x.st && x.st <= '01:00' && x.et >= '23:50') { x.st = ''; x.et = ''; }
   for (const x of f.p) if (x.st >= '23:58') { x.st = ''; x.et = ''; } // minuit moins une : « jusqu'au bout de la journée », pas une heure de début
   for (const k of ['lieu', 'adresse', 'commune']) { f[k] = ent(f[k] || ''); if (INTITULE.test(f[k]) || /^<|^https?:/.test(f[k])) f[k] = ''; }
-  if (!f.p.length) {
-    const t = texteFiche(h, f.titre), n = norm(t).replace(/[\s ]+/g, ' '), re = new RegExp(`(?:\\b(?:du|le|les) )?(?:${JSEM} )?\\b\\d{1,2}(?:er)?(?: (?:au|-|–) (?:${JSEM} )?\\d{1,2}(?:er)?)? ?(?:/ ?\\d{1,2} ?/ ?\\d{4}|(?:${Object.keys(MOIS).join('|')}|janv|fevr|avr|juil|sept|oct|nov|dec)\\b)`, 'g');
-    for (const m of n.matchAll(re)) {
-      if (/(?:publi|mis[e]? a jour|modifi|poste|mise en ligne)[^.\d]{0,25}$/.test(n.slice(0, m.index))) continue;
-      const x = periodeFr(n.slice(m.index, m.index + 160), repere);
-      if (x) { f.p = [x]; break; }
-    }
-  }
+  const ecrite = dateDuTexte(h, f.titre, repere);
+  if (!f.p.length) { if (ecrite) f.p = [ecrite]; }
+  // La première date écrite sous le titre, gardée à part : elle sert si celle de la fiche se révèle être une date du site (datesRepetees)
+  else if (ecrite && !f.p.some(x => x.s === ecrite.s && x.e === ecrite.e)) f.pres = ecrite;
   return f;
 }
 
