@@ -11,6 +11,10 @@ const sleep = ms => new Promise(r => setTimeout(r, ms)), today = new Date().toIS
 const pris = new Set(LISTE.filter(l => !l.cle).map(l => l.insee));
 // Un site qui refuse les robots, ou qui n'a pas répondu au relevé précédent, n'est pas relancé (TOUS=1 pour tout revoir)
 if (process.env.TOUS !== '1') for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(new URL('./villes-non-lues.json', import.meta.url), 'utf8')))) if (/refuse les robots|ne répond pas/.test(v.raison)) pris.add(k);
+let file;
+if (process.env.FORME && /\.json$/.test(process.env.FORME)) { // liste d'agendas déjà repérés (outils/essais/…) : { insee, nom, pop, site, agenda? }
+  file = JSON.parse(fs.readFileSync(new URL('./essais/' + process.env.FORME, import.meta.url), 'utf8'));
+} else {
 const communes = await (await fetch('https://geo.api.gouv.fr/communes?fields=code,nom,population&format=json')).json();
 const pop = new Map(communes.map(c => [c.code, c]));
 execSync('curl -sfL -o /tmp/annuaire.tar.bz2 https://lecomarquage.service-public.gouv.fr/donnees_locales_v4/all_latest.tar.bz2 && mkdir -p /tmp/annuaire && tar xjf /tmp/annuaire.tar.bz2 -C /tmp/annuaire --wildcards "*local.json"');
@@ -22,7 +26,8 @@ for (const r of JSON.parse(fs.readFileSync(`/tmp/annuaire/${f}`, 'utf8')).servic
   if (!c || (c.population || 0) < POP_MIN || pris.has(insee) || sites.has(insee)) continue;
   try { sites.set(insee, { insee, nom: c.nom, pop: c.population, site: new URL(((r.site_internet || [])[0] || {}).valeur).origin }); } catch { /* pas de site déclaré */ }
 }
-const file = [...sites.values()].sort((a, b) => b.pop - a.pop);
+file = [...sites.values()].sort((a, b) => b.pop - a.pop);
+}
 console.log(`Villes à relever : ${file.length} (au moins ${POP_MIN} habitants, pas encore lues)`);
 async function get(url) {
   try {
@@ -40,7 +45,7 @@ const note = (u, t) => { const c = norm(decodeURIComponent(u.pathname)).replace(
 await reperer(file, 24);
 const bilan = {};
 await passe(file, { par: 24, max24: 2, max16: 4 }, async v => {
-  const o = { insee: v.insee, nom: v.nom, pop: v.pop, site: v.site }, dit = etat => { o.etat = etat; bilan[etat] = (bilan[etat] || 0) + 1; console.log('V|' + JSON.stringify(o)); };
+  const o = { insee: v.insee, nom: v.nom, pop: v.pop, site: v.site, ...(v.agenda ? { repere: v.agenda } : {}) }, dit = etat => { o.etat = etat; bilan[etat] = (bilan[etat] || 0) + 1; console.log('V|' + JSON.stringify(o)); };
   try {
     const a = await get(v.site + '/'); o.code = a.code;
     if (!a.html) return dit('muet');
@@ -48,6 +53,7 @@ await passe(file, { par: 24, max24: 2, max16: 4 }, async v => {
     o.modele = (MODELES.find(([, re]) => re.test(a.html)) || ['autre'])[0];
     const hote = new URL(a.url).hostname.replace(/^www\./, ''), racine = hote.split('.').slice(-2).join('.');
     const cand = [...liensDe(a.html, a.url)].map(([h, t]) => ({ h, t, n: note(new URL(h), t) })).filter(x => x.n >= 3 && new URL(x.h).hostname.endsWith(racine)).sort((x, y) => y.n - x.n);
+    if (v.agenda) cand.unshift({ h: v.agenda, t: '', n: 99 });
     // Pas de lien vers l'agenda sur l'accueil (menu dessiné par un script) : les adresses les plus courantes
     if (!cand.length) for (const c of ['/agenda', '/evenements', '/sortir/agenda']) { await sleep(1000); const p = await get(new URL(a.url).origin + c); if (p.html && !/<title[^>]*>[^<]*(?:introuvable|404|not found)/i.test(p.html) && new URL(p.url).pathname !== '/') { cand.push({ h: p.url, t: '', n: 5 }); o.devine = c; break; } }
     if (!cand.length) { o.tiers = TIERS.filter(([, re]) => re.test(a.html)).map(x => x[0]); return dit('agenda introuvable'); }

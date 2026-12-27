@@ -1,0 +1,1217 @@
+[
+{
+"insee": "13001",
+"nom": "Aix-en-Provence",
+"pop": 149695,
+"site": "https://aixenprovence.fr",
+"editeur": "Mairie d'Aix-en-Provence (agenda alimenté par l'Office de Tourisme)",
+"agenda": "https://aixenprovence.fr/spip.php?debut_agenda=288&id_rubrique=10&page=agenda"
+},
+{
+"insee": "13001",
+"nom": "Aix-en-Provence",
+"pop": 149695,
+"site": "https://www.museegranet-aixenprovence.fr",
+"editeur": "Musée Granet",
+"agenda": "https://www.museegranet-aixenprovence.fr/accueil"
+},
+{
+"insee": "49007",
+"nom": "Angers",
+"pop": 159022,
+"site": "https://www.angers.fr",
+"editeur": "Ville d'Angers",
+"agenda": "https://www.angers.fr/actualites-sorties/agenda/index.html"
+},
+{
+"insee": "49007",
+"nom": "Angers",
+"pop": 159022,
+"site": "https://theatres.angers.fr",
+"editeur": "Théâtres Municipaux d'Angers",
+"agenda": "https://theatres.angers.fr/saison/index.html"
+},
+{
+"insee": "74010",
+"nom": "Annecy",
+"pop": 132117,
+"site": "https://theatredescollines.annecy.fr",
+"editeur": "Théâtre des Collines (Ville d'Annecy)",
+"agenda": "https://theatredescollines.annecy.fr/prog/"
+},
+{
+"insee": "25056",
+"nom": "Besançon",
+"pop": 118489,
+"site": "https://mat.besancon.fr",
+"editeur": "MAT Besançon (musées)",
+"agenda": "https://mat.besancon.fr/agenda/",
+"deja": 1
+},
+{
+"insee": "25056",
+"nom": "Besançon",
+"pop": 118489,
+"site": "https://kursaal.besancon.fr",
+"editeur": "Kursaal Besançon",
+"agenda": "https://kursaal.besancon.fr/programmation/",
+"deja": 1
+},
+{
+"insee": "33063",
+"nom": "Bordeaux",
+"pop": 267991,
+"site": "https://bibliotheque.bordeaux.fr",
+"editeur": "Bibliothèques de Bordeaux",
+"agenda": "https://bibliotheque.bordeaux.fr/agenda/les-evenements/mois-des-petits",
+"deja": 1
+},
+{
+"insee": "33063",
+"nom": "Bordeaux",
+"pop": 267991,
+"site": "https://conservatoire.bordeaux.fr",
+"editeur": "Conservatoire de Bordeaux",
+"agenda": "https://conservatoire.bordeaux.fr/fr/action-culturelle/agenda",
+"deja": 1
+},
+{
+"insee": "29019",
+"nom": "Brest",
+"pop": 142346,
+"site": "https://brest.fr",
+"editeur": "Brest métropole",
+"agenda": "https://brest.fr/agenda"
+},
+{
+"insee": "29019",
+"nom": "Brest",
+"pop": 142346,
+"site": "https://mac-orlan.brest.fr",
+"editeur": "Le Mac Orlan",
+"agenda": "https://mac-orlan.brest.fr/agenda-0?category[1461]=1461"
+},
+{
+"insee": "29019",
+"nom": "Brest",
+"pop": 142346,
+"site": "https://conservatoire.brest.fr",
+"editeur": "Conservatoire de Brest",
+"agenda": "https://conservatoire.brest.fr/agenda-1"
+},
+{
+"insee": "14118",
+"nom": "Caen",
+"pop": 109400,
+"site": "https://caen.fr",
+"editeur": "Ville de Caen",
+"agenda": "https://caen.fr/agenda"
+},
+{
+"insee": "14118",
+"nom": "Caen",
+"pop": 109400,
+"site": "https://theatre.caen.fr",
+"editeur": "Théâtre de Caen",
+"agenda": "https://theatre.caen.fr/tous-les-spectacles"
+},
+{
+"insee": "14118",
+"nom": "Caen",
+"pop": 109400,
+"site": "https://mba.caen.fr",
+"editeur": "Musée des Beaux-Arts de Caen",
+"agenda": "https://mba.caen.fr/rendez-vous"
+},
+{
+"insee": "38185",
+"nom": "Grenoble",
+"pop": 156140,
+"site": "https://www.mc2grenoble.fr",
+"editeur": "MC2 Grenoble",
+"agenda": "https://www.mc2grenoble.fr/agenda/",
+"deja": 1
+},
+{
+"insee": "72181",
+"nom": "Le Mans",
+"pop": 146249,
+"site": "https://www.lemans.fr",
+"editeur": "Ville du Mans",
+"agenda": "https://www.lemans.fr/agenda"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie1.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 1e arrondissement",
+"agenda": "https://mairie1.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie2.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 2e arrondissement",
+"agenda": "https://mairie2.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie3.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 3e arrondissement",
+"agenda": "https://mairie3.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie4.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 4e arrondissement",
+"agenda": "https://mairie4.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie5.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 5e arrondissement",
+"agenda": "https://mairie5.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie6.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 6e arrondissement",
+"agenda": "https://mairie6.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie7.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 7e arrondissement",
+"agenda": "https://mairie7.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie8.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 8e arrondissement",
+"agenda": "https://mairie8.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://mairie9.lyon.fr",
+"editeur": "Ville de Lyon - Mairie du 9e arrondissement",
+"agenda": "https://mairie9.lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"pop": 519127,
+"site": "https://www.bm-lyon.fr",
+"editeur": "Bibliothèque municipale de Lyon",
+"agenda": "https://www.bm-lyon.fr/agenda",
+"deja": 1
+},
+{
+"insee": "34172",
+"nom": "Montpellier",
+"pop": 310240,
+"site": "https://www.montpellier.fr",
+"editeur": "Ville de Montpellier",
+"agenda": "https://www.montpellier.fr/en"
+},
+{
+"insee": "34172",
+"nom": "Montpellier",
+"pop": 310240,
+"site": "https://agenda.montpellier.fr",
+"editeur": "Ville et Métropole de Montpellier",
+"agenda": "https://agenda.montpellier.fr/en/tag/21/fair-exhibition"
+},
+{
+"insee": "68224",
+"nom": "Mulhouse",
+"pop": 104978,
+"site": "https://www.mulhouse.fr",
+"editeur": "Ville de Mulhouse"
+},
+{
+"insee": "54395",
+"nom": "Nancy",
+"pop": 103671,
+"site": "https://www.nancy.fr",
+"editeur": "Ville de Nancy",
+"agenda": "https://www.nancy.fr/agenda"
+},
+{
+"insee": "54395",
+"nom": "Nancy",
+"pop": 103671,
+"site": "https://www.grandnancy.eu",
+"editeur": "Métropole du Grand Nancy",
+"agenda": "https://www.grandnancy.eu/agenda"
+},
+{
+"insee": "06088",
+"nom": "Nice",
+"pop": 357737,
+"site": "https://www.musee-matisse-nice.org",
+"editeur": "Musée Matisse Nice (Ville de Nice)",
+"agenda": "https://www.musee-matisse-nice.org/fr/evenement/",
+"deja": 1
+},
+{
+"insee": "06088",
+"nom": "Nice",
+"pop": 357737,
+"site": "https://www.conservatoire-nice.org",
+"editeur": "Conservatoire de Nice",
+"agenda": "https://www.conservatoire-nice.org/agenda/",
+"deja": 1
+},
+{
+"insee": "45234",
+"nom": "Orléans",
+"pop": 116357,
+"site": "https://sortir.orleans-metropole.fr",
+"editeur": "Orléans Métropole - On sort !",
+"deja": 1
+},
+{
+"insee": "45234",
+"nom": "Orléans",
+"pop": 116357,
+"site": "https://mediatheques.orleans-metropole.fr",
+"editeur": "Médiathèques d'Orléans",
+"deja": 1
+},
+{
+"insee": "35238",
+"nom": "Rennes",
+"pop": 230890,
+"site": "https://www.bibliotheques.rennes.fr",
+"editeur": "Bibliothèques de Rennes",
+"agenda": "https://www.bibliotheques.rennes.fr/agenda/event/"
+},
+{
+"insee": "42218",
+"nom": "Saint-Étienne",
+"pop": 173136,
+"site": "https://mediatheques.saint-etienne.fr",
+"editeur": "Médiathèques de Saint-Étienne",
+"deja": 1
+},
+{
+"insee": "61443",
+"nom": "Saint-Paul",
+"pop": 631,
+"site": "https://citeeducative.mairie-saintpaul.re",
+"editeur": "Cité Éducative de Saint-Paul",
+"agenda": "https://citeeducative.mairie-saintpaul.re/agenda"
+},
+{
+"insee": "67482",
+"nom": "Strasbourg",
+"pop": 293771,
+"site": "https://www.strasbourg.eu",
+"editeur": "Ville et Eurométropole de Strasbourg",
+"agenda": "https://www.strasbourg.eu/agenda",
+"deja": 1
+},
+{
+"insee": "67482",
+"nom": "Strasbourg",
+"pop": 293771,
+"site": "https://www.strasbourg.eu",
+"editeur": "Strasbourg Culture (Ville et Eurométropole)",
+"agenda": "https://www.strasbourg.eu/agenda-culture",
+"deja": 1
+},
+{
+"insee": "83137",
+"nom": "Toulon",
+"pop": 179116,
+"site": "https://metropoletpm.fr",
+"editeur": "Métropole Toulon Provence Méditerranée",
+"agenda": "https://metropoletpm.fr/agenda",
+"deja": 1
+},
+{
+"insee": "83137",
+"nom": "Toulon",
+"pop": 179116,
+"site": "https://cosem-toulon.fr",
+"editeur": "COSEM - Ville de Toulon",
+"agenda": "https://cosem-toulon.fr/agenda/",
+"deja": 1
+},
+{
+"insee": "69266",
+"nom": "Villeurbanne",
+"pop": 163684,
+"site": "https://viva.villeurbanne.fr",
+"editeur": "Ville de Villeurbanne - Viva",
+"agenda": "https://viva.villeurbanne.fr/Agenda"
+},
+{
+"insee": "69266",
+"nom": "Villeurbanne",
+"pop": 163684,
+"site": "https://lerize.villeurbanne.fr",
+"editeur": "Le Rize",
+"agenda": "https://lerize.villeurbanne.fr/agenda/"
+},
+{
+"insee": "69266",
+"nom": "Villeurbanne",
+"pop": 163684,
+"site": "https://mediatheques.villeurbanne.fr",
+"editeur": "Médiathèques de Villeurbanne",
+"agenda": "https://mediatheques.villeurbanne.fr/2026/12/agenda-nuits-de-la-lecture/"
+},
+{
+"insee": "72124",
+"nom": "Écommoy",
+"pop": 4868,
+"site": "https://ecommoy.fr",
+"editeur": "Mairie d'Écommoy"
+},
+{
+"insee": "44126",
+"nom": "La Plaine-sur-Mer",
+"pop": 4760,
+"site": "https://www.laplainesurmer.fr",
+"editeur": "Mairie de La Plaine-sur-Mer"
+},
+{
+"insee": "44070",
+"nom": "La Haie-Fouassière",
+"pop": 4775,
+"site": "https://www.la-haye-fouassiere.fr",
+"editeur": "Mairie de La Haie-Fouassière"
+},
+{
+"insee": "49167",
+"nom": "Les Garennes sur Loire",
+"pop": 4663,
+"site": "https://www.les-garennes-sur-loire.fr",
+"editeur": "Mairie des Garennes sur Loire",
+"agenda": "https://www.les-garennes-sur-loire.fr/vie-quotidienne/infos-pratiques/agenda/"
+},
+{
+"insee": "85113",
+"nom": "L'Île-d'Yeu",
+"pop": 4883,
+"site": "https://mairie.ile-yeu.fr",
+"editeur": "Mairie de L'Île-d'Yeu",
+"agenda": "https://mairie.ile-yeu.fr/agenda/"
+},
+{
+"insee": "85300",
+"nom": "Venansault",
+"pop": 4757,
+"site": "https://www.venansault.com",
+"editeur": "Mairie de Venansault"
+},
+{
+"insee": "72346",
+"nom": "La Suze-sur-Sarthe",
+"pop": 4693,
+"site": "https://www.lasuze.fr",
+"editeur": "Mairie de La Suze-sur-Sarthe"
+},
+{
+"insee": "85284",
+"nom": "Soullans",
+"pop": 4654,
+"site": "https://www.soullans.fr",
+"editeur": "Mairie de Soullans",
+"agenda": "https://www.soullans.fr/agenda/"
+},
+{
+"insee": "49347",
+"nom": "Tiercé",
+"pop": 4589,
+"site": "https://www.tierce.fr",
+"editeur": "Mairie de Tiercé"
+},
+{
+"insee": "44096",
+"nom": "Mésanger",
+"pop": 4724,
+"site": "https://www.mesanger.fr",
+"editeur": "Mairie de Mésanger"
+},
+{
+"insee": "85081",
+"nom": "Dompierre-sur-Yon",
+"pop": 4625,
+"site": "https://www.dompierre-sur-yon.fr",
+"editeur": "Mairie de Dompierre-sur-Yon",
+"agenda": "https://www.dompierre-sur-yon.fr/agenda/"
+},
+{
+"insee": "44030",
+"nom": "La Chapelle-des-Marais",
+"pop": 4492,
+"site": "https://www.saintnazaireagglo.fr",
+"editeur": "Mairie de La Chapelle-des-Marais / Saint-Nazaire Agglo",
+"agenda": "https://www.saintnazaireagglo.fr/agenda/"
+},
+{
+"insee": "53084",
+"nom": "Craon",
+"pop": 4431,
+"site": "https://www.ville-craon53.fr",
+"editeur": "Mairie de Craon / Pays de Craon"
+},
+{
+"insee": "85163",
+"nom": "Noirmoutier-en-l'Île",
+"pop": 4505,
+"site": "https://www.ville-noirmoutier.fr",
+"editeur": "Mairie de Noirmoutier-en-l'Île"
+},
+{
+"insee": "53140",
+"nom": "Louverné",
+"pop": 4344,
+"site": "https://louverne.fr",
+"editeur": "Mairie de Louverné",
+"agenda": "https://louverne.fr/janvier-a-juin-2027/"
+},
+{
+"insee": "72155",
+"nom": "Laigné-Saint-Gervais",
+"pop": 4252,
+"site": "https://www.laignestgervais.fr",
+"editeur": "Mairie de Laigné-Saint-Gervais"
+},
+{
+"insee": "44216",
+"nom": "Vieillevigne",
+"pop": 4150,
+"site": "https://www.vieillevigne44.com",
+"editeur": "Mairie de Vieillevigne"
+},
+{
+"insee": "44056",
+"nom": "Fay-de-Bretagne",
+"pop": 4023,
+"site": "https://www.faydebretagne.fr",
+"editeur": "Mairie de Fay-de-Bretagne"
+},
+{
+"insee": "85215",
+"nom": "Saint-Fulgent",
+"pop": 3994,
+"site": "https://www.saint-fulgent.fr",
+"editeur": "Mairie de Saint-Fulgent"
+},
+{
+"insee": "44002",
+"nom": "Aigrefeuille-sur-Maine",
+"pop": 4156,
+"site": "https://www.aigrefeuillesurmaine.fr",
+"editeur": "Mairie d'Aigrefeuille-sur-Maine"
+},
+{
+"insee": "85020",
+"nom": "Benet",
+"pop": 4089,
+"site": "https://www.mairie-benet.fr",
+"editeur": "Mairie de Benet"
+},
+{
+"insee": "44149",
+"nom": "Saffré",
+"pop": 4115,
+"site": "https://www.saffre.fr",
+"editeur": "Mairie de Saffré"
+},
+{
+"insee": "44028",
+"nom": "Le Cellier",
+"pop": 4051,
+"site": "https://www.lecellier.fr",
+"editeur": "Mairie du Cellier"
+},
+{
+"insee": "44074",
+"nom": "Indre",
+"pop": 4160,
+"site": "https://www.indre44.fr",
+"editeur": "Mairie d'Indre"
+},
+{
+"insee": "44045",
+"nom": "Cordemais",
+"pop": 4012,
+"site": "https://www.cordemais.fr",
+"editeur": "Mairie de Cordemais"
+},
+{
+"insee": "44014",
+"nom": "Le Bignon",
+"pop": 3976,
+"site": "https://www.mairielebignon.fr",
+"editeur": "Mairie du Bignon"
+},
+{
+"insee": "44025",
+"nom": "Campbon",
+"pop": 4058,
+"site": "https://www.campbon.fr",
+"editeur": "Mairie de Campbon"
+},
+{
+"insee": "72329",
+"nom": "Savigné-l'Évêque",
+"pop": 4031,
+"site": "https://www.cc-gesnoisbilurien.fr",
+"editeur": "Mairie de Savigné-l'Évêque / Le Gesnois Bilurien"
+},
+{
+"insee": "85039",
+"nom": "La Bruffière",
+"pop": 3987,
+"site": "https://www.labruffiere.fr",
+"editeur": "Mairie de La Bruffière"
+},
+{
+"insee": "44168",
+"nom": "Saint-Joachim",
+"pop": 4112,
+"site": "http://www.saint-joachim.fr",
+"editeur": "Mairie de Saint-Joachim"
+},
+{
+"insee": "85046",
+"nom": "La Chaize-le-Vicomte",
+"pop": 3948,
+"site": "https://www.lachaizelevicomte.fr",
+"editeur": "Mairie de La Chaize-le-Vicomte"
+},
+{
+"insee": "49193",
+"nom": "Le May-sur-Èvre",
+"pop": 3920,
+"site": "https://www.lemaysurevre.com",
+"editeur": "Mairie du May-sur-Èvre"
+},
+{
+"insee": "44150",
+"nom": "Saint-Aignan-Grandlieu",
+"pop": 3996,
+"site": "https://www.saint-aignan-grandlieu.fr",
+"editeur": "Mairie de Saint-Aignan-Grandlieu"
+},
+{
+"insee": "44063",
+"nom": "Gétigné",
+"pop": 3883,
+"site": "https://www.getigne.fr",
+"editeur": "Mairie de Gétigné"
+},
+{
+"insee": "85197",
+"nom": "Montréverd",
+"pop": 3857,
+"site": "https://www.montreverd.fr",
+"editeur": "Mairie de Montréverd"
+},
+{
+"insee": "35032",
+"nom": "Bourgbarré",
+"pop": 4804,
+"site": "https://www.bourgbarre.fr",
+"editeur": "Ville de Bourgbarré",
+"agenda": "https://www.bourgbarre.fr/agenda/"
+},
+{
+"insee": "29199",
+"nom": "Plouigneau",
+"pop": 5014,
+"site": "https://www.plouigneau.fr",
+"editeur": "Mairie de Plouigneau",
+"agenda": "https://www.plouigneau.fr/agenda"
+},
+{
+"insee": "56186",
+"nom": "Quiberon",
+"pop": 4876,
+"site": "https://www.ville-quiberon.fr",
+"editeur": "Ville de Quiberon",
+"agenda": "https://www.ville-quiberon.fr/systeme/agenda/"
+},
+{
+"insee": "22004",
+"nom": "Bégard",
+"pop": 4889,
+"site": "https://begard.bzh",
+"editeur": "Mairie de Bégard",
+"agenda": "https://begard.bzh/infos-pratiques/calendrier-des-manifestations/"
+},
+{
+"insee": "56117",
+"nom": "Locminé",
+"pop": 4773,
+"site": "https://www.locmine.bzh",
+"editeur": "Mairie de Locminé",
+"agenda": "https://www.locmine.bzh/services-aux-habitants/calendrier-des-fetes"
+},
+{
+"insee": "35023",
+"nom": "Bédée",
+"pop": 4662,
+"site": "https://www.ville-bedee.bzh",
+"editeur": "Ville de Bédée / Montfort Communauté",
+"agenda": "https://www.ville-bedee.bzh/mes-loisirs/agenda/"
+},
+{
+"insee": "35131",
+"nom": "L'Hermitage",
+"pop": 4730,
+"site": "https://www.ville-lhermitage.fr",
+"editeur": "Mairie de L'Hermitage",
+"agenda": "https://www.ville-lhermitage.fr/mes-loisirs/animations/"
+},
+{
+"insee": "29254",
+"nom": "Saint-Martin-des-Champs",
+"pop": 4773,
+"site": "https://www.ville-st-martin29.fr",
+"editeur": "Mairie de Saint-Martin-des-Champs"
+},
+{
+"insee": "22171",
+"nom": "Plaintel",
+"pop": 4602,
+"site": "https://www.mairie-plaintel.fr",
+"editeur": "Mairie de Plaintel",
+"agenda": "https://www.mairie-plaintel.fr/Calendrier-des-fetes_156.html"
+},
+{
+"insee": "22209",
+"nom": "Beaussais-sur-Mer",
+"pop": 4498,
+"site": "https://www.beaussais-sur-mer.bzh",
+"editeur": "Mairie de Beaussais-sur-Mer",
+"agenda": "https://www.beaussais-sur-mer.bzh/Agenda2.asp"
+},
+{
+"insee": "35133",
+"nom": "Iffendic",
+"pop": 4609,
+"site": "https://www.iffendic.bzh",
+"editeur": "Mairie d'Iffendic / Montfort Communauté",
+"agenda": "https://www.iffendic.bzh/agenda/"
+},
+{
+"insee": "35006",
+"nom": "Argentré-du-Plessis",
+"pop": 4633,
+"site": "https://www.argentre-du-plessis.fr",
+"editeur": "Mairie d'Argentré-du-Plessis",
+"agenda": "https://www.argentre-du-plessis.fr/agenda/"
+},
+{
+"insee": "35297",
+"nom": "Saint-Méen-le-Grand",
+"pop": 4653,
+"site": "https://www.stmeen.fr",
+"editeur": "Mairie de Saint-Méen-le-Grand",
+"agenda": "https://www.stmeen.fr/systeme/agenda/"
+},
+{
+"insee": "56173",
+"nom": "Pluméliau-Bieuzy",
+"pop": 4632,
+"site": "https://www.plumeliau-bieuzy.bzh",
+"editeur": "Mairie de Pluméliau-Bieuzy",
+"agenda": "https://www.plumeliau-bieuzy.bzh/agenda/"
+},
+{
+"insee": "29207",
+"nom": "Plourin-lès-Morlaix",
+"pop": 4548,
+"site": "https://www.plourin-morlaix.bzh",
+"editeur": "Mairie de Plourin-lès-Morlaix",
+"agenda": "https://www.plourin-morlaix.bzh/agenda"
+},
+{
+"insee": "35239",
+"nom": "Retiers",
+"pop": 4566,
+"site": "https://www.retiers.fr",
+"editeur": "Commune de Retiers",
+"agenda": "https://www.retiers.fr/agenda"
+},
+{
+"insee": "29190",
+"nom": "Plougonvelin",
+"pop": 4521,
+"site": "https://plougonvelin.fr",
+"editeur": "Commune de Plougonvelin",
+"agenda": "https://plougonvelin.fr/vivre-à-plougonvelin/actualites-communales/agenda-des-manifestations.html"
+},
+{
+"insee": "35125",
+"nom": "La Guerche-de-Bretagne",
+"pop": 4554,
+"site": "https://www.laguerchedebretagne.fr",
+"editeur": "Mairie de La Guerche-de-Bretagne",
+"agenda": "https://www.laguerchedebretagne.fr/agenda/"
+},
+{
+"insee": "22222",
+"nom": "Plouha",
+"pop": 4634,
+"site": "https://www.plouha.fr",
+"editeur": "Mairie de Plouha",
+"agenda": "https://www.plouha.fr/agenda"
+},
+{
+"insee": "35308",
+"nom": "Mesnil-Roc'h",
+"pop": 4492,
+"site": "https://mesnilroch.bzh",
+"editeur": "Mairie de Mesnil-Roc'h",
+"agenda": "https://mesnilroch.bzh/agenda/"
+},
+{
+"insee": "22081",
+"nom": "Hillion",
+"pop": 4335,
+"site": "https://mairie-hillion.fr",
+"editeur": "Commune d'Hillion",
+"agenda": "https://mairie-hillion.fr/fr/ev/187722/agenda-174"
+},
+{
+"insee": "35179",
+"nom": "Miniac-Morvan",
+"pop": 4408,
+"site": "https://www.miniac-morvan.fr",
+"editeur": "Mairie de Miniac-Morvan",
+"agenda": "https://www.miniac-morvan.fr/agenda/"
+},
+{
+"insee": "29076",
+"nom": "Milizac-Guipronvel",
+"pop": 4816,
+"site": "https://milizac-guipronvel.bzh",
+"editeur": "Mairie de Milizac-Guipronvel"
+},
+{
+"insee": "29236",
+"nom": "Riec-sur-Bélon",
+"pop": 4376,
+"site": "https://www.riecsurbelon.bzh",
+"editeur": "Mairie de Riec-sur-Bélon"
+},
+{
+"insee": "35327",
+"nom": "Servon-sur-Vilaine",
+"pop": 4152,
+"site": "https://www.ville-servonsurvilaine.fr",
+"editeur": "Ville de Servon-sur-Vilaine",
+"agenda": "https://www.ville-servonsurvilaine.fr/mes-loisirs/agenda-des-manifestations/"
+},
+{
+"insee": "29037",
+"nom": "Combrit",
+"pop": 4265,
+"site": "https://combrit-saintemarine.bzh",
+"editeur": "Mairie de Combrit Sainte-Marine"
+},
+{
+"insee": "35251",
+"nom": "Saint-Aubin-d'Aubigné",
+"pop": 4304,
+"site": "https://www.saint-aubin-daubigne.fr",
+"editeur": "Ville de Saint-Aubin-d'Aubigné"
+},
+{
+"insee": "35245",
+"nom": "Romillé",
+"pop": 4189,
+"site": "https://romille.fr",
+"editeur": "Ville de Romillé",
+"agenda": "https://romille.fr/category/agenda"
+},
+{
+"insee": "29216",
+"nom": "Pluguffan",
+"pop": 4223,
+"site": "https://pluguffan.bzh",
+"editeur": "Mairie de Pluguffan"
+},
+{
+"insee": "56179",
+"nom": "Pont-Scorff",
+"pop": 4037,
+"site": "http://www.pont-scorff.fr",
+"editeur": "Mairie de Pont-Scorff"
+},
+{
+"insee": "56175",
+"nom": "Plumergat",
+"pop": 4207,
+"site": "https://www.plumergat.fr",
+"editeur": "Mairie de Plumergat"
+},
+{
+"insee": "56054",
+"nom": "Erdeven",
+"pop": 4008,
+"site": "https://www.erdeven.fr",
+"editeur": "Ville d'Erdeven"
+},
+{
+"insee": "56034",
+"nom": "Carnac",
+"pop": 4194,
+"site": "https://www.carnac.fr",
+"editeur": "Ville de Carnac"
+},
+{
+"insee": "56013",
+"nom": "Belz",
+"pop": 3893,
+"site": "https://www.mairie-belz.fr",
+"editeur": "Mairie de Belz"
+},
+{
+"insee": "35337",
+"nom": "Tinténiac",
+"pop": 3939,
+"site": "http://www.tinteniac.fr",
+"editeur": "Ville de Tinténiac"
+},
+{
+"insee": "22203",
+"nom": "Plœuc-L'Hermitage",
+"pop": 4103,
+"site": "https://www.ploeuclhermitage.bzh",
+"editeur": "Mairie de Plœuc-L'Hermitage"
+},
+{
+"insee": "35204",
+"nom": "Nouvoitou",
+"pop": 3911,
+"site": "https://www.nouvoitou.fr",
+"editeur": "Ville de Nouvoitou"
+},
+{
+"insee": "29209",
+"nom": "Plouvien",
+"pop": 3968,
+"site": "https://www.plouvien.fr",
+"editeur": "Mairie de Plouvien"
+},
+{
+"insee": "22206",
+"nom": "Châtelaudren-Plouagat",
+"pop": 3974,
+"site": "https://chatelaudren-plouagat.fr",
+"editeur": "Mairie de Châtelaudren-Plouagat"
+},
+{
+"insee": "56001",
+"nom": "Allaire",
+"pop": 3955,
+"site": "https://www.allaire.bzh",
+"editeur": "Mairie d'Allaire"
+},
+{
+"insee": "56118",
+"nom": "Locmiquélic",
+"pop": 4093,
+"site": "https://www.ville-locmiquelic.fr",
+"editeur": "Mairie de Locmiquélic"
+},
+{
+"insee": "29177",
+"nom": "Plouarzel",
+"pop": 4029,
+"site": "https://www.plouarzel.fr",
+"editeur": "Commune de Plouarzel"
+},
+{
+"insee": "22054",
+"nom": "Erquy",
+"pop": 3974,
+"site": "https://www.erquy.bzh",
+"editeur": "Mairie d'Erquy"
+},
+{
+"insee": "35168",
+"nom": "Val d'Anast",
+"pop": 3930,
+"site": "https://www.valdanast.fr",
+"editeur": "Mairie de Val d'Anast"
+},
+{
+"insee": "56061",
+"nom": "La Gacilly",
+"pop": 3995,
+"site": "https://www.la-gacilly.fr",
+"editeur": "Mairie de La Gacilly"
+},
+{
+"insee": "35219",
+"nom": "Pipriac",
+"pop": 3859,
+"site": "https://www.mairie-pipriac.fr",
+"editeur": "Mairie de Pipriac"
+},
+{
+"insee": "56247",
+"nom": "Sulniac",
+"pop": 3852,
+"site": "https://www.sulniac.fr",
+"editeur": "Mairie de Sulniac"
+},
+{
+"insee": "22258",
+"nom": "Quessoy",
+"pop": 3969,
+"site": "https://www.quessoy.com",
+"editeur": "Mairie de Quessoy"
+},
+{
+"insee": "22259",
+"nom": "Quévert",
+"pop": 3955,
+"site": "https://www.ville-quevert.fr",
+"editeur": "Mairie de Quévert"
+},
+{
+"insee": "76647",
+"nom": "Saint-Romain-de-Colbosc",
+"pop": 4780,
+"site": "https://www.stromain76.fr",
+"editeur": "Ville de Saint-Romain-de-Colbosc",
+"agenda": "https://www.stromain76.fr/agenda"
+},
+{
+"insee": "14027",
+"nom": "Les Monts d'Aunay",
+"pop": 4777,
+"site": "https://lesmontsdaunay.fr",
+"editeur": "Ville des Monts d’Aunay",
+"agenda": "https://lesmontsdaunay.fr/decouvrir/tous-les-evenements/"
+},
+{
+"insee": "27165",
+"nom": "Conches-en-Ouche",
+"pop": 4838,
+"site": "https://www.conches-en-ouche.fr",
+"editeur": "Ville de Conches-en-Ouche",
+"agenda": "https://www.conches-en-ouche.fr/agenda"
+},
+{
+"insee": "76178",
+"nom": "Cléon",
+"pop": 4795,
+"site": "https://www.ville-cleon.fr",
+"editeur": "Ville de Cléon",
+"agenda": "https://www.ville-cleon.fr/systeme/agenda/"
+},
+{
+"insee": "76462",
+"nom": "Neufchâtel-en-Bray",
+"pop": 4662,
+"site": "https://www.neufchatelenbray.fr",
+"editeur": "Ville de Neufchâtel-en-Bray",
+"agenda": "https://www.neufchatelenbray.fr/category/agenda-fr/"
+},
+{
+"insee": "14101",
+"nom": "Bretteville-sur-Odon",
+"pop": 4494,
+"site": "https://www.brettevillesurodon.fr",
+"editeur": "Ville de Bretteville-sur-Odon",
+"agenda": "https://www.brettevillesurodon.fr/agenda"
+},
+{
+"insee": "76452",
+"nom": "Montville",
+"pop": 4625,
+"site": "https://montville.fr",
+"editeur": "Ville de Montville",
+"agenda": "https://montville.fr/evenements/"
+},
+{
+"insee": "76709",
+"nom": "Le Trait",
+"pop": 4704,
+"site": "https://www.letrait.fr",
+"editeur": "Ville du Trait",
+"agenda": "https://www.letrait.fr/tous-les-evenements/"
+},
+{
+"insee": "50532",
+"nom": "Saint-Pair-sur-Mer",
+"pop": 4507,
+"site": "https://saintpairsurmer.fr",
+"editeur": "Ville de Saint-Pair-sur-Mer",
+"agenda": "https://saintpairsurmer.fr/evenements/"
+},
+{
+"insee": "14408",
+"nom": "Saint-Martin-de-May",
+"pop": 4529,
+"site": "https://maysurorne.fr",
+"editeur": "Ville de Saint-Martin-de-May"
+},
+{
+"insee": "27562",
+"nom": "Saint-Marcel",
+"pop": 4512,
+"site": "https://www.saint-marcel-27.fr",
+"editeur": "Ville de Saint-Marcel",
+"agenda": "https://www.saint-marcel-27.fr/actualites/"
+},
+{
+"insee": "14738",
+"nom": "Verson",
+"pop": 4059,
+"site": "https://www.ville-verson.fr",
+"editeur": "Ville de Verson",
+"agenda": "https://www.ville-verson.fr/vie-pratique/agenda/"
+},
+{
+"insee": "14191",
+"nom": "Courseulles-sur-Mer",
+"pop": 4268,
+"site": "https://www.courseulles-sur-mer.com",
+"editeur": "Ville de Courseulles-sur-Mer"
+},
+{
+"insee": "76711",
+"nom": "Le Tréport",
+"pop": 4378,
+"site": "https://www.ville-le-treport.fr",
+"editeur": "Ville du Tréport",
+"agenda": "https://www.ville-le-treport.fr/events"
+},
+{
+"insee": "50002",
+"nom": "Agneaux",
+"pop": 4286,
+"site": "https://agneaux.fr",
+"editeur": "Ville d’Agneaux",
+"agenda": "https://agneaux.fr/agenda-2/"
+},
+{
+"insee": "27112",
+"nom": "Breteuil",
+"pop": 4282,
+"site": "https://www.villedebreteuilsuriton.fr",
+"editeur": "Ville de Breteuil",
+"agenda": "https://www.villedebreteuilsuriton.fr/les-evenements/"
+},
+{
+"insee": "76258",
+"nom": "Terres-de-Caux",
+"pop": 4245,
+"site": "https://www.terres-de-caux.fr",
+"editeur": "Ville de Terres-de-Caux",
+"agenda": "https://www.terres-de-caux.fr/63-agenda.html"
+},
+{
+"insee": "61145",
+"nom": "Domfront en Poiraie",
+"pop": 4113,
+"site": "https://villededomfrontenpoiraie.fr",
+"editeur": "Ville de Domfront en Poiraie",
+"agenda": "https://villededomfrontenpoiraie.fr/agenda-domfront-en-poiraie/",
+"deja": 1
+},
+{
+"insee": "14658",
+"nom": "Noues de Sienne",
+"pop": 4207,
+"site": "https://www.nouesdesienne.fr",
+"editeur": "Ville de Noues de Sienne"
+},
+{
+"insee": "61007",
+"nom": "Athis-Val de Rouvre",
+"pop": 4201,
+"site": "https://www.athisvalderouvre.fr",
+"editeur": "Ville d’Athis-Val de Rouvre"
+},
+{
+"insee": "76366",
+"nom": "Le Houlme",
+"pop": 4130,
+"site": "https://www.le-houlme.fr",
+"editeur": "Ville du Houlme"
+},
+{
+"insee": "50139",
+"nom": "Condé-sur-Vire",
+"pop": 4137,
+"site": "https://conde-sur-vire.fr",
+"editeur": "Ville de Condé-sur-Vire",
+"agenda": "https://conde-sur-vire.fr/agenda/"
+},
+{
+"insee": "50236",
+"nom": "La Haye",
+"pop": 4029,
+"site": "https://www.la-haye.fr",
+"editeur": "Ville de La Haye"
+},
+{
+"insee": "61464",
+"nom": "Sées",
+"pop": 4168,
+"site": "https://www.ville-sees.fr",
+"editeur": "Ville de Sées",
+"agenda": "https://www.ville-sees.fr/evenement/"
+},
+{
+"insee": "27469",
+"nom": "Pont-de-l'Arche",
+"pop": 4133,
+"site": "https://www.pontdelarche.fr",
+"editeur": "Ville de Pont-de-l’Arche"
+},
+{
+"insee": "27103",
+"nom": "Bourg-Achard",
+"pop": 4026,
+"site": "https://www.bourgachard.fr",
+"editeur": "Ville de Bourg-Achard",
+"agenda": "https://www.bourgachard.fr/actualites"
+},
+{
+"insee": "50639",
+"nom": "Villedieu-les-Poêles-Rouffigny",
+"pop": 3903,
+"site": "https://www.villedieu-les-poeles.fr",
+"editeur": "Ville de Villedieu-les-Poêles-Rouffigny",
+"agenda": "https://www.villedieu-les-poeles.fr/mes-loisirs/agenda/"
+}
+]
