@@ -21838,17 +21838,6 @@
 "liens": "/agenda/"
 },
 {
-"insee": "44030",
-"nom": "La Chapelle-des-Marais",
-"site": "https://www.saintnazaireagglo.fr",
-"forme": "fiches",
-"agenda": "https://www.saintnazaireagglo.fr/lagenda-des-sorties/",
-"liens": "/agenda/",
-"cle": "epci-saint-nazaire",
-"source": "Saint-Nazaire Agglomération",
-"territoire": true
-},
-{
 "insee": "35297",
 "nom": "Saint-Méen-le-Grand",
 "site": "https://www.stmeen.fr",
@@ -21882,16 +21871,6 @@
 "forme": "fiches",
 "agenda": "https://www.brettevillesurodon.fr/agenda/",
 "liens": "/agenda/"
-},
-{
-"insee": "69266",
-"nom": "Villeurbanne",
-"site": "https://mediatheques.villeurbanne.fr",
-"forme": "fiches",
-"agenda": "https://mediatheques.villeurbanne.fr/agenda/",
-"liens": "/agenda/events/",
-"cle": "69266-mediatheques",
-"source": "Médiathèques de Villeurbanne"
 },
 {
 "insee": "85284",
@@ -22147,18 +22126,6 @@
 "liens": "/votre-visite/les-evenements/",
 "cle": "13001-museegranet-aixenprovence",
 "source": "Musée Granet, Ville d'Aix-en-Provence"
-},
-{
-"insee": "83137",
-"nom": "Toulon",
-"site": "https://metropoletpm.fr",
-"forme": "fiches",
-"agenda": "https://metropoletpm.fr/agenda",
-"liens": "/agenda/",
-"page0": true,
-"cle": "epci-toulon",
-"source": "Métropole Toulon Provence Méditerranée",
-"territoire": true
 },
 {
 "insee": "49193",

@@ -1133,7 +1133,7 @@ export function lireFicheFamille(html, lien = '', repere = '', carte = null) {
   }
   const mots = x => norm(ent(x)).replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w.length > 2), adr = new Set(mots(decodeURIComponent(String(lien).split('?')[0].replace(/\/$/, '').split('/').pop())));
   const part = x => { const w = mots(x); return w.length ? w.filter(k => adr.has(k)).length / w.length : 0; };
-  if (part(f.titre) < 0.5 || /\{ ?\{/.test(f.titre)) {
+  if (part(f.titre) < 0.5 || /^(?:mairie|ville|commune) d/i.test(f.titre) || /\{ ?\{/.test(f.titre)) {
     const og = ent((h.match(/<meta[^>]+property=["']og:title["'][^>]*content="([^"]*)"/i) || h.match(/<meta[^>]+content="([^"]*)"[^>]*property=["']og:title["']/i) || h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').split(/\s+[|–•-]\s+/)[0].trim();
     const best = [...[...h.matchAll(/<h[1-3]\b[^>]*>([\s\S]*?)<\/h[1-3]>/gi)].map(m => ent(m[1])), og].filter(x => x && x.length < 200 && !/\{ ?\{/.test(x)).sort((a, b) => part(b) - part(a))[0];
     if (best && part(best) > part(f.titre)) f.titre = best;
