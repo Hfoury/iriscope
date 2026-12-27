@@ -11,7 +11,11 @@ for (const l of fs.readFileSync(process.argv[2], 'utf8').split('\n')) {
   if (!/^lisible/.test(v.etat)) { non(v.etat); continue; }
   const bons = v.essais.filter(e => e.p.length && e.t && !/^(?:agenda|accueil|[ée]v[ée]nements?)$/i.test(e.t));
   if (!bons.length) { non('fiche sans titre ou sans date'); continue; }
-  if (v.famille === '/' || !/agenda|ev[eè]n|event|manif|sorti|anim|spectacle|programm|rendez|fete/i.test(decodeURIComponent(v.famille))) { non(`famille douteuse`); console.log('douteuse', v.nom, v.famille, v.essais.map(e => e.t).join(' / ')); continue; }
+  if (v.famille === '/' || /prevention/i.test(v.famille) || !/fiche-tourinsoft|^\/a-la-une\/une\/|\/fiche\/$|agenda|ev[eè]n|event|manif|sorti|anim|spectacle|programm|rendez|fete/i.test(decodeURIComponent(v.famille))) { non(`famille douteuse`); console.log('douteuse', v.nom, v.famille, v.essais.map(e => e.t).join(' / ')); continue; }
+  // Pages de rubriques (type d'événement, mois) et fiches toutes anciennes : ce n'est pas l'agenda
+  if (/type|categor|th[eé]matique|\/9-[a-z]/i.test(decodeURIComponent(v.famille).replace(/\*/g, ''))) { non('page de rubrique'); console.log('rubrique', v.nom, v.famille); continue; }
+  const recent = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10);
+  if (!bons.some(e => e.p.some(p => (p.split('>')[1] || p).slice(0, 10) >= recent))) { non('fiches anciennes'); continue; }
   // La liste entière, sans les filtres laissés dans le lien ; page0 = ce site compte ses pages à partir de zéro (Drupal)
   const u = new URL(v.agenda), garde = [...u.searchParams].filter(([k]) => /^(?:id|rubrique|page_id)$/i.test(k));
   const agenda = u.origin + u.pathname + (garde.length ? '?' + new URLSearchParams(garde) : '');
