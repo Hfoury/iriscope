@@ -16786,6 +16786,14 @@
 "liens": "/agenda/"
 },
 {
+"insee": "75056",
+"nom": "Paris",
+"site": "https://www.paris.fr",
+"forme": "fiches",
+"agenda": "https://www.paris.fr/quefaire",
+"liens": "/evenements/"
+},
+{
 "insee": "60175",
 "nom": "Creil",
 "site": "https://www.creil.fr",
@@ -16817,6 +16825,15 @@
 "forme": "fiches",
 "agenda": "https://www.champignysurmarne.fr/agenda",
 "liens": "/agenda/",
+"page0": true
+},
+{
+"insee": "44109",
+"nom": "Nantes",
+"site": "https://metropole.nantes.fr",
+"forme": "fiches",
+"agenda": "https://metropole.nantes.fr/que-faire-a-nantes/agenda",
+"liens": "/que-faire-a-nantes/agenda/",
 "page0": true
 },
 {

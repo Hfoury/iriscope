@@ -194,7 +194,9 @@ AGENDAS.push(TROPIQUES);
 AGENDAS.push(...AGENDAS_MAIRIES);
 
 export async function lireAgendas(from, to) {
-  const events = [], bilan = {};
+  const events = [], bilan = {}, parCommune = new Map();
+  let doublons = 0;
+  const cleTitre = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '').slice(0, 30);
   for (const a of AGENDAS) {
     try {
       const got = (await a.lire(from, to)).filter(e => e && e.t && e.p.length && e.p[0].s);
@@ -202,11 +204,17 @@ export async function lireAgendas(from, to) {
         e.p = e.p.filter(p => p.e >= from && p.s <= to).sort((x, y) => x.s.localeCompare(y.s)).slice(0, 6);
         if (!e.p.length) continue;
         e.lat = +e.lat.toFixed(5); e.lon = +e.lon.toFixed(5); e.s = e.s || a.s; e.src = a.id;
+        // Une sortie de mairie déjà donnée par un autre agenda de la même commune (titres qui commencent pareil, périodes qui se recoupent) n'est pas reprise.
+        const k = cleTitre(e.t), deb = e.p[0].s, fin = e.p.reduce((m, p) => (p.e > m ? p.e : m), deb), vus = parCommune.get(e.c || '') || [];
+        if (String(e.id).startsWith('mairie')) {
+          if (k && vus.some(x => (x.k.startsWith(k) || k.startsWith(x.k)) && x.deb <= fin && deb <= x.fin)) { doublons++; continue; }
+        } else if (k) { vus.push({ k, deb, fin }); parCommune.set(e.c || '', vus); }
         events.push(e);
       }
       bilan[a.id] = { ok: true, n: got.length, nom: a.s };
     } catch (e) { bilan[a.id] = { ok: false, erreur: String(e.message).slice(0, 160), nom: a.s }; }
     console.log('Agenda', a.id, JSON.stringify(bilan[a.id]));
   }
+  console.log(`Mairies : ${doublons} sorties déjà données par un autre agenda de la même commune, écartées.`);
   return { events, bilan };
 }
