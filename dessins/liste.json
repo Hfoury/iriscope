@@ -116,6 +116,10 @@
   "photo": {
    "png": "photo.png",
    "v": 1
+  },
+  "mer": {
+   "png": "vent-houle.png",
+   "v": 1
   }
  }
 }
