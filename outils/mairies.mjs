@@ -762,7 +762,7 @@ export function lieuLibre(lignes0) {
   // « 8, rue de la Paix » coupé aux virgules : le numéro seul retrouve sa rue
   const lignes = lignes0.reduce((acc, x) => { if (acc.length && /^\d{1,4}(?: ?(?:bis|ter))?$/i.test(acc[acc.length - 1])) acc[acc.length - 1] += ` ${x}`; else acc.push(x); return acc; }, []);
   // « Salle et horaire à préciser » : la mairie ne sait pas encore, ce n'est pas un lieu
-  let l = lignes.filter(x => !/^(?:lieux?|adresse|o[uù] ?\??|se rendre .*|comment s.y rendre.*|acc[èe]s) ?:?$/i.test(x) && !/(?:^|\s)[àa] (?:pr[ée]ciser|d[ée]finir|confirmer|d[ée]terminer)\b/i.test(x)).map(x => x.replace(/^(?:lieux?|adresse|o[uù]) ?:? ?(?=\S)/i, '').replace(/\s*(?:comment s.y rendre|voir (?:sur )?(?:la|le) (?:carte|plan)|itin[ée]raire|plan d.acc[èe]s|afficher (?:la carte|le plan)).*$/i, '').trim()).filter(Boolean);
+  let l = lignes.filter(x => !INTITULE.test(x) && !/^(?:lieux?|adresse|o[uù] ?\??|se rendre .*|comment s.y rendre.*|acc[èe]s) ?:?$/i.test(x) && !/(?:^|\s)[àa] (?:pr[ée]ciser|d[ée]finir|confirmer|d[ée]terminer)\b/i.test(x)).map(x => x.replace(/^(?:lieux?|adresse|o[uù]) ?:? ?(?=\S)/i, '').replace(/\s*(?:comment s.y rendre|voir (?:sur )?(?:la|le) (?:carte|plan)|itin[ée]raire|plan d.acc[èe]s|afficher (?:la carte|le plan)).*$/i, '').trim()).filter(Boolean);
   if (l.length === 1) l = l[0].split(/\s+[-–|]\s+/).map(x => x.trim()).filter(Boolean);
   // « Galerie Saint-Jacques, 14 rue de la Sellerie, à Saint-Quentin » : une ligne à virgules, dont un morceau est une voie
   if (l.length === 1 && /,/.test(l[0])) { const v = l[0].split(/\s*,\s*/).filter(Boolean); if (v.length > 1 && v.slice(1).some(x => VOIE.test(x))) l = v.filter(x => !/^[àa] /i.test(x)); }
@@ -863,7 +863,7 @@ export function lireFicheFamille(html, lien = '', repere = '') {
   if (!f.p.length) {
     const t = texteFiche(h, f.titre), n = norm(t).replace(/[\s ]+/g, ' '), re = new RegExp(`(?:\\b(?:du|le|les) )?(?:${JSEM} )?\\b\\d{1,2}(?:er)?(?: (?:au|-|–) (?:${JSEM} )?\\d{1,2}(?:er)?)? ?(?:/ ?\\d{1,2} ?/ ?\\d{4}|(?:${Object.keys(MOIS).join('|')}|janv|fevr|avr|juil|sept|oct|nov|dec)\\b)`, 'g');
     for (const m of n.matchAll(re)) {
-      if (/(?:publi|mis[e]? a jour|modifi|poste|mise en ligne)[^.]{0,25}$/.test(n.slice(0, m.index))) continue;
+      if (/(?:publi|mis[e]? a jour|modifi|poste|mise en ligne)[^.\d]{0,25}$/.test(n.slice(0, m.index))) continue;
       const x = periodeFr(n.slice(m.index, m.index + 160), repere);
       if (x) { f.p = [x]; break; }
     }
