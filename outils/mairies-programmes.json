@@ -1,2514 +1,356 @@
 [
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-projections",
-    "t": "Quimper & Merveilles : projections sur la façade du musée des Beaux-Arts",
-    "lieu": "Musée des Beaux-Arts, place Saint-Corentin",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "21:30",
-        "22:00"
-      ],
-      [
-        "2026-12-28",
-        "19:00",
-        "21:00"
-      ],
-      [
-        "2026-12-29",
-        "19:00",
-        "21:00"
-      ],
-      [
-        "2026-12-30",
-        "19:00",
-        "21:00"
-      ],
-      [
-        "2026-12-31",
-        "19:00",
-        "21:00"
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-station",
-    "t": "La Station, village hivernal : curling, baby-foot, simulateur de ski",
-    "lieu": "Esplanade François-Mitterrand",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "12:00",
-        "21:00"
-      ],
-      [
-        "2026-12-28",
-        "12:00",
-        "21:00"
-      ],
-      [
-        "2026-12-29",
-        "12:00",
-        "21:00"
-      ],
-      [
-        "2026-12-30",
-        "12:00",
-        "21:00"
-      ],
-      [
-        "2026-12-31",
-        "11:00",
-        "18:30"
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-village-noel",
-    "t": "Village de Noël de Quimper",
-    "lieu": "Place Terre-au-Duc",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "11:30",
-        "22:00"
-      ],
-      [
-        "2026-12-28",
-        "",
-        ""
-      ],
-      [
-        "2026-12-29",
-        "",
-        ""
-      ],
-      [
-        "2026-12-30",
-        "",
-        ""
-      ],
-      [
-        "2026-12-31",
-        "11:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-canopee",
-    "t": "Canopée, grande parade sur les quais",
-    "lieu": "Place Saint-Mathieu",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "17:30",
-        "19:00"
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-dj",
-    "t": "Soirée DJ set au village de Noël",
-    "lieu": "Place Terre-au-Duc",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "19:00",
-        "22:00"
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-corrida",
-    "t": "Corrida pédestre de Quimper (6 km et 9,2 km)",
-    "lieu": "Rue de Falkirk",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "19:15",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-bob",
-    "t": "Bob, la marionnette qui dessine (14 h, 15 h 30 et 17 h)",
-    "lieu": "Place Saint-Corentin",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-28",
-        "14:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-soul",
-    "t": "Seventies Soul Tribute au village de Noël",
-    "lieu": "Place Terre-au-Duc",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "17:00",
-        "19:00"
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-coquelicots",
-    "t": "Le chant des coquelicots, installation lumineuse et concerts",
-    "lieu": "Jardin du théâtre Max-Jacob",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "17:15",
-        "20:00"
-      ],
-      [
-        "2026-12-30",
-        "17:15",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-apach",
-    "t": "Apach' l'homme-orchestre, déambulation musicale",
-    "lieu": "Centre-ville",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "14:00",
-        "18:00"
-      ]
-    ]
-  },
-  {
-    "insee": "29232",
-    "id": "mairie-29232-p52599-kalanna",
-    "t": "Fest-noz Kalanna",
-    "lieu": "Parc des expositions de Kerfeunteun",
-    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-31",
-        "21:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "37063",
-    "nom": "Château-Renault",
-    "id": "mairie-37063-p-feu",
-    "t": "Feu d'artifice de Noël",
-    "lieu": "Place Gaston-Bardet",
-    "u": "https://www.ville-chateau-renault.fr/feu-dartifice-de-noel-reporte-au-dimanche-27-decembre/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "18:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "30052",
-    "nom": "Bréau-Mars",
-    "id": "mairie-30052-p-feu",
-    "t": "Feu d'artifice",
-    "lieu": "Stade",
-    "u": "https://www.breau-mars.fr/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "18:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "30290",
-    "nom": "Saint-Paulet-de-Caisson",
-    "id": "mairie-30290-p-parade",
-    "t": "Parade lumineuse et musicale",
-    "lieu": "Place de l'Ancien-Château",
-    "u": "https://app.panneaupocket.com/ville/2010353580-saint-paulet-de-caisson-30130",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "19:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "30290",
-    "nom": "Saint-Paulet-de-Caisson",
-    "id": "mairie-30290-p-flambeaux",
-    "t": "Retraite aux flambeaux",
-    "lieu": "",
-    "u": "https://app.panneaupocket.com/ville/2010353580-saint-paulet-de-caisson-30130",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "20:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "30290",
-    "nom": "Saint-Paulet-de-Caisson",
-    "id": "mairie-30290-p-feu",
-    "t": "Feu d'artifice de fin d'année",
-    "lieu": "Stade municipal",
-    "u": "https://app.panneaupocket.com/ville/2010353580-saint-paulet-de-caisson-30130",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "20:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "83031",
-    "nom": "Le Cannet-des-Maures",
-    "id": "mairie-83031-p-feu",
-    "t": "Parade lumineuse et feu d'artifice",
-    "lieu": "Feu d'artifice au boulodrome",
-    "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "17:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "87122",
-    "nom": "Razès",
-    "id": "mairie-87122-p-feu",
-    "t": "Feu d'artifice au lac de Saint-Pardoux",
-    "lieu": "Site de Santrop",
-    "u": "https://www.visitlimousin.com/sejourner/lagenda/tout-lagenda-manifestation-haute-vienne-limousin/le-lac-fete-la-fin-dannee-razes-razes-fr-6889794/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "18:00",
-        ""
-      ]
-    ],
-    "s": "DATAtourisme"
-  },
-  {
-    "insee": "43115",
-    "nom": "Laussonne",
-    "id": "mairie-43115-p-feu",
-    "t": "Feu d'artifice",
-    "lieu": "Visible depuis la place de l'église",
-    "u": "",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "21:30",
-        ""
-      ]
-    ],
-    "s": "DATAtourisme"
-  },
-  {
-    "insee": "43200",
-    "nom": "Saint-Julien-Chapteuil",
-    "id": "mairie-43200-p-feu",
-    "t": "Feu d'artifice",
-    "lieu": "",
-    "u": "",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-28",
-        "19:00",
-        ""
-      ]
-    ],
-    "s": "DATAtourisme"
-  },
-  {
-    "insee": "83129",
-    "nom": "Six-Fours-les-Plages",
-    "id": "mairie-83129-p-soiree",
-    "t": "Ya Degun Noël : soirée musicale",
-    "lieu": "Esplanade du Rayon-de-Soleil",
-    "u": "https://www.ville-six-fours.fr/agenda/ya-degun-noel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "17:00",
-        "23:30"
-      ]
-    ]
-  },
-  {
-    "insee": "83129",
-    "nom": "Six-Fours-les-Plages",
-    "id": "mairie-83129-p-feu",
-    "t": "Feu d'artifice de Noël",
-    "lieu": "Tiré de la batterie du Cap Nègre",
-    "u": "https://www.ville-six-fours.fr/agenda/ya-degun-noel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "21:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "56034",
-    "nom": "Carnac",
-    "id": "mairie-56034-p-feu",
-    "t": "Déambulation lumineuse, puis feu d'artifice à 18 h",
-    "lieu": "Carnac-Plage, base nautique",
-    "u": "https://morbihan.com/a-voir-a-faire/agenda/tout-lagenda/feu-dartifice-de-la-saint-sylvestre-carnac-fr-6131357/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-31",
-        "17:00",
-        "18:30"
-      ]
-    ],
-    "s": "Morbihan Tourisme"
-  },
-  {
-    "insee": "23008",
-    "nom": "Aubusson",
-    "id": "mairie-23008-p-feu",
-    "t": "Feu d'artifice du Nouvel An",
-    "lieu": "Vestiges du chapitre, avenue des Lissiers",
-    "u": "https://www.aubusson.fr/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-31",
-        "18:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "83070",
-    "nom": "Le Lavandou",
-    "id": "mairie-83070-p-feu",
-    "t": "Parades, vin chaud et feu d'artifice à 19 h",
-    "lieu": "Parvis de l'hôtel de ville, place Ernest-Reyer",
-    "u": "https://cotedazurfrance.fr/offres/reveillon-du-31-decembre-avec-son-feu-dartifice-le-lavandou-fr-3397836/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-31",
-        "15:00",
-        "19:30"
-      ]
-    ],
-    "s": "Côte d'Azur France"
-  },
-  {
-    "insee": "83119",
-    "nom": "Saint-Tropez",
-    "id": "mairie-83119-p-feu",
-    "t": "Feu d'artifice du 31 décembre",
-    "lieu": "Port, môle Jean-Réveille",
-    "u": "https://www.saint-tropez.fr/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-31",
-        "19:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "06029",
-    "nom": "Cannes",
-    "id": "mairie-06029-p-feu",
-    "t": "Drones et feu d'artifice du Nouvel An, à minuit",
-    "lieu": "Baie de Cannes, esplanade Favre-Le-Bret",
-    "u": "https://cotedazurfrance.fr/offres/feu-dartifice-du-nouvel-an-show-de-drones-cannes-fr-3807444/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-31",
-        "23:59",
-        ""
-      ]
-    ],
-    "s": "Côte d'Azur France"
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-p-feu",
-    "t": "Ouverture de la nouvelle année et feu d'artifice",
-    "lieu": "Au-dessus de l'église, place du 14-Juillet",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2027-01-01",
-        "18:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "13015",
-    "nom": "Bouc-Bel-Air",
-    "id": "mairie-13015-p-feu",
-    "t": "Feu d'artifice du Nouvel An",
-    "lieu": "Place de l'Hôtel-de-Ville",
-    "u": "https://boucbelair.fr/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2027-01-01",
-        "19:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "06157",
-    "nom": "Vence",
-    "id": "mairie-06157-p-feu",
-    "t": "Feu d'artifice de Noël",
-    "lieu": "Belvédère Fernand-Moutet et remparts du boulevard Paul-André",
-    "u": "https://vence.fr/report-du-feu-dartifice-en-raison-des-intemperies/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2027-01-02",
-        "19:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-marche",
-    "t": "Marché de Noël",
-    "lieu": "Place Clemenceau",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "11:00",
-        "20:00"
-      ],
-      [
-        "2026-12-28",
-        "11:00",
-        "20:00"
-      ],
-      [
-        "2026-12-29",
-        "11:00",
-        "20:00"
-      ],
-      [
-        "2026-12-30",
-        "11:00",
-        "20:00"
-      ],
-      [
-        "2026-12-31",
-        "11:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-rollers",
-    "t": "Piste de rollers",
-    "lieu": "Place du Marché",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "11:00",
-        "12:00"
-      ],
-      [
-        "2026-12-27",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-28",
-        "11:00",
-        "12:00"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-29",
-        "11:00",
-        "12:00"
-      ],
-      [
-        "2026-12-29",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-30",
-        "11:00",
-        "12:00"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-31",
-        "11:00",
-        "12:00"
-      ],
-      [
-        "2026-12-31",
-        "14:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-carrousel",
-    "t": "Carrousel",
-    "lieu": "Place Clemenceau",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "12:30"
-      ],
-      [
-        "2026-12-27",
-        "14:00",
-        "18:30"
-      ],
-      [
-        "2026-12-28",
-        "10:00",
-        "12:30"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "18:30"
-      ],
-      [
-        "2026-12-29",
-        "10:00",
-        "12:30"
-      ],
-      [
-        "2026-12-29",
-        "14:00",
-        "18:30"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "12:30"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "18:30"
-      ],
-      [
-        "2026-12-31",
-        "10:00",
-        "12:30"
-      ],
-      [
-        "2026-12-31",
-        "14:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-peluches",
-    "t": "Peluches géantes en déambulation",
-    "lieu": "Centre-ville",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "15:00",
-        "18:00"
-      ],
-      [
-        "2026-12-28",
-        "15:00",
-        "18:00"
-      ],
-      [
-        "2026-12-29",
-        "15:00",
-        "18:00"
-      ],
-      [
-        "2026-12-30",
-        "15:00",
-        "18:00"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-mimi-candy",
-    "t": "Spectacle conté « Mimi Candy et l'étoile perdue »",
-    "lieu": "Théâtre Comœdia, sur inscription",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "16:00",
-        "17:30"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-caleche",
-    "t": "Balade en calèche",
-    "lieu": "Départ place du Marché",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "15:00",
-        "17:45"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-oiseau-de-feu",
-    "t": "Spectacle de feu « L'Oiseau de feu »",
-    "lieu": "Place du Marché",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "19:15",
-        "19:45"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-mini-ferme",
-    "t": "Mini-ferme",
-    "lieu": "Place du Marché",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "10:00",
-        "18:00"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-maquillage",
-    "t": "Maquillage pour enfants",
-    "lieu": "Place du Marché",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "10:00",
-        "18:00"
-      ]
-    ]
-  },
-  {
-    "insee": "47157",
-    "nom": "Marmande",
-    "id": "mairie-47157-n-sygne",
-    "t": "Déambulation lumineuse « Sygne »",
-    "lieu": "Centre-ville",
-    "u": "https://www.mairie-marmande.fr/evenements/noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "17:00",
-        "17:45"
-      ],
-      [
-        "2026-12-30",
-        "19:15",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "34057",
-    "nom": "Castelnau-le-Lez",
-    "id": "mairie-34057-n-marche",
-    "t": "Castel'Noël : marché et animations",
-    "lieu": "Places de l'Europe et du Forum",
-    "u": "https://www.castelnau-le-lez.fr/actualite/festivites/castelnoel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "14:00",
-        "22:00"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "22:00"
-      ],
-      [
-        "2026-12-29",
-        "14:00",
-        "22:00"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "22:00"
-      ],
-      [
-        "2026-12-31",
-        "14:00",
-        "18:00"
-      ]
-    ]
-  },
-  {
-    "insee": "34057",
-    "nom": "Castelnau-le-Lez",
-    "id": "mairie-34057-n-anais",
-    "t": "Concert de Mam'zelle Anaïs",
-    "lieu": "Marché de Noël",
-    "u": "https://www.castelnau-le-lez.fr/actualite/festivites/castelnoel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-28",
-        "19:00",
-        "20:30"
-      ]
-    ]
-  },
-  {
-    "insee": "34057",
-    "nom": "Castelnau-le-Lez",
-    "id": "mairie-34057-n-majestics",
-    "t": "Concert de The Majestics",
-    "lieu": "Marché de Noël",
-    "u": "https://www.castelnau-le-lez.fr/actualite/festivites/castelnoel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "19:00",
-        "21:00"
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-mini-ferme",
-    "t": "Mini-ferme de Noël",
-    "lieu": "Place Général-Guillaut, parvis de l'église",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "17:00"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-jeux",
-    "t": "Le coin des jeux",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "12:00",
-        "17:00"
-      ],
-      [
-        "2026-12-28",
-        "12:00",
-        "17:00"
-      ],
-      [
-        "2026-12-29",
-        "12:00",
-        "17:00"
-      ],
-      [
-        "2026-12-30",
-        "12:00",
-        "17:00"
-      ],
-      [
-        "2026-12-31",
-        "12:00",
-        "16:00"
-      ],
-      [
-        "2027-01-02",
-        "12:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-sede-vacante",
-    "t": "Spectacle de feu « Sede Vacante »",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "18:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-pena",
-    "t": "Déambulation musicale et parade des mascottes",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-28",
-        "18:00",
-        "20:30"
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-jazz",
-    "t": "Animation musicale avec le Royal Jazz Band",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "11:30",
-        ""
-      ],
-      [
-        "2026-12-29",
-        "16:00",
-        ""
-      ],
-      [
-        "2026-12-29",
-        "18:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-poterie",
-    "t": "Atelier poterie des lutins",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "14:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-frimousse",
-    "t": "Atelier maquillage des lutins",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "14:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-madsound",
-    "t": "Animation musicale avec Madsound",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "12:30",
-        ""
-      ],
-      [
-        "2026-12-30",
-        "16:30",
-        ""
-      ],
-      [
-        "2026-12-30",
-        "18:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-voeux",
-    "t": "Vœux en musique avec la Pena Bella Ciao",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2027-01-01",
-        "18:00",
-        "20:30"
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-rois-mages",
-    "t": "Arrivée de la caravane des Rois mages",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2027-01-02",
-        "16:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "34150",
-    "nom": "Marseillan",
-    "id": "mairie-34150-n-cloture",
-    "t": "Clôture du marché de Noël en musique",
-    "lieu": "Place de la République",
-    "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2027-01-02",
-        "18:00",
-        "21:00"
-      ]
-    ]
-  },
-  {
-    "insee": "22162",
-    "nom": "Paimpol",
-    "id": "mairie-22162-n-carrousel",
-    "t": "Carrousel",
-    "lieu": "Quai Neuf",
-    "u": "https://www.ville-paimpol.fr/agenda/noel-a-paimpol-programme-danimations/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-29",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-31",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2027-01-01",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2027-01-02",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2027-01-03",
-        "14:00",
-        "19:00"
-      ]
-    ]
-  },
-  {
-    "insee": "83031",
-    "nom": "Le Cannet-des-Maures",
-    "id": "mairie-83031-n-manege",
-    "t": "Festivités de l'Ours : manèges et poneys",
-    "lieu": "",
-    "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-28",
-        "",
-        ""
-      ],
-      [
-        "2026-12-29",
-        "",
-        ""
-      ],
-      [
-        "2026-12-30",
-        "",
-        ""
-      ],
-      [
-        "2026-12-31",
-        "",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "83031",
-    "nom": "Le Cannet-des-Maures",
-    "id": "mairie-83031-n-ateliers",
-    "t": "Ateliers des Festivités de l'Ours",
-    "lieu": "Grand Foyer",
-    "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-28",
-        "10:30",
-        "12:30"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2026-12-29",
-        "10:30",
-        "12:30"
-      ],
-      [
-        "2026-12-29",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2026-12-30",
-        "10:30",
-        "12:30"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2026-12-31",
-        "10:30",
-        "12:30"
-      ],
-      [
-        "2026-12-31",
-        "14:00",
-        "16:30"
-      ]
-    ]
-  },
-  {
-    "insee": "83031",
-    "nom": "Le Cannet-des-Maures",
-    "id": "mairie-83031-n-ludotheque",
-    "t": "Ludothèque « Amour des jeux »",
-    "lieu": "Médiathèque",
-    "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "14:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "83031",
-    "nom": "Le Cannet-des-Maures",
-    "id": "mairie-83031-n-chocolat",
-    "t": "Atelier cuisine « chocolat », sur inscription",
-    "lieu": "Médiathèque",
-    "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "14:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "50025",
-    "nom": "Avranches",
-    "id": "mairie-50025-n-village",
-    "t": "Le merveilleux village de Noël",
-    "lieu": "Place Littré",
-    "u": "https://www.avranches.fr/agenda/le-merveilleux-village-de-noel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "29058",
-    "nom": "Fouesnant",
-    "id": "mairie-29058-n-marche",
-    "t": "Marché de Noël et piste de rollers",
-    "lieu": "Centre-ville",
-    "u": "https://ville-fouesnant.fr/noel-a-fouesnant-4/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "15:30",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "29019",
-    "nom": "Brest",
-    "id": "mairie-29019-n-marche",
-    "t": "Marché de Noël",
-    "lieu": "Place de la Liberté",
-    "u": "https://brest.fr/le-marche-de-noel-brest",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "24037",
-    "nom": "Bergerac",
-    "id": "mairie-24037-n-marche",
-    "t": "Village de Noël, dernier jour",
-    "lieu": "Place Gambetta",
-    "u": "https://www.bergerac.fr/agenda/noel-bergerac/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "12:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "27116",
-    "nom": "Brionne",
-    "id": "mairie-27116-n-gonflables",
-    "t": "Structures gonflables (3 à 12 ans)",
-    "lieu": "Gymnase Georges-Beuvain",
-    "u": "https://www.ville-brionne.fr/loisirs-culture-et-sport/agenda-des-manifestations/les-festivites-de-noel-a-brionne/les-festivites-de-noel-a-brionne-2026-12-09/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "17:00"
-      ],
-      [
-        "2026-12-28",
-        "10:00",
-        "17:00"
-      ],
-      [
-        "2026-12-29",
-        "10:00",
-        "17:00"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "59386",
-    "nom": "Marquette-lez-Lille",
-    "id": "mairie-59386-n-esprits",
-    "t": "Déambulation « Les Esprits Follets »",
-    "lieu": "Village de Noël",
-    "u": "https://www.marquettelezlille.fr/evenement/les-deambulations-feeriques-de-noel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "15:30",
-        ""
-      ],
-      [
-        "2026-12-27",
-        "17:00",
-        ""
-      ],
-      [
-        "2026-12-27",
-        "18:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "59386",
-    "nom": "Marquette-lez-Lille",
-    "id": "mairie-59386-n-bougies",
-    "t": "Atelier bougies, sur réservation (dès 5 ans)",
-    "lieu": "Tipi du Village de Noël",
-    "u": "https://www.marquettelezlille.fr/evenement/les-deambulations-feeriques-de-noel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "14:30",
-        ""
-      ],
-      [
-        "2026-12-27",
-        "16:00",
-        ""
-      ],
-      [
-        "2026-12-27",
-        "17:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "56165",
-    "nom": "Ploërmel",
-    "id": "mairie-56165-n-patinoire",
-    "t": "Patinoire, dernier jour",
-    "lieu": "Centre-ville",
-    "u": "https://www.ploermel.bzh/actualites/noel-a-ploermel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-27",
-        "14:00",
-        "19:00"
-      ]
-    ]
-  },
-  {
-    "insee": "27467",
-    "nom": "Pont-Audemer",
-    "id": "mairie-27467-n-patinoire",
-    "t": "Patinoire",
-    "lieu": "Place Louis-Gillain",
-    "u": "https://www.ville-pont-audemer.fr/agenda/les-animations-de-noel-2026-a-pont-audemer/les-animations-de-noel-2026-a-pont-audemer-2026-12-01/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2026-12-29",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2026-12-31",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2027-01-01",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2027-01-02",
-        "14:00",
-        "17:30"
-      ],
-      [
-        "2027-01-03",
-        "14:00",
-        "17:30"
-      ]
-    ]
-  },
-  {
-    "insee": "27467",
-    "nom": "Pont-Audemer",
-    "id": "mairie-27467-n-village",
-    "t": "Village illuminé « La Magie de Noël »",
-    "lieu": "Cour de la mairie",
-    "u": "https://www.ville-pont-audemer.fr/agenda/les-animations-de-noel-2026-a-pont-audemer/les-animations-de-noel-2026-a-pont-audemer-2026-12-01/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "18:00",
-        "20:00"
-      ],
-      [
-        "2026-12-28",
-        "18:00",
-        "20:00"
-      ],
-      [
-        "2026-12-29",
-        "18:00",
-        "20:00"
-      ],
-      [
-        "2026-12-30",
-        "18:00",
-        "20:00"
-      ],
-      [
-        "2026-12-31",
-        "18:00",
-        "20:00"
-      ],
-      [
-        "2027-01-01",
-        "18:00",
-        "20:00"
-      ],
-      [
-        "2027-01-02",
-        "18:00",
-        "20:00"
-      ],
-      [
-        "2027-01-03",
-        "18:00",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "02722",
-    "nom": "Soissons",
-    "id": "mairie-02722-n-lumieres",
-    "t": "Soissons en lumières",
-    "lieu": "Hôtel de Ville, Saint-Léger, square Saint-Pierre, cathédrale",
-    "u": "https://www.soissons.fr/2026/11/19/noel-en-coeur-de-ville-soissons-sillumine-et-celebre-les-fetes/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "17:30",
-        "21:00"
-      ],
-      [
-        "2026-12-28",
-        "17:30",
-        "21:00"
-      ],
-      [
-        "2026-12-29",
-        "17:30",
-        "21:00"
-      ],
-      [
-        "2026-12-30",
-        "17:30",
-        "21:00"
-      ],
-      [
-        "2026-12-31",
-        "17:30",
-        "21:00"
-      ],
-      [
-        "2027-01-01",
-        "17:30",
-        "21:00"
-      ],
-      [
-        "2027-01-02",
-        "17:30",
-        "21:00"
-      ],
-      [
-        "2027-01-03",
-        "17:30",
-        "21:00"
-      ]
-    ]
-  },
-  {
-    "insee": "22113",
-    "nom": "Lannion",
-    "id": "mairie-22113-n-patinoire",
-    "t": "Patinoire",
-    "lieu": "Quai d'Aiguillon",
-    "u": "https://www.lannion.bzh/noel-a-lannion/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "12:00",
-        "20:00"
-      ],
-      [
-        "2026-12-28",
-        "12:00",
-        "20:00"
-      ],
-      [
-        "2026-12-29",
-        "12:00",
-        "20:00"
-      ],
-      [
-        "2026-12-30",
-        "12:00",
-        "20:00"
-      ],
-      [
-        "2026-12-31",
-        "12:00",
-        "18:00"
-      ],
-      [
-        "2027-01-02",
-        "12:00",
-        "20:00"
-      ],
-      [
-        "2027-01-03",
-        "12:00",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "22113",
-    "nom": "Lannion",
-    "id": "mairie-22113-n-fest-noz",
-    "t": "Fest-noz avec Loened Fall, Mélayé et Pennoù Devet",
-    "lieu": "Salle des Ursulines",
-    "u": "https://www.lannion.bzh/noel-a-lannion/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-28",
-        "19:00",
-        "01:00"
-      ]
-    ]
-  },
-  {
-    "insee": "33236",
-    "nom": "Lège-Cap-Ferret",
-    "id": "mairie-33236-n-manege",
-    "t": "Manège",
-    "lieu": "Village de Noël",
-    "u": "https://www.ville-lege-capferret.fr/agenda/noel-a-lege-cap-ferret/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2026-12-28",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2026-12-29",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2026-12-30",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2026-12-31",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2027-01-02",
-        "10:00",
-        "13:00"
-      ],
-      [
-        "2027-01-02",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2027-01-03",
-        "14:30",
-        "18:30"
-      ]
-    ]
-  },
-  {
-    "insee": "33236",
-    "nom": "Lège-Cap-Ferret",
-    "id": "mairie-33236-n-patinoire",
-    "t": "Patinoire",
-    "lieu": "Village de Noël",
-    "u": "https://www.ville-lege-capferret.fr/agenda/noel-a-lege-cap-ferret/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2026-12-28",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2026-12-29",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2026-12-30",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2026-12-31",
-        "14:30",
-        "18:30"
-      ],
-      [
-        "2027-01-02",
-        "10:00",
-        "13:00"
-      ],
-      [
-        "2027-01-02",
-        "14:30",
-        "19:00"
-      ],
-      [
-        "2027-01-02",
-        "19:45",
-        "23:00"
-      ],
-      [
-        "2027-01-03",
-        "14:30",
-        "18:30"
-      ]
-    ]
-  },
-  {
-    "insee": "33236",
-    "nom": "Lège-Cap-Ferret",
-    "id": "mairie-33236-n-escape",
-    "t": "Escape game géant",
-    "lieu": "Village de Noël, salle de la Halle",
-    "u": "https://www.ville-lege-capferret.fr/agenda/noel-a-lege-cap-ferret/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2027-01-02",
-        "14:00",
-        "18:00"
-      ]
-    ]
-  },
-  {
-    "insee": "33236",
-    "nom": "Lège-Cap-Ferret",
-    "id": "mairie-33236-n-dj",
-    "t": "Soirée DJ",
-    "lieu": "Village de Noël",
-    "u": "https://www.ville-lege-capferret.fr/agenda/noel-a-lege-cap-ferret/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2027-01-02",
-        "19:00",
-        "23:00"
-      ]
-    ]
-  },
-  {
-    "insee": "35353",
-    "nom": "Vezin-le-Coquet",
-    "id": "mairie-35353-n-mario",
-    "t": "Mario Party sur grand écran, sur inscription",
-    "lieu": "Médiathèque",
-    "u": "https://www.ville-vezinlecoquet.fr/agenda/vacances-de-noel-a-la-mediatheque/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "15:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "35353",
-    "nom": "Vezin-le-Coquet",
-    "id": "mairie-35353-n-voeux",
-    "t": "Atelier carte de vœux, sur inscription",
-    "lieu": "Médiathèque",
-    "u": "https://www.ville-vezinlecoquet.fr/agenda/vacances-de-noel-a-la-mediatheque/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-30",
-        "14:00",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "83054",
-    "nom": "La Farlède",
-    "id": "mairie-83054-n-films",
-    "t": "Film d'animation jeunesse, sur inscription (dès 6 ans)",
-    "lieu": "Médiathèque Eurêka",
-    "u": "https://www.lafarlede.fr/agenda/noel-de-la-mediatheque/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "14:30",
-        ""
-      ],
-      [
-        "2026-12-30",
-        "14:30",
-        ""
-      ],
-      [
-        "2026-12-31",
-        "14:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "80001",
-    "nom": "Abbeville",
-    "id": "mairie-80001-n-marche",
-    "t": "Marché de Noël",
-    "lieu": "Centre-ville",
-    "u": "https://www.abbeville.fr/agenda/festivites-et-marche-de-noel/?occurrence=2026-12-04",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "11:00",
-        "19:00"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "19:00"
-      ],
-      [
-        "2026-12-29",
-        "11:00",
-        "19:00"
-      ],
-      [
-        "2026-12-30",
-        "11:00",
-        "19:00"
-      ]
-    ]
-  },
-  {
-    "insee": "06030",
-    "nom": "Le Cannet",
-    "id": "mairie-06030-n-village",
-    "t": "Village de Noël",
-    "lieu": "Salle de la Palestre",
-    "u": "https://www.lecannet.fr/agenda/le-village-de-noel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-27",
-        "14:00",
-        "18:30"
-      ],
-      [
-        "2026-12-28",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "18:30"
-      ],
-      [
-        "2026-12-29",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-29",
-        "14:00",
-        "18:30"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "18:30"
-      ],
-      [
-        "2026-12-31",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-31",
-        "14:00",
-        "18:30"
-      ]
-    ]
-  },
-  {
-    "insee": "92024",
-    "nom": "Clichy",
-    "id": "mairie-92024-n-foraine",
-    "t": "Fête foraine de Noël",
-    "lieu": "Rue Villeneuve",
-    "u": "https://www.ville-clichy.fr/agenda/1945/18-la-fete-foraine-de-noel.htm",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2026-12-28",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2026-12-29",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2026-12-31",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2027-01-01",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2027-01-02",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2027-01-03",
-        "10:00",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "93032",
-    "nom": "Gagny",
-    "id": "mairie-93032-n-village",
-    "t": "Village de Noël",
-    "lieu": "Parc Courbet",
-    "u": "https://www.gagny.fr/evenement/village-de-noel-2026/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2026-12-28",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2026-12-29",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2026-12-31",
-        "10:00",
-        "16:00"
-      ],
-      [
-        "2027-01-01",
-        "14:00",
-        "22:00"
-      ],
-      [
-        "2027-01-02",
-        "10:00",
-        "20:00"
-      ],
-      [
-        "2027-01-03",
-        "10:00",
-        "20:00"
-      ]
-    ]
-  },
-  {
-    "insee": "17452",
-    "nom": "La Tremblade",
-    "id": "mairie-17452-n-marche",
-    "t": "Marché de Noël",
-    "lieu": "Quai d'honneur du port",
-    "u": "https://www.la-tremblade.fr/agenda/festivites-de-noel-marche-de-noel/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-27",
-        "15:00",
-        "19:00"
-      ],
-      [
-        "2026-12-28",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-28",
-        "15:00",
-        "19:00"
-      ],
-      [
-        "2026-12-29",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-29",
-        "15:00",
-        "19:00"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "13:30"
-      ],
-      [
-        "2026-12-30",
-        "15:00",
-        "19:00"
-      ],
-      [
-        "2026-12-31",
-        "10:00",
-        "12:00"
-      ]
-    ]
-  },
-  {
-    "insee": "83098",
-    "nom": "Le Pradet",
-    "id": "mairie-83098-n-luge",
-    "t": "Festivités du parc Cravéro : luge et manèges",
-    "lieu": "Parc Cravéro",
-    "u": "https://www.le-pradet.fr/evenement/noel-au-pradet-festivites-du-parc-cravero/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-27",
-        "14:00",
-        "18:00"
-      ],
-      [
-        "2026-12-28",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-28",
-        "14:00",
-        "18:00"
-      ],
-      [
-        "2026-12-29",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-29",
-        "14:00",
-        "18:00"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "18:00"
-      ],
-      [
-        "2026-12-31",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-31",
-        "14:00",
-        "17:00"
-      ],
-      [
-        "2027-01-02",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2027-01-02",
-        "14:00",
-        "18:00"
-      ],
-      [
-        "2027-01-03",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2027-01-03",
-        "14:00",
-        "18:00"
-      ]
-    ]
-  },
-  {
-    "insee": "83098",
-    "nom": "Le Pradet",
-    "id": "mairie-83098-n-poneys",
-    "t": "Promenades à poney",
-    "lieu": "Parc Cravéro",
-    "u": "https://www.le-pradet.fr/evenement/noel-au-pradet-festivites-du-parc-cravero/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-27",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-27",
-        "13:30",
-        "17:00"
-      ],
-      [
-        "2026-12-28",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-28",
-        "13:30",
-        "17:00"
-      ],
-      [
-        "2026-12-29",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-29",
-        "13:30",
-        "17:00"
-      ],
-      [
-        "2026-12-30",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-30",
-        "13:30",
-        "17:00"
-      ],
-      [
-        "2026-12-31",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2026-12-31",
-        "13:30",
-        "17:00"
-      ],
-      [
-        "2027-01-02",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2027-01-02",
-        "13:30",
-        "17:00"
-      ],
-      [
-        "2027-01-03",
-        "10:00",
-        "12:00"
-      ],
-      [
-        "2027-01-03",
-        "13:30",
-        "17:00"
-      ]
-    ]
-  },
-  {
-    "insee": "83098",
-    "nom": "Le Pradet",
-    "id": "mairie-83098-n-bonbons",
-    "t": "Spectacle enfant « Le gardien des bonbons »",
-    "lieu": "Espace des Arts",
-    "u": "https://www.le-pradet.fr/evenement/noel-au-pradet-festivites-du-parc-cravero/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-28",
-        "14:30",
-        ""
-      ]
-    ]
-  },
-  {
-    "insee": "83098",
-    "nom": "Le Pradet",
-    "id": "mairie-83098-n-ateliers",
-    "t": "Ateliers créatifs de Noël",
-    "lieu": "Parc Cravéro",
-    "u": "https://www.le-pradet.fr/evenement/noel-au-pradet-festivites-du-parc-cravero/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-29",
-        "14:00",
-        "16:00"
-      ],
-      [
-        "2026-12-30",
-        "14:00",
-        "16:00"
-      ]
-    ]
-  },
-  {
-    "insee": "35256",
-    "nom": "Saint-Briac-sur-Mer",
-    "id": "mairie-35256-n-classic",
-    "t": "Saint-Briac Classic",
-    "lieu": "Boulevard de la Houle",
-    "u": "https://www.saintbriac.fr/agenda/%f0%9f%8e%84-noel-a-saint-briac-%e2%9c%a8/",
-    "k": [
-      "animations"
-    ],
-    "seances": [
-      [
-        "2026-12-31",
-        "09:30",
-        "13:30"
-      ]
-    ]
-  }
+{"insee": "29232", "id": "mairie-29232-p52599-projections", "t": "Quimper & Merveilles : projections sur la façade du musée des Beaux-Arts", "lieu": "Musée des Beaux-Arts, place Saint-Corentin", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-27", "21:30", "22:00"], ["2026-12-28", "19:00", "21:00"], ["2026-12-29", "19:00", "21:00"], ["2026-12-30", "19:00", "21:00"], ["2026-12-31", "19:00", "21:00"]]},
+{"insee": "29232", "id": "mairie-29232-p52599-station", "t": "La Station, village hivernal : curling, baby-foot, simulateur de ski", "lieu": "Esplanade François-Mitterrand", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-27", "12:00", "21:00"], ["2026-12-28", "12:00", "21:00"], ["2026-12-29", "12:00", "21:00"], ["2026-12-30", "12:00", "21:00"], ["2026-12-31", "11:00", "18:30"]]},
+{"insee": "29232", "id": "mairie-29232-p52599-village-noel", "t": "Village de Noël de Quimper", "lieu": "Place Terre-au-Duc", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-27", "11:30", "22:00"], ["2026-12-28", "", ""], ["2026-12-29", "", ""], ["2026-12-30", "", ""], ["2026-12-31", "11:30", ""]]},
+{"insee": "29232", "id": "mairie-29232-p52599-canopee", "t": "Canopée, grande parade sur les quais", "lieu": "Place Saint-Mathieu", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-27", "17:30", "19:00"]]},
+{"insee": "29232", "id": "mairie-29232-p52599-dj", "t": "Soirée DJ set au village de Noël", "lieu": "Place Terre-au-Duc", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-27", "19:00", "22:00"]]},
+{"insee": "29232", "id": "mairie-29232-p52599-corrida", "t": "Corrida pédestre de Quimper (6 km et 9,2 km)", "lieu": "Rue de Falkirk", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-27", "19:15", ""]]},
+{"insee": "29232", "id": "mairie-29232-p52599-bob", "t": "Bob, la marionnette qui dessine (14 h, 15 h 30 et 17 h)", "lieu": "Place Saint-Corentin", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-28", "14:00", ""]]},
+{"insee": "29232", "id": "mairie-29232-p52599-soul", "t": "Seventies Soul Tribute au village de Noël", "lieu": "Place Terre-au-Duc", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-29", "17:00", "19:00"]]},
+{"insee": "29232", "id": "mairie-29232-p52599-coquelicots", "t": "Le chant des coquelicots, installation lumineuse et concerts", "lieu": "Jardin du théâtre Max-Jacob", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-29", "17:15", "20:00"], ["2026-12-30", "17:15", "20:00"]]},
+{"insee": "29232", "id": "mairie-29232-p52599-apach", "t": "Apach' l'homme-orchestre, déambulation musicale", "lieu": "Centre-ville", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-30", "14:00", "18:00"]]},
+{"insee": "29232", "id": "mairie-29232-p52599-kalanna", "t": "Fest-noz Kalanna", "lieu": "Parc des expositions de Kerfeunteun", "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm", "k": ["animations"], "seances": [["2026-12-31", "21:00", ""]]},
+{"insee": "37063", "nom": "Château-Renault", "id": "mairie-37063-p-feu", "t": "Feu d'artifice de Noël", "lieu": "Place Gaston-Bardet", "u": "https://www.ville-chateau-renault.fr/feu-dartifice-de-noel-reporte-au-dimanche-27-decembre/", "k": ["animations"], "seances": [["2026-12-27", "18:30", ""]]},
+{"insee": "30052", "nom": "Bréau-Mars", "id": "mairie-30052-p-feu", "t": "Feu d'artifice", "lieu": "Stade", "u": "https://www.breau-mars.fr/", "k": ["animations"], "seances": [["2026-12-27", "18:00", ""]]},
+{"insee": "30290", "nom": "Saint-Paulet-de-Caisson", "id": "mairie-30290-p-parade", "t": "Parade lumineuse et musicale", "lieu": "Place de l'Ancien-Château", "u": "https://app.panneaupocket.com/ville/2010353580-saint-paulet-de-caisson-30130", "k": ["animations"], "seances": [["2026-12-27", "19:00", ""]]},
+{"insee": "30290", "nom": "Saint-Paulet-de-Caisson", "id": "mairie-30290-p-flambeaux", "t": "Retraite aux flambeaux", "lieu": "", "u": "https://app.panneaupocket.com/ville/2010353580-saint-paulet-de-caisson-30130", "k": ["animations"], "seances": [["2026-12-27", "20:00", ""]]},
+{"insee": "30290", "nom": "Saint-Paulet-de-Caisson", "id": "mairie-30290-p-feu", "t": "Feu d'artifice de fin d'année", "lieu": "Stade municipal", "u": "https://app.panneaupocket.com/ville/2010353580-saint-paulet-de-caisson-30130", "k": ["animations"], "seances": [["2026-12-27", "20:30", ""]]},
+{"insee": "83031", "nom": "Le Cannet-des-Maures", "id": "mairie-83031-p-feu", "t": "Parade lumineuse et feu d'artifice", "lieu": "Feu d'artifice au boulodrome", "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/", "k": ["animations"], "seances": [["2026-12-27", "17:30", ""]]},
+{"insee": "87122", "nom": "Razès", "id": "mairie-87122-p-feu", "t": "Feu d'artifice au lac de Saint-Pardoux", "lieu": "Site de Santrop", "u": "https://www.visitlimousin.com/sejourner/lagenda/tout-lagenda-manifestation-haute-vienne-limousin/le-lac-fete-la-fin-dannee-razes-razes-fr-6889794/", "k": ["animations"], "seances": [["2026-12-27", "18:00", ""]], "s": "DATAtourisme"},
+{"insee": "43115", "nom": "Laussonne", "id": "mairie-43115-p-feu", "t": "Feu d'artifice", "lieu": "Visible depuis la place de l'église", "u": "", "k": ["animations"], "seances": [["2026-12-27", "21:30", ""]], "s": "DATAtourisme"},
+{"insee": "43200", "nom": "Saint-Julien-Chapteuil", "id": "mairie-43200-p-feu", "t": "Feu d'artifice", "lieu": "", "u": "", "k": ["animations"], "seances": [["2026-12-28", "19:00", ""]], "s": "DATAtourisme"},
+{"insee": "83129", "nom": "Six-Fours-les-Plages", "id": "mairie-83129-p-soiree", "t": "Ya Degun Noël : soirée musicale", "lieu": "Esplanade du Rayon-de-Soleil", "u": "https://www.ville-six-fours.fr/agenda/ya-degun-noel/", "k": ["animations"], "seances": [["2026-12-30", "17:00", "23:30"]]},
+{"insee": "83129", "nom": "Six-Fours-les-Plages", "id": "mairie-83129-p-feu", "t": "Feu d'artifice de Noël", "lieu": "Tiré de la batterie du Cap Nègre", "u": "https://www.ville-six-fours.fr/agenda/ya-degun-noel/", "k": ["animations"], "seances": [["2026-12-30", "21:30", ""]]},
+{"insee": "56034", "nom": "Carnac", "id": "mairie-56034-p-feu", "t": "Déambulation lumineuse, puis feu d'artifice à 18 h", "lieu": "Carnac-Plage, base nautique", "u": "https://morbihan.com/a-voir-a-faire/agenda/tout-lagenda/feu-dartifice-de-la-saint-sylvestre-carnac-fr-6131357/", "k": ["animations"], "seances": [["2026-12-31", "17:00", "18:30"]], "s": "Morbihan Tourisme"},
+{"insee": "23008", "nom": "Aubusson", "id": "mairie-23008-p-feu", "t": "Feu d'artifice du Nouvel An", "lieu": "Vestiges du chapitre, avenue des Lissiers", "u": "https://www.aubusson.fr/", "k": ["animations"], "seances": [["2026-12-31", "18:00", ""]]},
+{"insee": "83070", "nom": "Le Lavandou", "id": "mairie-83070-p-feu", "t": "Parades, vin chaud et feu d'artifice à 19 h", "lieu": "Parvis de l'hôtel de ville, place Ernest-Reyer", "u": "https://cotedazurfrance.fr/offres/reveillon-du-31-decembre-avec-son-feu-dartifice-le-lavandou-fr-3397836/", "k": ["animations"], "seances": [["2026-12-31", "15:00", "19:30"]], "s": "Côte d'Azur France"},
+{"insee": "83119", "nom": "Saint-Tropez", "id": "mairie-83119-p-feu", "t": "Feu d'artifice du 31 décembre", "lieu": "Port, môle Jean-Réveille", "u": "https://www.saint-tropez.fr/fr/fiche/feu-d-artifice-du-31-decembre-7137640", "k": ["animations"], "seances": [["2026-12-31", "19:30", ""]]},
+{"insee": "06029", "nom": "Cannes", "id": "mairie-06029-p-feu", "t": "Drones et feu d'artifice du Nouvel An, à minuit", "lieu": "Baie de Cannes, esplanade Favre-Le-Bret", "u": "https://cotedazurfrance.fr/offres/feu-dartifice-du-nouvel-an-show-de-drones-cannes-fr-3807444/", "k": ["animations"], "seances": [["2026-12-31", "23:59", ""]], "s": "Côte d'Azur France"},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-p-feu", "t": "Ouverture de la nouvelle année et feu d'artifice", "lieu": "Au-dessus de l'église, place du 14-Juillet", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2027-01-01", "18:00", ""]]},
+{"insee": "13015", "nom": "Bouc-Bel-Air", "id": "mairie-13015-p-feu", "t": "Feu d'artifice du Nouvel An", "lieu": "Place de l'Hôtel-de-Ville", "u": "https://boucbelair.fr/", "k": ["animations"], "seances": [["2027-01-01", "19:00", ""]]},
+{"insee": "06157", "nom": "Vence", "id": "mairie-06157-p-feu", "t": "Feu d'artifice de Noël", "lieu": "Belvédère Fernand-Moutet et remparts du boulevard Paul-André", "u": "https://vence.fr/report-du-feu-dartifice-en-raison-des-intemperies/", "k": ["animations"], "seances": [["2027-01-02", "19:00", ""]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-marche", "t": "Marché de Noël", "lieu": "Place Clemenceau", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-27", "11:00", "20:00"], ["2026-12-28", "11:00", "20:00"], ["2026-12-29", "11:00", "20:00"], ["2026-12-30", "11:00", "20:00"], ["2026-12-31", "11:00", "17:00"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-rollers", "t": "Piste de rollers", "lieu": "Place du Marché", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-27", "11:00", "12:00"], ["2026-12-27", "14:00", "19:00"], ["2026-12-28", "11:00", "12:00"], ["2026-12-28", "14:00", "19:00"], ["2026-12-29", "11:00", "12:00"], ["2026-12-29", "14:00", "19:00"], ["2026-12-30", "11:00", "12:00"], ["2026-12-30", "14:00", "19:00"], ["2026-12-31", "11:00", "12:00"], ["2026-12-31", "14:00", "17:00"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-carrousel", "t": "Carrousel", "lieu": "Place Clemenceau", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "12:30"], ["2026-12-27", "14:00", "18:30"], ["2026-12-28", "10:00", "12:30"], ["2026-12-28", "14:00", "18:30"], ["2026-12-29", "10:00", "12:30"], ["2026-12-29", "14:00", "18:30"], ["2026-12-30", "10:00", "12:30"], ["2026-12-30", "14:00", "18:30"], ["2026-12-31", "10:00", "12:30"], ["2026-12-31", "14:00", "17:00"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-peluches", "t": "Peluches géantes en déambulation", "lieu": "Centre-ville", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-27", "15:00", "18:00"], ["2026-12-28", "15:00", "18:00"], ["2026-12-29", "15:00", "18:00"], ["2026-12-30", "15:00", "18:00"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-mimi-candy", "t": "Spectacle conté « Mimi Candy et l'étoile perdue »", "lieu": "Théâtre Comœdia, sur inscription", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-27", "16:00", "17:30"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-caleche", "t": "Balade en calèche", "lieu": "Départ place du Marché", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-29", "15:00", "17:45"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-oiseau-de-feu", "t": "Spectacle de feu « L'Oiseau de feu »", "lieu": "Place du Marché", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-29", "19:15", "19:45"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-mini-ferme", "t": "Mini-ferme", "lieu": "Place du Marché", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-30", "10:00", "18:00"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-maquillage", "t": "Maquillage pour enfants", "lieu": "Place du Marché", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-30", "10:00", "18:00"]]},
+{"insee": "47157", "nom": "Marmande", "id": "mairie-47157-n-sygne", "t": "Déambulation lumineuse « Sygne »", "lieu": "Centre-ville", "u": "https://www.mairie-marmande.fr/evenements/noel-2026/", "k": ["animations"], "seances": [["2026-12-30", "17:00", "17:45"], ["2026-12-30", "19:15", "20:00"]]},
+{"insee": "34057", "nom": "Castelnau-le-Lez", "id": "mairie-34057-n-marche", "t": "Castel'Noël : marché et animations", "lieu": "Places de l'Europe et du Forum", "u": "https://www.castelnau-le-lez.fr/actualite/festivites/castelnoel/", "k": ["animations"], "seances": [["2026-12-27", "14:00", "22:00"], ["2026-12-28", "14:00", "22:00"], ["2026-12-29", "14:00", "22:00"], ["2026-12-30", "14:00", "22:00"], ["2026-12-31", "14:00", "18:00"]]},
+{"insee": "34057", "nom": "Castelnau-le-Lez", "id": "mairie-34057-n-anais", "t": "Concert de Mam'zelle Anaïs", "lieu": "Marché de Noël", "u": "https://www.castelnau-le-lez.fr/actualite/festivites/castelnoel/", "k": ["animations"], "seances": [["2026-12-28", "19:00", "20:30"]]},
+{"insee": "34057", "nom": "Castelnau-le-Lez", "id": "mairie-34057-n-majestics", "t": "Concert de The Majestics", "lieu": "Marché de Noël", "u": "https://www.castelnau-le-lez.fr/actualite/festivites/castelnoel/", "k": ["animations"], "seances": [["2026-12-30", "19:00", "21:00"]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-mini-ferme", "t": "Mini-ferme de Noël", "lieu": "Place Général-Guillaut, parvis de l'église", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "17:00"], ["2026-12-30", "10:00", "17:00"]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-jeux", "t": "Le coin des jeux", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2026-12-27", "12:00", "17:00"], ["2026-12-28", "12:00", "17:00"], ["2026-12-29", "12:00", "17:00"], ["2026-12-30", "12:00", "17:00"], ["2026-12-31", "12:00", "16:00"], ["2027-01-02", "12:00", "17:00"]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-sede-vacante", "t": "Spectacle de feu « Sede Vacante »", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2026-12-27", "18:00", ""]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-pena", "t": "Déambulation musicale et parade des mascottes", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2026-12-28", "18:00", "20:30"]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-jazz", "t": "Animation musicale avec le Royal Jazz Band", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2026-12-29", "11:30", ""], ["2026-12-29", "16:00", ""], ["2026-12-29", "18:00", ""]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-poterie", "t": "Atelier poterie des lutins", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2026-12-30", "14:00", "17:00"]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-frimousse", "t": "Atelier maquillage des lutins", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2026-12-30", "14:00", "17:00"]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-madsound", "t": "Animation musicale avec Madsound", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2026-12-30", "12:30", ""], ["2026-12-30", "16:30", ""], ["2026-12-30", "18:30", ""]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-voeux", "t": "Vœux en musique avec la Pena Bella Ciao", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2027-01-01", "18:00", "20:30"]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-rois-mages", "t": "Arrivée de la caravane des Rois mages", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2027-01-02", "16:00", ""]]},
+{"insee": "34150", "nom": "Marseillan", "id": "mairie-34150-n-cloture", "t": "Clôture du marché de Noël en musique", "lieu": "Place de la République", "u": "https://www.ville-marseillan.fr/agenda/village-de-noel-2026-feu-dartifice/", "k": ["animations"], "seances": [["2027-01-02", "18:00", "21:00"]]},
+{"insee": "22162", "nom": "Paimpol", "id": "mairie-22162-n-carrousel", "t": "Carrousel", "lieu": "Quai Neuf", "u": "https://www.ville-paimpol.fr/agenda/noel-a-paimpol-programme-danimations/", "k": ["animations"], "seances": [["2026-12-27", "14:00", "19:00"], ["2026-12-28", "14:00", "19:00"], ["2026-12-29", "14:00", "19:00"], ["2026-12-30", "14:00", "19:00"], ["2026-12-31", "14:00", "19:00"], ["2027-01-01", "14:00", "19:00"], ["2027-01-02", "14:00", "19:00"], ["2027-01-03", "14:00", "19:00"]]},
+{"insee": "83031", "nom": "Le Cannet-des-Maures", "id": "mairie-83031-n-manege", "t": "Festivités de l'Ours : manèges et poneys", "lieu": "", "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/", "k": ["animations"], "seances": [["2026-12-28", "", ""], ["2026-12-29", "", ""], ["2026-12-30", "", ""], ["2026-12-31", "", ""]]},
+{"insee": "83031", "nom": "Le Cannet-des-Maures", "id": "mairie-83031-n-ateliers", "t": "Ateliers des Festivités de l'Ours", "lieu": "Grand Foyer", "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/", "k": ["animations"], "seances": [["2026-12-28", "10:30", "12:30"], ["2026-12-28", "14:00", "17:30"], ["2026-12-29", "10:30", "12:30"], ["2026-12-29", "14:00", "17:30"], ["2026-12-30", "10:30", "12:30"], ["2026-12-30", "14:00", "17:30"], ["2026-12-31", "10:30", "12:30"], ["2026-12-31", "14:00", "16:30"]]},
+{"insee": "83031", "nom": "Le Cannet-des-Maures", "id": "mairie-83031-n-ludotheque", "t": "Ludothèque « Amour des jeux »", "lieu": "Médiathèque", "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/", "k": ["animations"], "seances": [["2026-12-29", "14:30", ""]]},
+{"insee": "83031", "nom": "Le Cannet-des-Maures", "id": "mairie-83031-n-chocolat", "t": "Atelier cuisine « chocolat », sur inscription", "lieu": "Médiathèque", "u": "https://www.lecannetdesmaures.com/evenements/festivites-de-lours-2026/", "k": ["animations"], "seances": [["2026-12-30", "14:30", ""]]},
+{"insee": "50025", "nom": "Avranches", "id": "mairie-50025-n-village", "t": "Le merveilleux village de Noël", "lieu": "Place Littré", "u": "https://www.avranches.fr/agenda/le-merveilleux-village-de-noel/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "20:00"]]},
+{"insee": "29058", "nom": "Fouesnant", "id": "mairie-29058-n-marche", "t": "Marché de Noël et piste de rollers", "lieu": "Centre-ville", "u": "https://ville-fouesnant.fr/noel-a-fouesnant-4/", "k": ["animations"], "seances": [["2026-12-27", "15:30", "20:00"]]},
+{"insee": "29019", "nom": "Brest", "id": "mairie-29019-n-marche", "t": "Marché de Noël", "lieu": "Place de la Liberté", "u": "https://brest.fr/le-marche-de-noel-brest", "k": ["animations"], "seances": [["2026-12-27", "10:00", "20:00"]]},
+{"insee": "24037", "nom": "Bergerac", "id": "mairie-24037-n-marche", "t": "Village de Noël, dernier jour", "lieu": "Place Gambetta", "u": "https://www.bergerac.fr/agenda/noel-bergerac/", "k": ["animations"], "seances": [["2026-12-27", "12:00", "17:00"]]},
+{"insee": "27116", "nom": "Brionne", "id": "mairie-27116-n-gonflables", "t": "Structures gonflables (3 à 12 ans)", "lieu": "Gymnase Georges-Beuvain", "u": "https://www.ville-brionne.fr/loisirs-culture-et-sport/agenda-des-manifestations/les-festivites-de-noel-a-brionne/les-festivites-de-noel-a-brionne-2026-12-09/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "17:00"], ["2026-12-28", "10:00", "17:00"], ["2026-12-29", "10:00", "17:00"], ["2026-12-30", "10:00", "17:00"]]},
+{"insee": "59386", "nom": "Marquette-lez-Lille", "id": "mairie-59386-n-esprits", "t": "Déambulation « Les Esprits Follets »", "lieu": "Village de Noël", "u": "https://www.marquettelezlille.fr/evenement/les-deambulations-feeriques-de-noel/", "k": ["animations"], "seances": [["2026-12-27", "15:30", ""], ["2026-12-27", "17:00", ""], ["2026-12-27", "18:30", ""]]},
+{"insee": "59386", "nom": "Marquette-lez-Lille", "id": "mairie-59386-n-bougies", "t": "Atelier bougies, sur réservation (dès 5 ans)", "lieu": "Tipi du Village de Noël", "u": "https://www.marquettelezlille.fr/evenement/les-deambulations-feeriques-de-noel/", "k": ["animations"], "seances": [["2026-12-27", "14:30", ""], ["2026-12-27", "16:00", ""], ["2026-12-27", "17:30", ""]]},
+{"insee": "56165", "nom": "Ploërmel", "id": "mairie-56165-n-patinoire", "t": "Patinoire, dernier jour", "lieu": "Centre-ville", "u": "https://www.ploermel.bzh/actualites/noel-a-ploermel/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "12:00"], ["2026-12-27", "14:00", "19:00"]]},
+{"insee": "27467", "nom": "Pont-Audemer", "id": "mairie-27467-n-patinoire", "t": "Patinoire", "lieu": "Place Louis-Gillain", "u": "https://www.ville-pont-audemer.fr/agenda/les-animations-de-noel-2026-a-pont-audemer/les-animations-de-noel-2026-a-pont-audemer-2026-12-01/", "k": ["animations"], "seances": [["2026-12-27", "14:00", "17:30"], ["2026-12-28", "14:00", "17:30"], ["2026-12-29", "14:00", "17:30"], ["2026-12-30", "14:00", "17:30"], ["2026-12-31", "14:00", "17:30"], ["2027-01-01", "14:00", "17:30"], ["2027-01-02", "14:00", "17:30"], ["2027-01-03", "14:00", "17:30"]]},
+{"insee": "27467", "nom": "Pont-Audemer", "id": "mairie-27467-n-village", "t": "Village illuminé « La Magie de Noël »", "lieu": "Cour de la mairie", "u": "https://www.ville-pont-audemer.fr/agenda/les-animations-de-noel-2026-a-pont-audemer/les-animations-de-noel-2026-a-pont-audemer-2026-12-01/", "k": ["animations"], "seances": [["2026-12-27", "18:00", "20:00"], ["2026-12-28", "18:00", "20:00"], ["2026-12-29", "18:00", "20:00"], ["2026-12-30", "18:00", "20:00"], ["2026-12-31", "18:00", "20:00"], ["2027-01-01", "18:00", "20:00"], ["2027-01-02", "18:00", "20:00"], ["2027-01-03", "18:00", "20:00"]]},
+{"insee": "02722", "nom": "Soissons", "id": "mairie-02722-n-lumieres", "t": "Soissons en lumières", "lieu": "Hôtel de Ville, Saint-Léger, square Saint-Pierre, cathédrale", "u": "https://www.soissons.fr/2026/11/19/noel-en-coeur-de-ville-soissons-sillumine-et-celebre-les-fetes/", "k": ["animations"], "seances": [["2026-12-27", "17:30", "21:00"], ["2026-12-28", "17:30", "21:00"], ["2026-12-29", "17:30", "21:00"], ["2026-12-30", "17:30", "21:00"], ["2026-12-31", "17:30", "21:00"], ["2027-01-01", "17:30", "21:00"], ["2027-01-02", "17:30", "21:00"], ["2027-01-03", "17:30", "21:00"]]},
+{"insee": "22113", "nom": "Lannion", "id": "mairie-22113-n-patinoire", "t": "Patinoire", "lieu": "Quai d'Aiguillon", "u": "https://www.lannion.bzh/noel-a-lannion/", "k": ["animations"], "seances": [["2026-12-27", "12:00", "20:00"], ["2026-12-28", "12:00", "20:00"], ["2026-12-29", "12:00", "20:00"], ["2026-12-30", "12:00", "20:00"], ["2026-12-31", "12:00", "18:00"], ["2027-01-02", "12:00", "20:00"], ["2027-01-03", "12:00", "20:00"]]},
+{"insee": "22113", "nom": "Lannion", "id": "mairie-22113-n-fest-noz", "t": "Fest-noz avec Loened Fall, Mélayé et Pennoù Devet", "lieu": "Salle des Ursulines", "u": "https://www.lannion.bzh/noel-a-lannion/", "k": ["animations"], "seances": [["2026-12-28", "19:00", "01:00"]]},
+{"insee": "33236", "nom": "Lège-Cap-Ferret", "id": "mairie-33236-n-manege", "t": "Manège", "lieu": "Village de Noël", "u": "https://www.ville-lege-capferret.fr/agenda/noel-a-lege-cap-ferret/", "k": ["animations"], "seances": [["2026-12-27", "14:30", "18:30"], ["2026-12-28", "14:30", "18:30"], ["2026-12-29", "14:30", "18:30"], ["2026-12-30", "14:30", "18:30"], ["2026-12-31", "14:30", "18:30"], ["2027-01-02", "10:00", "13:00"], ["2027-01-02", "14:30", "18:30"], ["2027-01-03", "14:30", "18:30"]]},
+{"insee": "33236", "nom": "Lège-Cap-Ferret", "id": "mairie-33236-n-patinoire", "t": "Patinoire", "lieu": "Village de Noël", "u": "https://www.ville-lege-capferret.fr/agenda/noel-a-lege-cap-ferret/", "k": ["animations"], "seances": [["2026-12-27", "14:30", "18:30"], ["2026-12-28", "14:30", "18:30"], ["2026-12-29", "14:30", "18:30"], ["2026-12-30", "14:30", "18:30"], ["2026-12-31", "14:30", "18:30"], ["2027-01-02", "10:00", "13:00"], ["2027-01-02", "14:30", "19:00"], ["2027-01-02", "19:45", "23:00"], ["2027-01-03", "14:30", "18:30"]]},
+{"insee": "33236", "nom": "Lège-Cap-Ferret", "id": "mairie-33236-n-escape", "t": "Escape game géant", "lieu": "Village de Noël, salle de la Halle", "u": "https://www.ville-lege-capferret.fr/agenda/noel-a-lege-cap-ferret/", "k": ["animations"], "seances": [["2027-01-02", "14:00", "18:00"]]},
+{"insee": "33236", "nom": "Lège-Cap-Ferret", "id": "mairie-33236-n-dj", "t": "Soirée DJ", "lieu": "Village de Noël", "u": "https://www.ville-lege-capferret.fr/agenda/noel-a-lege-cap-ferret/", "k": ["animations"], "seances": [["2027-01-02", "19:00", "23:00"]]},
+{"insee": "35353", "nom": "Vezin-le-Coquet", "id": "mairie-35353-n-mario", "t": "Mario Party sur grand écran, sur inscription", "lieu": "Médiathèque", "u": "https://www.ville-vezinlecoquet.fr/agenda/vacances-de-noel-a-la-mediatheque/", "k": ["animations"], "seances": [["2026-12-29", "15:30", ""]]},
+{"insee": "35353", "nom": "Vezin-le-Coquet", "id": "mairie-35353-n-voeux", "t": "Atelier carte de vœux, sur inscription", "lieu": "Médiathèque", "u": "https://www.ville-vezinlecoquet.fr/agenda/vacances-de-noel-a-la-mediatheque/", "k": ["animations"], "seances": [["2026-12-30", "14:00", ""]]},
+{"insee": "83054", "nom": "La Farlède", "id": "mairie-83054-n-films", "t": "Film d'animation jeunesse, sur inscription (dès 6 ans)", "lieu": "Médiathèque Eurêka", "u": "https://www.lafarlede.fr/agenda/noel-de-la-mediatheque/", "k": ["animations"], "seances": [["2026-12-29", "14:30", ""], ["2026-12-30", "14:30", ""], ["2026-12-31", "14:30", ""]]},
+{"insee": "80001", "nom": "Abbeville", "id": "mairie-80001-n-marche", "t": "Marché de Noël", "lieu": "Centre-ville", "u": "https://www.abbeville.fr/agenda/festivites-et-marche-de-noel/?occurrence=2026-12-04", "k": ["animations"], "seances": [["2026-12-27", "11:00", "19:00"], ["2026-12-28", "14:00", "19:00"], ["2026-12-29", "11:00", "19:00"], ["2026-12-30", "11:00", "19:00"]]},
+{"insee": "06030", "nom": "Le Cannet", "id": "mairie-06030-n-village", "t": "Village de Noël", "lieu": "Salle de la Palestre", "u": "https://www.lecannet.fr/agenda/le-village-de-noel/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "13:30"], ["2026-12-27", "14:00", "18:30"], ["2026-12-28", "10:00", "13:30"], ["2026-12-28", "14:00", "18:30"], ["2026-12-29", "10:00", "13:30"], ["2026-12-29", "14:00", "18:30"], ["2026-12-30", "10:00", "13:30"], ["2026-12-30", "14:00", "18:30"], ["2026-12-31", "10:00", "13:30"], ["2026-12-31", "14:00", "18:30"]]},
+{"insee": "92024", "nom": "Clichy", "id": "mairie-92024-n-foraine", "t": "Fête foraine de Noël", "lieu": "Rue Villeneuve", "u": "https://www.ville-clichy.fr/agenda/1945/18-la-fete-foraine-de-noel.htm", "k": ["animations"], "seances": [["2026-12-27", "10:00", "20:00"], ["2026-12-28", "10:00", "20:00"], ["2026-12-29", "10:00", "20:00"], ["2026-12-30", "10:00", "20:00"], ["2026-12-31", "10:00", "20:00"], ["2027-01-01", "10:00", "20:00"], ["2027-01-02", "10:00", "20:00"], ["2027-01-03", "10:00", "20:00"]]},
+{"insee": "93032", "nom": "Gagny", "id": "mairie-93032-n-village", "t": "Village de Noël", "lieu": "Parc Courbet", "u": "https://www.gagny.fr/evenement/village-de-noel-2026/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "20:00"], ["2026-12-28", "10:00", "20:00"], ["2026-12-29", "10:00", "20:00"], ["2026-12-30", "10:00", "20:00"], ["2026-12-31", "10:00", "16:00"], ["2027-01-01", "14:00", "22:00"], ["2027-01-02", "10:00", "20:00"], ["2027-01-03", "10:00", "20:00"]]},
+{"insee": "17452", "nom": "La Tremblade", "id": "mairie-17452-n-marche", "t": "Marché de Noël", "lieu": "Quai d'honneur du port", "u": "https://www.la-tremblade.fr/agenda/festivites-de-noel-marche-de-noel/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "13:30"], ["2026-12-27", "15:00", "19:00"], ["2026-12-28", "10:00", "13:30"], ["2026-12-28", "15:00", "19:00"], ["2026-12-29", "10:00", "13:30"], ["2026-12-29", "15:00", "19:00"], ["2026-12-30", "10:00", "13:30"], ["2026-12-30", "15:00", "19:00"], ["2026-12-31", "10:00", "12:00"]]},
+{"insee": "83098", "nom": "Le Pradet", "id": "mairie-83098-n-luge", "t": "Festivités du parc Cravéro : luge et manèges", "lieu": "Parc Cravéro", "u": "https://www.le-pradet.fr/evenement/noel-au-pradet-festivites-du-parc-cravero/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "12:00"], ["2026-12-27", "14:00", "18:00"], ["2026-12-28", "10:00", "12:00"], ["2026-12-28", "14:00", "18:00"], ["2026-12-29", "10:00", "12:00"], ["2026-12-29", "14:00", "18:00"], ["2026-12-30", "10:00", "12:00"], ["2026-12-30", "14:00", "18:00"], ["2026-12-31", "10:00", "12:00"], ["2026-12-31", "14:00", "17:00"], ["2027-01-02", "10:00", "12:00"], ["2027-01-02", "14:00", "18:00"], ["2027-01-03", "10:00", "12:00"], ["2027-01-03", "14:00", "18:00"]]},
+{"insee": "83098", "nom": "Le Pradet", "id": "mairie-83098-n-poneys", "t": "Promenades à poney", "lieu": "Parc Cravéro", "u": "https://www.le-pradet.fr/evenement/noel-au-pradet-festivites-du-parc-cravero/", "k": ["animations"], "seances": [["2026-12-27", "10:00", "12:00"], ["2026-12-27", "13:30", "17:00"], ["2026-12-28", "10:00", "12:00"], ["2026-12-28", "13:30", "17:00"], ["2026-12-29", "10:00", "12:00"], ["2026-12-29", "13:30", "17:00"], ["2026-12-30", "10:00", "12:00"], ["2026-12-30", "13:30", "17:00"], ["2026-12-31", "10:00", "12:00"], ["2026-12-31", "13:30", "17:00"], ["2027-01-02", "10:00", "12:00"], ["2027-01-02", "13:30", "17:00"], ["2027-01-03", "10:00", "12:00"], ["2027-01-03", "13:30", "17:00"]]},
+{"insee": "83098", "nom": "Le Pradet", "id": "mairie-83098-n-bonbons", "t": "Spectacle enfant « Le gardien des bonbons »", "lieu": "Espace des Arts", "u": "https://www.le-pradet.fr/evenement/noel-au-pradet-festivites-du-parc-cravero/", "k": ["animations"], "seances": [["2026-12-28", "14:30", ""]]},
+{"insee": "83098", "nom": "Le Pradet", "id": "mairie-83098-n-ateliers", "t": "Ateliers créatifs de Noël", "lieu": "Parc Cravéro", "u": "https://www.le-pradet.fr/evenement/noel-au-pradet-festivites-du-parc-cravero/", "k": ["animations"], "seances": [["2026-12-29", "14:00", "16:00"], ["2026-12-30", "14:00", "16:00"]]},
+{"insee": "35256", "nom": "Saint-Briac-sur-Mer", "id": "mairie-35256-n-classic", "t": "Saint-Briac Classic", "lieu": "Boulevard de la Houle", "u": "https://www.saintbriac.fr/agenda/%f0%9f%8e%84-noel-a-saint-briac-%e2%9c%a8/", "k": ["animations"], "seances": [["2026-12-31", "09:30", "13:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-l-objet-invite-tete-a-tete-avec-la-cathe-10-01", "t": "L'objet invité : tête à tête avec la cathédrale néogothique", "lieu": "CIAP", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2026-10-01", "", "", "2027-01-30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-la-cathedrale-sainte-marie-10-05", "t": "La Cathédrale Sainte-Marie", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2026-10-05", "", "", "2027-01-02"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-mission-polaire-11-01", "t": "Mission polaire", "lieu": "Muséum d'Histoire naturelle", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2026-11-01", "", "", "2027-03-08"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-green-christmas-12-05", "t": "Green Christmas", "lieu": "L'Artsenal", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2026-12-05", "", "", "2027-01-06"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-exposition-la-movida-histoire-d-une-revo-12-11", "t": "EXPOSITION \"LA MOVIDA, HISTOIRE D'UNE RÉVOLUTION CULTURELLE 1978-1988\"", "lieu": "", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2026-12-11", "", "", "2027-03-14"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-les-tricoteuses-01-04", "t": "Les Tricoteuses", "lieu": "Médiathèque Sainte-Croix", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?cache_cleaned=1&tx_paginate%5BcurrentPage%5D=3&cHash=c450c14c319f13f097793df4a901ff77", "k": [], "seances": [["2027-01-04", "14:30", "16:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-casco-viejo-01-05", "t": "Casco viejo", "lieu": "Office de Tourisme", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?cache_cleaned=1&tx_paginate%5BcurrentPage%5D=3&cHash=c450c14c319f13f097793df4a901ff77", "k": [], "seances": [["2027-01-05", "15:00", "17:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-irakurzaleak-barne-zerbitzuak-katixa-agi-01-05", "t": "Irakurzaleak : Barne zerbitzuak | Katixa Agirre", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?cache_cleaned=1&tx_paginate%5BcurrentPage%5D=3&cHash=c450c14c319f13f097793df4a901ff77", "k": [], "seances": [["2027-01-05", "18:15", "19:45"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-histoires-doudou-01-06", "t": "Histoires doudou", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?cache_cleaned=1&tx_paginate%5BcurrentPage%5D=3&cHash=c450c14c319f13f097793df4a901ff77", "k": [], "seances": [["2027-01-06", "10:30", "11:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-mes-premieres-histoires-01-06", "t": "Mes premières histoires", "lieu": "Médiathèque Sainte-Croix", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?cache_cleaned=1&tx_paginate%5BcurrentPage%5D=3&cHash=c450c14c319f13f097793df4a901ff77", "k": [], "seances": [["2027-01-06", "10:30", "11:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-pixel-art-01-06", "t": "Pixel Art", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=4", "k": [], "seances": [["2027-01-06", "14:30", "16:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-apero-philo-l-enfance-01-07", "t": "Apéro philo : L'enfance", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=4", "k": [], "seances": [["2027-01-07", "18:15", "19:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-apero-philo-la-difference-01-07", "t": "Apéro philo : La différence", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=4", "k": [], "seances": [["2027-01-07", "18:15", "19:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-la-seance-du-vendredi-l-enfance-01-08", "t": "La séance du vendredi : L'enfance", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=4", "k": [], "seances": [["2027-01-08", "15:00", "17:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-histoires-en-famille-01-09", "t": "Histoires en famille", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=4", "k": [], "seances": [["2027-01-09", "10:30", "11:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-minibal-01-09", "t": "Minibal", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=4", "k": [], "seances": [["2027-01-09", "17:00", "18:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-les-tricoteuses-01-18", "t": "Les Tricoteuses", "lieu": "Médiathèque Sainte-Croix", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-18", "14:30", "16:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-kuoi-01-20", "t": "Kuoi", "lieu": "Médiathèque Sainte-Croix", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-20", "15:00", "15:45"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-mes-premieres-histoires-01-20", "t": "Mes premières histoires", "lieu": "Médiathèque Sainte-Croix", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-20", "10:30", "11:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-pinceau-digital-01-20", "t": "Pinceau Digital", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-20", "14:30", "16:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-surprises-litteraires-01-20", "t": "Surprises littéraires", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-20", "18:15", "19:15"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-ttipien-tenorea-01-20", "t": "Ttipien tenorea", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-20", "10:30", "11:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-kolet-goyhenetche-01-21", "t": "Kolet Goyhenetche", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-21", "", "", "2027-03-27"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-apero-de-quartier-poetique-et-partage-01-22", "t": "Apéro de quartier poétique et partagé !", "lieu": "", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-22", "18:00", "21:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-la-nuit-des-doudous-01-22", "t": "La nuit des doudous", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-22", "17:30", "18:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-la-seance-du-vendredi-l-enfance-01-22", "t": "La séance du vendredi : L'enfance", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda", "k": [], "seances": [["2027-01-22", "15:00", "17:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-les-reserves-de-la-mediatheque-01-22", "t": "Les réserves de la Médiathèque", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-22", "18:15", "19:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-nuit-du-jeu-01-22", "t": "Nuit du jeu", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-22", "18:15", "21:15"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-veronique-ovalde-01-22", "t": "Véronique Ovaldé", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-22", "20:30", "21:15"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-veronique-ovalde-et-chris-martineau-01-22", "t": "Véronique Ovaldé et Chris Martineau", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-22", "19:00", "20:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-bracelet-menstruel-01-23", "t": "Bracelet menstruel", "lieu": "Médiathèque Sainte-Croix", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-23", "14:00", "16:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-le-rendu-des-doudous-01-23", "t": "Le rendu des doudous", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-23", "10:30", "11:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-mes-premieres-lunes-01-23", "t": "Mes premières lunes", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-23", "17:00", "18:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-nationale-1-aviron-bayonnais-fc-us-st-ma-01-23", "t": "Nationale 1 Aviron Bayonnais FC - US St Malo", "lieu": "Stade Didier-Deschamps", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-23", "19:00", "21:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-regionale-1-croises-boulazac-es-01-23", "t": "Régionale 1 Croisés /Boulazac ES", "lieu": "Stade Didier-Deschamps", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=8", "k": [], "seances": [["2027-01-23", "19:00", "21:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-musique-de-chambre-02-06", "t": "Musique de chambre", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-06", "15:00", "16:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-regionale-1-croises-marmande-47-fc-02-06", "t": "Régionale 1 Croisés /Marmande 47 FC", "lieu": "Stade Didier-Deschamps", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-06", "19:00", "21:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-apero-litteraire-02-09", "t": "Apéro littéraire", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-09", "18:15", "19:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-atelier-blabla-02-09", "t": "Atelier Blabla", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-09", "10:00", "11:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-mooc-france-universite-numerique-02-09", "t": "MOOC France Université Numérique", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-09", "10:00", "12:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-histoires-doudou-02-10", "t": "Histoires doudou", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-10", "10:30", "11:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-irakur-ttipi-02-10", "t": "Irakur ttipi", "lieu": "Médiathèque Sainte-Croix", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-10", "10:30", "11:00"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-makey-makey-dj-fruit-02-10", "t": "Makey Makey / DJ fruit", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-10", "10:30", "11:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-retrogaming-02-10", "t": "Retrogaming", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-10", "14:30", "16:30"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-the-jeff-panacloc-company-02-11", "t": "The Jeff Panacloc Company", "lieu": "Salle Lauga", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-11", "20:00", ""]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-club-ados-02-12", "t": "Club Ados", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-12", "18:15", "19:15"]]},
+{"insee": "64102", "nom": "Bayonne", "id": "mairie-64102-h-nicolas-martin-02-12", "t": "Nicolas Martin", "lieu": "Médiathèque centre-ville", "u": "https://www.bayonne.fr/information-transversale/tout-lagenda?tx_paginate%5BcurrentPage%5D=12", "k": [], "seances": [["2027-02-12", "18:15", "19:30"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-exposition-temporaire-couleurs-de-guerre-04-04", "t": "Exposition temporaire : Couleurs de guerre", "lieu": "Musée de la Grande Guerre du Pays de Meaux", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/exposition-temporaire-couleurs-de-guerre-1", "k": [], "seances": [["2026-04-04", "", "", "2027-01-03"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-meaux-et-merveilles-12-05", "t": "Meaux et Merveilles", "lieu": "Plusieurs lieux à Meaux (jardin Bossuet, place Henri IV, quartiers)", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/meaux-et-merveilles", "k": [], "seances": [["2026-12-05", "", "", "2027-01-04"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-fete-foraine-12-19", "t": "Fête foraine", "lieu": "Place Henri IV", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/fete-foraine", "k": [], "seances": [["2026-12-19", "", "", "2027-01-03"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-la-marche-du-nouvel-an-01-01", "t": "La marche du nouvel an", "lieu": "Plage de Meaux / Parc du Pâtis", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/la-marche-du-nouvel-an", "k": [], "seances": [["2027-01-01", "10:30", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-rencontres-des-religions-et-de-la-laicit-01-06", "t": "Rencontres des religions et de la laïcité", "lieu": "Théâtre Luxembourg", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/rencontres-des-religions-et-de-la-laicite", "k": [], "seances": [["2027-01-06", "15:00", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-visite-conference-le-musee-se-devoile-01-06", "t": "Visite-conférence : Le musée se dévoile", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=1&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-06", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-esprits-farceurs-et-feeriques-01-09", "t": "Esprits farceurs et féeriques", "lieu": "Cité de la Musique Simone-Veil", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=2&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-09", "18:00", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-nordic-rowing-challenge-01-10", "t": "Nordic Rowing Challenge", "lieu": "Complexe Sportif G. Tauziet", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/nordic-rowing-challenge", "k": [], "seances": [["2027-01-10", "09:00", "17:00"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-prelude-01-10", "t": "PRÉLUDE", "lieu": "Théâtre Luxembourg", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/prelude-1", "k": [], "seances": [["2027-01-10", "17:00", "18:10"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-festival-meaux-rire-de-rire-01-13", "t": "Festival Meaux rire de rire", "lieu": "Théâtre Luxembourg (programmation)", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/festival-meaux-rire-de-rire", "k": [], "seances": [["2027-01-13", "", "", "2027-01-20"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-my-comedy-hall-01-13", "t": "MY COMEDY HALL", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=2&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-13", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-sofia-belabbes-ketchup-mayo-01-15", "t": "SOFIA BELABBES - KETCHUP MAYO", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=3&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-15", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-paul-de-saint-sernin-01-16", "t": "PAUL DE SAINT SERNIN", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=3&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-16", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-mega-loto-01-17", "t": "Mega loto", "lieu": "Le Colisée de Meaux", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/mega-loto", "k": [], "seances": [["2027-01-17", "14:00", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-sandrine-sarroche-01-21", "t": "SANDRINE SARROCHE", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=3&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-21", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-le-theatre-des-2-anes-manu-tchao-01-24", "t": "LE THÉÂTRE DES 2 ÂNES - MANU TCHAO", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=4&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-24", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-workshop-danse-01-24", "t": "WORKSHOP DANSE", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=4&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-24", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-blandine-lehout-la-vie-de-ta-mere-01-26", "t": "BLANDINE LEHOUT - LA VIE DE TA MÈRE", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=4&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-26", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-collectif-stand-up-77-produits-du-terroi-01-29", "t": "COLLECTIF STAND UP 77 - PRODUITS DU TERROIR", "lieu": "Domaine de Monthyon", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=4&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-29", "20:00", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-atelier-jeune-public-6-12-ans-01-30", "t": "Atelier jeune public 6-12 ans", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=4&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-30", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-intermedes-danses-01-30", "t": "Intermèdes dansés", "lieu": "Musée Bossuet", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/animation-1", "k": [], "seances": [["2027-01-30", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-patson-baltazar-01-30", "t": "PATSON - BALTAZAR", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=5&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-30", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-visite-guidee-on-voit-la-vie-en-rouge-01-30", "t": "Visite guidée : On voit la vie en rouge", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=5&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-30", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-fantaisies-sur-beethoven-01-31", "t": "Fantaisies sur Beethoven", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=5&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-01-31", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-boite-de-jour-02-04", "t": "Boite de jour", "lieu": "Le Colisée de Meaux", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements/boite-de-jour", "k": [], "seances": [["2027-02-04", "14:00", "17:00"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-l-etranger-02-04", "t": "L'ÉTRANGER", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=5&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-02-04", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-versant-vivant-02-24", "t": "VERSANT VIVANT", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=6&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-02-24", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-mur-mure-02-28", "t": "MUR MURE", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=6&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-02-28", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-gisele-halimi-une-farouche-liberte-03-02", "t": "GISELE HALIMI, une farouche liberté", "lieu": "Théâtre Luxembourg", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=6&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-03-02", "20:30", "21:50"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-un-chateau-de-cartes-03-06", "t": "UN CHÂTEAU DE CARTES", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=6&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-03-06", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-premiers-printemps-03-10", "t": "PREMIERS PRINTEMPS", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=6&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-03-10", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-moun-bakannal-03-13", "t": "MOUN BAKANNAL", "lieu": "Espace Caravelle", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=7&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-03-13", "20:30", "21:30"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-trafic-parade-03-20", "t": "TRAFIC PARADE", "lieu": "Espace Caravelle", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=7&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-03-20", "20:30", "22:00"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-gahugu-gato-petit-pays-03-23", "t": "GAHUGU GATO (PETIT PAYS)", "lieu": "Théâtre Luxembourg", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=7&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-03-23", "20:30", "22:15"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-cendrillon-drole-doiseau-04-01", "t": "CENDRILLON - Drôle d’oiseau", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=7&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-04-01", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-qui-es-tu-fantomas-04-02", "t": "QUI ES-TU FANTÔMAS ?", "lieu": "Domaine de Monthyon", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=7&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-04-02", "20:00", "21:30"]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-blandine-lehout-la-vie-de-ta-mere-04-20", "t": "BLANDINE LEHOUT - LA VIE DE TA MÈRE", "lieu": "", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=7&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-04-20", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-berenice-04-22", "t": "BÉRÉNICE", "lieu": "Espace Caravelle", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=8&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-04-22", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-mathieu-stepson-04-24", "t": "MATHIEU STEPSON", "lieu": "Théâtre Luxembourg", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=8&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-04-24", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-mister-james-et-les-toiles-fantastiques-04-30", "t": "MISTER JAMES ET LES TOILES FANTASTIQUES", "lieu": "Espace Caravelle", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=8&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-04-30", "", ""]]},
+{"insee": "77284", "nom": "Meaux", "id": "mairie-77284-h-junior-ballet-de-l-opera-national-de-par-05-04", "t": "JUNIOR BALLET DE L'OPÉRA NATIONAL DE PARIS", "lieu": "Théâtre Luxembourg", "u": "https://www.ville-meaux.fr/mes-sorties-et-evenements?tx_paginate%5BcurrentPage%5D=8&cHash=fb58ae71a15d173515713b4112c53dc2", "k": [], "seances": [["2027-05-04", "20:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-loghofete-ou-le-prenom-perdu-09-04", "t": "Loghofète ou le prénom perdu", "lieu": "Centre du patrimoine arménien", "u": "https://www.valence.fr/evenements/", "k": [], "seances": [["2026-09-04", "", "", "2027-01-03"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-expos-resilience-the-basilisk-10-15", "t": "Expos | Résilience – The Basilisk", "lieu": "Centre du patrimoine arménien", "u": "https://www.valence.fr/evenements/", "k": [], "seances": [["2026-10-15", "", "", "2027-02-28"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-grande-roue-11-14", "t": "Grande Roue", "lieu": "Fontaine Monumentale", "u": "https://www.valence.fr/evenements/", "k": [], "seances": [["2026-11-14", "", "", "2027-01-10"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-atelier-adolescents-et-adultes-dessins-d-01-02", "t": "Atelier adolescents et adultes « Dessins de paysages »", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/2/", "k": [], "seances": [["2027-01-02", "14:00", "17:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-papier-de-soie-01-10", "t": "Papier de soie", "lieu": "Centre du Patrimoine Arménien", "u": "https://www.valence.fr/evenements/page/3/", "k": [], "seances": [["2027-01-10", "15:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-exposition-de-dessins-01-11", "t": "Exposition de dessins", "lieu": "MJC Châteauvert", "u": "https://www.valence.fr/evenements/exposition-de-dessins/", "k": [], "seances": [["2027-01-11", "", "", "2027-01-22"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-damour-01-12", "t": "d’amour", "lieu": "Théatre de la ville de Valence", "u": "https://www.valence.fr/evenements/page/3/", "k": [], "seances": [["2027-01-12", "", "", "2027-01-14"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-mercredi-en-famille-ecoutez-voir-voyage--01-13", "t": "Mercredi en famille « Ecoutez-voir : Voyage dans le temps »", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/4/", "k": [], "seances": [["2027-01-13", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-ludique-en-famille-je-tencadre-tu-01-20", "t": "Visite ludique en famille « Je t’encadre, tu m’encadres »", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/4/", "k": [], "seances": [["2027-01-20", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-rencontre-debat-avec-anne-muxel-01-21", "t": "Rencontre-débat avec Anne Muxel", "lieu": "La Comédie de Valence", "u": "https://www.valence.fr/evenements/page/4/", "k": [], "seances": [["2027-01-21", "18:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-match-de-roller-hockey-01-23", "t": "Match de roller hockey", "lieu": "Gymnase Denis Maurin", "u": "https://www.valence.fr/evenements/match-de-roller-hockey/", "k": [], "seances": [["2027-01-23", "20:00", "22:30"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-bebe-au-musee-au-fil-de-leau-01-27", "t": "Bébé au musée \"Au fil de l’eau\"", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/bebe-au-musee-au-fil-de-leau-5/", "k": [], "seances": [["2027-01-27", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-soiree-jeux-allez-on-joue-01-29", "t": "Soirée jeux \"Allez on joue\"", "lieu": "Espace Samuel Paty", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-01-29", "18:00", "23:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-cine-concert-etudes-sur-paris-01-30", "t": "Ciné-concert : études sur Paris", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-01-30", "18:00", "18:45"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-hotels-particuliers-et-ostentation-01-30", "t": "Hôtels particuliers et ostentation", "lieu": "Maison des Têtes", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-01-30", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-cine-concert-accompagne-d-un-orchestre-01-31", "t": "Ciné-concert accompagné d'un orchestre", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-01-31", "16:00", "17:45"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-les-gouts-et-les-couleurs-01-31", "t": "Les goûts et les couleurs", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-01-31", "17:00", "18:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-cine-concert-paris-qui-dort-02-02", "t": "Ciné-concert : Paris qui dort", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-02-02", "20:00", "21:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-mardi-de-la-musique-de-chambre-3-02-02", "t": "Mardi de la Musique de Chambre #3", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-02-02", "18:45", "19:45"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-bebe-au-musee-nature-peinture-02-03", "t": "Bébé au musée : Nature Peinture", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-02-03", "10:30", "11:30"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-imperial-quartet-02-03", "t": "Impérial Quartet", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/6/", "k": [], "seances": [["2027-02-03", "20:30", "21:30"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-concert-musique-mandingue-et-jazz-nainy--02-05", "t": "Concert musique mandingue et jazz Naïny Diabaté et Eve Risser", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-05", "20:00", "21:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-atelier-adolescents-et-adultes-design-cu-02-06", "t": "Atelier adolescents et adultes «Design culinaire»", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-06", "14:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-le-centre-historique-de-valence-02-06", "t": "Le centre historique de Valence", "lieu": "Maison des Têtes", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-06", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-nuit-du-metal-3-02-06", "t": "Nuit du Métal #3", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-06", "20:30", "22:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-le-lac-02-10", "t": "Le Lac", "lieu": "La Comédie de Valence", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-10", "20:00", "22:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-contee-contes-a-piocher-02-10", "t": "Visite contée « Contes à piocher »", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-10", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-spectacle-de-danse-bloom-again-de-yuval--02-11", "t": "Spectacle de danse : Bloom again de Yuval Pick", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-11", "20:00", "21:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-la-sculpture-dans-tous-ses-etats-02-11", "t": "Visite La sculpture dans tous ses états", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-11", "16:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-exposition-neo-analog-la-photographie-ap-02-12", "t": "Exposition neo-analog, la photographie après l'image", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/7/", "k": [], "seances": [["2027-02-12", "", "", "2027-04-24"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-le-quartier-de-valensolles-02-13", "t": "Le quartier de Valensolles", "lieu": "", "u": "https://www.valence.fr/evenements/le-quartier-de-valensolles-2/", "k": [], "seances": [["2027-02-13", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-cupidon-amour-et-passion-02-14", "t": "Cupidon, amour et passion", "lieu": "", "u": "https://www.valence.fr/evenements/cupidon-amour-et-passion/", "k": [], "seances": [["2027-02-14", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-bebe-au-musee-colorama-02-17", "t": "Bébé au musée : Colorama", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/8/", "k": [], "seances": [["2027-02-17", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-creatures-de-papier-02-17", "t": "Créatures de papier", "lieu": "Maison des Têtes", "u": "https://www.valence.fr/evenements/page/8/", "k": [], "seances": [["2027-02-17", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-l-ourse-02-17", "t": "L'Ourse", "lieu": "Maison Pour Tous", "u": "https://www.valence.fr/evenements/page/8/", "k": [], "seances": [["2027-02-17", "", "", "2027-02-19"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-bourse-aux-livres-02-18", "t": "Bourse aux livres", "lieu": "Activ senior – Salle d’activités", "u": "https://www.valence.fr/evenements/bourse-aux-livres-2/", "k": [], "seances": [["2027-02-18", "14:00", "17:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-l-ourse-02-18", "t": "L'Ourse", "lieu": "", "u": "https://www.valence.fr/evenements/page/8/", "k": [], "seances": [["2027-02-18", "18:00", "19:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-l-hotel-de-ville-de-valence-02-20", "t": "L'hôtel de ville de Valence", "lieu": "", "u": "https://www.valence.fr/evenements/lhotel-de-ville-de-valence-4/", "k": [], "seances": [["2027-02-20", "10:30", "12:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-terre-a-terre-art-et-environnemen-02-21", "t": "Visite Terre à terre. Art et environnement", "lieu": "", "u": "https://www.valence.fr/evenements/visite-terre-a-terre-art-et-environnement-2/", "k": [], "seances": [["2027-02-21", "15:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-atelier-neon-lab-6-8-ans-02-24", "t": "Atelier « Neon lab » 6/8 ans", "lieu": "", "u": "https://www.valence.fr/evenements/atelier-neon-lab-6-8-ans-5/", "k": [], "seances": [["2027-02-24", "14:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-petits-batisseurs-02-24", "t": "Petits bâtisseurs", "lieu": "Maison des Têtes", "u": "https://www.valence.fr/evenements/page/8/", "k": [], "seances": [["2027-02-24", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-atelier-neon-lab-9-12-ans-02-25", "t": "Atelier « Neon lab » 9/12 ans", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-02-25", "14:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-autour-de-la-place-saint-jean-02-28", "t": "Autour de la place Saint-Jean", "lieu": "Maison des Têtes", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-02-28", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-mardi-de-la-musique-de-chambre-4-03-02", "t": "Mardi de la musique de chambre #4", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-03-02", "18:45", "19:45"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-charlot-octave-bobine-03-03", "t": "Charlot, Octave & Bobine", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-03-03", "18:00", "19:15"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-en-famille-ecoutez-voir-amelie-be-03-03", "t": "Visite en famille « Écoutez-voir Amélie Bertrand. Neon Club »", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-03-03", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-atelier-adolescents-et-adultes-eco-gravu-03-06", "t": "Atelier adolescents et adultes «éco-gravure»", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-03-06", "14:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-el-sindicato-milonguero-03-07", "t": "El Sindicato Milonguero", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-03-07", "17:00", "18:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-loto-du-valence-bourg-basket-03-07", "t": "Loto du Valence Bourg Basket", "lieu": "", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-03-07", "13:00", "17:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-portraits-de-femmes-celebres-03-07", "t": "Portraits de femmes célèbres", "lieu": "Maison des Têtes", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-03-07", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-spectacle-de-danse-medusa-d-anne-martin-03-09", "t": "Spectacle de danse : Medusa d'Anne Martin", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/9/", "k": [], "seances": [["2027-03-09", "20:00", "21:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-et-jeu-ou-sont-les-femmes-03-10", "t": "Visite et jeu « Où sont les femmes ? »", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-10", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-bebe-au-musee-colorama-03-13", "t": "Bébé au musée : Colorama", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-13", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-jovany-03-13", "t": "Jovany", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-13", "20:30", "22:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-les-canaux-du-charran-03-13", "t": "Les canaux du Charran", "lieu": "Lycée Camille Vernet", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-13", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-bebe-au-musee-colorama-03-14", "t": "Bébé au musée : Colorama", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-14", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-petite-histoire-de-la-sculpture-03-14", "t": "Petite histoire de la sculpture", "lieu": "Maison des Têtes", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-14", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-commentee-a-leau-03-14", "t": "Visite commentée « À l’eau ! »", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-14", "15:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-conference-le-seuil-de-l-intime-03-18", "t": "Conférence : Le seuil de l'intime", "lieu": "LADAPT Drôme Ardèche", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-18", "19:30", "21:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-sophie-alour-en-quintet-03-18", "t": "Sophie Alour en quintet", "lieu": "Maison de la Musique et de la Danse", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-18", "20:30", "21:45"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-spectacle-plastique-et-musical-galaxie-p-03-18", "t": "Spectacle plastique et musical : Galaxie provisoire", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/10/", "k": [], "seances": [["2027-03-18", "19:00", "19:30"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-hainots-la-petite-armenie-a-valence-03-20", "t": "Haïnots, la petite Arménie à Valence", "lieu": "Maison des Têtes", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-03-20", "14:30", "16:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-festival-d-un-jour-quand-la-couleur-fait-03-22", "t": "Festival d'un Jour – Quand la couleur fait mouvement !", "lieu": "Comédie de Valence", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-03-22", "", "", "2027-03-27"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-concert-jazz-sylvain-maxence-rifflet-03-23", "t": "Concert jazz Sylvain & Maxence Rifflet", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-03-23", "20:00", "21:30"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-gourmande-gouter-a-lantique-03-24", "t": "Visite gourmande « Goûter à l’antique »", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-03-24", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-oh-boy-03-26", "t": "Oh boy!", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-03-26", "20:30", "21:30"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-visite-de-la-tete-aux-pieds-03-28", "t": "Visite De la tête aux pieds", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-03-28", "15:00", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-bebe-au-musee-au-fil-de-leau-03-31", "t": "Bébé au musée : au fil de l’eau", "lieu": "Musée de Valence, art et archéologie", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-03-31", "10:30", ""]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-experience-immersive-rencontres-04-01", "t": "Expérience immersive : Rencontres", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-04-01", "", "", "2027-04-02"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-mardi-de-la-musique-de-chambre-5-04-06", "t": "Mardi de la musique de chambre #5", "lieu": "Maison de la Musique et de la Danse", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-04-06", "18:45", "19:45"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-cine-spectacle-musical-jeune-public-micr-04-08", "t": "Ciné-spectacle musical jeune public : Micron et Méga", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/11/", "k": [], "seances": [["2027-04-08", "17:00", "17:45"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-spectacle-flamenco-avec-la-movida-tierra-04-21", "t": "Spectacle flamenco avec La Movida : Tierra", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/12/", "k": [], "seances": [["2027-04-21", "20:00", "21:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-festival-la-movida-04-23", "t": "Festival La Movida", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/12/", "k": [], "seances": [["2027-04-23", "20:30", "22:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-le-jeune-ballet-du-cnsmd-lyon-04-29", "t": "Le Jeune Ballet du CNSMD Lyon", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/12/", "k": [], "seances": [["2027-04-29", "20:30", "22:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-spectacle-de-danse-gounouj-de-leo-lerus-04-29", "t": "Spectacle de danse : Gounouj de Léo Lérus", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/12/", "k": [], "seances": [["2027-04-29", "20:00", "21:00"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-exposition-enfances-de-dominique-darbois-05-04", "t": "Exposition : Enfances de Dominique Darbois", "lieu": "LUX Scène nationale", "u": "https://www.valence.fr/evenements/page/12/", "k": [], "seances": [["2027-05-04", "", "", "2027-07-09"]]},
+{"insee": "26362", "nom": "Valence", "id": "mairie-26362-h-festival-mozart-dans-la-drome-05-04", "t": "Festival Mozart dans la Drôme", "lieu": "Théâtre de la Ville", "u": "https://www.valence.fr/evenements/page/12/", "k": [], "seances": [["2027-05-04", "20:30", "21:30"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-exposition-seine-de-vie-de-paris-a-l-est-09-19", "t": "Exposition : Seine de vie - De Paris à l'estuaire", "lieu": "L'Atelier, Jardins de l'abbaye", "u": "https://www.argenteuil.fr/fr/agenda", "k": [], "seances": [["2026-09-19", "", "", "2027-03-07"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-noel-sur-les-berges-2026-nouveau-parcour-12-18", "t": "Noël sur les berges 2026 : nouveau parcours lumineux et festif", "lieu": "Parc des Berges", "u": "https://www.argenteuil.fr/fr/agenda", "k": [], "seances": [["2026-12-18", "", "", "2027-01-03"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-les-reveries-de-don-quichotte-01-06", "t": "LES RÊVERIES DE DON QUICHOTTE", "lieu": "Le Figuier blanc", "u": "https://www.argenteuil.fr/fr/agenda/les-reveries-de-don-quichotte", "k": [], "seances": [["2027-01-06", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-eternels-01-09", "t": "Éternels", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda", "k": [], "seances": [["2027-01-09", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-1984-concert-lecture-par-rubin-steiner-n-01-14", "t": "1984 - Concert-Lecture par Rubin Steiner & Nicolas Martel", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda", "k": [], "seances": [["2027-01-14", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-vents-contraires-jeune-public-01-15", "t": "Vents contraires - Jeune Public", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda", "k": [], "seances": [["2027-01-15", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-village-citoyen-2027-01-20", "t": "Village citoyen 2027", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda", "k": [], "seances": [["2027-01-20", "12:00", "16:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-talisco-a-gris-01-21", "t": "Talisco + A.Gris", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-01-21", "20:00", "23:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-le-bourgeois-gentilhomme-01-21", "t": "Le Bourgeois Gentilhomme", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-01-21", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-tremplin-grabuge-fest-01-23", "t": "Tremplin Grabuge Fest", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-01-23", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-la-cabane-de-l-architecte-01-29", "t": "La Cabane de l'Architecte", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-01-29", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-surprise-baozi-rap-01-30", "t": "Surprise + Baozi - Rap", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-01-30", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-frida-the-muse-of-life-02-03", "t": "Frida, the muse of life", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-02-03", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-photons-osam-techno-02-04", "t": "Photons + Osam - Techno", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-02-04", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-les-immersifs-visite-pour-tout-petits-02-06", "t": "\"Les Immersifs\" : Visite pour tout-petits", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-02-06", "10:00", "11:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-du-sens-a-la-presence-02-06", "t": "Du sens à la présence", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-02-06", "17:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-les-p-tits-creatifs-visite-atelier-jeune-02-10", "t": "\"Les P'tits Créatifs\" : Visite & Atelier jeune public", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-02-10", "14:00", "16:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-ptits-explorateurs-de-fevrier-02-13", "t": "P’tits explorateurs de février", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-02-13", "10:00", "11:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-grands-explorateurs-bienvenue-a-bord-02-20", "t": "Grands explorateurs : bienvenue à bord !", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=1", "k": [], "seances": [["2027-02-20", "15:00", "17:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-au-vrai-chic-anatomique-02-23", "t": "Au vrai chic anatomique", "lieu": "La Cave", "u": "https://www.argenteuil.fr/fr/agenda/au-vrai-chic-anatomique", "k": [], "seances": [["2027-02-23", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-denali-02-23", "t": "Denali", "lieu": "Le Figuier blanc", "u": "https://www.argenteuil.fr/fr/agenda/denali-20h30", "k": [], "seances": [["2027-02-23", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-visite-guidee-de-lexposition-seine-de-vi-02-24", "t": "Visite guidée de l’exposition « Seine de Vie – de Paris à l’estuaire » - février", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-02-24", "15:00", "16:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-kolinga-maline-soul-chanson-world-02-26", "t": "Kolinga + Maline - Soul/Chanson/World", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-02-26", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-la-jalousie-02-27", "t": "La Jalousie", "lieu": "Le Figuier blanc", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-02-27", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-minimaliste-03-06", "t": "Minimaliste", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-03-06", "17:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-les-artistes-emergents-du-xxie-siecle-03-06", "t": "Les artistes émergents du XXIe siècle", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-03-06", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-atelier-a-4-mains-en-famille-03-07", "t": "Atelier à 4 mains en famille", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-03-07", "14:00", "17:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-plutot-le-feu-que-les-larmes-03-07", "t": "Plutôt le feu que les larmes", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-03-07", "17:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-les-concerts-suspendus-oriental-club-ave-03-11", "t": "Les concerts suspendus : Oriental Club avec Yousef Zayed + des professeurs musique du monde du CRD - La Cave fête ses 20 ans", "lieu": "La Cave", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-03-11", "18:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-beckett-en-attendant-godot-03-11", "t": "Beckett - En attendant Godot", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-03-11", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-projection-du-film-epic-elvis-presley-in-03-11", "t": "Projection du film \"EPIC: Elvis Presley in concert\" - Présenté par Christian Eudeline", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=2", "k": [], "seances": [["2027-03-11", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-dynamite-shakers-lila-ehja-tessina-la-ca-03-12", "t": "Dynamite Shakers + Lila Ehjä + Tessina - La Cave fête ses 20 ans", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-12", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-stuck-03-12", "t": "Stuck", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-12", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-aux-origines-de-la-musique-de-chambre-03-13", "t": "Aux origines de la musique de chambre", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-13", "14:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-ecouter-lire-et-dire-les-bruits-du-monde-03-13", "t": "Écouter, lire et dire les bruits du monde", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-13", "14:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-antes-madzes-lemofil-la-cave-fete-ses-20-03-13", "t": "Antes & Madzes + Lemofil - La Cave fête ses 20 ans", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-13", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-musique-impressionniste-03-18", "t": "Musique impressionniste", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-18", "19:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-pauline-croze-felix-antonio-03-18", "t": "Pauline Croze + Félix Antonio", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-18", "20:00", "23:00"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-les-fourberies-de-scapin-03-19", "t": "Les fourberies de Scapin", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-19", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-concert-de-musique-de-chambre-03-20", "t": "Concert de musique de chambre", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-20", "14:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-carnaval-bresilien-03-20", "t": "Carnaval Brésilien", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-20", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-l-estudiantina-italiques-03-21", "t": "L'Estudiantina, Italiques", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-21", "15:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-sorciere-s-03-23", "t": "Sorcière(s)", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=3", "k": [], "seances": [["2027-03-23", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-festival-promenons-nous-yeti-par-rovski-03-24", "t": "Festival Promenons-Nous : Yéti par Rovski", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-03-24", "15:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-au-gre-des-vents-03-26", "t": "Au gré des vents", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-03-26", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-ka-in-03-26", "t": "Ka-In", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-03-26", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-a-la-croisee-des-chemins-03-27", "t": "À la croisée des chemins", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-03-27", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-a-la-croisee-des-chemins-concert-pas-des-03-27", "t": "\"À la croisée des chemins\" - Concert pas des professeurs musiques actuelles du conservatoire d'Argenteuil", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-03-27", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-la-chanson-francaise-en-folie-03-27", "t": "La chanson française en folie", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-03-27", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-grabuge-fest-festival-metal-et-musiques--04-02", "t": "Grabuge Fest - Festival Métal et musiques extrêmes", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-04-02", "", "", "2027-04-03"]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-argenteuil-x-ima-comedy-club-21-avril-20-04-21", "t": "Argenteuil x Ima Comedy Club - 21 Avril 2027", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-04-21", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-the-113-jessica-93-post-punk-rock-04-22", "t": "The 113 + Jessica 93 - Post punk/Rock", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-04-22", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-hommage-a-ennio-morricone-04-23", "t": "Hommage à Ennio Morricone", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-04-23", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-soulevement-04-30", "t": "Soulèvement", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-04-30", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-nuit-noire-chanson-electro-les-concerts--05-12", "t": "Nuit Noire - Chanson/Électro - Les Concerts suspendus de La Cave", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=4", "k": [], "seances": [["2027-05-12", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-lost-and-found-05-14", "t": "Lost and found", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=5", "k": [], "seances": [["2027-05-14", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-richard-sabak-rapprochons-nous-05-20", "t": "Richard Sabak \"rapprochons-nous\"", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=5", "k": [], "seances": [["2027-05-20", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-paul-de-saint-sernin-05-21", "t": "Paul de Saint-Sernin", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=5", "k": [], "seances": [["2027-05-21", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-une-peau-d-ane-05-26", "t": "Une peau d'âne", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=5", "k": [], "seances": [["2027-05-26", "15:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-ne-t-arrete-pas-de-courir-05-28", "t": "Ne t'arrête pas de courir", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=5", "k": [], "seances": [["2027-05-28", "20:30", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-scene-ouverte-montez-sur-scene-et-presen-05-29", "t": "Scène ouverte - Montez sur scène et présentez vos compositions", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=5", "k": [], "seances": [["2027-05-29", "20:00", ""]]},
+{"insee": "95018", "nom": "Argenteuil", "id": "mairie-95018-h-don-quichotte-06-04", "t": "Don Quichotte", "lieu": "", "u": "https://www.argenteuil.fr/fr/agenda?page=5", "k": [], "seances": [["2027-06-04", "20:30", ""]]},
+{"insee": "60057", "nom": "Beauvais", "id": "mairie-60057-h-les-feeries-de-noel-de-retour-pour-une-e-12-04", "t": "Les Féeries de Noël de retour pour une édition 2026 féerique !", "lieu": "Place Jeanne-Hachette, cœur de ville", "u": "https://www.beauvaisis.fr/actualite/les-feeries-de-noel-de-retour-pour-une-edition-2026-feerique/", "k": [], "seances": [["2026-12-04", "", "", "2027-01-03"]]},
+{"insee": "60057", "nom": "Beauvais", "id": "mairie-60057-h-rendez-vous-du-club-de-lecture-feministe-01-16", "t": "Rendez-vous du club de lecture féministe à la médiathèque du centre-ville", "lieu": "Médiathèque du centre-ville", "u": "https://www.beauvaisis.fr/evenements/rendez-vous-du-club-de-lecture-feministe-a-la-mediatheque-du-centre-ville/", "k": [], "seances": [["2027-01-16", "14:00", "16:00"]]},
+{"insee": "60057", "nom": "Beauvais", "id": "mairie-60057-h-le-festival-made-in-saint-jean-de-retour-01-23", "t": "Le Festival Made in Saint-Jean de retour pour une 6e édition !", "lieu": "Quartier Saint-Jean", "u": "https://www.beauvaisis.fr/evenements/made-in-saint-jean-lhiver-na-qua-bien-se-tenir/", "k": [], "seances": [["2027-01-23", "14:00", "18:00"]]},
+{"insee": "92025", "nom": "Colombes", "id": "mairie-92025-h-les-arts-de-la-ceramique-un-cycle-dexpos-10-14", "t": "Les Arts de la céramique : un cycle d’exposition et de rencontres au musée", "lieu": "Musée d’Art et d’Histoire de Colombes", "u": "https://www.colombes.fr/evenements/les-arts-de-la-ceramique-un-cycle-dexposition-et-de-rencontres-au-musee/", "k": [], "seances": [["2026-10-14", "", "", "2027-03-07"]]},
+{"insee": "92025", "nom": "Colombes", "id": "mairie-92025-h-decouverte-des-oiseaux-du-jardin-01-13", "t": "Découverte des oiseaux du jardin", "lieu": "Centre Nature", "u": "https://www.colombes.fr/evenements/decouverte-des-oiseaux-du-jardin/", "k": [], "seances": [["2027-01-13", "14:00", "16:00"]]},
+{"insee": "92025", "nom": "Colombes", "id": "mairie-92025-h-atelier-mousse-creative-01-31", "t": "Atelier mousse créative", "lieu": "Coulée Verte", "u": "https://www.colombes.fr/evenements/atelier-mousse-creative/", "k": [], "seances": [["2027-01-31", "15:30", "17:00"]]},
+{"insee": "92025", "nom": "Colombes", "id": "mairie-92025-h-exposition-photo-nature-en-seine-02-08", "t": "Exposition photo « Nature en Seine »", "lieu": "Wagon de la Coulée Verte", "u": "https://www.colombes.fr/evenements/exposition-photo-nature-en-seine/", "k": [], "seances": [["2027-02-08", "", "", "2027-03-05"]]},
+{"insee": "92025", "nom": "Colombes", "id": "mairie-92025-h-jardinage-semis-au-chaud-02-24", "t": "Jardinage : semis au chaud", "lieu": "Centre Nature", "u": "https://www.colombes.fr/evenements/jardinage-semis-au-chaud/", "k": [], "seances": [["2027-02-24", "14:00", "16:00"]]},
+{"insee": "92025", "nom": "Colombes", "id": "mairie-92025-h-terre-crue-terre-cuite-tresors-des-socie-02-27", "t": "Terre crue, terre cuite, trésors des sociétés humaines", "lieu": "Musée d’Art et d’Histoire de Colombes", "u": "https://www.colombes.fr/evenements/page/2/", "k": [], "seances": [["2027-02-27", "15:00", ""]]},
+{"insee": "92025", "nom": "Colombes", "id": "mairie-92025-h-cours-de-jardinage-les-saisons-au-potage-02-28", "t": "Cours de jardinage : les saisons au potager et les premiers semis au chaud", "lieu": "Prairie du Moulin Joly", "u": "https://www.colombes.fr/evenements/cours-de-jardinage-les-saisons-au-potager-et-les-premiers-semis-au-chaud/", "k": [], "seances": [["2027-02-28", "10:00", "12:00"]]},
+{"insee": "92025", "nom": "Colombes", "id": "mairie-92025-h-ceramique-le-temps-dun-the-03-06", "t": "Céramique, le temps d’un thé", "lieu": "Musée d’Art et d’Histoire de Colombes", "u": "https://www.colombes.fr/evenements/page/2/", "k": [], "seances": [["2027-03-06", "15:00", ""]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-exposition-moteur-imaginaire-10-17", "t": "Exposition « Moteur imaginaire »", "lieu": "Le Large", "u": "https://www.boulognebillancourt.com/information-transversale/agenda", "k": [], "seances": [["2026-10-17", "", "", "2027-03-07"]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-broder-de-nouvelles-histoires-atelier-br-01-06", "t": "Broder de nouvelles histoires ! Atelier - Broderie créative et broderie au point de maille", "lieu": "Maison de la Planète", "u": "https://www.boulognebillancourt.com/information-transversale/agenda/maison-de-la-planete-semaine-du-6-au-9-janvier-2027-6141", "k": [], "seances": [["2027-01-06", "14:00", "17:00"]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-atelier-cuisine-vegetal-les-legumineuses-01-07", "t": "Atelier cuisine végétal : les légumineuses", "lieu": "Maison de la Planète", "u": "https://www.boulognebillancourt.com/information-transversale/agenda/maison-de-la-planete-semaine-du-6-au-9-janvier-2027-6141", "k": [], "seances": [["2027-01-07", "18:30", "20:00"]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-atelier-pain-maison-01-09", "t": "Atelier pain maison", "lieu": "Maison de la Planète", "u": "https://www.boulognebillancourt.com/information-transversale/agenda/maison-de-la-planete-semaine-du-6-au-9-janvier-2027-6141", "k": [], "seances": [["2027-01-09", "10:30", "12:00"]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-atelier-cuisine-saine-et-durable-couscou-01-16", "t": "Atelier cuisine saine et durable : couscous végétarien d’hiver", "lieu": "Maison de la Planète", "u": "https://www.boulognebillancourt.com/information-transversale/agenda/maison-de-la-planete-semaine-du-11-au-17-janvier-2027-6142", "k": [], "seances": [["2027-01-16", "10:30", "12:00"]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-atelier-diy-shampoing-liquide-naturel-ma-01-23", "t": "Atelier DIY : shampoing liquide naturel maison", "lieu": "Maison de la Planète", "u": "https://www.boulognebillancourt.com/information-transversale/agenda", "k": [], "seances": [["2027-01-23", "15:00", "16:00"]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-atelier-oiseaux-et-decouverte-de-birdlab-01-23", "t": "Atelier oiseaux et découverte de BirdLab", "lieu": "Maison de la Planète", "u": "https://www.boulognebillancourt.com/information-transversale/agenda", "k": [], "seances": [["2027-01-23", "", ""]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-atelier-creatif-mon-tablier-dartiste-01-27", "t": "Atelier créatif Mon tablier d’artiste", "lieu": "musée Paul-Belmondo", "u": "https://www.boulognebillancourt.com/information-transversale/agenda", "k": [], "seances": [["2027-01-27", "14:30", ""]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-rendez-vous-des-etudiants-du-conservatoi-01-27", "t": "Rendez-vous des étudiants du Conservatoire", "lieu": "musée des Années 30", "u": "https://www.boulognebillancourt.com/information-transversale/agenda", "k": [], "seances": [["2027-01-27", "14:30", ""]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-atelier-tissage-vegetal-01-30", "t": "Atelier tissage végétal", "lieu": "Maison de la Planète", "u": "https://www.boulognebillancourt.com/information-transversale/agenda/maison-de-la-planete-semaine-du-25-au-31-janvier-2027-6144", "k": [], "seances": [["2027-01-30", "15:00", "17:00"]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-visite-thematique-elles-des-annees-30-02-28", "t": "Visite thématique Elles, des années 30", "lieu": "musée des Années 30", "u": "https://www.boulognebillancourt.com/information-transversale/agenda", "k": [], "seances": [["2027-02-28", "15:30", ""]]},
+{"insee": "92012", "nom": "Boulogne-Billancourt", "id": "mairie-92012-h-week-end-musees-telerama-03-20", "t": "Week-end Musées Télérama", "lieu": "musées municipaux", "u": "https://www.boulognebillancourt.com/information-transversale/agenda", "k": [], "seances": [["2027-03-20", "", "", "2027-03-21"]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-la-perichole", "t": "La Périchole", "lieu": "Opéra de Marseille", "u": "https://sortiramarseille.fr/agenda/la-perichole/", "k": [], "seances": [["2026-12-27", "", "", "2027-01-05"]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-greli-grelo", "t": "Greli grelo", "lieu": "Divadlo Théâtre", "u": "https://sortiramarseille.fr/agenda/greli-grelo/", "k": [], "seances": [["2026-12-27", "", "", "2026-12-30"]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-plateau-dactu-linfo-version-stand-up", "t": "Plateau d'actu – L'info version stand-up", "lieu": "Marseille Comedy Club", "u": "https://sortiramarseille.fr/agenda/plateau-dactu-linfo-version-stand-up/", "k": [], "seances": [["2026-12-27", "", ""]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-le-gouter-a-histoires", "t": "Le goûter à histoires", "lieu": "Mucem", "u": "https://sortiramarseille.fr/agenda/le-gouter-a-histoires/", "k": [], "seances": [["2026-12-27", "", "", "2026-12-28"]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-k-pop-forever", "t": "K-Pop Forever !", "lieu": "Le Dôme", "u": "https://sortiramarseille.fr/agenda/k-pop-forever/", "k": [], "seances": [["2026-12-28", "", ""]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-lhomme-a-loreille-coupee", "t": "L'homme à l'oreille coupée", "lieu": "Théâtre Badaboum", "u": "https://sortiramarseille.fr/agenda/lhomme-a-loreille-coupee/", "k": [], "seances": [["2026-12-29", "", "", "2027-01-09"]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-atelier-ouvert-au-maaoa", "t": "Atelier ouvert au MAAOA !", "lieu": "Musée d'Arts Africains, Océaniens, Amérindiens", "u": "https://sortiramarseille.fr/agenda/atelier-ouvert-au-maaoa/", "k": [], "seances": [["2026-12-29", "", ""]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-recital-de-noel-par-le-pianiste-fabrice-", "t": "Récital de Noël par le pianiste Fabrice Eulry", "lieu": "Galerie Zemma", "u": "https://sortiramarseille.fr/agenda/recital-de-noel-par-le-pianiste-fabrice-eulry/", "k": [], "seances": [["2026-12-29", "", ""]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-vassilius-de-la-compagnie-la-naive", "t": "Vassilius de la compagnie La Naïve", "lieu": "Espace musical Hypérion", "u": "https://sortiramarseille.fr/agenda/vassilius-de-la-compagnie-la-naive/", "k": [], "seances": [["2026-12-30", "", ""]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-atelier-la-retouche-en-fete", "t": "Atelier « La retouche en fête ! »", "lieu": "Musée d'Histoire de Marseille", "u": "https://sortiramarseille.fr/agenda/atelier-la-retouche-en-fete/", "k": [], "seances": [["2026-12-30", "", ""]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-match-de-hockey-les-spartiates-vs-nice", "t": "Match de hockey : les Spartiates vs Nice", "lieu": "Palais Omnisports Marseille Grand Est", "u": "https://sortiramarseille.fr/agenda/match-de-hockey-les-spartiates-vs-nice/", "k": [], "seances": [["2026-12-30", "", ""]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-le-banquet-des-images", "t": "Le banquet des images", "lieu": "Mucem", "u": "https://sortiramarseille.fr/agenda/le-banquet-des-images/", "k": [], "seances": [["2026-12-30", "", "", "2026-12-31"]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-dame-nature-lumiere-dhiver", "t": "Dame Nature – Lumière d'hiver", "lieu": "Muséum d'Histoire Naturelle", "u": "https://sortiramarseille.fr/agenda/dame-nature-lumiere-dhiver/", "k": [], "seances": [["2026-12-30", "", "", "2026-12-31"]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-reveillon-au-divadlo-avec-kristof-et-lil", "t": "Réveillon au Divadlo avec Kristof et Liloo", "lieu": "Divadlo Théâtre", "u": "https://sortiramarseille.fr/agenda/reveillon-au-divadlo-avec-kristof-et-liloo/", "k": [], "seances": [["2026-12-31", "", ""]]},
+{"insee": "13055", "nom": "Marseille", "id": "mairie-13055-h-nouvel-an-cabaret-theatre-letoile-bleue", "t": "Nouvel An – Cabaret-Théâtre L'étoile bleue", "lieu": "Cabaret l'Etoile Bleue", "u": "https://sortiramarseille.fr/agenda/nouvel-an-cabaret-theatre-letoile-bleue/", "k": [], "seances": [["2026-12-31", "", ""]]}
 ]

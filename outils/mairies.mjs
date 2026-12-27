@@ -1348,11 +1348,13 @@ export function nomMairie(nom) {
 // car chaque sortie ne garde que six périodes (agendas.mjs) et les derniers jours d'une patinoire se perdaient.
 export function regrouper(seances) {
   const out = [], lendemain = j => new Date(Date.parse(`${j}T12:00:00Z`) + 86400000).toISOString().slice(0, 10);
-  for (const [j, st, et] of [...seances].sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]))) {
-    const avant = out.find(p => p.st === st && p.et === et && lendemain(p.e) === j);
+  // Une séance à quatre éléments (jour, heures, dernier jour) couvre une période entière : une exposition, une fête foraine
+  for (const [j, st, et, fin] of seances) if (fin) out.push({ s: j, e: fin, st, et, fige: true });
+  for (const [j, st, et] of seances.filter(x => !x[3]).sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]))) {
+    const avant = out.find(p => !p.fige && p.st === st && p.et === et && lendemain(p.e) === j);
     if (avant) avant.e = j; else out.push({ s: j, e: j, st, et });
   }
-  return out;
+  return out.map(({ fige, ...p }) => p);
 }
 
 // Une seule entrée au format de AGENDAS (agendas.mjs) pour toutes les mairies : chaque sortie garde le nom de SA mairie (champ s).
@@ -1391,7 +1393,7 @@ export const AGENDAS_MAIRIES = [{
       // Commune dont l'agenda n'est pas dans la liste : le programme donne son nom (jamais dans un essai limité à quelques mairies)
       const l = file.find(x => x.insee === g.insee && !x.cle) || (g.nom && file.length === LISTE.length ? { nom: g.nom } : null);
       if (!l) continue;
-      const p = regrouper(g.seances.filter(([j]) => j >= from && j <= to));
+      const p = regrouper(g.seances.filter(([j, , , fin]) => (fin || j) >= from && j <= to));
       if (!p.length) continue;
       try {
         const m = await commune(g.insee);
