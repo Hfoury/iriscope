@@ -818,7 +818,7 @@ export function periodeFr(texte, repere = '') {
 }
 // Les heures qui suivent une date : « de 09h00 à 11h00 », « 09h00 | 11h00 », « à 19h30 ». Deux séances (« à 14h et 16h ») ne sont pas devinées.
 function heuresApres(reste, plusieursJours = false) {
-  const r = reste.replace(/^[\s,;:.-]+/, '');
+  const r = reste.replace(/^[\s,;:./-]+/, '');
   let m = r.match(new RegExp(`^(?:de |entre )?${HM} ?(?:a|-|–|\\|) ?${HM}(?![0-9])`));
   if (m) { const st = hhmm(m[1], m[2]), et = hhmm(m[3], m[4]); return st === '00:00' && (!et || et === '00:00') ? { st: '', et: '' } : { st, et: et > st || (plusieursJours && et && et !== st) ? et : '' }; }
   m = r.match(new RegExp(`^(?:a |des |a partir de )?${HM}(?![0-9])(?! ?(?:et|,|/) ?\\d)`));
@@ -913,6 +913,9 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   // Séances écrites une par une (« Le 05/01/2027 de 17:00 à 19:00 », Lille) : plus précises que la période d'ensemble
   const seances = [...ent(zone.replace(/<br\s*\/?>/gi, ' ; ')).matchAll(/\ble (\d{2})\/(\d{2})\/(20\d{2}) de (\d{1,2})[:h](\d{2}) à (\d{1,2})[:h](\d{2})/gi)].map(m => ({ s: `${m[3]}-${m[2]}-${m[1]}`, e: `${m[3]}-${m[2]}-${m[1]}`, st: `${m[4].padStart(2, '0')}:${m[5]}`, et: `${m[6].padStart(2, '0')}:${m[7]}` })).filter(x => vraie(x.s));
   seances.forEach(ajoute);
+  // La liste des séances de la fiche, quand le site la nomme (Balaruc-les-Bains) : elle seule compte, les dates plus bas sont à d'autres sorties
+  if (!p.length) for (const b of blocs(zone, /(?:^|\s)calendar-items(?:$|\s)/)) for (const m of b.html.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)) ajoute(periodeFr(ent(m[1]), repere));
+  const nommees = p.length > 0 && !seances.length;
   // Deux dates pour les machines dans le bloc de dates (<time datetime="2026-12-12"> … <time datetime="2027-01-02">, La Teste-de-Buch)
   if (!p.length) for (const b of blocs(h.slice(Math.max(0, Math.min(T.i, d0) - 1500), fin), /(?:^|[\s_-])dates?(?:$|[\s_-])/i)) {
     const t = [...b.html.matchAll(/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/gi)].filter(m => vraie(m[1]));
@@ -947,7 +950,7 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   // mots (« Mardi 12 janvier, atelier collectif de 14 h à 16 h ») : elle n'est prise que si la ligne n'en porte qu'une.
   // Dans la colonne de côté, seuls les jours compris dans la période de la fiche sont ses séances : le tour de garde des pharmacies y est écrit comme des séances (Villefranche-de-Rouergue, 27 déc 2026)
   const cote = zone.search(/<aside\b|(?:id|class)="(?:[^"]* )?(?:sidebar|widget-area)[ "-]/i);
-  if (p.length) for (const m of zone.matchAll(/<li\b[^>]*>((?:[^<]|<\/?(?:strong|b|em|i|span)\b[^>]*>){6,160})<\/li>/gi)) {
+  if (p.length && !nommees) for (const m of zone.matchAll(/<li\b[^>]*>((?:[^<]|<\/?(?:strong|b|em|i|span)\b[^>]*>){6,160})<\/li>/gi)) {
     const tx = ent(m[1]).replace(/\s+/g, ' ').trim(); if (tx.length < 6 || tx.length > 90 || /pharmacie|de garde/i.test(tx)) continue;
     const jours = joursListe(tx, repere); if (jours.length) { jours.forEach(ajoute); continue; }
     const x = periodeFr(tx, repere); if (!x) continue;
@@ -1128,6 +1131,16 @@ export function lireFicheFamille(html, lien = '', repere = '') {
   if (!f.p.length) { if (ecrite) f.p = [ecrite]; }
   // La première date écrite sous le titre, gardée à part : elle sert si celle de la fiche se révèle être une date du site (datesRepetees)
   else if (ecrite && !f.p.some(x => x.s === ecrite.s && x.e === ecrite.e)) f.pres = ecrite;
+  // Le jour sans son heure, et le texte qui redit ce jour avec l'heure (« se tiendra le lundi 21 décembre à 18h30 », Peypin)
+  if (f.p.length === 1 && f.p[0].s === f.p[0].e && !f.p[0].st) {
+    const [, mm, jj] = f.p[0].s.split('-'), mois = Object.keys(MOIS).find(k => MOIS[k] === +mm), n = norm(texteFiche(h, f.titre)).replace(/[\s\u00a0]+/g, ' ');
+    const hs = [];
+    for (const m of n.matchAll(new RegExp(`\\b${+jj}(?:er)? ${mois}(?: \\d{4})?([^.\\d]{0,30}?)\\b((?:a|de|des|a partir de) \\d{1,2} ?(?:h|:).{0,30})`, 'g'))) {
+      if (/(?:jusqu|avant|inscri|reserv|limite|publi)[^.]{0,40}$/.test(n.slice(Math.max(0, m.index - 60), m.index)) || /(?:jusqu|inscri|ferm)/.test(m[1])) continue;
+      const x = heuresApres(m[2]); if (x.st) hs.push(x);
+    }
+    if (hs.length && new Set(hs.map(x => x.st)).size === 1) Object.assign(f.p[0], hs.find(x => x.et) || hs[0]);
+  }
   return f;
 }
 
