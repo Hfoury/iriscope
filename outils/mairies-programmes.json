@@ -5,13 +5,250 @@
     "t": "Quimper & Merveilles : projections sur la façade du musée des Beaux-Arts",
     "lieu": "Musée des Beaux-Arts, place Saint-Corentin",
     "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
-    "k": ["animations"],
+    "k": [
+      "animations"
+    ],
     "seances": [
-      ["2026-12-27", "21:30", "22:00"],
-      ["2026-12-28", "19:00", "21:00"],
-      ["2026-12-29", "19:00", "21:00"],
-      ["2026-12-30", "19:00", "21:00"],
-      ["2026-12-31", "19:00", "21:00"]
+      [
+        "2026-12-27",
+        "21:30",
+        "22:00"
+      ],
+      [
+        "2026-12-28",
+        "19:00",
+        "21:00"
+      ],
+      [
+        "2026-12-29",
+        "19:00",
+        "21:00"
+      ],
+      [
+        "2026-12-30",
+        "19:00",
+        "21:00"
+      ],
+      [
+        "2026-12-31",
+        "19:00",
+        "21:00"
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-station",
+    "t": "La Station, village hivernal : curling, baby-foot, simulateur de ski",
+    "lieu": "Esplanade François-Mitterrand",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-27",
+        "12:00",
+        "21:00"
+      ],
+      [
+        "2026-12-28",
+        "12:00",
+        "21:00"
+      ],
+      [
+        "2026-12-29",
+        "12:00",
+        "21:00"
+      ],
+      [
+        "2026-12-30",
+        "12:00",
+        "21:00"
+      ],
+      [
+        "2026-12-31",
+        "11:00",
+        "18:30"
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-village-noel",
+    "t": "Village de Noël de Quimper",
+    "lieu": "Place Terre-au-Duc",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-27",
+        "11:30",
+        "22:00"
+      ],
+      [
+        "2026-12-28",
+        "",
+        ""
+      ],
+      [
+        "2026-12-29",
+        "",
+        ""
+      ],
+      [
+        "2026-12-30",
+        "",
+        ""
+      ],
+      [
+        "2026-12-31",
+        "11:30",
+        ""
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-canopee",
+    "t": "Canopée, grande parade sur les quais",
+    "lieu": "Place Saint-Mathieu",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-27",
+        "17:30",
+        "19:00"
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-dj",
+    "t": "Soirée DJ set au village de Noël",
+    "lieu": "Place Terre-au-Duc",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-27",
+        "19:00",
+        "22:00"
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-corrida",
+    "t": "Corrida pédestre de Quimper (6 km et 9,2 km)",
+    "lieu": "Rue de Falkirk",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-27",
+        "19:15",
+        ""
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-bob",
+    "t": "Bob, la marionnette qui dessine (14 h, 15 h 30 et 17 h)",
+    "lieu": "Place Saint-Corentin",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-28",
+        "14:00",
+        ""
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-soul",
+    "t": "Seventies Soul Tribute au village de Noël",
+    "lieu": "Place Terre-au-Duc",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-29",
+        "17:00",
+        "19:00"
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-coquelicots",
+    "t": "Le chant des coquelicots, installation lumineuse et concerts",
+    "lieu": "Jardin du théâtre Max-Jacob",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-29",
+        "17:15",
+        "20:00"
+      ],
+      [
+        "2026-12-30",
+        "17:15",
+        "20:00"
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-apach",
+    "t": "Apach' l'homme-orchestre, déambulation musicale",
+    "lieu": "Centre-ville",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-30",
+        "14:00",
+        "18:00"
+      ]
+    ]
+  },
+  {
+    "insee": "29232",
+    "id": "mairie-29232-p52599-kalanna",
+    "t": "Fest-noz Kalanna",
+    "lieu": "Parc des expositions de Kerfeunteun",
+    "u": "https://www.quimper.bzh/actualite/52599/3-quimper-merveilles-du-4-decembre-2026-au-3-janvier-2027.htm",
+    "k": [
+      "animations"
+    ],
+    "seances": [
+      [
+        "2026-12-31",
+        "21:00",
+        ""
+      ]
     ]
   }
 ]
