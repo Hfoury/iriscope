@@ -13,7 +13,10 @@ import fs from 'node:fs';
 import { reperer, passe, robotsPermet, auRythme } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-export const ent = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
+// Lettres accentuées écrites en toutes lettres dans le code de la page (« Conf&eacute;rences »)
+const ACCENTS = { acute: '\u0301', grave: '\u0300', circ: '\u0302', uml: '\u0308', cedil: '\u0327', tilde: '\u0303' };
+export const ent = s => String(s || '').replace(/&([a-z])(acute|grave|circ|uml|cedil|tilde);/gi, (_, l, a) => (l + ACCENTS[a.toLowerCase()]).normalize('NFC')).replace(/&oelig;/g, 'œ').replace(/&OElig;/g, 'Œ')
+  .replace(/&laquo;/g, '«').replace(/&raquo;/g, '»').replace(/&euro;/g, '€').replace(/&hellip;/g, '…').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
   .replace(/&#8211;|&ndash;/g, '–').replace(/&#8217;|&rsquo;/g, '’').replace(/&#038;|&#38;|&amp;/g, '&').replace(/&quot;|&#8220;|&#8221;/g, '"')
   .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]{1,6});/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
   .replace(/[\uE000-\uF8FF]/g, ' ') // dessins d'une police d'icônes : rien à lire
@@ -40,6 +43,9 @@ export function horsSortie(titre, cats = []) {
   if (/reprise des? (?:concessions?|sepultures?|tombes?)|(?:concessions?|sepultures?|tombes?) (?:a|en) l?.?etat d.abandon|concessions? (?:funeraires?|du cimetiere)/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
   if (/^\W*(?:la |le |l.)?(?:bibliotheque|mediatheque|mairie|dechett?erie|agence postale|ludotheque)(?: municipale| communale)?\W*$/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  if (/\bgreves?\b(?! (?:du |de )?(?:pecheur|sable|plage))/.test(t) && /ecole|cantine|periscolaire|creche|transport|bus|service/.test(t) || /\bconseils? (?:de quartiers?|communautaires?|citoyens?|syndical)\b/.test(t)) return 'vie municipale';
+  // Un titre qui n'en est pas un : l'intitulé de la rubrique ou la date toute seule
+  if (/^\W*(?:l.)?(?:agenda|evenements?|manifestations?|actualites?|calendrier|programme)(?: (?:de la ville|municipal|culturel|des (?:manifestations|evenements)))?\W*$/.test(t) || /^\W*(?:(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) )?\d{1,2}(?:er)? (?:janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)(?: \d{4})?(?:\W+\d{1,2} ?[h:] ?\d{0,2})?\W*$/.test(t)) return 'titre vide (rubrique ou date seule)';
   // Exemples livrés avec une extension d'agenda et jamais effacés (« Daily each 3 days », « Yearly on August 20th and 21st »)
   if (/^(?:daily each|weekly on|monthly on|yearly on|every (?:day|week|month|year)|one day event|multiple days? event|hello world)\b/.test(t)) return 'exemple laissé par le logiciel du site';
   // « Plats à emporter pour les fêtes », huîtres vendues par le club : on passe chercher une commande, ce n'est pas une sortie.
@@ -102,6 +108,14 @@ export async function permis(url, lireFichier = fichierRobots) {
   return texte === null ? { ok: false, regle: 'fichier robots.txt injoignable', delai: 0 } : robotsPermet(texte, u.pathname + u.search);
 }
 
+// Le texte d'une page dans SON alphabet : les vieux sites écrivent en iso-8859-1, annoncé dans l'en-tête ou au début de la page
+export async function texte(r) {
+  const o = new Uint8Array(await r.arrayBuffer()), debut = new TextDecoder('latin1').decode(o.subarray(0, 2048));
+  const nom = ((r.headers.get('content-type') || '').match(/charset=["']?([\w-]+)/i) || debut.match(/<meta[^>]+charset=["']?([\w-]+)/i) || debut.match(/^<\?xml[^>]+encoding=["']([\w-]+)/i) || [])[1] || 'utf-8';
+  const lu = c => { try { return new TextDecoder(c).decode(o); } catch { return null; } };
+  const t = lu('utf-8');
+  return /^utf-?8$/i.test(nom) || !t.includes('\ufffd') ? t : lu(nom) || t;
+}
 async function page(url) {
   const r = await permis(url);
   if (!r.ok) { const e = new Error(`fermé aux robots (${r.regle})`); e.robots = true; throw e; }
@@ -113,7 +127,7 @@ async function page(url) {
   let cause = '';
   for (let k = 0; k < 3; k++) {
     await auRythme(url); // un hébergeur sensible ne reçoit qu'une lecture à la fois (politesse.mjs)
-    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return ''; if (r.ok) return await r.text(); cause = String(r.status); } catch (e) { cause = String((e.cause && e.cause.code) || e.name || 'sans réponse'); }
+    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }); if (r.status === 404) return ''; if (r.ok) return await texte(r); cause = String(r.status); } catch (e) { cause = String((e.cause && e.cause.code) || e.name || 'sans réponse'); }
     await sleep(3000 * (k + 1));
   }
   throw new Error(`flux illisible (${cause}) ${url}`);
@@ -506,7 +520,13 @@ export function reprendreSecours(cle, jour) {
 // Ce qu'on garde pour la nuit suivante : les fiches des sorties encore à venir ou finies depuis moins d'une semaine.
 export function fichesAGarder(today) {
   const limite = new Date(Date.parse(`${today}T12:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
-  return Object.fromEntries(Object.entries(FICHES.lues).filter(([, f]) => (f.fin || f.vu || today) >= limite));
+  // Fiches libres finies ou sans date : gardées trois semaines, en deux mots, pour ne pas les relire chaque nuit
+  const souvenir = new Date(Date.parse(`${today}T12:00:00Z`) - 22 * 86400000).toISOString().slice(0, 10), garde = {};
+  for (const [k, f] of Object.entries(FICHES.lues)) {
+    if (/^(?:\d\w{4}|epci-[\w-]+)-f/.test(k) && Array.isArray(f.p) && f.p.every(x => x.e < today)) { if ((f.vu || '') >= souvenir) garde[k] = { titre: f.titre, p: f.p.slice(-1), vu: f.vu }; }
+    else if ((f.fin || f.vu || today) >= limite) garde[k] = f;
+  }
+  return garde;
 }
 
 // Carte(s) de la liste + fiche (ou rien, quand elle n'a pas encore été lue) → sortie, ou { motif } quand on l'écarte. Une seule
@@ -590,6 +610,7 @@ export function liensFamille(html, base, famille) {
 export async function lireFiches(m, from, to, lirePage = page) {
   const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set();
   const j2 = d => encodeURIComponent(jjmmaaaa(d)), vieux = new Date(Date.parse(`${from}T12:00:00Z`) - 3 * 86400000).toISOString().slice(0, 10);
+  const tresVieux = new Date(Date.parse(`${from}T12:00:00Z`) - 21 * 86400000).toISOString().slice(0, 10);
   let url = m.filtre ? `${m.agenda}${m.agenda.includes('?') ? '&' : '?'}${m.filtre.replace('{d}', j2(from)).replace('{f}', j2(to))}` : m.agenda;
   // Une intercommunalité a plus de sorties qu'une commune : son plafond est plus haut, elle reste lue en moins de trois minutes
   const plafond = m.territoire ? 150 : 60, pagesMax = m.territoire ? 40 : 15, perdus = [], prefixe = `${m.cle || m.insee}-f`;
@@ -608,6 +629,9 @@ export async function lireFiches(m, from, to, lirePage = page) {
       }
       ici = { ...m, ...ou };
     }
+    // « Danses métisses 2023 » : la fiche d'une édition passée, dont la date a été mal comprise
+    const ans = m.liens ? (f.titre.match(/\b20[12]\d\b/g) || []) : [];
+    if (ans.length && ans.every(a => +a < +from.slice(0, 4))) { non('édition passée'); return false; }
     const r = enSortieFiche(ici, { num, titre: f.titre, lien, ps: f.p, cp: '' }, f, from, to, 'f');
     if (r.ev) events.push(r.ev); else non(r.motif);
     return f.p.every(x => x.s > to);
@@ -624,7 +648,9 @@ export async function lireFiches(m, from, to, lirePage = page) {
       if (!a.lien.startsWith(new URL(m.agenda).origin)) { non('lien hors du site'); continue; }
       const cle = prefixe + a.num;
       let f = FICHES.lues[cle];
-      if ((!f || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < plafond) {
+      // Une fiche finie ou sans date ne se relit que toutes les trois semaines : les vieux agendas gardent des centaines de fiches passées
+      const morte = f && (!f.p.length || f.p.every(x => x.e < from));
+      if ((!f || (f.vu || '') < (morte ? tresVieux : vieux)) && FICHES.reste > 0 && lues < plafond) {
         await sleep(1000); FICHES.reste--; lues++;
         try { const x = (m.liens ? lireFicheFamille : lireFicheLibre)(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: a.lien.split('?')[0] }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
