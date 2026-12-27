@@ -62,6 +62,7 @@ jobs:
           # Essai « 3 » : comme l'essai 1, sans le plafond commun des pages de sortie lues par passage (pour voir un site neuf entier)
           FICHES_MAX: ${{ inputs.essai == '3' && '8000' || '' }}
         run: |
+          if [ "$OUTIL" = "diag-programmes.mjs" ]; then sudo apt-get install -y -qq poppler-utils > /dev/null; fi
           if [ -n "$OUTIL" ]; then node "outils/$OUTIL"
           elif [ "${{ inputs.essai }}" = "1" ] || [ "${{ inputs.essai }}" = "2" ] || [ "${{ inputs.essai }}" = "3" ]; then node outils/essai-mairies.mjs
           else node outils/diag-agendas-mairies.mjs; fi
