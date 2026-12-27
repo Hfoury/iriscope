@@ -125,27 +125,27 @@ function periodsFrom(pairs, from, to) {
   return out.sort((p, q) => `${p.s}${p.st}`.localeCompare(`${q.s}${q.st}`)).slice(0, 6);
 }
 const parseJson = v => { if (Array.isArray(v)) return v; try { return JSON.parse(v); } catch (e) { return []; } };
+// Même format partout où un portail ouvert republie ses agendas OpenAgenda (national, Bordeaux Métropole) : une seule lecture.
+async function lireOpenAgenda(hote, jeu, from, to) {
+  const sel = 'uid,title_fr,description_fr,firstdate_begin,lastdate_end,timings,location_coordinates,location_name,location_address,location_city,location_postalcode,keywords_fr,conditions_fr,canonicalurl';
+  const where = `lastdate_end >= date'${from}' AND firstdate_begin <= date'${to}' AND location_countrycode = 'FR'`;
+  let rows;
+  try { rows = await ods(hote, jeu, where, sel); }
+  catch (e) { rows = await ods(hote, jeu, where); }
+  return rows.map(r => {
+    const g = geoOf({ c: r.location_coordinates }); const t = ent(r.title_fr);
+    if (!g || !t || JUNK.test(`${t} ${[].concat(r.keywords_fr || []).join(' ')}`)) return null;
+    const tm = parseJson(r.timings).map(x => [x.begin || x.start, x.end]);
+    const p = periodsFrom(tm.length ? tm : [[r.firstdate_begin, r.lastdate_end]], from, to);
+    if (!p.length) return null;
+    const free = /gratuit|libre|free/i.test(r.conditions_fr || '');
+    return { id: `oa-${r.uid || t}`, t: t.slice(0, 140), ...g, c: ent(r.location_city), a: ent(r.location_name || r.location_address).slice(0, 80), cp: cpOf(r.location_postalcode),
+      p, d: couper(ent(r.description_fr)), k: [...list(r.keywords_fr), ...(free ? ['gratuit'] : [])].slice(0, 8), u: r.canonicalurl || '' };
+  });
+}
 AGENDAS.push(
-  {
-    id: 'oa', s: 'OpenAgenda (agendas publics ouverts)',
-    async lire(from, to) {
-      const sel = 'uid,title_fr,description_fr,firstdate_begin,lastdate_end,timings,location_coordinates,location_name,location_address,location_city,location_postalcode,keywords_fr,conditions_fr,canonicalurl';
-      const where = `lastdate_end >= date'${from}' AND firstdate_begin <= date'${to}' AND location_countrycode = 'FR'`;
-      let rows;
-      try { rows = await ods('public.opendatasoft.com', 'evenements-publics-openagenda', where, sel); }
-      catch (e) { rows = await ods('public.opendatasoft.com', 'evenements-publics-openagenda', where); }
-      return rows.map(r => {
-        const g = geoOf({ c: r.location_coordinates }); const t = ent(r.title_fr);
-        if (!g || !t || JUNK.test(`${t} ${[].concat(r.keywords_fr || []).join(' ')}`)) return null;
-        const tm = parseJson(r.timings).map(x => [x.begin || x.start, x.end]);
-        const p = periodsFrom(tm.length ? tm : [[r.firstdate_begin, r.lastdate_end]], from, to);
-        if (!p.length) return null;
-        const free = /gratuit|libre|free/i.test(r.conditions_fr || '');
-        return { id: `oa-${r.uid || t}`, t: t.slice(0, 140), ...g, c: ent(r.location_city), a: ent(r.location_name || r.location_address).slice(0, 80), cp: cpOf(r.location_postalcode),
-          p, d: couper(ent(r.description_fr)), k: [...list(r.keywords_fr), ...(free ? ['gratuit'] : [])].slice(0, 8), u: r.canonicalurl || '' };
-      });
-    },
-  },
+  { id: 'oa', s: 'OpenAgenda (agendas publics ouverts)', lire: (from, to) => lireOpenAgenda('public.opendatasoft.com', 'evenements-publics-openagenda', from, to) },
+  { id: 'bordeaux', s: 'Bordeaux Métropole (Licence Ouverte)', lire: (from, to) => lireOpenAgenda('datahub.bordeaux-metropole.fr', 'met_agenda', from, to) },
   {
     id: 'paris', s: 'Que faire à Paris (Ville de Paris, ODbL)',
     async lire(from, to) {
