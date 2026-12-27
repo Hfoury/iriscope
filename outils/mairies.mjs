@@ -917,10 +917,13 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   }
   // « Les autres rendez-vous », ou les séances écrites en liste (« <strong>Vendredi 15 janvier à 20 h</strong> »). L'heure peut suivre quelques
   // mots (« Mardi 12 janvier, atelier collectif de 14 h à 16 h ») : elle n'est prise que si la ligne n'en porte qu'une.
+  // Dans la colonne de côté, seuls les jours compris dans la période de la fiche sont ses séances : le tour de garde des pharmacies y est écrit comme des séances (Villefranche-de-Rouergue, 27 déc 2026)
+  const cote = zone.search(/<aside\b|(?:id|class)="(?:[^"]* )?(?:sidebar|widget-area)[ "-]/i);
   if (p.length) for (const m of zone.matchAll(/<li\b[^>]*>((?:[^<]|<\/?(?:strong|b|em|i|span)\b[^>]*>){6,160})<\/li>/gi)) {
-    const tx = ent(m[1]).replace(/\s+/g, ' ').trim(); if (tx.length < 6 || tx.length > 90) continue;
+    const tx = ent(m[1]).replace(/\s+/g, ' ').trim(); if (tx.length < 6 || tx.length > 90 || /pharmacie|de garde/i.test(tx)) continue;
     const jours = joursListe(tx, repere); if (jours.length) { jours.forEach(ajoute); continue; }
     const x = periodeFr(tx, repere); if (!x) continue;
+    if (cote > 400 && m.index > cote && !(x.s === x.e && p.some(y => y.s <= x.s && y.e >= x.e))) continue;
     if (x.e > x.s && !p.some(y => y.s <= x.e && y.e >= x.s)) continue; // une autre période, sans rapport : fermetures écrites dans la colonne (Villefranche-de-Rouergue)
     if (!x.st && x.s === x.e) {
       const hs = [...norm(tx).matchAll(/\b(?:de |a )?(\d{1,2}) ?h ?(\d{2})?(?: ?(?:a|-) ?(\d{1,2}) ?h ?(\d{2})?)?(?![a-z0-9])/g)].filter(k => +k[1] < 24);
@@ -928,7 +931,7 @@ export function lireFicheLibre(html, lien = '', repere = '') {
     }
     ajoute(x);
   }
-  if (p.length) for (const m of zone.matchAll(/<p\b[^>]*>([\s\S]{10,240}?)<\/p>/gi)) joursListe(ent(m[1]), repere).forEach(ajoute); // la même suite de jours, dans un paragraphe
+  if (p.length) for (const m of zone.matchAll(/<p\b[^>]*>([\s\S]{10,240}?)<\/p>/gi)) if (!(cote > 400 && m.index > cote)) joursListe(ent(m[1]), repere).forEach(ajoute); // la même suite de jours, dans un paragraphe
   // Un jour déjà donné avec son heure n'est pas redit sans heure
   for (let i = p.length - 1; i >= 0; i--) if (!p[i].st && p[i].s === p[i].e && p.some(y => y !== p[i] && y.st && y.s === p[i].s)) p.splice(i, 1);
   // Une période et « tous les dimanches de 9h45 à 12h » : un jour par semaine, pas tous les jours. Avec une exception écrite (« sauf
