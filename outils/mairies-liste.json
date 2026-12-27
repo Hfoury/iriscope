@@ -20517,22 +20517,6 @@
 "liens": "/sortir/"
 },
 {
-"insee": "69290",
-"nom": "Saint-Priest",
-"site": "https://www.ville-saint-priest.fr",
-"forme": "fiches",
-"agenda": "https://ville-saint-priest.fr/agenda/",
-"liens": "/sortir/"
-},
-{
-"insee": "94019",
-"nom": "Chennevières-sur-Marne",
-"site": "https://www.chennevieres.com",
-"forme": "fiches",
-"agenda": "https://www.chennevieres.com/outils/agenda/",
-"liens": "/outils/agenda/"
-},
-{
 "insee": "84129",
 "nom": "Sorgues",
 "site": "http://www.sorgues.fr",
@@ -20547,14 +20531,6 @@
 "forme": "fiches",
 "agenda": "https://www.saint-maur.com/evenements",
 "liens": "/evenements/evenement/"
-},
-{
-"insee": "06085",
-"nom": "Mougins",
-"site": "https://mougins.fr",
-"forme": "fiches",
-"agenda": "https://mougins.fr/sortir/agenda/",
-"liens": "/sortir/"
 },
 {
 "insee": "83062",
@@ -20662,15 +20638,6 @@
 "liens": "/a-la-une/une/"
 },
 {
-"insee": "78124",
-"nom": "Carrières-sur-Seine",
-"site": "http://www.carrieres-sur-seine.fr",
-"forme": "fiches",
-"agenda": "https://carrieres-sur-seine.fr/sport-et-culture/agenda",
-"liens": "/culture-et-sport/agenda/",
-"page0": true
-},
-{
 "insee": "84087",
 "nom": "Orange",
 "site": "https://www.ville-orange.fr",
@@ -20709,15 +20676,6 @@
 "forme": "fiches",
 "agenda": "https://www.ville-leblanc.fr/agenda",
 "liens": "/agenda/"
-},
-{
-"insee": "95183",
-"nom": "Courdimanche",
-"site": "https://ville-courdimanche.fr",
-"forme": "fiches",
-"agenda": "https://ville-courdimanche.fr/agenda",
-"liens": "/agenda/",
-"page0": true
 },
 {
 "insee": "13104",
@@ -20782,14 +20740,6 @@
 "forme": "fiches",
 "agenda": "https://www.pfastatt.fr/au-quotidien/au-quotidien/agenda",
 "liens": "/au-quotidien/au-quotidien/agenda/item/"
-},
-{
-"insee": "73087",
-"nom": "Cognin",
-"site": "https://www.cognin.fr",
-"forme": "fiches",
-"agenda": "https://www.cognin.fr/tous-les-evenements",
-"liens": "/tous-les-evenements/"
 },
 {
 "insee": "10268",
@@ -20873,15 +20823,6 @@
 "liens": "/9-9/tout-l-agenda/fiche/"
 },
 {
-"insee": "45169",
-"nom": "Ingré",
-"site": "https://www.ingre.fr",
-"forme": "fiches",
-"agenda": "https://www.ingre.fr/agenda",
-"liens": "/agenda/",
-"page0": true
-},
-{
 "insee": "28229",
 "nom": "Mainvilliers",
 "site": "https://www.ville-mainvilliers.fr",
@@ -20929,14 +20870,6 @@
 "agenda": "https://www.ville-revin.fr/evenements",
 "liens": "/evenements/",
 "page0": true
-},
-{
-"insee": "73222",
-"nom": "Saint-Alban-Leysse",
-"site": "https://www.saintalbanleysse.fr",
-"forme": "fiches",
-"agenda": "https://www.saintalbanleysse.fr/tous-les-evenements",
-"liens": "/tous-les-evenements/"
 },
 {
 "insee": "76216",
@@ -21196,14 +21129,6 @@
 "liens": "/agenda/"
 },
 {
-"insee": "23096",
-"nom": "Guéret",
-"site": "https://www.ville-gueret.fr",
-"forme": "fiches",
-"agenda": "https://www.ville-gueret.fr/point-d-interet/service-sports-et-manifestation/",
-"liens": "/pratique/associations-et-manifestations/"
-},
-{
 "insee": "44029",
 "nom": "Divatte-sur-Loire",
 "site": "https://www.divattesurloire.fr",
@@ -21258,14 +21183,6 @@
 "forme": "fiches",
 "agenda": "https://www.noyant-villages.fr/systeme/agenda/",
 "liens": "/agenda/"
-},
-{
-"insee": "76484",
-"nom": "Oissel-sur-Seine",
-"site": "https://www.ville-oissel.fr",
-"forme": "fiches",
-"agenda": "https://www.ville-oissel.fr/sortir-bouger/agenda/",
-"liens": "/sortir-bouger/culture/"
 },
 {
 "insee": "95352",
@@ -21373,28 +21290,12 @@
 "liens": "/agenda/"
 },
 {
-"insee": "49063",
-"nom": "Chalonnes-sur-Loire",
-"site": "https://www.chalonnes-sur-loire.fr",
-"forme": "fiches",
-"agenda": "https://www.chalonnes-sur-loire.fr/agenda/",
-"liens": "/sports-loisirs/associations/planning-des-manifestations/"
-},
-{
 "insee": "54439",
 "nom": "Pulnoy",
 "site": "https://www.pulnoy.fr",
 "forme": "fiches",
 "agenda": "https://www.pulnoy.fr/agenda/",
 "liens": "/events/"
-},
-{
-"insee": "73029",
-"nom": "Barberaz",
-"site": "https://www.barberaz.fr",
-"forme": "fiches",
-"agenda": "https://www.barberaz.fr/tous-les-evenements",
-"liens": "/tous-les-evenements/"
 },
 {
 "insee": "44041",

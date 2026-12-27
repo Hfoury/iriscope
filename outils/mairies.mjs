@@ -43,6 +43,8 @@ export function horsSortie(titre, cats = []) {
   if (/reprise des? (?:concessions?|sepultures?|tombes?)|(?:concessions?|sepultures?|tombes?) (?:a|en) l?.?etat d.abandon|concessions? (?:funeraires?|du cimetiere)/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
   if (/^\W*(?:la |le |l.)?(?:bibliotheque|mediatheque|mairie|dechett?erie|agence postale|ludotheque)(?: municipale| communale)?\W*$/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  // Le nom d'une rubrique ou d'un mois pris pour une sortie (« Janvier », « Ce mois », « Navigation principale »)
+  if (/^\W*(?:janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre|ce mois(?:-ci)?|cette semaine|a ne pas manquer|navigation(?: principale)?|billetterie|culture|sport|sorties|saison culturelle|l.agenda (?:de |d.)\w+)(?: 20\d\d)?\W*$/.test(t)) return 'titre de rubrique';
   if (/\belus? (?:a|vont a) votre rencontre|\bpremiere pierre\b|\bpasseport pour l.emploi\b/.test(t)) return 'vie municipale';
   if (/\bgreves?\b(?! (?:du |de )?(?:pecheur|sable|plage))/.test(t) && /ecole|cantine|periscolaire|creche|transport|bus|service/.test(t) || /\bconseils? (?:de quartiers?|communautaires?|citoyens?|syndical)\b/.test(t)) return 'vie municipale';
   // Un titre qui n'en est pas un : l'intitulé de la rubrique ou la date toute seule
@@ -1310,7 +1312,9 @@ export function lireListeAlphamosa(html, base, repere = '') {
     const l = b.match(/<h1 class="contenu-title">\s*<a href="([^"]*[?&]s_ev_id=(\d+)[^"]*)"[^>]*>([\s\S]*?)<\/a>/), q = b.match(/<div class="contenu-date">([\s\S]*?)<\/div>/);
     if (!l || !q) continue;
     const p = periodeFr(net(q[1]), repere), lieu = net((b.match(/<div class="contenu-lieu">([\s\S]*?)<\/div>/) || [])[1] || '');
-    out.push({ num: l[2], titre: net(l[3]), lien: new URL(l[1].replace(/&amp;/g, '&'), base).href, lieu, ps: p ? [p] : [] });
+    // La liste coupe les titres longs (« Venez jouer aux jeux de ... ») : le titre entier est dans le lien ; à défaut, on retire les points
+    const entier = net((l[0].match(/ title="([^"]*)"/) || [])[1] || ''), court = net(l[3]), titre = (/(?:\.\.\.|…)$/.test(court) && entier.length >= court.length - 3 ? entier : court).replace(/\s*(?:\.\.\.|…)$/, '');
+    out.push({ num: l[2], titre, lien: new URL(l[1].replace(/&amp;/g, '&'), base).href, lieu, ps: p ? [p] : [] });
   }
   return out;
 }
