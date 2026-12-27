@@ -31,7 +31,7 @@ const HORS = /conseils? municipa|permanence|r[ée]unions? publiques?|r[ée]union
 // Vie pratique : utile aux habitants, mais ce n'est pas une sortie. Essai du 26 déc 2026 sur 324 agendas de mairies : collecte des
 // sapins, coupure de courant, fermeture de la mairie, recensement, architecte conseil, bus France services, assemblées générales,
 // battues. Motifs lus sur le titre sans accents ni capitales.
-const PRATIQUE = /\bcollectes?\b|\bramassage|\bencombrants?\b|depot des? sapins?|\bbroyage|coupures? (?:de |d.)(?:courant|electricite|eau|gaz)|ferm\w*tures? (?:de |du |des |d.|exceptionnel|estival|annuel|hivernal|(?:la |le |l.)?(?:mediatheque|bibliotheque|mairie|agence postale|poste|decheterie|dechetterie|piscine|secretariat|accueil|creche|ludotheque))|^\W*horaires?\b|horaires? d.ouverture|\brecensement|architecte.conseil|\bconciliateur|france services|\bpmi\b|assemblees? generales?|\bbattues?\b|elections? (?:municipales?|presidentielles?|legislatives?|europeennes?|departementales?|regionales?)|bureaux? de vote|listes? electorales?|route barree|circulation (?:alternee|interdite)|stationnement interdit|^\W*travaux\b|travaux (?:de |d.)(?:voirie|assainissement|refection|renovation|reseaux?)|\bdechett?erie|ordures menageres|\bbalayage|\bderatisation|releves? des? compteurs|rencontres? (?:avec les |des |)elus/;
+const PRATIQUE = /\bcollectes?\b|\bramassage|\bencombrants?\b|depot des? sapins?|\bbroyage|coupures? (?:de |d.)(?:courant|electricite|eau|gaz)|ferm\w*tures? (?:de |du |des |d.|exceptionnel|estival|annuel|hivernal|(?:la |le |l.)?(?:mediatheque|bibliotheque|mairie|agence postale|poste|decheterie|dechetterie|piscine|secretariat|accueil|creche|ludotheque))|^\W*horaires?\b|horaires? d.ouverture|\brecensement|architecte.conseil|\bconciliateur|france services|\bpmi\b|assemblees? generales?|\bbattues?\b|elections? (?:municipales?|presidentielles?|legislatives?|europeennes?|departementales?|regionales?)|bureaux? de vote|listes? electorales?|route barree|circulation (?:alternee|interdite)|stationnement interdit|^\W*travaux\b|travaux (?:de |d.)(?:voirie|assainissement|refection|renovation|reseaux?)|\bdechett?erie|ordures menageres|\bbalayage|\bderatisation|releves? des? compteurs|rencontres? (?:avec les |des |)elus|infos?(?:rmations?)? riverains?|(?:mediatheque|bibliotheque|mairie|piscine)\W+horaires?\b/;
 // Une sortie annulée ou reportée n'est pas annoncée : on n'envoie personne devant une porte close.
 const ANNULEE = /\bannul(?:ee?s?|ation)\b|\breportee?s?\b/;
 // Une seule règle pour tous les lecteurs : le motif d'écart d'un titre (et de ses catégories), ou '' quand rien ne s'y oppose.
@@ -664,6 +664,8 @@ export async function lireFiches(m, from, to, lirePage = page) {
     // « Danses métisses 2023 » : la fiche d'une édition passée, dont la date a été mal comprise
     const ans = m.liens ? (f.titre.match(/\b20[12]\d\b/g) || []) : [];
     if (ans.length && ans.every(a => +a < +from.slice(0, 4))) { non('édition passée'); return false; }
+    // Ouvert depuis des années et pour des années (« Musée d'histoire de Lyon », 2023 à 2030) : un lieu, pas une sortie
+    if (f.p.length && f.p.every(x => Date.parse(x.e) - Date.parse(x.s) > 3 * 366 * 86400000)) { non('lieu ouvert toute l’année'); return false; }
     const r = enSortieFiche(ici, { num, titre: f.titre, lien, ps: f.p, cp: '' }, f, from, to, 'f');
     if (r.ev) events.push(r.ev); else non(r.motif);
     return f.p.every(x => x.s > to);
@@ -1031,7 +1033,7 @@ export function lireFicheLibre(html, lien = '', repere = '') {
 // de gabarit connu. TITRE : celui qui reprend l'adresse de la fiche, sinon le titre donné aux réseaux (og:title). LIEU : les intitulés
 // de rubrique (« Localisation : », « Coordonnées »…) n'en sont pas. DATE : sans bloc « date », la première date écrite sous le titre,
 // sauf une date de publication.
-const INTITULE = /^(?:localisation|localiser|coordonn[ée]es|[çc]a se passe ici|infos?(?:rmations?)?(?: pratiques)?|contacts?|horaires?|dates?|tarifs?|public|lieux?|adresse|o[uù] ?\??|plan|carte|itin[ée]raire|voir (?:le|la|sur).*|partager.*|[âa]ge ?:.*)\s*:?$/i;
+const INTITULE = /^(?:filtrer .*|localisation|localiser|coordonn[ée]es|[çc]a se passe ici|infos?(?:rmations?)?(?: pratiques)?|contacts?|horaires?|dates?|tarifs?|public|lieux?|adresse|o[uù] ?\??|plan|carte|itin[ée]raire|voir (?:le|la|sur).*|partager.*|[âa]ge ?:.*)\s*:?$/i;
 export function texteFiche(html, titre) {
   const h = String(html).replace(/<(script|style|svg|noscript|nav|header|form)\b[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, ' '), l = lignesDe(h.replace(/<\/(?:span|time|strong|section|ul)>/gi, ' $&'));
   const t = norm(titre || ''), i = t ? l.findIndex((x, n) => n > 0 && norm(x).startsWith(t.slice(0, 40))) : -1, pied = l.findIndex((x, n) => n > Math.max(i, 0) && /^(?:[àa] lire aussi|voir aussi|autres? (?:[ée]v[ée]nements?|dates?)|vous aimerez|[ée]v[ée]nements? (?:similaires|suivants?)|retour)/i.test(x));
@@ -1119,7 +1121,16 @@ export function dateDeCarte(h, pos, autres, repere) {
 export function lireFicheFamille(html, lien = '', repere = '', carte = null) {
   if (/class="daysD"/.test(String(html)) && /class="showtheme"/.test(String(html))) return lireFicheScenes(String(html), repere);
   if (/class="bloc-sit\b/.test(String(html)) && /class="sit-title"/.test(String(html))) return lireFicheSit(html);
-  const h = String(html), f = lireFicheLibre(h, lien, repere);
+  // Drupal écrit « T12:00:00Z » quand le champ ne contient qu'un jour (théâtre de Caen) : ce midi n'est pas une heure de sortie.
+  // Le nom de la mairie, en grand titre dans le bloc de contact (« nom-ville », Saffré, Quiberon), n'est pas celui de la sortie.
+  const h = String(html).replace(/(datetime="\d{4}-\d{2}-\d{2})T12:00:00Z"/g, '$1"').replace(/<h1 class="nom-ville"[^>]*>[\s\S]*?<\/h1>/gi, ' '), f = lireFicheLibre(h, lien, repere);
+  // Events Manager (Le Rize, Villeurbanne) : la page contient aussi tout le calendrier du mois ; la donnée qui porte l'adresse de la fiche est la sienne
+  if (/class="[^"]*\bem-event\b/.test(h)) {
+    const i = h.indexOf(`"@id":"${String(lien).split('?')[0]}#event"`), bout = i < 0 ? '' : h.slice(i, i + 6000);
+    const [d, fin] = ['startDate', 'endDate'].map(k => (bout.match(new RegExp(`"${k}":"(\\d{4}-\\d{2}-\\d{2})(?:T(\\d{2}:\\d{2}))?`)) || []).slice(1));
+    // Début et fin à la même minute : le logiciel n'a pas reçu d'heure (expositions « 9 h à 9 h »)
+    if (d && d[0] && vraie(d[0])) { const e = fin && fin[0] >= d[0] ? fin[0] : d[0], h0 = d[1] && d[1] !== '00:00' && !(fin && fin[0] === d[0] && fin[1] === d[1]) ? d[1] : ''; f.p = [{ s: d[0], e, st: h0, et: h0 && fin && e === d[0] && fin[1] > h0 ? fin[1] : '' }]; }
+  }
   const mots = x => norm(ent(x)).replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w.length > 2), adr = new Set(mots(decodeURIComponent(String(lien).split('?')[0].replace(/\/$/, '').split('/').pop())));
   const part = x => { const w = mots(x); return w.length ? w.filter(k => adr.has(k)).length / w.length : 0; };
   if (part(f.titre) < 0.5 || /\{ ?\{/.test(f.titre)) {
@@ -1138,11 +1149,19 @@ export function lireFicheFamille(html, lien = '', repere = '', carte = null) {
   for (const x of f.p) if (x.st && x.st <= '01:00' && x.et >= '23:50') { x.st = ''; x.et = ''; }
   for (const x of f.p) if (x.st >= '23:58') { x.st = ''; x.et = ''; } // minuit moins une : « jusqu'au bout de la journée », pas une heure de début
   for (const k of ['lieu', 'adresse', 'commune']) { f[k] = ent(f[k] || ''); if (INTITULE.test(f[k]) || /^<|^https?:/.test(f[k])) f[k] = ''; }
+  // Angers : la date est dans le titre de la page (« Elodie Verdier : Origine - 23.06.2026 jusqu'au 03.01.2027 : Angers.fr »)
+  const enTete = ent((h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').match(/ - (\d{2})\.(\d{2})\.(20\d{2})(?: jusqu.au (\d{2})\.(\d{2})\.(20\d{2}))? : /);
+  if (!f.p.length && enTete) { const [, a, b, c, d, e, g] = enTete, s = `${c}-${b}-${a}`, x = d ? `${g}-${e}-${d}` : s; if (vraie(s) && vraie(x) && x >= s) f.p = [{ s, e: x, st: '', et: '' }]; }
   const ecrite = dateDuTexte(h, f.titre, repere);
   if (!f.p.length) { if (ecrite) f.p = [ecrite]; }
   // La première date écrite sous le titre, gardée à part : elle sert si celle de la fiche se révèle être une date du site (datesRepetees)
   else if (ecrite && !f.p.some(x => x.s === ecrite.s && x.e === ecrite.e)) f.pres = ecrite;
   if (f.p.length === 1) heureDuTexte(f.p[0], h, f.titre);
+  // L'heure écrite juste après le jour pour machines (« <time datetime="2027-01-12">mar 12/01/2027</time> - 20h00 », théâtre de Caen)
+  if (f.p.length === 1 && f.p[0].s === f.p[0].e && !f.p[0].st) {
+    const m = h.match(new RegExp(`datetime="${f.p[0].s}"[^>]*>[^<]*</time>((?:\\s|<[^>]*>|[-–|,à])*)(\\d{1,2} ?h ?(?:\\d{2})?)(?!\\w)`, 'i'));
+    if (m) { const [a, b] = m[2].split(/ ?h ?/i); if (+a < 24) f.p[0].st = `${a.padStart(2, '0')}:${b || '00'}`; }
+  }
   // La date écrite sur la carte de la liste, avec l'heure que la fiche donne pour ce jour : elle passe avant celle du texte
   if (carte && !f.p.some(x => x.s === carte.s)) f.pres = f.pres && f.pres.s === carte.s && f.pres.st ? f.pres : { ...carte };
   if (f.pres) heureDuTexte(f.pres, h, f.titre);

@@ -21783,16 +21783,6 @@
 "source": "Le Rize, Ville de Villeurbanne"
 },
 {
-"insee": "06088",
-"nom": "Nice",
-"site": "https://www.musee-matisse-nice.org",
-"forme": "fiches",
-"agenda": "https://www.musee-matisse-nice.org/fr/evenement/",
-"liens": "/fr/evenement/",
-"cle": "06088-musee-matisse-nice",
-"source": "Musée Matisse, Ville de Nice"
-},
-{
 "insee": "49007",
 "nom": "Angers",
 "site": "https://theatres.angers.fr",
@@ -22179,14 +22169,6 @@
 "liens": "/agenda/"
 },
 {
-"insee": "27562",
-"nom": "Saint-Marcel",
-"site": "https://www.saint-marcel-27.fr",
-"forme": "fiches",
-"agenda": "https://www.saint-marcel-27.fr/actualites/",
-"liens": "/evenement/"
-},
-{
 "insee": "44028",
 "nom": "Le Cellier",
 "site": "https://www.lecellier.fr",
@@ -22307,5 +22289,13 @@
 "forme": "fiches",
 "agenda": "https://www.villedebreteuilsuriton.fr/les-evenements/",
 "liens": "/agenda/"
+},
+{
+"insee": "49007",
+"nom": "Angers",
+"site": "https://www.angers.fr",
+"forme": "fiches",
+"agenda": "https://www.angers.fr/actualites-sorties/agenda/index.html",
+"liens": "/actualites-sorties/agenda/**"
 }
 ]
