@@ -567,6 +567,19 @@ export async function lireNeopse(m, from, to, lirePage = page) {
   return { events, ecartes };
 }
 
+// La famille de liens d'un agenda (champ « liens » de mairies-liste.json) : toutes les fiches rangées sous un même chemin, où « 9 »
+// tient la place d'un nombre (« /agenda/ », « /evenements/9/ »). Le dernier morceau de l'adresse sert de numéro à la fiche.
+export function liensFamille(html, base, famille) {
+  const out = [], hote = new URL(base).hostname;
+  for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)) {
+    let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base); } catch { continue; }
+    const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop();
+    if (u.hostname !== hote || der.length < 8 || !/[-_]|\d{3}/.test(der) || seg.join('/').replace(/\d+/g, '9') + '/' !== famille) continue;
+    out.push([m[0], u.href, norm(decodeURIComponent(der)).replace(/\.html?$/, '').replace(/[^a-z0-9]+/g, '-').slice(0, 60)]);
+  }
+  return out;
+}
+
 // Lit un agenda « sur mesure » : les liens des fiches, page après page, puis chaque fiche (lireFicheLibre). Dans mairies-liste.json :
 //   agenda = adresse de la liste ; filtre = paramètres de période à y ajouter, quand le site sait trier (« {d} » et « {f} » = jj/mm/aaaa) ;
 //   territoire = true pour une intercommunalité (chaque sortie est posée dans sa commune) ; source = le nom à afficher ; cle = sa clé.
@@ -601,7 +614,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
   pages: while (url && n < pagesMax) {
     const h = await lirePage(url), liens = [];
     n++;
-    for (const [, lien, num] of h.matchAll(/href="([^"]*\/(?:agenda|evenement)\/(\d+)\/[^"]*)"/g)) {
+    for (const [, lien, num] of m.liens ? liensFamille(h, url, m.liens) : h.matchAll(/href="([^"]*\/(?:agenda|evenement)\/(\d+)\/[^"]*)"/g)) {
       if (vus.has(num)) continue;
       vus.add(num);
       try { liens.push({ num, lien: new URL(lien.replace(/&amp;/g, '&'), url).href }); } catch { /* lien illisible */ }
@@ -612,7 +625,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
       let f = FICHES.lues[cle];
       if ((!f || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < plafond) {
         await sleep(1000); FICHES.reste--; lues++;
-        try { const x = lireFicheLibre(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: a.lien.split('?')[0] }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
+        try { const x = (m.liens ? lireFicheFamille : lireFicheLibre)(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: a.lien.split('?')[0] }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
       if (!f) { non(lues >= plafond ? `fiche pas encore lue (${plafond} par passage)` : 'fiche illisible'); continue; }
       apres = (await garder(a.num, a.lien.split('?')[0], f)) ? apres + 1 : 0;
@@ -620,7 +633,8 @@ export async function lireFiches(m, from, to, lirePage = page) {
     }
     // La page suivante : le bouton « Plus de résultats » (indicePage=1, puis 2…), sinon le lien de la page n + 1 (ip=2, puis 3…)
     const hrefs = [...h.matchAll(/href="([^"]+)"/g)].map(x => x[1].replace(/&amp;/g, '&'));
-    const suite = hrefs.find(x => +(x.match(/[?&]indicePage=(\d+)/) || [])[1] === n) || hrefs.find(x => +(x.match(/[?&]ip=(\d+)/) || [])[1] === n + 1);
+    const suite = hrefs.find(x => +(x.match(/[?&]indicePage=(\d+)/) || [])[1] === n) || hrefs.find(x => +(x.match(/[?&]ip=(\d+)/) || [])[1] === n + 1)
+      || (m.liens && hrefs.find(x => +(x.match(m.page0 ? /[?&]page=(?:\d+%2C)*(\d+)/i : /(?:[?&](?:page|p|currentPage|[a-z_]+%5B(?:current)?page%5D)=|\/page[/-])(\d+)/i) || [])[1] === (m.page0 ? n : n + 1)));
     url = '';
     if (liens.length && suite) { try { url = new URL(suite, m.agenda).href; } catch { /* lien illisible */ } }
     if (url) await sleep(1000);
@@ -824,6 +838,37 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   const pt = zone.match(/(?:destination=|daddr=|[?&]q=|\/@|addMarker\(\s*|data-lat(?:itude)?="|LatLng\(\s*)(-?\d{1,2}\.\d{3,})(?:"?\s*,\s*|"\s+data-l(?:ng|on)(?:gitude)?=")(-?\d{1,3}\.\d{3,})/i);
   const cat = blocs(zone, /thematique|categorie|\btheme\b|o-tag\b/i).map(b => ent(b.html).replace(/^(?:th[ée]matique|cat[ée]gorie)s? ?: ?/i, '')).find(x => x && x.length < 50 && !/^agenda$/i.test(x));
   return { titre: T.t, cats: cat ? [cat] : [], p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)), ...ou, ...(pt && +pt[1] > 40 && +pt[1] < 52 && Math.abs(+pt[2]) < 10 ? { lat: +pt[1], lon: +pt[2] } : {}) };
+}
+
+// Fiche d'un agenda lu par sa famille de liens (champ « liens ») : la même lecture, avec trois secours, parce que ces sites n'ont pas
+// de gabarit connu. TITRE : celui qui reprend l'adresse de la fiche, sinon le titre donné aux réseaux (og:title). LIEU : les intitulés
+// de rubrique (« Localisation : », « Coordonnées »…) n'en sont pas. DATE : sans bloc « date », la première date écrite sous le titre,
+// sauf une date de publication.
+const INTITULE = /^(?:localisation|localiser|coordonn[ée]es|[çc]a se passe ici|infos?(?:rmations?)?(?: pratiques)?|contacts?|horaires?|dates?|tarifs?|public|lieux?|adresse|o[uù] ?\??|plan|carte|itin[ée]raire|voir (?:le|la|sur).*|partager.*|[âa]ge ?:.*)\s*:?$/i;
+export function texteFiche(html, titre) {
+  const h = String(html).replace(/<(script|style|svg|noscript|nav|header|form)\b[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, ' '), l = lignesDe(h.replace(/<\/(?:span|time|strong|section|ul)>/gi, ' $&'));
+  const t = norm(titre || ''), i = t ? l.findIndex((x, n) => n > 0 && norm(x).startsWith(t.slice(0, 40))) : -1, pied = l.findIndex((x, n) => n > Math.max(i, 0) && /^(?:[àa] lire aussi|voir aussi|autres? (?:[ée]v[ée]nements?|dates?)|vous aimerez|[ée]v[ée]nements? (?:similaires|suivants?)|retour)/i.test(x));
+  return l.slice(Math.max(i - 6, 0), Math.max(i, 0) + 40 < pied || pied < 0 ? Math.max(i, 0) + 40 : pied).join(' ').replace(/\s+/g, ' ');
+}
+export function lireFicheFamille(html, lien = '', repere = '') {
+  const h = String(html), f = lireFicheLibre(h, lien, repere);
+  const mots = x => norm(ent(x)).replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w.length > 2), adr = new Set(mots(decodeURIComponent(String(lien).split('?')[0].replace(/\/$/, '').split('/').pop())));
+  const part = x => { const w = mots(x); return w.length ? w.filter(k => adr.has(k)).length / w.length : 0; };
+  if (part(f.titre) < 0.5 || /\{ ?\{/.test(f.titre)) {
+    const og = ent((h.match(/<meta[^>]+property=["']og:title["'][^>]*content="([^"]*)"/i) || h.match(/<meta[^>]+content="([^"]*)"[^>]*property=["']og:title["']/i) || h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').split(/\s+[|–•-]\s+/)[0].trim();
+    const best = [...[...h.matchAll(/<h[1-3]\b[^>]*>([\s\S]*?)<\/h[1-3]>/gi)].map(m => ent(m[1])), og].filter(x => x && x.length < 200 && !/\{ ?\{/.test(x)).sort((a, b) => part(b) - part(a))[0];
+    if (best && part(best) > part(f.titre)) f.titre = best;
+  }
+  for (const k of ['lieu', 'adresse', 'commune']) { f[k] = ent(f[k] || ''); if (INTITULE.test(f[k]) || /^<|^https?:/.test(f[k])) f[k] = ''; }
+  if (!f.p.length) {
+    const t = texteFiche(h, f.titre), n = norm(t).replace(/[\s ]+/g, ' '), re = new RegExp(`(?:\\b(?:du|le|les) )?(?:${JSEM} )?\\b\\d{1,2}(?:er)?(?: (?:au|-|–) (?:${JSEM} )?\\d{1,2}(?:er)?)? ?(?:/ ?\\d{1,2} ?/ ?\\d{4}|(?:${Object.keys(MOIS).join('|')}|janv|fevr|avr|juil|sept|oct|nov|dec)\\b)`, 'g');
+    for (const m of n.matchAll(re)) {
+      if (/(?:publi|mis[e]? a jour|modifi|poste|mise en ligne)[^.]{0,25}$/.test(n.slice(0, m.index))) continue;
+      const x = periodeFr(n.slice(m.index, m.index + 160), repere);
+      if (x) { f.p = [x]; break; }
+    }
+  }
+  return f;
 }
 
 // ——— Calendriers au format iCal (26 déc 2026) ———

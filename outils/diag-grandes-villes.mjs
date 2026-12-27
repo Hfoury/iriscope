@@ -1,10 +1,10 @@
 // Relevé des agendas des villes d'au moins POP_MIN habitants (20 000 par défaut) que le robot ne lit pas encore (27 déc 2026).
 // Ordre d'Hervé : lire toutes les villes. Ne publie rien : une ligne « V| » par ville dans le journal, en JSON.
 //  1) la page d'accueil, pour trouver la page de l'agenda ; 2) cette page, pour trouver la famille de liens qui mène aux fiches ;
-//  3) deux fiches, lues avec le lecteur commun (lireFicheLibre) pour savoir si la date et le lieu en sortent déjà.
+//  3) deux fiches, lues avec le lecteur commun (lireFicheFamille) pour savoir si la date et le lieu en sortent déjà.
 import fs from 'node:fs';
 import { execSync } from 'node:child_process';
-import { LISTE, lireFicheLibre, norm, ent } from './mairies.mjs';
+import { LISTE, lireFicheFamille, texteFiche, norm, ent } from './mairies.mjs';
 import { reperer, passe } from './politesse.mjs';
 const POP_MIN = +(process.env.POP_MIN || 0) || 20000, UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms)), today = new Date().toISOString().slice(0, 10);
@@ -34,7 +34,7 @@ const liensDe = (html, base) => { const out = new Map(); for (const m of html.ma
 const note = (u, t) => { const c = norm(decodeURIComponent(u.pathname)).replace(/\/$/, ''), x = norm(t);
   if (/\.(pdf|jpg|png|ics)$|\/(rss|feed)/.test(c) || /conseil|municipal|delib|presse|agenda-?(21|2030)/.test(c + x)) return 0;
   const der = c.split('/').pop();
-  return (/^(\d+-)?(l-)?agenda(\.html?|s)?$/.test(der) ? 10 : /agenda/.test(der) ? 7 : /agenda/.test(c) ? 3 : 0) + (/^(tout |voir )?.{0,12}agenda.{0,12}$/.test(x) ? 5 : /agenda/.test(x) ? 2 : 0) + (/evenements?$|manifestations?$|sortir$/.test(der) ? 4 : 0) - c.split('/').length * 0.3; };
+  return (/^(\d+-)?(l-)?agenda(\.html?|s)?$/.test(der) ? 10 : /agenda/.test(der) ? 7 : /agenda/.test(c) ? 3 : 0) + (/^(tout |voir )?.{0,12}agenda.{0,12}$/.test(x) ? 5 : /agenda/.test(x) ? 2 : 0) + (/evenements?$|manifestations?$|sortir$/.test(der) ? 4 : 0) - c.split('/').length * 0.3 - (u.search ? 3 : 0); };
 await reperer(file, 24);
 const bilan = {};
 await passe(file, { par: 24, max24: 2, max16: 4 }, async v => {
@@ -45,27 +45,29 @@ await passe(file, { par: 24, max24: 2, max16: 4 }, async v => {
     o.modele = (MODELES.find(([, re]) => re.test(a.html)) || ['autre'])[0];
     const hote = new URL(a.url).hostname.replace(/^www\./, ''), racine = hote.split('.').slice(-2).join('.');
     const cand = [...liensDe(a.html, a.url)].map(([h, t]) => ({ h, t, n: note(new URL(h), t) })).filter(x => x.n >= 3 && new URL(x.h).hostname.endsWith(racine)).sort((x, y) => y.n - x.n);
+    // Pas de lien vers l'agenda sur l'accueil (menu dessiné par un script) : les adresses les plus courantes
+    if (!cand.length) for (const c of ['/agenda', '/evenements', '/sortir/agenda']) { await sleep(1000); const p = await get(new URL(a.url).origin + c); if (p.html && !/<title[^>]*>[^<]*(?:introuvable|404|not found)/i.test(p.html) && new URL(p.url).pathname !== '/') { cand.push({ h: p.url, t: '', n: 5 }); o.devine = c; break; } }
     if (!cand.length) { o.tiers = TIERS.filter(([, re]) => re.test(a.html)).map(x => x[0]); return dit('agenda introuvable'); }
     let mieux = null;
     for (const c of cand.slice(0, 2)) {
       await sleep(1000);
       const p = await get(c.h); if (!p.html) { o.agendaCode = p.code; continue; }
       const u0 = new URL(p.url), g = {};
-      for (const [h] of liensDe(p.html, p.url)) { const u = new URL(h); if (u.hostname !== u0.hostname) continue; const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop(); if (der.length < 8 || !/[-_]|\d{3}/.test(der)) continue; const k = seg.join('/').replace(/\d+/g, '9') + '/'; (g[k] ||= new Set()).add(u.origin + u.pathname + (/[?&](id|uid|tx_)/.test(u.search) ? u.search : '')); }
+      for (const [h] of liensDe(p.html, p.url)) { const u = new URL(h); if (u.hostname !== u0.hostname || /addtocal|\/(?:rss|feed|print)\b|\.(?:pdf|ics)$/i.test(u.pathname)) continue; const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop(); if (der.length < 8 || !/[-_]|\d{3}/.test(der)) continue; const k = seg.join('/').replace(/\d+/g, '9') + '/'; (g[k] ||= new Set()).add(u.origin + u.pathname + (/[?&](id|uid|tx_)/.test(u.search) ? u.search : '')); }
       // La famille des fiches : un chemin d'agenda, ou le plus fourni qui ne se retrouve pas déjà sur la page d'accueil
       const acc = new Set([...liensDe(a.html, a.url).keys()].map(h => { const u = new URL(h); return u.origin + u.pathname; }));
-      const fam = Object.entries(g).map(([k, s]) => ({ k, l: [...s], neufs: [...s].filter(x => !acc.has(x)).length })).map(x => ({ ...x, n: x.neufs + (/agenda|evenement|event|manifestation|sorti/i.test(x.k) ? 15 : 0) })).filter(x => x.l.length >= 3 && x.neufs >= 2).sort((x, y) => y.n - x.n);
-      const r = { agenda: p.url, fam, tiers: TIERS.filter(([, re]) => re.test(p.html)).map(x => x[0]), suite: [...liensDe(p.html, p.url).keys()].find(h => /[?&]page=\d|\/page\/\d|currentPage|[?&]p=\d/i.test(h)) || '' };
+      const fam = Object.entries(g).map(([k, s]) => ({ k, l: [...s], neufs: [...s].filter(x => !acc.has(x)).length })).map(x => ({ ...x, n: x.neufs - (x.k === '/' ? 12 : 0) + (/agenda|evenement|event|manifestation|sorti/i.test(x.k) ? 15 : 0) })).filter(x => x.l.length >= 3 && x.neufs >= 2).sort((x, y) => y.n - x.n);
+      const r = { agenda: p.url, fam, brut: [...liensDe(p.html, p.url).keys()].filter(h => !acc.has(h.split('?')[0])).map(h => h.replace(u0.origin, '').slice(0, 90)), tiers: TIERS.filter(([, re]) => re.test(p.html)).map(x => x[0]), suite: [...liensDe(p.html, p.url).keys()].find(h => /[?&]page=\d|\/page\/\d|currentPage|[?&]p=\d/i.test(h)) || '' };
       if (!mieux || (fam[0] || { n: 0 }).n > (mieux.fam[0] || { n: 0 }).n) mieux = r;
       if (fam[0] && fam[0].n >= 18) break;
     }
     if (!mieux) return dit('agenda illisible');
     Object.assign(o, { agenda: mieux.agenda, tiers: mieux.tiers, suite: mieux.suite });
-    if (!mieux.fam.length) return dit('pas de fiches');
+    if (!mieux.fam.length) { o.liens = [...new Set(mieux.brut)].slice(0, 25); return dit('pas de fiches'); }
     o.famille = mieux.fam[0].k; o.fiches = mieux.fam[0].l.length; o.essais = [];
     const l = mieux.fam[0].l;
-    for (const lien of [l[1], l[l.length - 1]]) { await sleep(1000); const p = await get(lien); const x = p.html ? lireFicheLibre(p.html, lien, today) : { titre: '', p: [] };
-      o.essais.push({ lien, code: p.code, t: (x.titre || '').slice(0, 60), p: x.p.slice(0, 2).map(q => `${q.s} ${q.st}>${q.e} ${q.et}`), lieu: (x.lieu || x.adresse || '').slice(0, 50) }); }
+    for (const lien of [l[1], l[l.length - 1]]) { await sleep(1000); const p = await get(lien); const x = p.html ? lireFicheFamille(p.html, lien, today) : { titre: '', p: [] };
+      o.essais.push({ lien, code: p.code, t: (x.titre || '').slice(0, 60), p: x.p.slice(0, 2).map(q => `${q.s} ${q.st}>${q.e} ${q.et}`), lieu: (x.lieu || x.adresse || '').slice(0, 50), ...(x.p.length ? {} : { texte: texteFiche(p.html, x.titre).slice(0, 350) }) }); }
     dit(o.essais.every(x => x.p.length) ? 'lisible' : o.essais.some(x => x.p.length) ? 'lisible à moitié' : 'dates non lues');
   } catch (e) { o.err = String(e.message).slice(0, 80); dit('erreur'); }
 });
