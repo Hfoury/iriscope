@@ -8,6 +8,7 @@
 // Premier lecteur : sites WordPress qui exposent leur agenda en flux (« /feed/?post_type=agenda&paged=N »), comme Saint-Gilles-Croix-de-Vie.
 // Le flux ne donne pas de coordonnées : la sortie est posée au centre de la commune, le lieu écrit par la mairie va dans « a ».
 // Un lieu situé dans une AUTRE commune (code postal différent) est écarté : on ne devine pas une adresse.
+import { ecrireVilles } from './villes.mjs';
 import fs from 'node:fs';
 import { reperer, passe, robotsPermet, auRythme } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
@@ -1309,6 +1310,11 @@ export const AGENDAS_MAIRIES = [{
     const nul = Object.values(bilan).filter(v => v === 0).length, err = Object.values(bilan).filter(v => typeof v === 'string').length;
     console.log('Mairies', file.length, 'sorties', tout.length, `· ${nul} à zéro, ${err} en erreur`, JSON.stringify(bilan));
     console.log('Mairies, écartées', JSON.stringify(ecartes));
+    // Liste des villes pour l'écran « Administration » (villes.mjs) : seulement après un passage complet du robot de nuit
+    if (process.env.VILLES_SORTIE && file.length === LISTE.length) {
+      const vues = Object.fromEntries(file.map(l => l.cle || l.insee).map(k => [k, FICHES.lues[`sec-${k}`]?.vu || '']));
+      try { const v = await ecrireVilles(process.env.VILLES_SORTIE, { liste: file, bilan, vues, programmes: PROGRAMMES }); console.log('Liste des villes', v.villes.length); } catch (e) { console.log('Liste des villes non écrite :', e.message); }
+    }
     if (Object.keys(suivi).length) console.log('Mairies, agendas lus fiche par fiche (pages de liste, fiches vues, fiches lues cette nuit)', JSON.stringify(suivi));
     return tout;
   },

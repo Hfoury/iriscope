@@ -30,6 +30,8 @@ jobs:
           # Pages de sorties que le robot des mairies peut lire par passage, toutes mairies confondues (1 500 sans ce réglage).
           # Les premiers passages après le 26 décembre 2026 en lisent environ 2 750 (agendas WordPress lus page par page).
           FICHES_MAX: '4000'
+          # Liste des villes traitées, pour l'écran « Administration » du site et de l'appli
+          VILLES_SORTIE: villes/agendas/villes.json
         run: node outils/evenements.mjs sortie
       - name: Publication sur la branche donnees
         run: |
@@ -40,3 +42,13 @@ jobs:
           git add -A
           git commit -q -m "Evenements du $(date -u +%F)"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" donnees
+      - name: Liste des villes sur la branche agendas
+        if: hashFiles('villes/agendas/villes.json') != ''
+        run: |
+          cd villes
+          git init -q -b agendas
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Villes traitees au $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" agendas
