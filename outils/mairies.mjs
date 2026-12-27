@@ -43,6 +43,7 @@ export function horsSortie(titre, cats = []) {
   if (/reprise des? (?:concessions?|sepultures?|tombes?)|(?:concessions?|sepultures?|tombes?) (?:a|en) l?.?etat d.abandon|concessions? (?:funeraires?|du cimetiere)/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
   if (/^\W*(?:la |le |l.)?(?:bibliotheque|mediatheque|mairie|dechett?erie|agence postale|ludotheque)(?: municipale| communale)?\W*$/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
+  if (/\belus? (?:a|vont a) votre rencontre|\bpremiere pierre\b|\bpasseport pour l.emploi\b/.test(t)) return 'vie municipale';
   if (/\bgreves?\b(?! (?:du |de )?(?:pecheur|sable|plage))/.test(t) && /ecole|cantine|periscolaire|creche|transport|bus|service/.test(t) || /\bconseils? (?:de quartiers?|communautaires?|citoyens?|syndical)\b/.test(t)) return 'vie municipale';
   // Un titre qui n'en est pas un : l'intitulé de la rubrique ou la date toute seule
   if (/^\W*(?:l.)?(?:agenda|evenements?|manifestations?|actualites?|calendrier|programme)(?: (?:de la ville|municipal|culturel|des (?:manifestations|evenements)))?\W*$/.test(t) || /^\W*(?:(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) )?\d{1,2}(?:er)? (?:janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)(?: \d{4})?(?:\W+\d{1,2} ?[h:] ?\d{0,2})?\W*$/.test(t)) return 'titre vide (rubrique ou date seule)';
@@ -886,6 +887,15 @@ export function lireFicheFamille(html, lien = '', repere = '') {
     const best = [...[...h.matchAll(/<h[1-3]\b[^>]*>([\s\S]*?)<\/h[1-3]>/gi)].map(m => ent(m[1])), og].filter(x => x && x.length < 200 && !/\{ ?\{/.test(x)).sort((a, b) => part(b) - part(a))[0];
     if (best && part(best) > part(f.titre)) f.titre = best;
   }
+  // Le nom du site à la place du titre (« metz.fr », adresses « fiche-42003.php ») : le nom donné à la sortie, sinon le premier grand titre
+  const site = x => /^\W*(?:www\.)?[\w-]+\.(?:fr|com|org|net|eu|bzh|alsace|corsica|re)\W*$/i.test(x || '');
+  if (site(f.titre)) {
+    let nom = ''; const lu = h.match(/"@type"\s*:\s*"(?:\w*Event|Festival)"[^{}]*?"name"\s*:\s*("(?:[^"\\]|\\.)*")/);
+    try { nom = lu ? ent(JSON.parse(lu[1])) : ''; } catch { /* nom illisible */ }
+    f.titre = nom || [...h.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)].map(m => ent(m[1])).find(x => x && !site(x)) || '';
+  }
+  // « de 1 h à 23 h 55 » : toute la journée, écrit par un logiciel ; aucune heure à annoncer
+  for (const x of f.p) if (x.st && x.st <= '01:00' && x.et >= '23:50') { x.st = ''; x.et = ''; }
   for (const k of ['lieu', 'adresse', 'commune']) { f[k] = ent(f[k] || ''); if (INTITULE.test(f[k]) || /^<|^https?:/.test(f[k])) f[k] = ''; }
   if (!f.p.length) {
     const t = texteFiche(h, f.titre), n = norm(t).replace(/[\s ]+/g, ' '), re = new RegExp(`(?:\\b(?:du|le|les) )?(?:${JSEM} )?\\b\\d{1,2}(?:er)?(?: (?:au|-|–) (?:${JSEM} )?\\d{1,2}(?:er)?)? ?(?:/ ?\\d{1,2} ?/ ?\\d{4}|(?:${Object.keys(MOIS).join('|')}|janv|fevr|avr|juil|sept|oct|nov|dec)\\b)`, 'g');
