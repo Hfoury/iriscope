@@ -603,6 +603,15 @@ export function ficheDeFamille(u, famille) {
 }
 export function liensFamille(html, base, famille) {
   const out = [], hote = new URL(base).hostname;
+  // Famille « ?s_ev_id » : le numéro de la fiche est dans l'adresse (« details.php?s_ev_id=34245 », comme à Reims), sans les filtres de la liste
+  if (famille.startsWith('?')) {
+    for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)) {
+      let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base); } catch { continue; }
+      const id = u.searchParams.get(famille.slice(1));
+      if (u.hostname === hote && /^\d+$/.test(id || '')) out.push([m[0], `${u.origin}${u.pathname}${famille}=${id}`, id]);
+    }
+    return out;
+  }
   for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)) {
     let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base); if (u.hostname !== hote || !ficheDeFamille(u, famille)) continue; decodeURIComponent(u.pathname); } catch { continue; }
     out.push([m[0], u.href, norm(decodeURIComponent(u.pathname.replace(/\/$/, '').split('/').pop())).replace(/\.html?$/, '').replace(/[^a-z0-9]+/g, '-').slice(0, 60)]);
@@ -624,6 +633,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
   // Une intercommunalité a plus de sorties qu'une commune : son plafond est plus haut, elle reste lue en moins de trois minutes
   const plafond = m.territoire ? 150 : 60, pagesMax = m.territoire ? 40 : 15, perdus = [], prefixe = `${m.cle || m.insee}-f`;
   let lues = 0, apres = 0, n = 0, reprises = 0;
+  const net = lien => (m.liens || '').startsWith('?') ? lien : lien.split('?')[0];
   // Une fiche lue → sa sortie, posée dans sa commune ; rend vrai quand toutes ses dates tombent après la période
   const garder = async (num, lien, f) => {
     if (!f.p.length) { non('sans date lisible'); return false; }
@@ -661,10 +671,10 @@ export async function lireFiches(m, from, to, lirePage = page) {
       const morte = f && (!f.p.length || f.p.every(x => x.e < from));
       if ((!f || (f.vu || '') < (morte ? tresVieux : vieux)) && FICHES.reste > 0 && lues < plafond) {
         await sleep(1000); FICHES.reste--; lues++;
-        try { const x = (m.liens ? lireFicheFamille : lireFicheLibre)(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: a.lien.split('?')[0] }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
+        try { const x = (m.liens ? lireFicheFamille : lireFicheLibre)(await lirePage(a.lien), a.lien, from); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: net(a.lien) }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
       if (!f) { non(lues >= plafond ? `fiche pas encore lue (${plafond} par passage)` : 'fiche illisible'); continue; }
-      apres = (await garder(a.num, a.lien.split('?')[0], f)) ? apres + 1 : 0;
+      apres = (await garder(a.num, net(a.lien), f)) ? apres + 1 : 0;
       if (apres >= 8) break pages;
     }
     // La page suivante : le bouton « Plus de résultats » (indicePage=1, puis 2…), sinon le lien de la page n + 1 (ip=2, puis 3…)
@@ -1292,9 +1302,33 @@ export function nommeLaCommune(nom, texte, colle = false) {
   return ` ${t} `.includes(` ${n} `) || (t.length >= 5 && ` ${n} `.includes(` ${t} `));
 }
 
+// L'agenda « Alphamosa » (Reims, infoculture-reims.fr, édité par la Ville) : la liste donne tout (dates, titre, lieu), sans l'heure.
+// Une seule page par nuit : la liste entière de la période. Les fiches ne s'ouvrent pas sans les filtres de la liste, donc le lien les garde.
+export function lireListeAlphamosa(html, base, repere = '') {
+  const net = ent, out = [];
+  for (const b of html.split(/<div class="bloc-contenu shadow">/).slice(1)) {
+    const l = b.match(/<h1 class="contenu-title">\s*<a href="([^"]*[?&]s_ev_id=(\d+)[^"]*)"[^>]*>([\s\S]*?)<\/a>/), q = b.match(/<div class="contenu-date">([\s\S]*?)<\/div>/);
+    if (!l || !q) continue;
+    const p = periodeFr(net(q[1]), repere), lieu = net((b.match(/<div class="contenu-lieu">([\s\S]*?)<\/div>/) || [])[1] || '');
+    out.push({ num: l[2], titre: net(l[3]), lien: new URL(l[1].replace(/&amp;/g, '&'), base).href, lieu, ps: p ? [p] : [] });
+  }
+  return out;
+}
+export async function lireAlphamosa(m, from, to, lirePage = page) {
+  const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; };
+  const liste = lireListeAlphamosa(await lirePage(`${m.agenda}?s_date_debut=${from}&s_date_fin=${to}&s_nb_results=500`), m.agenda, from);
+  if (!liste.length) throw new Error('liste vide');
+  for (const a of liste) {
+    if (!a.ps.length) { non('sans date lisible'); continue; }
+    const r = enSortieFiche(m, { ...a, cp: '' }, { lieu: a.lieu, cats: [] }, from, to, 'a');
+    if (r.ev) events.push(r.ev); else non(r.motif);
+  }
+  return { events, ecartes, suivi: { pages: 1, fiches: liste.length } };
+}
+
 // Un lecteur par MODÈLE de site (« forme » dans mairies-liste.json). Ajouter un modèle = écrire son lecteur et l'inscrire ici,
 // puis ranger sous cette forme toutes les mairies qui ont ce modèle (relevé : outils/diag-modeles-agendas.mjs).
-const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, ical: lireCalendrier, wp: lireWp };
+const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, alphamosa: lireAlphamosa, ical: lireCalendrier, wp: lireWp };
 
 // Le nom affiché sous chaque sortie : « Mairie d'Aurillac », « Mairie des Andelys », « Mairie du Portel », « Mairie de La Tronche ».
 // Devant un H, on garde « de » (Hendaye, Honfleur et bien d'autres ne s'élident pas) ; devant un Y suivi d'une voyelle aussi (Yutz).

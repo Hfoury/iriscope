@@ -21645,5 +21645,21 @@
 "forme": "fiches",
 "agenda": "https://www.ville-marsannay-la-cote.fr/vivre-a-marsannay/agenda/",
 "liens": "/evenements/"
+},
+{
+"insee": "87085",
+"nom": "Limoges",
+"site": "https://sortir.limoges.fr",
+"forme": "fiches",
+"agenda": "https://sortir.limoges.fr/agenda",
+"liens": "/agenda/",
+"page0": true
+},
+{
+"insee": "51454",
+"nom": "Reims",
+"site": "https://www.infoculture-reims.fr",
+"forme": "alphamosa",
+"agenda": "https://www.infoculture-reims.fr/index.php"
 }
 ]
