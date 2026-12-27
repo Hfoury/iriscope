@@ -21585,10 +21585,10 @@
 {
 "insee": "67482",
 "nom": "Strasbourg",
-"site": "https://www.culture.strasbourg.eu",
+"site": "https://culture.strasbourg.eu",
 "forme": "fiches",
-"agenda": "https://www.culture.strasbourg.eu/agenda",
-"liens": "/agenda/",
+"agenda": "https://culture.strasbourg.eu/agenda/",
+"liens": "-9",
 "source": "Ville de Strasbourg, agenda culturel"
 }
 ]

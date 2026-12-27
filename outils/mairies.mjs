@@ -598,6 +598,8 @@ const PAS_FICHE = /^(?:\d{1,2}|page.*|listes?|list|categor.*|button.*|mois|semai
 // Ce lien mène-t-il à une fiche de la famille ? Une famille est un chemin (« /agenda/ », chiffres remplacés par 9), ou tout ce qui se range
 // sous un chemin (« /evenement/** » : « /evenement/concert/nouvel-an », comme à Lyon). Sous un chemin d'agenda, un nom court suffit (« bal »).
 export function ficheDeFamille(u, famille) {
+  // Famille « -9 » : les fiches sont rangées par genre, mais leur adresse finit toujours par un long numéro (Strasbourg : « /concerts/mozart-614196485 »)
+  if (famille === '-9') return /-\d{8,}\/?$/.test(u.pathname);
   const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop(), chemin = seg.join('/').replace(/\d+/g, '9') + '/', dossier = famille.endsWith('**');
   if (dossier ? !(chemin.startsWith(famille.slice(0, -2)) && chemin.length > famille.length - 2) : chemin !== famille) return false;
   if (/^20\d{2}(?:[01]\d(?:[0-3]\d)?)?$/.test(der)) return false; // jour ou mois d'un calendrier (« 20261129 », Perpignan), pas une sortie
