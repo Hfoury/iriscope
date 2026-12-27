@@ -868,6 +868,9 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   if (!p.length) for (const b of blocs(zone, /(?:^|[\s_-])(?:dates?|periode?s?|horaires?|agendasidebardate)(?:$|[\s_-])|date\b/i)) {
     // « 22 oct. → 31 déc. » : la flèche est un dessin, on la lit « au »
     const bh = b.html.replace(/<[a-z]+\b[^>]*class="[^"]*(?:separator|arrow|fleche)[^"]*"[^>]*>/gi, ' au '), lis = [...bh.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map(m => m[1]);
+    // Deux cases « 27 / nov. » et « 07 / mars » côte à côte, sans mot entre elles (Vannes) : le début et la fin
+    const cases = blocs(bh, /^date$/i).map(x => ent(x.html)).filter(x => /^\d{1,2}(?:er)? [^\d]{3,10}$/.test(x));
+    if (cases.length === 2) { ajoute(periodeFr(cases.join(' au '), repere)); if (p.length) break; }
     for (const x of lis.length ? lis : [bh]) ajoute(periodeFr(ent(x).replace(/(?: au)+ /g, ' au '), repere));
     if (p.length) break;
   }
@@ -875,7 +878,25 @@ export function lireFicheLibre(html, lien = '', repere = '') {
     const hr = blocs(zone, /horaire|schedule|heure/i).map(b => heuresApres(norm(ent(b.html)))).find(x => x.st);
     if (hr) Object.assign(p[0], hr);
   }
-  if (p.length) for (const m of zone.matchAll(/<li\b[^>]*>([^<]{6,70})<\/li>/gi)) ajoute(periodeFr(ent(m[1]), repere)); // « Les autres rendez-vous »
+  // « Les autres rendez-vous », ou les séances écrites en liste (« <strong>Vendredi 15 janvier à 20 h</strong> »). L'heure peut suivre quelques
+  // mots (« Mardi 12 janvier, atelier collectif de 14 h à 16 h ») : elle n'est prise que si la ligne n'en porte qu'une.
+  if (p.length) for (const m of zone.matchAll(/<li\b[^>]*>((?:[^<]|<\/?(?:strong|b|em|i|span)\b[^>]*>){6,160})<\/li>/gi)) {
+    const tx = ent(m[1]).replace(/\s+/g, ' ').trim(); if (tx.length < 6 || tx.length > 90) continue;
+    const x = periodeFr(tx, repere); if (!x) continue;
+    if (!x.st && x.s === x.e) {
+      const hs = [...norm(tx).matchAll(/\b(?:de |a )?(\d{1,2}) ?h ?(\d{2})?(?: ?(?:a|-) ?(\d{1,2}) ?h ?(\d{2})?)?(?![a-z0-9])/g)].filter(k => +k[1] < 24);
+      if (hs.length === 1 && !/dur[ée]e/i.test(tx)) { const h2 = (a, b) => `${a.padStart(2, '0')}:${b || '00'}`; x.st = h2(hs[0][1], hs[0][2]); if (hs[0][3] && h2(hs[0][3], hs[0][4]) > x.st) x.et = h2(hs[0][3], hs[0][4]); }
+    }
+    ajoute(x);
+  }
+  // Un jour déjà donné avec son heure n'est pas redit sans heure
+  for (let i = p.length - 1; i >= 0; i--) if (!p[i].st && p[i].s === p[i].e && p.some(y => y !== p[i] && y.st && y.s === p[i].s)) p.splice(i, 1);
+  // Une période et des jours dedans : si les jours vont de son début à sa fin, ce sont les séances et la période s'efface ; sinon les
+  // jours sans heure n'ajoutent rien à la période
+  for (const q of p.filter(x => !x.st && x.e > x.s)) {
+    const j = p.filter(x => x.s === x.e && x.s >= q.s && x.e <= q.e); if (!j.length) continue;
+    if (j.some(x => x.s === q.s) && j.some(x => x.s === q.e)) p.splice(p.indexOf(q), 1); else for (const x of j) if (!x.st) p.splice(p.indexOf(x), 1);
+  }
   const isoJ = v => (String(v || '').match(/^(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/) || []);
   if (!p.length) {
     const a = isoJ((zone.match(/class="[^"]*\bdtstart\b[^"]*"[^>]*>\s*([^<]+)</i) || [])[1]), b = isoJ((zone.match(/class="[^"]*\bdtend\b[^"]*"[^>]*>\s*([^<]+)</i) || [])[1]);
@@ -905,7 +926,9 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   // Le point sur la carte, quand la fiche le donne (lien d'itinéraire, carte de la page)
   const pt = zone.match(/(?:destination=|daddr=|[?&]q=|\/@|addMarker\(\s*|data-lat(?:itude)?="|LatLng\(\s*)(-?\d{1,2}\.\d{3,})(?:"?\s*,\s*|"\s+data-l(?:ng|on)(?:gitude)?=")(-?\d{1,3}\.\d{3,})/i);
   const cat = blocs(zone, /thematique|categorie|\btheme\b|o-tag\b/i).map(b => ent(b.html).replace(/^(?:th[ée]matique|cat[ée]gorie)s? ?: ?/i, '')).find(x => x && x.length < 50 && !/^agenda$/i.test(x));
-  return { titre: T.t, cats: cat ? [cat] : [], p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)), ...ou, ...(pt && +pt[1] > 40 && +pt[1] < 52 && Math.abs(+pt[2]) < 10 ? { lat: +pt[1], lon: +pt[2] } : {}) };
+  // Le genre écrit juste au-dessus du titre (« <span class="event-tag">Expositions</span> », Vannes)
+  const dessus = cat ? '' : ent((h.slice(Math.max(0, T.i - 400), T.i).match(/class="event-tag"[^>]*>([^<]{3,40})</) || [])[1] || '');
+  return { titre: T.t, cats: cat || dessus ? [cat || dessus] : [], p: p.sort((x, y) => x.s.localeCompare(y.s) || x.st.localeCompare(y.st)), ...ou, ...(pt && +pt[1] > 40 && +pt[1] < 52 && Math.abs(+pt[2]) < 10 ? { lat: +pt[1], lon: +pt[2] } : {}) };
 }
 
 // Fiche d'un agenda lu par sa famille de liens (champ « liens ») : la même lecture, avec trois secours, parce que ces sites n'ont pas
