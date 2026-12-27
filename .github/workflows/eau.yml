@@ -11,6 +11,9 @@ name: Température de l'eau (Copernicus Marine)
 on:
   schedule:
     - cron: '47 15 * * *'
+    # 27 déc 2026 : GitHub a sauté le premier passage de 15 h 47 ; un second passage de secours à 19 h 13 UTC
+    # (20 h 13 à Paris) republie le même jour si le premier n'a pas tourné (deux passages ne gênent pas).
+    - cron: '13 19 * * *'
   workflow_dispatch:
 
 permissions:
