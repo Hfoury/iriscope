@@ -891,11 +891,14 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   }
   // Un jour déjà donné avec son heure n'est pas redit sans heure
   for (let i = p.length - 1; i >= 0; i--) if (!p[i].st && p[i].s === p[i].e && p.some(y => y !== p[i] && y.st && y.s === p[i].s)) p.splice(i, 1);
+  // Deux périodes l'une dans l'autre : la plus longue reste ; à dates égales, celle qui donne l'heure
+  for (let i = p.length - 1; i >= 0; i--) if (!p[i].st && p[i].e > p[i].s && p.some((y, n) => n !== i && y.s <= p[i].s && y.e >= p[i].e && (y.st || y.s < p[i].s || y.e > p[i].e))) p.splice(i, 1);
   // Une période et des jours dedans : si les jours vont de son début à sa fin, ce sont les séances et la période s'efface ; sinon les
   // jours sans heure n'ajoutent rien à la période
   for (const q of p.filter(x => !x.st && x.e > x.s)) {
     const j = p.filter(x => x.s === x.e && x.s >= q.s && x.e <= q.e); if (!j.length) continue;
-    if (j.some(x => x.s === q.s) && j.some(x => x.s === q.e)) p.splice(p.indexOf(q), 1); else for (const x of j) if (!x.st) p.splice(p.indexOf(x), 1);
+    const st = j.filter(x => x.st); // au moins deux séances avec leur heure, dont celle du premier jour : ce sont les vraies dates
+    if ((st.length > 1 && st.some(x => x.s === q.s)) || (j.some(x => x.s === q.s) && j.some(x => x.s === q.e))) p.splice(p.indexOf(q), 1); else for (const x of j) if (!x.st) p.splice(p.indexOf(x), 1);
   }
   const isoJ = v => (String(v || '').match(/^(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/) || []);
   if (!p.length) {
