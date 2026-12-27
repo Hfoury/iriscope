@@ -126,26 +126,44 @@ function periodsFrom(pairs, from, to) {
 }
 const parseJson = v => { if (Array.isArray(v)) return v; try { return JSON.parse(v); } catch (e) { return []; } };
 // Même format partout où un portail ouvert republie ses agendas OpenAgenda (national, Bordeaux Métropole) : une seule lecture.
-async function lireOpenAgenda(hote, jeu, from, to) {
+// Le portail de Bordeaux ne donne pas la liste des séances : heures à remettre à l'heure de Paris, et jours tirés du résumé écrit
+// (« 9 septembre 2026 - 23 juin 2027, les mercredis ») pour qu'un rendez-vous de chaque semaine ne s'affiche pas tous les jours.
+const heureParis = v => { const d = new Date(v); return Number.isNaN(+d) ? v : d.toLocaleString('sv-SE', { timeZone: 'Europe/Paris' }).replace(' ', 'T'); };
+const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+export function seancesResumees(r, from, to) {
+  const b = heureParis(r.firstdate_begin), f = heureParis(r.firstdate_end || r.firstdate_begin), e = heureParis(r.lastdate_end), txt = String(r.daterange_fr || '').toLowerCase();
+  if (d10(b) === d10(e) || d10(f) === d10(e)) return [[b, e]];
+  const js = JOURS.map((j, i) => (new RegExp(`\\b(?:les |le |, |et )${j}s?\\b`).test(txt) && /\bles? /.test(txt) ? i : -1)).filter(i => i >= 0);
+  if (!js.length) return [[d10(b), d10(e)]];
+  const out = [];
+  for (let t = Date.parse(`${d10(b) > from ? d10(b) : from}T12:00:00Z`); out.length < 6; t += 86400000) {
+    const j = new Date(t).toISOString().slice(0, 10); if (j > d10(e) || j > to) break;
+    if (js.includes(new Date(t).getUTCDay())) out.push([`${j}T${b.slice(11, 16)}`, `${j}T${f.slice(11, 16)}`]);
+  }
+  return out;
+}
+async function lireOpenAgenda(hote, jeu, from, to, resume = false) {
   const sel = 'uid,title_fr,description_fr,firstdate_begin,lastdate_end,timings,location_coordinates,location_name,location_address,location_city,location_postalcode,keywords_fr,conditions_fr,canonicalurl';
   const where = `lastdate_end >= date'${from}' AND firstdate_begin <= date'${to}' AND location_countrycode = 'FR'`;
   let rows;
-  try { rows = await ods(hote, jeu, where, sel); }
+  try { rows = await ods(hote, jeu, where, resume ? sel.replace('timings,', 'firstdate_end,daterange_fr,slug,status,').replace(',canonicalurl', '') : sel); }
   catch (e) { rows = await ods(hote, jeu, where); }
   return rows.map(r => {
     const g = geoOf({ c: r.location_coordinates }); const t = ent(r.title_fr);
     if (!g || !t || JUNK.test(`${t} ${[].concat(r.keywords_fr || []).join(' ')}`)) return null;
-    const tm = parseJson(r.timings).map(x => [x.begin || x.start, x.end]);
+    if (/annul|cancel/i.test(typeof r.status === 'string' ? r.status : JSON.stringify(r.status || ''))) return null;
+    const tm = resume ? seancesResumees(r, from, to) : parseJson(r.timings).map(x => [x.begin || x.start, x.end]);
+    if (resume && !tm.length) return null;
     const p = periodsFrom(tm.length ? tm : [[r.firstdate_begin, r.lastdate_end]], from, to);
     if (!p.length) return null;
     const free = /gratuit|libre|free/i.test(r.conditions_fr || '');
     return { id: `oa-${r.uid || t}`, t: t.slice(0, 140), ...g, c: ent(r.location_city), a: ent(r.location_name || r.location_address).slice(0, 80), cp: cpOf(r.location_postalcode),
-      p, d: couper(ent(r.description_fr)), k: [...list(r.keywords_fr), ...(free ? ['gratuit'] : [])].slice(0, 8), u: r.canonicalurl || '' };
+      p, d: couper(ent(r.description_fr)), k: [...list(r.keywords_fr), ...(free ? ['gratuit'] : [])].slice(0, 8), u: r.canonicalurl || (r.slug ? `https://openagenda.com/events/${r.slug}` : '') };
   });
 }
 AGENDAS.push(
   { id: 'oa', s: 'OpenAgenda (agendas publics ouverts)', lire: (from, to) => lireOpenAgenda('public.opendatasoft.com', 'evenements-publics-openagenda', from, to) },
-  { id: 'bordeaux', s: 'Bordeaux Métropole (Licence Ouverte)', lire: (from, to) => lireOpenAgenda('datahub.bordeaux-metropole.fr', 'met_agenda', from, to) },
+  { id: 'bordeaux', s: 'Bordeaux Métropole (Licence Ouverte)', lire: (from, to) => lireOpenAgenda('datahub.bordeaux-metropole.fr', 'met_agenda', from, to, true) },
   {
     id: 'paris', s: 'Que faire à Paris (Ville de Paris, ODbL)',
     async lire(from, to) {
