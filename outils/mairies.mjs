@@ -1522,7 +1522,8 @@ export const AGENDAS_MAIRIES = [{
       if (!p.length) continue;
       try {
         const m = await commune(g.insee);
-        tout.push({ id: g.id, t: g.t, lat: m.lat, lon: m.lon, c: l.nom, a: g.lieu, cp: m.cps[0], p, d: '', k: g.k, u: g.u, s: g.s || l.source || nomMairie(l.nom) });
+        // lat et lon écrits dans le programme (lieu sans adresse, comme un jardin) : point sûr, marqué pt jusqu'à la concordance
+        tout.push({ id: g.id, t: g.t, ...(g.lat ? { lat: g.lat, lon: g.lon, pt: 1 } : { lat: m.lat, lon: m.lon }), c: l.nom, a: g.lieu, cp: m.cps[0], p, d: '', k: g.k, u: g.u, s: g.s || l.source || nomMairie(l.nom) });
       } catch { /* annuaire des communes en panne : le programme attendra */ }
     }
     // Une intercommunalité partage parfois l'agenda d'une de ses villes : la même fiche n'est gardée qu'une fois, sous le nom de la ville.
