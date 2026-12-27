@@ -47,7 +47,11 @@ export async function concordance(events) {
       const c = splitCsv(line), e = part[j]; if (!e) return; vus++;
       const sc = +c[ix('result_score')], ty = c[ix('result_type')], la = +c[ix('latitude')], lo = +c[ix('longitude')], d0 = depart.get(e);
       if (!(sc >= 0.6) || !la || !lo || !(ty === 'housenumber' || ty === 'street' || (d0 && ty === 'locality'))) return;
-      ok++; const d = km(e.lat, e.lon, la, lo);
+      const d = km(e.lat, e.lon, la, lo), suite = +c[ix('result_score_next')] || 0;
+      // Commune nouvelle (Mauges-sur-Loire…) : la même « rue du Stade » existe dans plusieurs villages. Sans numéro, deux réponses
+      // presque égales ou un point à plus de 5 km ne prouvent rien : le lieu reste non situé.
+      if (d0 && !/\d/.test(e.a) && (sc - suite < 0.05 || d > 5)) return;
+      ok++;
       if (d0 && d > 0.3) (loin[origine.get(e)] ||= new Set()).add(`${la.toFixed(3)},${lo.toFixed(3)}`);
       situes.add(e);
       if (d > (d0 ? 0.05 : ty === 'housenumber' ? 0.3 : 0.8)) { e.gd = 1; delete e.gv; e.lat = +la.toFixed(5); e.lon = +lo.toFixed(5); recale++; } else e.gv = 1;
