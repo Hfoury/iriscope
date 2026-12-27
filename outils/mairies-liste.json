@@ -15552,7 +15552,28 @@
 "forme": "fiches",
 "agenda": "https://www.mairie-vannes.fr/agenda",
 "liens": "/agenda/",
-"page0": true
+"page0": true,
+"relire": "2026-12-28"
+},
+{
+"insee": "56260",
+"nom": "Vannes",
+"cle": "56260-limur",
+"source": "Centre d'interprétation de Limur (Golfe du Morbihan Vannes agglomération)",
+"site": "https://www.ciap-limur.bzh",
+"forme": "fiches",
+"agenda": "https://www.ciap-limur.bzh/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "56260",
+"nom": "Vannes",
+"cle": "56260-scenes",
+"source": "Scènes du Golfe, théâtres Arradon et Vannes",
+"site": "https://www.scenesdugolfe.com",
+"forme": "fiches",
+"agenda": "https://www.scenesdugolfe.com/spectacles",
+"liens": "-tab-9"
 },
 {
 "insee": "92050",
