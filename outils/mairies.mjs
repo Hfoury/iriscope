@@ -860,7 +860,7 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   const seances = [...ent(zone.replace(/<br\s*\/?>/gi, ' ; ')).matchAll(/\ble (\d{2})\/(\d{2})\/(20\d{2}) de (\d{1,2})[:h](\d{2}) à (\d{1,2})[:h](\d{2})/gi)].map(m => ({ s: `${m[3]}-${m[2]}-${m[1]}`, e: `${m[3]}-${m[2]}-${m[1]}`, st: `${m[4].padStart(2, '0')}:${m[5]}`, et: `${m[6].padStart(2, '0')}:${m[7]}` })).filter(x => vraie(x.s));
   seances.forEach(ajoute);
   // Deux dates pour les machines dans le bloc de dates (<time datetime="2026-12-12"> … <time datetime="2027-01-02">, La Teste-de-Buch)
-  if (!p.length) for (const b of blocs(zone, /(?:^|[\s_-])dates?(?:$|[\s_-])/i)) {
+  if (!p.length) for (const b of blocs(h.slice(Math.max(0, Math.min(T.i, d0) - 1500), fin), /(?:^|[\s_-])dates?(?:$|[\s_-])/i)) {
     const t = [...b.html.matchAll(/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/gi)].filter(m => vraie(m[1]));
     if (t.length === 1 || t.length === 2) { const z = t[t.length - 1]; if (z[1] >= t[0][1]) p.push({ s: t[0][1], e: z[1], st: t[0][2] && t[0][2] !== '00:00' ? t[0][2] : '', et: '' }); break; }
   }
