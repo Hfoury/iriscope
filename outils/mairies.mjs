@@ -660,6 +660,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
     if (r.ev) events.push(r.ev); else non(r.motif);
     return f.p.every(x => x.s > to);
   };
+  let pasListe = 0;
   pages: while (url && n < pagesMax) {
     const h = await lirePage(url), liens = [];
     n++;
@@ -684,7 +685,10 @@ export async function lireFiches(m, from, to, lirePage = page) {
     }
     // La page suivante : le bouton « Plus de résultats » (indicePage=1, puis 2…), sinon le lien de la page n + 1 (ip=2, puis 3…)
     const hrefs = [...h.matchAll(/href="([^"]+)"/g)].map(x => x[1].replace(/&amp;/g, '&'));
+    if (n === 1) pasListe = Math.min(...hrefs.map(x => +(x.match(/\/\(offset\)\/(\d+)$/) || [])[1]).filter(Boolean));
     const suite = hrefs.find(x => +(x.match(/[?&]indicePage=(\d+)/) || [])[1] === n) || hrefs.find(x => +(x.match(/[?&]ip=(\d+)/) || [])[1] === n + 1)
+      // eZ Publish : « /Les-evenements/(page)/2 », ou « /Evenements/(offset)/10 » (le pas est le plus petit écart de la première page)
+      || (m.liens && (hrefs.find(x => +(x.match(/\/\(page\)\/(\d+)$/) || [])[1] === n + 1) || hrefs.find(x => +(x.match(/\/\(offset\)\/(\d+)$/) || [])[1] === n * pasListe)))
       || (m.liens && hrefs.find(x => +(x.match(m.page0 ? /[?&]page=(?:\d+%2C)*(\d+)/i : /(?:[?&](?:page|p|currentPage|[a-z_]+%5B(?:current)?page%5D)=|\/page[/-])(\d+)/i) || [])[1] === (m.page0 ? n : n + 1)));
     url = '';
     if (liens.length && suite) { try { url = new URL(suite, m.agenda).href; } catch { /* lien illisible */ } }
@@ -774,6 +778,9 @@ export function periodeFr(texte, repere = '') {
     if (st) return { s, e, st, et: et && (et > st || e > s) ? et : '' };
     return { s, e, ...heuresApres(t.slice(m[0].length), e > s) };
   }
+  // « Jusqu'au 10 janvier 2027 » : c'est déjà commencé
+  m = repere && t.match(new RegExp(`^jusqu.au (?:${JSEM} )?${UNE}`));
+  if (m) { const e = uneDate(m.slice(1, 7), repere); return e && e >= repere ? { s: repere, e, st: '', et: '' } : null; }
   m = t.match(new RegExp(`${pre}${UNE}`));
   if (!m) return null;
   const s = uneDate(m.slice(1, 7), repere);
@@ -832,7 +839,8 @@ export function lieuLibre(lignes0) {
 // Fiche d'une sortie sur un site dont l'agenda est dessiné sur mesure. « lien » = son adresse (elle porte souvent le titre), « repere » =
 // le jour de la lecture (pour les dates écrites sans année). Rend { titre, cats, p, lieu, adresse, cp, commune } ; p vide = date non lue.
 export function lireFicheLibre(html, lien = '', repere = '') {
-  const h = String(html), deb = h.search(/class="[^"]*\btpl_(?:agenda|evenement)(?![a-z])[^"]*"/i);
+  // Drupal écrit le nom de chaque champ dans la page, caché aux yeux (« Equipement ») : ce n'est ni un lieu ni un titre
+  const h = String(html).replace(/<(div|span)\b[^>]*class="[^"]*\bfield-{1,2}(?:_{0,2})label\b[^"]*(?:sr-only|visually-hidden)[^"]*"[^>]*>[^<]*<\/\1>/gi, ''), deb = h.search(/class="[^"]*\btpl_(?:agenda|evenement)(?![a-z])[^"]*"/i);
   // La fiche elle-même : l'élément du gabarit, sinon la page jusqu'à son pied (les autres sorties proposées autour ne sont pas lues)
   const d0 = deb >= 0 ? h.lastIndexOf('<', deb) : Math.max(h.search(/<h1\b/i), 0), pied = h.slice(d0).search(/<footer\b|id="(?:footer|bandeauBas|pied)/i);
   const corps = deb >= 0 ? contenu(h, d0) : h.slice(d0, pied > 0 ? d0 + pied : undefined), fin = d0 + corps.length;
@@ -848,7 +856,15 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   // Les dates : ce que la page AFFICHE (une sortie qui revient en a plusieurs). Les données écrites pour les moteurs de recherche ne
   // viennent qu'après : sur certains sites elles donnent la période de publication, pas le jour de la sortie.
   const p = [], ajoute = x => { if (x && !p.some(y => y.s === x.s && y.e === x.e && y.st === x.st)) p.push(x); };
-  for (const b of blocs(zone, /(?:^|[\s_-])(?:dates?|periode?s?|horaires?|agendasidebardate)(?:$|[\s_-])|date\b/i)) {
+  // Séances écrites une par une (« Le 05/01/2027 de 17:00 à 19:00 », Lille) : plus précises que la période d'ensemble
+  const seances = [...ent(zone.replace(/<br\s*\/?>/gi, ' ; ')).matchAll(/\ble (\d{2})\/(\d{2})\/(20\d{2}) de (\d{1,2})[:h](\d{2}) à (\d{1,2})[:h](\d{2})/gi)].map(m => ({ s: `${m[3]}-${m[2]}-${m[1]}`, e: `${m[3]}-${m[2]}-${m[1]}`, st: `${m[4].padStart(2, '0')}:${m[5]}`, et: `${m[6].padStart(2, '0')}:${m[7]}` })).filter(x => vraie(x.s));
+  seances.forEach(ajoute);
+  // Deux dates pour les machines dans le bloc de dates (<time datetime="2026-12-12"> … <time datetime="2027-01-02">, La Teste-de-Buch)
+  if (!p.length) for (const b of blocs(zone, /(?:^|[\s_-])dates?(?:$|[\s_-])/i)) {
+    const t = [...b.html.matchAll(/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/gi)].filter(m => vraie(m[1]));
+    if (t.length === 1 || t.length === 2) { const z = t[t.length - 1]; if (z[1] >= t[0][1]) p.push({ s: t[0][1], e: z[1], st: t[0][2] && t[0][2] !== '00:00' ? t[0][2] : '', et: '' }); break; }
+  }
+  if (!p.length) for (const b of blocs(zone, /(?:^|[\s_-])(?:dates?|periode?s?|horaires?|agendasidebardate)(?:$|[\s_-])|date\b/i)) {
     // « 22 oct. → 31 déc. » : la flèche est un dessin, on la lit « au »
     const bh = b.html.replace(/<[a-z]+\b[^>]*class="[^"]*(?:separator|arrow|fleche)[^"]*"[^>]*>/gi, ' au '), lis = [...bh.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map(m => m[1]);
     for (const x of lis.length ? lis : [bh]) ajoute(periodeFr(ent(x).replace(/(?: au)+ /g, ' au '), repere));

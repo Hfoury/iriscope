@@ -131,9 +131,12 @@ const parseJson = v => { if (Array.isArray(v)) return v; try { return JSON.parse
 const heureParis = v => { const d = new Date(v); return Number.isNaN(+d) ? v : d.toLocaleString('sv-SE', { timeZone: 'Europe/Paris' }).replace(' ', 'T'); };
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 export function seancesResumees(r, from, to) {
-  const b = heureParis(r.firstdate_begin), f = heureParis(r.firstdate_end || r.firstdate_begin), e = heureParis(r.lastdate_end), txt = String(r.daterange_fr || '').toLowerCase();
+  const b = heureParis(r.firstdate_begin), f = heureParis(r.firstdate_end || r.firstdate_begin), e = heureParis(r.lastdate_end), txt = `${String(r.daterange_fr || '').toLowerCase()} les ${(String(r.title_fr || '').toLowerCase().match(/\b(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)s\b/g) || []).join(' les ')}`;
   if (d10(b) === d10(e) || d10(f) === d10(e)) return [[b, e]];
   const js = JOURS.map((j, i) => (new RegExp(`\\b(?:les |le |, |et )${j}s?\\b`).test(txt) && /\bles? /.test(txt) ? i : -1)).filter(i => i >= 0);
+  // Plus de deux semaines sans jour précisé : c'est tenu tous les jours pour une exposition, pas pour un atelier ou un cours
+  const longue = Date.parse(d10(e)) - Date.parse(d10(b)) > 14 * 86400000, quoi = `${r.title_fr} ${r.description_fr} ${[].concat(r.keywords_fr || []).join(' ')}`;
+  if (!js.length && longue && !/expo|install|mus[ée]e|festival|patinoire|noël|illumination|galerie|visite libre|œuvre/i.test(quoi)) return [];
   if (!js.length) return [[d10(b), d10(e)]];
   const out = [];
   for (let t = Date.parse(`${d10(b) > from ? d10(b) : from}T12:00:00Z`); out.length < 6; t += 86400000) {
