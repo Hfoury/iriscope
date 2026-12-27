@@ -597,6 +597,13 @@ const D_AGENDA = /agenda|evenement|event|manifestation|sorti|animation/i;
 const PAS_FICHE = /^(?:\d{1,2}|page.*|listes?|list|categor.*|button.*|mois|semaine|jour|feed|rss|ical.*|archives?|past|passes?|ajax.*|search|recherche.*|proposer.*|soumettre.*|liens|tous|toutes|aujourd.*|demain|week-?end.*|\d{4}-\d{2}(?:-\d{2})?)(?:\.\w+)?$/;
 // Ce lien mène-t-il à une fiche de la famille ? Une famille est un chemin (« /agenda/ », chiffres remplacés par 9), ou tout ce qui se range
 // sous un chemin (« /evenement/** » : « /evenement/concert/nouvel-an », comme à Lyon). Sous un chemin d'agenda, un nom court suffit (« bal »).
+// Les séances (début|fin) écrites sur trop de fiches d'un même site pour être vraies : plus de la moitié des fiches datées et au moins cinq ; ou,
+// pour une période de plusieurs jours, un quart et au moins huit (un même soir peut être vrai : 24 réveillons aux Sables-d'Olonne).
+export function datesRepetees(fiches) {
+  const datees = fiches.filter(p => p && p.length), n = new Map();
+  for (const p of datees) for (const k of new Set(p.map(x => `${x.s}|${x.e}`))) n.set(k, (n.get(k) || 0) + 1);
+  return new Set([...n].filter(([k, x]) => (x >= 5 && x >= datees.length * 0.55) || (x >= 8 && x >= datees.length / 4 && k.slice(0, 10) !== k.slice(11))).map(([k]) => k));
+}
 export function ficheDeFamille(u, famille) {
   // Famille « -9 » : les fiches sont rangées par genre, mais leur adresse finit toujours par un long numéro (Strasbourg : « /concerts/mozart-614196485 »)
   if (famille === '-9') return /-\d{8,}\/?$/.test(u.pathname);
@@ -699,6 +706,14 @@ export async function lireFiches(m, from, to, lirePage = page) {
   // Une liste vide alors qu'on y a lu des fiches ces trois derniers jours : le site est en panne ou se met à jour (vu à 1 h 30 du matin,
   // pendant dix minutes, sur un agenda de 221 sorties). Les fiches connues restent annoncées, plutôt que de vider tout un territoire.
   if (!vus.size) for (const [k, f] of Object.entries(FICHES.lues)) if (k.startsWith(prefixe) && f.u && (f.vu || '') >= vieux) { reprises++; await garder(k.slice(prefixe.length), f.u, f); }
+  // Garde-fou : la même date sur la plupart des fiches d'un site n'est pas celle des sorties. Elle vient du menu, du jour affiché en tête ou
+  // d'une sortie proposée sur toutes les pages (27 déc 2026 : 71 fiches sur 71 à Peypin). On préfère ne rien annoncer que de mentir.
+  // « sur » (mairies-liste.json) : les dates de ce site viennent d'un lecteur écrit pour lui, un même soir peut être vrai (réveillons des Sables).
+  const fausses = datesRepetees(Object.entries(FICHES.lues).filter(([k]) => k.startsWith(prefixe)).map(([, f]) => f.p));
+  if (fausses.size && !m.sur) for (let i = events.length - 1; i >= 0; i--) {
+    events[i].p = events[i].p.filter(x => !fausses.has(`${x.s}|${x.e}`));
+    if (!events[i].p.length) { events.splice(i, 1); non('même date sur presque toutes les fiches du site'); }
+  }
   return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues, ...(reprises ? { 'liste vide, fiches reprises des nuits passées': reprises } : {}), ...(perdus.length ? { 'lieux sans commune reconnue': perdus } : {}) } };
 }
 

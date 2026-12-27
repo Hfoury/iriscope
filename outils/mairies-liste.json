@@ -15818,7 +15818,8 @@
 "forme": "fiches",
 "agenda": "https://www.lessablesdolonne.fr/tout-lagenda/",
 "relire": "2026-12-28",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"sur": true
 },
 {
 "insee": "30007",
@@ -16135,7 +16136,8 @@
 "site": "https://www.eaubonne.fr",
 "forme": "fiches",
 "agenda": "https://www.eaubonne.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-28"
 },
 {
 "insee": "33522",
@@ -16151,7 +16153,8 @@
 "site": "https://www.orvault.fr",
 "forme": "fiches",
 "agenda": "https://www.orvault.fr/actus-agenda/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-28"
 },
 {
 "insee": "35115",
@@ -16519,7 +16522,8 @@
 "site": "https://www.mitry-mory.fr",
 "forme": "fiches",
 "agenda": "https://www.mitry-mory.fr/agenda/",
-"liens": "/evenement/"
+"liens": "/evenement/",
+"relire": "2026-12-28"
 },
 {
 "insee": "95428",
@@ -16889,7 +16893,8 @@
 "forme": "fiches",
 "agenda": "https://www.morangis91.com/agenda",
 "liens": "/agenda/",
-"page0": true
+"page0": true,
+"relire": "2026-12-28"
 },
 {
 "insee": "44190",
@@ -19117,7 +19122,8 @@
 "site": "https://www.briecomterobert.fr",
 "forme": "fiches",
 "agenda": "https://www.briecomterobert.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-28"
 },
 {
 "insee": "29259",
@@ -19270,7 +19276,8 @@
 "site": "https://ville-amberieuenbugey.fr",
 "forme": "fiches",
 "agenda": "https://ville-amberieuenbugey.fr/tout-lagenda/",
-"liens": "/evenement/"
+"liens": "/evenement/",
+"relire": "2026-12-28"
 },
 {
 "insee": "81099",
@@ -19835,7 +19842,8 @@
 "site": "https://www.lourdes.fr",
 "forme": "fiches",
 "agenda": "https://www.lourdes.fr/culture-sports-et-loisirs/agenda/",
-"liens": "/evenement/"
+"liens": "/evenement/",
+"relire": "2026-12-28"
 },
 {
 "insee": "62108",
@@ -20116,7 +20124,8 @@
 "site": "https://www.saint-maixent-lecole.fr",
 "forme": "fiches",
 "agenda": "https://www.saint-maixent-lecole.fr/modules/agenda/",
-"liens": "/evenement/"
+"liens": "/evenement/",
+"relire": "2026-12-28"
 },
 {
 "insee": "91340",
@@ -20341,7 +20350,8 @@
 "site": "https://www.plouhinec.com",
 "forme": "fiches",
 "agenda": "https://www.plouhinec.com/mes-loisirs/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-28"
 },
 {
 "insee": "72213",
