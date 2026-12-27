@@ -4,11 +4,13 @@
 //  3) deux fiches, lues avec le lecteur commun (lireFicheFamille) pour savoir si la date et le lieu en sortent déjà.
 import fs from 'node:fs';
 import { execSync } from 'node:child_process';
-import { LISTE, lireFicheFamille, texteFiche, norm, ent } from './mairies.mjs';
+import { LISTE, lireFicheFamille, texteFiche, norm, ent, ficheDeFamille } from './mairies.mjs';
 import { reperer, passe } from './politesse.mjs';
 const POP_MIN = +(process.env.POP_MIN || 0) || 20000, UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms)), today = new Date().toISOString().slice(0, 10);
 const pris = new Set(LISTE.filter(l => !l.cle).map(l => l.insee));
+// Un site qui refuse les robots, ou qui n'a pas répondu au relevé précédent, n'est pas relancé (TOUS=1 pour tout revoir)
+if (process.env.TOUS !== '1') for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(new URL('./villes-non-lues.json', import.meta.url), 'utf8')))) if (/refuse les robots|ne répond pas/.test(v.raison)) pris.add(k);
 const communes = await (await fetch('https://geo.api.gouv.fr/communes?fields=code,nom,population&format=json')).json();
 const pop = new Map(communes.map(c => [c.code, c]));
 execSync('curl -sfL -o /tmp/annuaire.tar.bz2 https://lecomarquage.service-public.gouv.fr/donnees_locales_v4/all_latest.tar.bz2 && mkdir -p /tmp/annuaire && tar xjf /tmp/annuaire.tar.bz2 -C /tmp/annuaire --wildcards "*local.json"');
@@ -42,6 +44,7 @@ await passe(file, { par: 24, max24: 2, max16: 4 }, async v => {
   try {
     const a = await get(v.site + '/'); o.code = a.code;
     if (!a.html) return dit('muet');
+    if (a.html.length < 1000 && /\/redirect_[A-Z0-9]{20}/.test(a.html)) return dit('refuse les robots'); // page de contrôle contre les robots : on n'insiste pas
     o.modele = (MODELES.find(([, re]) => re.test(a.html)) || ['autre'])[0];
     const hote = new URL(a.url).hostname.replace(/^www\./, ''), racine = hote.split('.').slice(-2).join('.');
     const cand = [...liensDe(a.html, a.url)].map(([h, t]) => ({ h, t, n: note(new URL(h), t) })).filter(x => x.n >= 3 && new URL(x.h).hostname.endsWith(racine)).sort((x, y) => y.n - x.n);
@@ -53,13 +56,16 @@ await passe(file, { par: 24, max24: 2, max16: 4 }, async v => {
       await sleep(1000);
       const p = await get(c.h); if (!p.html) { o.agendaCode = p.code; continue; }
       const u0 = new URL(p.url), g = {};
-      for (const [h] of liensDe(p.html, p.url)) { const u = new URL(h); if (u.hostname !== u0.hostname || /addtocal|\/(?:rss|feed|print)\b|\.(?:pdf|ics)$/i.test(u.pathname)) continue; const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop(); if (der.length < 8 || !/[-_]|\d{3}/.test(der)) continue; const k = seg.join('/').replace(/\d+/g, '9') + '/'; (g[k] ||= new Set()).add(u.origin + u.pathname + (/[?&](id|uid|tx_)/.test(u.search) ? u.search : '')); }
+      for (const [h] of liensDe(p.html, p.url)) { const u = new URL(h); if (u.hostname !== u0.hostname || /addtocal|\/(?:rss|feed|print)\b|\.(?:pdf|ics)$/i.test(u.pathname)) continue; const seg = u.pathname.replace(/\/$/, '').split('/').slice(0, -1).map(x => x.replace(/\d+/g, '9')), lien = u.origin + u.pathname + (/[?&](id|uid|tx_)/.test(u.search) ? u.search : '');
+        // Le dossier du lien, et chaque dossier d'agenda au-dessus de lui (« /evenement/** »)
+        const ks = [seg.join('/') + '/']; seg.forEach((x, n) => { if (n && n < seg.length - 1 && /^(?:l-)?(?:agendas?|evenements?|events?|manifestations?|sorties?)\b/i.test(x)) ks.push(seg.slice(0, n + 1).join('/') + '/**'); });
+        for (const k of ks) if (ficheDeFamille(u, k)) (g[k] ||= new Set()).add(lien); }
       // La famille des fiches : un chemin d'agenda, ou le plus fourni qui ne se retrouve pas déjà sur la page d'accueil
       const acc = new Set([...liensDe(a.html, a.url).keys()].map(h => { const u = new URL(h); return u.origin + u.pathname; }));
-      const fam = Object.entries(g).map(([k, s]) => ({ k, l: [...s], neufs: [...s].filter(x => !acc.has(x)).length })).map(x => ({ ...x, n: x.neufs - (x.k === '/' ? 12 : 0) + (/agenda|evenement|event|manifestation|sorti/i.test(x.k) ? 15 : 0) })).filter(x => x.l.length >= 3 && x.neufs >= 2).sort((x, y) => y.n - x.n);
+      const fam = Object.entries(g).map(([k, s]) => ({ k, l: [...s], neufs: [...s].filter(x => !acc.has(x)).length })).map(x => ({ ...x, n: x.neufs - (x.k === '/' ? 12 : 0) - (x.k.endsWith('**') ? 1 : 0) + (/agenda|evenement|event|manifestation|sorti/i.test(x.k) ? 200 : 0) })).filter(x => /agenda|evenement|event|manifestation|sorti/i.test(x.k) ? x.l.length >= 2 : x.l.length >= 3 && x.neufs >= 2).sort((x, y) => y.n - x.n);
       const r = { agenda: p.url, fam, brut: [...liensDe(p.html, p.url).keys()].filter(h => !acc.has(h.split('?')[0])).map(h => h.replace(u0.origin, '').slice(0, 90)), tiers: TIERS.filter(([, re]) => re.test(p.html)).map(x => x[0]), suite: [...liensDe(p.html, p.url).keys()].find(h => /[?&]page=\d|\/page\/\d|currentPage|[?&]p=\d/i.test(h)) || '' };
       if (!mieux || (fam[0] || { n: 0 }).n > (mieux.fam[0] || { n: 0 }).n) mieux = r;
-      if (fam[0] && fam[0].n >= 18) break;
+      if (fam[0] && fam[0].n >= 202) break;
     }
     if (!mieux) return dit('agenda illisible');
     Object.assign(o, { agenda: mieux.agenda, tiers: mieux.tiers, suite: mieux.suite });

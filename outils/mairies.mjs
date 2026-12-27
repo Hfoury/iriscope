@@ -591,13 +591,21 @@ export async function lireNeopse(m, from, to, lirePage = page) {
 
 // La famille de liens d'un agenda (champ « liens » de mairies-liste.json) : toutes les fiches rangées sous un même chemin, où « 9 »
 // tient la place d'un nombre (« /agenda/ », « /evenements/9/ »). Le dernier morceau de l'adresse sert de numéro à la fiche.
+const D_AGENDA = /agenda|evenement|event|manifestation|sorti|animation/i;
+const PAS_FICHE = /^(?:\d{1,2}|page.*|listes?|list|categor.*|button.*|mois|semaine|jour|feed|rss|ical.*|archives?|past|passes?|ajax.*|search|recherche.*|proposer.*|soumettre.*|liens|tous|toutes|aujourd.*|demain|week-?end.*|\d{4}-\d{2}(?:-\d{2})?)(?:\.\w+)?$/;
+// Ce lien mène-t-il à une fiche de la famille ? Une famille est un chemin (« /agenda/ », chiffres remplacés par 9), ou tout ce qui se range
+// sous un chemin (« /evenement/** » : « /evenement/concert/nouvel-an », comme à Lyon). Sous un chemin d'agenda, un nom court suffit (« bal »).
+export function ficheDeFamille(u, famille) {
+  const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop(), chemin = seg.join('/').replace(/\d+/g, '9') + '/', dossier = famille.endsWith('**');
+  if (dossier ? !(chemin.startsWith(famille.slice(0, -2)) && chemin.length > famille.length - 2) : chemin !== famille) return false;
+  if (PAS_FICHE.test(norm(decodeURI(der.replace(/%(?![0-9a-f]{2})/gi, ''))))) return false;
+  return D_AGENDA.test(famille) ? der.length >= 3 : der.length >= 8 && /[-_]|\d{3}/.test(der);
+}
 export function liensFamille(html, base, famille) {
   const out = [], hote = new URL(base).hostname;
   for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)) {
-    let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base); } catch { continue; }
-    const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop();
-    if (u.hostname !== hote || der.length < 8 || !/[-_]|\d{3}/.test(der) || seg.join('/').replace(/\d+/g, '9') + '/' !== famille) continue;
-    out.push([m[0], u.href, norm(decodeURIComponent(der)).replace(/\.html?$/, '').replace(/[^a-z0-9]+/g, '-').slice(0, 60)]);
+    let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base); if (u.hostname !== hote || !ficheDeFamille(u, famille)) continue; decodeURIComponent(u.pathname); } catch { continue; }
+    out.push([m[0], u.href, norm(decodeURIComponent(u.pathname.replace(/\/$/, '').split('/').pop())).replace(/\.html?$/, '').replace(/[^a-z0-9]+/g, '-').slice(0, 60)]);
   }
   return out;
 }
