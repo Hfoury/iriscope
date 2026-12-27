@@ -21675,5 +21675,637 @@
 "agenda": "https://culture.strasbourg.eu/agenda/",
 "liens": "-9",
 "source": "Ville de Strasbourg, agenda culturel"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie1.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie1.lyon.fr/agenda",
+"liens": "/evenement/**",
+"page0": true,
+"cle": "69123-mairie1",
+"source": "Mairie du 1er arrondissement de Lyon"
+},
+{
+"insee": "44074",
+"nom": "Indre",
+"site": "https://www.indre44.fr",
+"forme": "fiches",
+"agenda": "https://www.indre44.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "49167",
+"nom": "Les Garennes sur Loire",
+"site": "https://www.les-garennes-sur-loire.fr",
+"forme": "fiches",
+"agenda": "https://www.les-garennes-sur-loire.fr/vie-quotidienne/infos-pratiques/agenda/",
+"liens": "/vie-quotidienne/infos-pratiques/agenda/"
+},
+{
+"insee": "44149",
+"nom": "Saffré",
+"site": "https://www.saffre.fr",
+"forme": "fiches",
+"agenda": "https://www.saffre.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie2.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie2.lyon.fr/agenda",
+"liens": "/evenement/**",
+"page0": true,
+"cle": "69123-mairie2",
+"source": "Mairie du 2e arrondissement de Lyon"
+},
+{
+"insee": "85163",
+"nom": "Noirmoutier-en-l'Île",
+"site": "https://www.ville-noirmoutier.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-noirmoutier.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "85081",
+"nom": "Dompierre-sur-Yon",
+"site": "https://www.dompierre-sur-yon.fr",
+"forme": "fiches",
+"agenda": "https://www.dompierre-sur-yon.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "25056",
+"nom": "Besançon",
+"site": "https://kursaal.besancon.fr",
+"forme": "fiches",
+"agenda": "https://kursaal.besancon.fr/agenda/",
+"liens": "/programmation/",
+"cle": "25056-kursaal",
+"source": "Kursaal de Besançon"
+},
+{
+"insee": "35006",
+"nom": "Argentré-du-Plessis",
+"site": "https://www.argentre-du-plessis.fr",
+"forme": "fiches",
+"agenda": "https://www.argentre-du-plessis.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "44126",
+"nom": "La Plaine-sur-Mer",
+"site": "https://www.laplainesurmer.fr",
+"forme": "fiches",
+"agenda": "https://www.laplainesurmer.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "50532",
+"nom": "Saint-Pair-sur-Mer",
+"site": "https://saintpairsurmer.fr",
+"forme": "fiches",
+"agenda": "https://saintpairsurmer.fr/evenements/",
+"liens": "/evenements/"
+},
+{
+"insee": "69266",
+"nom": "Villeurbanne",
+"site": "https://lerize.villeurbanne.fr",
+"forme": "fiches",
+"agenda": "https://lerize.villeurbanne.fr/agenda/",
+"liens": "/agenda/",
+"cle": "69266-lerize",
+"source": "Le Rize, Ville de Villeurbanne"
+},
+{
+"insee": "06088",
+"nom": "Nice",
+"site": "https://www.musee-matisse-nice.org",
+"forme": "fiches",
+"agenda": "https://www.musee-matisse-nice.org/fr/evenement/",
+"liens": "/fr/evenement/",
+"cle": "06088-musee-matisse-nice",
+"source": "Musée Matisse, Ville de Nice"
+},
+{
+"insee": "49007",
+"nom": "Angers",
+"site": "https://theatres.angers.fr",
+"forme": "fiches",
+"agenda": "https://theatres.angers.fr/saison/index.html",
+"liens": "/saison/evenement/**",
+"cle": "49007-theatres",
+"source": "Théâtres municipaux d'Angers"
+},
+{
+"insee": "29076",
+"nom": "Milizac-Guipronvel",
+"site": "https://milizac-guipronvel.bzh",
+"forme": "fiches",
+"agenda": "https://milizac-guipronvel.bzh/evenements/",
+"liens": "/evenements/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie3.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie3.lyon.fr/agenda",
+"liens": "/evenement/**",
+"page0": true,
+"cle": "69123-mairie3",
+"source": "Mairie du 3e arrondissement de Lyon"
+},
+{
+"insee": "56173",
+"nom": "Pluméliau-Bieuzy",
+"site": "https://www.plumeliau-bieuzy.bzh",
+"forme": "fiches",
+"agenda": "https://www.plumeliau-bieuzy.bzh/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "14118",
+"nom": "Caen",
+"site": "https://theatre.caen.fr",
+"forme": "fiches",
+"agenda": "https://theatre.caen.fr/tous-les-spectacles",
+"liens": "/spectacle/",
+"cle": "14118-theatre",
+"source": "Théâtre de Caen"
+},
+{
+"insee": "44014",
+"nom": "Le Bignon",
+"site": "https://www.mairielebignon.fr",
+"forme": "fiches",
+"agenda": "https://www.mairielebignon.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "44030",
+"nom": "La Chapelle-des-Marais",
+"site": "https://www.saintnazaireagglo.fr",
+"forme": "fiches",
+"agenda": "https://www.saintnazaireagglo.fr/lagenda-des-sorties/",
+"liens": "/agenda/",
+"cle": "epci-saint-nazaire",
+"source": "Saint-Nazaire Agglomération",
+"territoire": true
+},
+{
+"insee": "35297",
+"nom": "Saint-Méen-le-Grand",
+"site": "https://www.stmeen.fr",
+"forme": "fiches",
+"agenda": "https://www.stmeen.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie4.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie4.lyon.fr/agenda",
+"liens": "/evenement/**",
+"page0": true,
+"cle": "69123-mairie4",
+"source": "Mairie du 4e arrondissement de Lyon"
+},
+{
+"insee": "29207",
+"nom": "Plourin-lès-Morlaix",
+"site": "https://www.plourin-morlaix.bzh",
+"forme": "fiches",
+"agenda": "https://www.plourin-morlaix.bzh/agenda",
+"liens": "/agenda/evenement/"
+},
+{
+"insee": "14101",
+"nom": "Bretteville-sur-Odon",
+"site": "https://www.brettevillesurodon.fr",
+"forme": "fiches",
+"agenda": "https://www.brettevillesurodon.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "69266",
+"nom": "Villeurbanne",
+"site": "https://mediatheques.villeurbanne.fr",
+"forme": "fiches",
+"agenda": "https://mediatheques.villeurbanne.fr/agenda/",
+"liens": "/agenda/events/",
+"cle": "69266-mediatheques",
+"source": "Médiathèques de Villeurbanne"
+},
+{
+"insee": "85284",
+"nom": "Soullans",
+"site": "https://www.soullans.fr",
+"forme": "fiches",
+"agenda": "https://www.soullans.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie5.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie5.lyon.fr/agenda",
+"liens": "/evenement/**",
+"page0": true,
+"cle": "69123-mairie5",
+"source": "Mairie du 5e arrondissement de Lyon"
+},
+{
+"insee": "85197",
+"nom": "Montréverd",
+"site": "https://www.montreverd.fr",
+"forme": "fiches",
+"agenda": "https://www.montreverd.fr/agenda/",
+"liens": "/evenement/",
+"cle": "epci-montaigu",
+"source": "Terres de Montaigu",
+"territoire": true
+},
+{
+"insee": "85215",
+"nom": "Saint-Fulgent",
+"site": "https://www.saint-fulgent.fr",
+"forme": "fiches",
+"agenda": "https://www.saint-fulgent.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "29037",
+"nom": "Combrit",
+"site": "https://combrit-saintemarine.bzh",
+"forme": "fiches",
+"agenda": "https://combrit-saintemarine.bzh/se-divertir/loisirs/agenda/",
+"liens": "/evenement/"
+},
+{
+"insee": "35168",
+"nom": "Val d'Anast",
+"site": "https://www.valdanast.fr",
+"forme": "fiches",
+"agenda": "https://www.valdanast.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "35239",
+"nom": "Retiers",
+"site": "https://www.retiers.fr",
+"forme": "fiches",
+"agenda": "https://www.retiers.fr/agenda",
+"liens": "/agenda/",
+"page0": true
+},
+{
+"insee": "50139",
+"nom": "Condé-sur-Vire",
+"site": "https://conde-sur-vire.fr",
+"forme": "fiches",
+"agenda": "https://conde-sur-vire.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "35131",
+"nom": "L'Hermitage",
+"site": "https://www.ville-lhermitage.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-lhermitage.fr/mes-loisirs/animations/",
+"liens": "/agenda/"
+},
+{
+"insee": "29216",
+"nom": "Pluguffan",
+"site": "https://pluguffan.bzh",
+"forme": "fiches",
+"agenda": "https://pluguffan.bzh/evenements/",
+"liens": "/evenement/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie6.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie6.lyon.fr/agenda",
+"liens": "/evenement/**",
+"cle": "69123-mairie6",
+"source": "Mairie du 6e arrondissement de Lyon"
+},
+{
+"insee": "14118",
+"nom": "Caen",
+"site": "https://mba.caen.fr",
+"forme": "fiches",
+"agenda": "https://mba.caen.fr/rendez-vous",
+"liens": "/evenement/",
+"cle": "14118-mba",
+"source": "Musée des Beaux-Arts de Caen"
+},
+{
+"insee": "76711",
+"nom": "Le Tréport",
+"site": "https://www.ville-le-treport.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-le-treport.fr/events",
+"liens": "/event/"
+},
+{
+"insee": "50002",
+"nom": "Agneaux",
+"site": "https://agneaux.fr",
+"forme": "fiches",
+"agenda": "https://agneaux.fr/agenda-2/",
+"liens": "/events/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie7.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie7.lyon.fr/agenda",
+"liens": "/evenement/**",
+"page0": true,
+"cle": "69123-mairie7",
+"source": "Mairie du 7e arrondissement de Lyon"
+},
+{
+"insee": "35023",
+"nom": "Bédée",
+"site": "https://www.ville-bedee.bzh",
+"forme": "fiches",
+"agenda": "https://www.ville-bedee.bzh/mes-loisirs/agenda/",
+"liens": "/evenement/",
+"cle": "epci-montfort",
+"source": "Montfort Communauté",
+"territoire": true
+},
+{
+"insee": "06088",
+"nom": "Nice",
+"site": "https://www.conservatoire-nice.org",
+"forme": "fiches",
+"agenda": "https://www.conservatoire-nice.org/agenda/",
+"liens": "/agenda/",
+"cle": "06088-conservatoire-nice",
+"source": "Conservatoire de Nice"
+},
+{
+"insee": "35219",
+"nom": "Pipriac",
+"site": "https://www.mairie-pipriac.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-pipriac.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "56247",
+"nom": "Sulniac",
+"site": "https://www.sulniac.fr",
+"forme": "fiches",
+"agenda": "https://www.sulniac.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie8.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie8.lyon.fr/agenda",
+"liens": "/evenement/**",
+"page0": true,
+"cle": "69123-mairie8",
+"source": "Mairie du 8e arrondissement de Lyon"
+},
+{
+"insee": "56186",
+"nom": "Quiberon",
+"site": "https://www.ville-quiberon.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-quiberon.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://www.bm-lyon.fr",
+"forme": "fiches",
+"agenda": "https://www.bm-lyon.fr/agenda",
+"liens": "/agenda/",
+"cle": "69123-bm-lyon",
+"source": "Bibliothèque municipale de Lyon"
+},
+{
+"insee": "35308",
+"nom": "Mesnil-Roc'h",
+"site": "https://mesnilroch.bzh",
+"forme": "fiches",
+"agenda": "https://mesnilroch.bzh/agenda/",
+"liens": "/evenement/"
+},
+{
+"insee": "69123",
+"nom": "Lyon",
+"site": "https://mairie9.lyon.fr",
+"forme": "fiches",
+"agenda": "https://mairie9.lyon.fr/agenda",
+"liens": "/evenement/**",
+"page0": true,
+"cle": "69123-mairie9",
+"source": "Mairie du 9e arrondissement de Lyon"
+},
+{
+"insee": "44045",
+"nom": "Cordemais",
+"site": "https://www.cordemais.fr",
+"forme": "fiches",
+"agenda": "https://www.cordemais.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "74010",
+"nom": "Annecy",
+"site": "https://theatredescollines.annecy.fr",
+"forme": "fiches",
+"agenda": "https://theatredescollines.annecy.fr/prog/",
+"liens": "/prog/",
+"cle": "74010-theatredescollines",
+"source": "Théâtre des Collines, Ville d'Annecy"
+},
+{
+"insee": "35327",
+"nom": "Servon-sur-Vilaine",
+"site": "https://www.ville-servonsurvilaine.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-servonsurvilaine.fr/mes-loisirs/agenda-des-manifestations/",
+"liens": "/evenement/"
+},
+{
+"insee": "13001",
+"nom": "Aix-en-Provence",
+"site": "https://www.museegranet-aixenprovence.fr",
+"forme": "fiches",
+"agenda": "https://www.museegranet-aixenprovence.fr/accueil",
+"liens": "/votre-visite/les-evenements/",
+"cle": "13001-museegranet-aixenprovence",
+"source": "Musée Granet, Ville d'Aix-en-Provence"
+},
+{
+"insee": "83137",
+"nom": "Toulon",
+"site": "https://metropoletpm.fr",
+"forme": "fiches",
+"agenda": "https://metropoletpm.fr/agenda",
+"liens": "/agenda/",
+"page0": true,
+"cle": "epci-toulon",
+"source": "Métropole Toulon Provence Méditerranée",
+"territoire": true
+},
+{
+"insee": "49193",
+"nom": "Le May-sur-Èvre",
+"site": "https://www.lemaysurevre.com",
+"forme": "fiches",
+"agenda": "https://www.lemaysurevre.com/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "27562",
+"nom": "Saint-Marcel",
+"site": "https://www.saint-marcel-27.fr",
+"forme": "fiches",
+"agenda": "https://www.saint-marcel-27.fr/actualites/",
+"liens": "/evenement/"
+},
+{
+"insee": "44028",
+"nom": "Le Cellier",
+"site": "https://www.lecellier.fr",
+"forme": "fiches",
+"agenda": "https://www.lecellier.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "56054",
+"nom": "Erdeven",
+"site": "https://www.erdeven.fr",
+"forme": "fiches",
+"agenda": "https://www.erdeven.fr/decouvrir-erdeven/les-evenements/",
+"liens": "/agenda/"
+},
+{
+"insee": "35204",
+"nom": "Nouvoitou",
+"site": "https://www.nouvoitou.fr",
+"forme": "fiches",
+"agenda": "https://www.nouvoitou.fr/mes-loisirs/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "35238",
+"nom": "Rennes",
+"site": "https://www.bibliotheques.rennes.fr",
+"forme": "fiches",
+"agenda": "https://www.bibliotheques.rennes.fr/agenda/event/",
+"liens": "/agenda/event/",
+"cle": "35238-bibliotheques",
+"source": "Bibliothèques de Rennes"
+},
+{
+"insee": "44063",
+"nom": "Gétigné",
+"site": "https://www.getigne.fr",
+"forme": "fiches",
+"agenda": "https://www.getigne.fr/sortir/agenda/",
+"liens": "/sortir/agenda/"
+},
+{
+"insee": "56175",
+"nom": "Plumergat",
+"site": "https://www.plumergat.fr",
+"forme": "fiches",
+"agenda": "https://www.plumergat.fr/evenements/",
+"liens": "/evenement/"
+},
+{
+"insee": "22206",
+"nom": "Châtelaudren-Plouagat",
+"site": "https://chatelaudren-plouagat.fr",
+"forme": "fiches",
+"agenda": "https://www.chatelaudren-plouagat.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "76647",
+"nom": "Saint-Romain-de-Colbosc",
+"site": "https://www.stromain76.fr",
+"forme": "fiches",
+"agenda": "https://www.stromain76.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "35125",
+"nom": "La Guerche-de-Bretagne",
+"site": "https://www.laguerchedebretagne.fr",
+"forme": "fiches",
+"agenda": "https://www.laguerchedebretagne.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "14191",
+"nom": "Courseulles-sur-Mer",
+"site": "https://www.courseulles-sur-mer.com",
+"forme": "fiches",
+"agenda": "https://www.courseulles-sur-mer.com/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "22222",
+"nom": "Plouha",
+"site": "https://www.plouha.fr",
+"forme": "fiches",
+"agenda": "https://www.plouha.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "50639",
+"nom": "Villedieu-les-Poêles-Rouffigny",
+"site": "https://www.villedieu-les-poeles.fr",
+"forme": "fiches",
+"agenda": "https://www.villedieu-les-poeles.fr/mes-loisirs/agenda/",
+"liens": "/blog/agenda/"
+},
+{
+"insee": "56001",
+"nom": "Allaire",
+"site": "https://www.allaire.bzh",
+"forme": "fiches",
+"agenda": "https://www.allaire.bzh/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "27165",
+"nom": "Conches-en-Ouche",
+"site": "https://www.conches-en-ouche.fr",
+"forme": "fiches",
+"agenda": "https://www.conches-en-ouche.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "27112",
+"nom": "Breteuil",
+"site": "https://www.villedebreteuilsuriton.fr",
+"forme": "fiches",
+"agenda": "https://www.villedebreteuilsuriton.fr/les-evenements/",
+"liens": "/agenda/"
 }
 ]
