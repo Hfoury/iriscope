@@ -6,7 +6,7 @@ import { ent, norm } from './mairies.mjs';
 export const EXTRAIT_MAX = 230;
 // Ce qui n'est pas une présentation de la sortie : coordonnées, billetterie, informations pratiques, textes du site lui-même
 const COORDONNEES = /[\w.+-]+@[\w-]+\.\w{2,}|https?:\/\/|\bwww\.|(?:\+33|\b0)[\s.]?\d(?:[\s.-]?\d{2}){4}\b/i;
-const TECHNIQUE = /cookie|javascript|navigateur|newsletter|mentions legales|donnees personnelles|politique de confidentialite|plan du site|partager (?:sur|cette|cet|la page)|haut de page|tous droits|en savoir plus|lire la suite|imprimer|telecharger|ajouter a (?:mon|l.)|aller au contenu|captcha|publie le|mis a jour|modifie le|retour (?:a|aux) |consulte[rz] (?:le|la|les|l.)? ?(?:agenda|programme complet)|tous les evenements|toute l.actualite|les champs|formulaire|abonne[rz].vous|credits? photo|google maps|openstreetmap|itineraire/;
+const TECHNIQUE = /cookie|javascript|navigateur|newsletter|mentions legales|donnees personnelles|politique de confidentialite|plan du site|partager (?:sur|cette|cet|la page)|haut de page|tous droits|en savoir plus|lire la suite|imprimer|telecharger|ajouter a (?:mon|l.)|aller au contenu|captcha|\.(?:pdf|docx?|jpe?g|png)\b|nombre de places|publie le|mis a jour|modifie le|retour (?:a|aux) |consulte[rz] (?:le|la|les|l.)? ?(?:agenda|programme complet)|tous les evenements|toute l.actualite|les champs|formulaire|abonne[rz].vous|credits? photo|google maps|openstreetmap|itineraire/;
 const PRATIQUE = /^\W*(?:tarifs?|horaires?|lieux?|adresse|dates?|heures?|ou|quand|contacts?|renseignements?|infos?|informations?|reservations?|inscriptions?|billetterie|telephone|tel|mail|courriel|organisateurs?|organise par|public|duree|age|gratuit|entree|plein tarif|sur (?:reservation|inscription)|places? limitees?|acces|parking|ouverture|le \d|du \d|les \d|(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) \d|a partir de \d|de \d|\d)(?![a-z])/;
 
 // Le texte d'un morceau de page, un paragraphe par ligne
@@ -24,7 +24,9 @@ const bonne = p => {
 // Le texte (ou le code de la page) → une ou deux phrases, ou rien
 export function extrait(texte, titre = '') {
   const nt = norm(titre).replace(/[^a-z0-9]+/g, ' ').trim();
-  for (const l of lignes(texte)) {
+  for (const l0 of lignes(texte)) {
+    // « exceptionnelle.Dès les années 1930 » : l'espace oubliée est remise ; « // Venez… », « – Venez… » : la puce est retirée
+    const l = l0.replace(/([\p{Ll}»][.!?])(?=\p{Lu}[\p{Ll}’'])/gu, '$1 ').replace(/^[^\p{L}\d«"“(]+/u, '');
     const coupe = /(?:\[?(?:…|\.\.\.)\]?)\s*$/.test(l), ph = phrases(l.replace(/\s*\[(?:…|\.\.\.)\]\s*$/, '…'));
     let out = '';
     for (const [i, p] of ph.entries()) {
@@ -37,8 +39,8 @@ export function extrait(texte, titre = '') {
     }
     if (!out) continue;
     if (out.length > EXTRAIT_MAX + 40) out = `${out.slice(0, EXTRAIT_MAX).replace(/\s+\S*$/, '').replace(/[\s,;:–-]+$/, '')}…`;
-    // Une étiquette ou un titre sans point final n'est gardé que s'il est assez long pour être une phrase
-    if (!/[.!?…»")]$/.test(out) && out.length < 70) continue;
+    // Sans point final, on ne sait pas si la phrase est entière (étiquette, titre, phrase coupée par la mise en page) : passé
+    if (!/[.!?…»”")]$/.test(out)) continue;
     return out.replace(/\s+([,.])/g, '$1');
   }
   return '';
@@ -74,10 +76,16 @@ export function extraitPage(html, titre = '') {
   return '';
 }
 
+// Un extrait qui cite un autre jour que ceux de la sortie (« le samedi 9 décembre », texte de l'an dernier resté sur la page) la contredirait.
+const MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+const autreDate = (d, p) => [...norm(d).matchAll(new RegExp(`\\b(\\d{1,2})(?:er)? (${MOIS.join('|')})\\b(?: (\\d{4}))?`, 'g'))].some(([, j, m, a]) => {
+  const md = `${String(MOIS.indexOf(m) + 1).padStart(2, '0')}-${j.padStart(2, '0')}`;
+  return !p.some(q => [...new Set([q.s.slice(0, 4), q.e.slice(0, 4)])].some(y => (!a || a === y) && `${y}-${md}` >= q.s && `${y}-${md}` <= q.e));
+});
 // Le même extrait sous des titres différents d'un même site parle du site, pas de la sortie : il est retiré.
 export function sansRepetes(events) {
   const par = new Map();
   for (const x of events) if (x.d) { if (!par.has(x.d)) par.set(x.d, new Set()); par.get(x.d).add(norm(x.t)); }
-  for (const x of events) if (x.d && par.get(x.d).size > 1) x.d = '';
+  for (const x of events) if (x.d && (par.get(x.d).size > 1 || autreDate(x.d, x.p))) x.d = '';
   return events;
 }
