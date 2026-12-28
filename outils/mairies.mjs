@@ -17,7 +17,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 // Lettres accentuées écrites en toutes lettres dans le code de la page (« Conf&eacute;rences »)
 const ACCENTS = { acute: '\u0301', grave: '\u0300', circ: '\u0302', uml: '\u0308', cedil: '\u0327', tilde: '\u0303' };
 export const ent = s => String(s || '').replace(/&([a-z])(acute|grave|circ|uml|cedil|tilde);/gi, (_, l, a) => (l + ACCENTS[a.toLowerCase()]).normalize('NFC')).replace(/&oelig;/g, 'œ').replace(/&OElig;/g, 'Œ')
-  .replace(/&laquo;/g, '«').replace(/&raquo;/g, '»').replace(/&euro;/g, '€').replace(/&hellip;/g, '…').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
+  .replace(/&laquo;/g, '«').replace(/&raquo;/g, '»').replace(/&euro;/g, '€').replace(/&hellip;/g, '…').replace(/&[lr]dquo;/g, '"').replace(/&lsquo;/g, '‘').replace(/&deg;/g, '°').replace(/&bull;/g, '•').replace(/&zwn?j;/g, '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
   .replace(/&#8211;|&ndash;/g, '–').replace(/&#8217;|&rsquo;/g, '’').replace(/&#038;|&#38;|&amp;/g, '&').replace(/&quot;|&#8220;|&#8221;/g, '"')
   .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]{1,6});/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
   .replace(/[\uE000-\uF8FF]/g, ' ') // dessins d'une police d'icônes : rien à lire
@@ -904,7 +904,8 @@ export function lireFicheScenes(h, repere) {
 }
 export function lireFicheLibre(html, lien = '', repere = '') {
   // Drupal écrit le nom de chaque champ dans la page, caché aux yeux (« Equipement ») : ce n'est ni un lieu ni un titre
-  const h = String(html).replace(/<(div|span)\b[^>]*class="[^"]*\bfield-{1,2}(?:_{0,2})label\b[^"]*(?:sr-only|visually-hidden)[^"]*"[^>]*>[^<]*<\/\1>/gi, ''), deb = h.search(/class="[^"]*\btpl_(?:agenda|evenement)(?![a-z])[^"]*"/i);
+  // « Publié le <time>23 décembre 2026</time> », « Modifié le : … » (Saint-Herblain, Ancenis) : la date de la page, jamais celle de la sortie
+  const h = String(html).replace(/(?:publi|modifi|post|r[ée]dig)[ée]e?s?\s+le\s*:?\s*(?:<(?!time)[^>]*>\s*)*<time\b[^>]*>[\s\S]{0,80}?<\/time>|mise? (?:à|&agrave;) jour\s+le\s*:?\s*(?:<(?!time)[^>]*>\s*)*<time\b[^>]*>[\s\S]{0,80}?<\/time>/gi, ' ').replace(/<(div|span)\b[^>]*class="[^"]*\bfield-{1,2}(?:_{0,2})label\b[^"]*(?:sr-only|visually-hidden)[^"]*"[^>]*>[^<]*<\/\1>/gi, ''), deb = h.search(/class="[^"]*\btpl_(?:agenda|evenement)(?![a-z])[^"]*"/i);
   // La fiche elle-même : l'élément du gabarit, sinon la page jusqu'à son pied (les autres sorties proposées autour ne sont pas lues)
   const d0 = deb >= 0 ? h.lastIndexOf('<', deb) : Math.max(h.search(/<h1\b/i), 0), pied = h.slice(d0).search(/<footer\b|id="(?:footer|bandeauBas|pied)/i);
   const corps = deb >= 0 ? contenu(h, d0) : h.slice(d0, pied > 0 ? d0 + pied : undefined), fin = d0 + corps.length;
@@ -928,7 +929,9 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   const nommees = p.length > 0 && !seances.length;
   // Deux dates pour les machines dans le bloc de dates (<time datetime="2026-12-12"> … <time datetime="2027-01-02">, La Teste-de-Buch)
   if (!p.length) for (const b of blocs(h.slice(Math.max(0, Math.min(T.i, d0) - 1500), fin), /(?:^|[\s_-])dates?(?:$|[\s_-])/i)) {
-    const t = [...b.html.matchAll(/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/gi)].filter(m => vraie(m[1]));
+    const t = [...b.html.matchAll(/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?([^"]*)/gi)].filter(m => vraie(m[1]));
+    // Drupal range parfois le début et la fin dans une seule balise : « 2026-09-17T18:00:00+02:00/2027-03-14T23:59:00+01:00 » (Gentilly)
+    const suite = t.length === 1 && t[0][3].match(/\/(\d{4}-\d{2}-\d{2})/); if (suite && vraie(suite[1])) t.push([suite[0], suite[1]]);
     // Un bloc de dates écrit en toutes lettres passe d'abord : les dates pour machines plus bas sont celles d'autres sorties proposées (Cergy)
     if (!t.length && periodeFr(ent(b.html), repere)) break;
     if (t.length === 1 || t.length === 2) { const z = t[t.length - 1]; const ecrit = periodeFr(ent(b.html), repere); if (ecrit && ecrit.st && ecrit.s === t[0][1] && ecrit.e === z[1]) p.push(ecrit); else if (z[1] >= t[0][1]) p.push({ s: t[0][1], e: z[1], st: t[0][2] && t[0][2] !== '00:00' ? t[0][2] : '', et: '' }); break; }
@@ -946,6 +949,8 @@ export function lireFicheLibre(html, lien = '', repere = '') {
   if (!p.length) for (const b of blocs(zone, /(?:^|[\s_-])(?:dates?|periode?s?|horaires?|agendasidebardate)(?:$|[\s_-])|date\b/i)) {
     // « 22 oct. → 31 déc. » : la flèche est un dessin, on la lit « au »
     const bh = b.html.replace(/<[a-z]+\b[^>]*class="[^"]*(?:separator|arrow|fleche)[^"]*"[^>]*>/gi, ' au '), lis = [...bh.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map(m => m[1]);
+    // « Le 30 septembre 16h00 <br> Le 07 octobre 16h00 » : une séance par ligne (Pont-de-Claix)
+    const parLigne = lis.length ? [] : bh.split(/<br\s*\/?>/i).filter(x => ent(x)); if (parLigne.length > 1 && parLigne.every(x => /^le \d/i.test(ent(x)) && periodeFr(ent(x), repere))) lis.push(...parLigne);
     // Deux cases « 27 / nov. » et « 07 / mars » côte à côte, sans mot entre elles (Vannes) : le début et la fin
     const cases = blocs(bh, /^date$/i).map(x => ent(x.html)).filter(x => /^\d{1,2}(?:er)? [^\d]{3,10}$/.test(x));
     if (cases.length === 2) { ajoute(periodeFr(cases.join(' au '), repere)); if (p.length) break; }

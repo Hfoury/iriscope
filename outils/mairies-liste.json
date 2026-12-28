@@ -15648,7 +15648,8 @@
 "site": "https://www.saint-herblain.fr",
 "forme": "fiches",
 "agenda": "https://www.saint-herblain.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "78172",
@@ -16717,7 +16718,8 @@
 "forme": "fiches",
 "agenda": "https://www.pontdeclaix.fr/agenda",
 "liens": "/agenda/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "07324",
@@ -17259,7 +17261,8 @@
 "site": "https://www.ancenis-saint-gereon.fr",
 "forme": "fiches",
 "agenda": "https://ancenis-saint-gereon.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "78165",
@@ -17465,7 +17468,8 @@
 "forme": "fiches",
 "agenda": "https://www.ville-gentilly.fr/agenda-culturel",
 "liens": "/agenda/",
-"page0": true
+"page0": true,
+"relire": "2026-12-29"
 },
 {
 "insee": "59008",
