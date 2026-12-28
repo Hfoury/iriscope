@@ -64,7 +64,7 @@ export const LISTE = JSON.parse(fs.readFileSync(new URL('./mairies-liste.json', 
 const PROGRAMMES = JSON.parse(fs.readFileSync(new URL('./mairies-programmes.json', import.meta.url), 'utf8'));
 
 // L'extrait d'un article de flux : son texte entier d'abord, son résumé (parfois coupé en pleine phrase) ensuite
-const extraitFlux = it => ['content:encoded', 'description'].map(k => extrait(brutFlux((it.match(new RegExp(`<${k}\\b[^>]*>([\\s\\S]*?)</${k}>`)) || [])[1]), champ(it, 'title'))).find(Boolean) || '';
+const extraitFlux = it => ['introduction', 'content:encoded', 'description'].map(k => extrait(brutFlux((it.match(new RegExp(`<${k}\\b[^>]*>([\\s\\S]*?)</${k}>`)) || [])[1]), champ(it, 'title'))).find(Boolean) || '';
 // Le texte d'un flux est du code de page, en CDATA ou avec ses balises écrites en toutes lettres (« &lt;p&gt; »)
 const brutFlux = x => (/<!\[CDATA\[|<p\b/.test(x || '') ? x : String(x || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'));
 export function lireFlux(xml) {
@@ -253,7 +253,7 @@ export async function lireCreasitPages(m, from, to, lirePage = page, autorise = 
       const titre = f.t || c.titre, double = `${norm(titre)}|${p.s}|${f.st}`; // même titre, même jour, même heure = doublon du site
       if (doubles.has(double)) { non('doublon'); continue; }
       doubles.add(double);
-      const r = enSortie(m, { titre, lien: c.lien, cats: f.k && f.k.length ? f.k : c.cats, s: p.s, e: p.e, st: f.st, et: f.et, lieu: c.lieu || f.lieu || f.adresse || '', num: f.num }, from, to);
+      const r = enSortie(m, { titre, lien: c.lien, cats: f.k && f.k.length ? f.k : c.cats, s: p.s, e: p.e, st: f.st, et: f.et, lieu: c.lieu || f.lieu || f.adresse || '', num: f.num, d: f.d }, from, to);
       if (r.ev) events.push(r.ev); else non(r.motif);
     }
     let suite = ''; try { suite = l.suite ? new URL(l.suite, url).href : ''; } catch { /* lien illisible */ }
