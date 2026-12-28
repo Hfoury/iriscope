@@ -1136,7 +1136,20 @@ export function lireFicheFamille(html, lien = '', repere = '', carte = null) {
   if (/class="bloc-sit\b/.test(String(html)) && /class="sit-title"/.test(String(html))) return lireFicheSit(html);
   // Drupal écrit « T12:00:00Z » quand le champ ne contient qu'un jour (théâtre de Caen) : ce midi n'est pas une heure de sortie.
   // Le nom de la mairie, en grand titre dans le bloc de contact (« nom-ville », Saffré, Quiberon), n'est pas celui de la sortie.
-  const h = String(html).replace(/(datetime="\d{4}-\d{2}-\d{2})T12:00:00Z"/g, '$1"').replace(/<h1 class="nom-ville"[^>]*>[\s\S]*?<\/h1>/gi, ' '), f = lireFicheLibre(h, lien, repere);
+  const h = String(html).replace(/(datetime="\d{4}-\d{2}-\d{2})T12:00:00Z"/g, '$1"').replace(/<h1 class="nom-ville"[^>]*>[\s\S]*?<\/h1>/gi, ' ')
+    // Les autres sorties proposées en colonne, chacune avec sa date (« <li><a>Atelier tricot</a><span class="post-date">21 Janvier 2027</span> », Cogolin)
+    .replace(/<li\b[^>]*>(?:(?!<\/li>)[\s\S])*?<a\b[^>]*>[^<]*<\/a>\s*<span class="post-date">[^<]*<\/span>[\s\S]*?<\/li>/gi, ' '), f = lireFicheLibre(h, lien, repere);
+  // La date collée devant le titre : « <span>09.01.2027 - </span>Boîte de Jazz » (Cogolin)
+  const devant = h.match(/<span>\s*(\d{2})\.(\d{2})\.(20\d{2})\s*(?:-\s*(\d{2})\.(\d{2})\.(20\d{2})\s*)?-\s*<\/span>\s*([^<\s][^<]*)/);
+  if (devant) {
+    const [, a, b, c, d, e, g, t] = devant, j = `${c}-${b}-${a}`, x = d ? `${g}-${e}-${d}` : j;
+    if (vraie(j) && vraie(x) && x >= j) { f.p = [{ s: j, e: x, st: '', et: '' }]; f.titre = ent(t) || f.titre; }
+  }
+  // Une séance numérotée (« Bébé-lecteurs #9 », Fouesnant) a sa date dans son bloc de dates ; les autres séances citées plus bas ont leur propre fiche
+  if (/#\s?\d+\s*$/.test(f.titre) && f.p.length > 1) {
+    const b = blocs(h, /^dates?$/i)[0], j = b && periodeFr(ent(b.html), repere);
+    if (j && j.s === j.e) { const i = h.indexOf(b.html) + b.html.length, k = heuresApres(norm(ent(h.slice(i, i + 200)))); f.p = [{ ...j, ...(j.st ? {} : { st: k.st || '', et: k.et || '' }) }]; }
+  }
   // Events Manager (Le Rize, Villeurbanne) : la page contient aussi tout le calendrier du mois ; la donnée qui porte l'adresse de la fiche est la sienne
   if (/class="[^"]*\bem-event\b/.test(h)) {
     const i = h.indexOf(`"@id":"${String(lien).split('?')[0]}#event"`), bout = i < 0 ? '' : h.slice(i, i + 6000);

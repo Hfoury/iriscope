@@ -17029,7 +17029,8 @@
 "site": "https://www.cogolin.fr",
 "forme": "fiches",
 "agenda": "https://www.cogolin.fr/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "05023",
@@ -19143,7 +19144,8 @@
 "site": "https://ville-fouesnant.fr",
 "forme": "fiches",
 "agenda": "https://archipel.ville-fouesnant.fr/agenda-culturel/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-29"
 },
 {
 "insee": "77053",
