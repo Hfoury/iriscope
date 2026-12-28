@@ -10,6 +10,7 @@
 // Un lieu situé dans une AUTRE commune (code postal différent) est écarté : on ne devine pas une adresse.
 import { ecrireVilles } from './villes.mjs';
 import fs from 'node:fs';
+import { extrait, extraitPage, sansRepetes } from './extraits.mjs';
 import { reperer, passe, robotsPermet, auRythme } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -62,12 +63,16 @@ export function horsSortie(titre, cats = []) {
 export const LISTE = JSON.parse(fs.readFileSync(new URL('./mairies-liste.json', import.meta.url), 'utf8'));
 const PROGRAMMES = JSON.parse(fs.readFileSync(new URL('./mairies-programmes.json', import.meta.url), 'utf8'));
 
+// L'extrait d'un article de flux : son texte entier d'abord, son résumé (parfois coupé en pleine phrase) ensuite
+const extraitFlux = it => ['content:encoded', 'description'].map(k => extrait(brutFlux((it.match(new RegExp(`<${k}\\b[^>]*>([\\s\\S]*?)</${k}>`)) || [])[1]), champ(it, 'title'))).find(Boolean) || '';
+// Le texte d'un flux est du code de page, en CDATA ou avec ses balises écrites en toutes lettres (« &lt;p&gt; »)
+const brutFlux = x => (/<!\[CDATA\[|<p\b/.test(x || '') ? x : String(x || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'));
 export function lireFlux(xml) {
   return [...String(xml).matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, it]) => ({
     titre: champ(it, 'title'), lien: champ(it, 'link'), cats: [...it.matchAll(/<category>([\s\S]*?)<\/category>/g)].map(m => ent(m[1])),
     s: jour(champ(it, 'date_de_debut_agenda')), e: jour(champ(it, 'date_de_fin_agenda')), st: heure(champ(it, 'heure_de_debut_agenda')), et: heure(champ(it, 'heure_de_fin_agenda')),
     lieu: champ(it, 'lieu_agenda'), img: [...it.matchAll(/<image_a_la_une>([\s\S]*?)<\/image_a_la_une>/g)].map(m => ent(m[1])).filter(u => /^https:\/\//.test(u)).pop() || '',
-    num: champ(it, 'id_evenement_agenda'),
+    num: champ(it, 'id_evenement_agenda'), d: extraitFlux(it),
   }));
 }
 
@@ -86,7 +91,7 @@ export function enSortie(m, a, from, to) {
   // « à 00h00 » sans heure de fin : la mairie n'a pas donné d'heure (le formulaire met minuit de lui-même)
   const sansHeure = a.st === '00:00' && (!a.et || a.et === '00:00');
   const ev = { id: `mairie-${m.insee}-${a.num || a.lien.replace(/\W+/g, '-').slice(-40)}`, t: a.titre.slice(0, 140), lat: m.lat, lon: m.lon, c: m.nom, a: a.lieu.replace(/\s*-?\s*\b\d{5}\b.*$/, '').slice(0, 80), cp: m.cps[0],
-    p: [{ s: a.s, e, st: sansHeure ? '' : a.st, et: sansHeure ? '' : a.et }], d: '', k, u: a.lien, s: m.nomSource };
+    p: [{ s: a.s, e, st: sansHeure ? '' : a.st, et: sansHeure ? '' : a.et }], d: a.d || '', k, u: a.lien, s: m.nomSource };
   // Aucune image : les affiches appartiennent souvent à des tiers (règle du 22 déc 2026).
   return { ev };
 }
@@ -234,11 +239,11 @@ export async function lireCreasitPages(m, from, to, lirePage = page, autorise = 
       if (!avant.ev) { non(avant.motif); continue; }
       const cle = `${m.insee}-c${new URL(c.lien).pathname.replace(/^.*\/agenda\/|\/$/g, '')}`;
       let f = FICHES.lues[cle];
-      if ((!f || f.q !== c.quand || (f.vu || '') < vieux) && FICHES.reste > 0 && lues < 40) {
+      if ((!f || f.q !== c.quand || (f.vu || '') < vieux || sansExtrait(f)) && FICHES.reste > 0 && lues < 40) {
         await sleep(1000); FICHES.reste--; lues++;
         try {
-          const x = lireFicheCreasit(await lirePage(c.lien), c.lien);
-          if (x.num) f = FICHES.lues[cle] = { num: x.num, st: x.st, et: x.et, lieu: x.lieu, adresse: x.adresse, t: x.titre, k: x.cats,
+          const page0 = await lirePage(c.lien), x = lireFicheCreasit(page0, c.lien);
+          if (x.num) f = FICHES.lues[cle] = { num: x.num, st: x.st, et: x.et, lieu: x.lieu, adresse: x.adresse, t: x.titre, k: x.cats, d: extraitPage(page0, x.titre || c.titre),
             r: x.rubriques.map(u => u.replace(/^.*\/categorie-agenda\/|\/$/g, '')), q: c.quand, vu: from };
         } catch (e) { if (e.robots) throw e; /* fiche illisible : on garde l'ancienne lecture */ }
       }
@@ -299,7 +304,7 @@ export async function lireTribe(m, from, to, lirePage = page) {
       const s = x.start_date.slice(0, 10), e = (x.end_date || '').slice(0, 10) >= s ? x.end_date.slice(0, 10) : s;
       const st = x.all_day ? '' : x.start_date.slice(11, 16), et = x.all_day ? '' : (x.end_date || '').slice(11, 16);
       events.push({ id: `mairie-${m.insee}-t${x.id}`, t: titre.slice(0, 140), ...(geo || { lat: m.lat, lon: m.lon }), c: !/^\d{5}$/.test(zip) || m.cps.includes(zip) ? m.nom : ent(v.city).toLowerCase().replace(/(^|[\s'-])\p{L}/gu, x => x.toUpperCase()) || m.nom,
-        a: ent(v.venue || v.address).slice(0, 80), cp: /^\d{5}$/.test(zip) ? zip : m.cps[0], p: [{ s, e, st, et }], d: '',
+        a: ent(v.venue || v.address).slice(0, 80), cp: /^\d{5}$/.test(zip) ? zip : m.cps[0], p: [{ s, e, st, et }], d: extrait(x.description, titre) || extrait(x.excerpt, titre),
         k: (x.categories || []).map(c => norm(ent(c.name))).filter(c => c && c.length < 25).slice(0, 3), u: x.url || '', s: m.nomSource });
     }
     if (!j || !j.next_rest_url) break;
@@ -404,7 +409,7 @@ export function enSortieEolas(m, a, f, from, to) {
   let rue = f.adresse; while (bout.test(rue)) rue = rue.replace(bout, '');
   rue = rue.trim();
   const ev = { id: `mairie-${m.insee}-e${a.num}`, t: titre.slice(0, 140), ...(f.lat != null ? { lat: f.lat, lon: f.lon } : { lat: m.lat, lon: m.lon }), c: ici ? m.nom : f.commune,
-    a: (rue || f.lieu).slice(0, 80), ...(rue && f.lieu ? { n: f.lieu.slice(0, 80) } : {}), cp: ici ? m.cps[0] : '', p: p.slice(0, 6), d: '',
+    a: (rue || f.lieu).slice(0, 80), ...(rue && f.lieu ? { n: f.lieu.slice(0, 80) } : {}), cp: ici ? m.cps[0] : '', p: p.slice(0, 6), d: f.d || '',
     k: cat.split(',').map(x => norm(x).trim()).filter(x => x && x.length < 25).slice(0, 3), u: a.lien, s: m.nomSource };
   return { ev };
 }
@@ -442,7 +447,7 @@ export async function lireEolas(m, from, to, lirePage = page) {
     if (hors) { non(hors); continue; } // écartée avant de lire sa fiche
     if (lues >= 400) { non('au-delà de 400 fiches'); continue; }
     await sleep(1000); lues++;
-    let f; try { f = lireFicheEolas(await lirePage(a.lien)); } catch { non('fiche illisible'); continue; }
+    let f; try { const h = await lirePage(a.lien); f = lireFicheEolas(h); f.d = extraitPage(h, a.titre || f.titre); } catch { non('fiche illisible'); continue; }
     // Hors de la ville du siège, le point par défaut du site (le centre de cette ville) ne vaut rien : un point plus proche du siège
     // que de sa propre commune, et à plus de 6 km de celle-ci, est laissé de côté (la sortie est posée au centre de sa commune).
     if (a.ici !== m) f = { ...f, commune: a.ici.nom, ...(f.lat != null && km(f.lat, f.lon, a.ici.lat, a.ici.lon) > 6 && km(f.lat, f.lon, m.lat, m.lon) < km(f.lat, f.lon, a.ici.lat, a.ici.lon) ? { lat: null, lon: null } : {}) };
@@ -506,6 +511,9 @@ export function lireFicheNeopse(html) {
 // se relit. FICHES_MAX = nombre de fiches lues par passage, toutes mairies confondues : au-delà, la sortie est quand même publiée, posée
 // au centre de la commune sans nom de lieu, et sa fiche sera lue une nuit suivante.
 export const FICHES = { lues: {}, reste: +(process.env.FICHES_MAX || 1500) };
+// Une fiche lue avant le 28 déc 2026 n'a pas d'extrait (champ « d ») : elle est relue plus tôt, mais 2 500 lectures par passage restent
+// toujours aux fiches nouvelles et à celles dont la date est à revoir.
+const sansExtrait = f => f.d === undefined && FICHES.reste > 2500;
 export async function chargerFiches(url = 'https://raw.githubusercontent.com/Hfoury/iriscope/donnees/evenements/mairies-fiches.json') {
   try { const r = await fetch(url, { signal: AbortSignal.timeout(20000) }); if (r.ok) FICHES.lues = await r.json(); } catch { /* première nuit : rien à reprendre */ }
   return Object.keys(FICHES.lues).length;
@@ -553,7 +561,7 @@ export function enSortieFiche(m, a, f, from, to, lettre = 'n') {
   // Le point donné par la fiche est gardé s'il tombe à moins de 60 km de la commune (sinon c'est une erreur de saisie)
   const pt = f && f.lat != null && km(f.lat, f.lon, m.lat, m.lon) < 60 ? { lat: f.lat, lon: f.lon } : { lat: m.lat, lon: m.lon };
   return { ev: { id: `mairie-${m.cle || m.insee}-${lettre}${a.num}`, t: a.titre.slice(0, 140), ...pt, c: m.nom, a: (rue || lieu).slice(0, 80), ...(rue && lieu ? { n: lieu.slice(0, 80) } : {}),
-    cp: cp || m.cps[0], p: p.slice(0, 6), d: '', k: cats.map(norm).filter(x => x && x.length < 25).slice(0, 3), u: a.lien, s: m.nomSource } };
+    cp: cp || m.cps[0], p: p.slice(0, 6), d: a.d || (f && f.d) || '', k: cats.map(norm).filter(x => x && x.length < 25).slice(0, 3), u: a.lien, s: m.nomSource } };
 }
 
 // Lit l'agenda d'un site Neopse : la liste (8 pages au plus, on s'arrête dès qu'une page entière tombe après la période), puis la
@@ -580,9 +588,9 @@ export async function lireNeopse(m, from, to, lirePage = page) {
     if (!avant.ev) { non(avant.motif); continue; }
     const cle = `${m.insee}-${a.num}`;
     let f = FICHES.lues[cle];
-    if (!f && FICHES.reste > 0 && neuves < 25) {
+    if ((!f || sansExtrait(f)) && FICHES.reste > 0 && neuves < 25) {
       await sleep(1000); FICHES.reste--; neuves++;
-      try { const h = await lirePage(a.lien); if (h) f = FICHES.lues[cle] = lireFicheNeopse(h); } catch { /* fiche illisible : la sortie reste, sans lieu */ }
+      try { const h = await lirePage(a.lien); if (h) f = FICHES.lues[cle] = { ...lireFicheNeopse(h), d: extraitPage(h, a.titre) }; } catch { /* fiche illisible : la sortie reste, sans lieu */ }
     }
     if (f) f.fin = a.ps.reduce((x, y) => (y.e > x ? y.e : x), f.fin || '');
     const r = enSortieFiche(m, a, f, from, to);
@@ -691,9 +699,9 @@ export async function lireFiches(m, from, to, lirePage = page) {
       // Une fiche finie ou sans date ne se relit que toutes les trois semaines : les vieux agendas gardent des centaines de fiches passées
       const morte = f && (!f.p.length || f.p.every(x => x.e < from));
       // « relire » (mairies-liste.json) : le lecteur de ce site a été corrigé ce jour-là, les lectures plus anciennes sont à refaire
-      if ((!f || (f.vu || '') < (morte ? tresVieux : vieux) || (f.vu || '') < (m.relire || '')) && FICHES.reste > 0 && lues < plafond) {
+      if ((!f || (f.vu || '') < (morte ? tresVieux : vieux) || (f.vu || '') < (m.relire || '') || (!morte && sansExtrait(f))) && FICHES.reste > 0 && lues < plafond) {
         await sleep(1000); FICHES.reste--; lues++;
-        try { const x = (m.liens ? lireFicheFamille : lireFicheLibre)(await lirePage(a.lien), a.lien, from, a.carte); if (x.titre) f = FICHES.lues[cle] = { ...x, vu: from, u: net(a.lien) }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
+        try { const h1 = await lirePage(a.lien), x = (m.liens ? lireFicheFamille : lireFicheLibre)(h1, a.lien, from, a.carte); if (x.titre) f = FICHES.lues[cle] = { ...x, d: extraitPage(h1, x.titre), vu: from, u: net(a.lien) }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
       if (!f) { non(lues >= plafond ? `fiche pas encore lue (${plafond} par passage)` : 'fiche illisible'); continue; }
       if (!f.p.length && a.carte) f = { ...f, p: [a.carte] }; // la fiche ne dit pas sa date, la liste oui
@@ -1208,7 +1216,7 @@ export function lireIcal(texte, fuseau = 'Europe/Paris') {
     const st = a.h && a.h !== '00:00' ? a.h : '', et = st && b && b.h && b.h !== '23:59' && (fin > a.j || b.h > st || b.h === '00:00') ? b.h : '';
     const geo = x.GEO ? x.GEO.v.split(/[;,]/).map(Number) : [];
     return {
-      uid: x.UID ? x.UID.v.trim() : '', titre: ent(texteIcal(x.SUMMARY && x.SUMMARY.v)), s: a.j, e: fin, st, et, lieu: ent(texteIcal(x.LOCATION && x.LOCATION.v)), lien: x.URL ? x.URL.v.trim() : '',
+      uid: x.UID ? x.UID.v.trim() : '', titre: ent(texteIcal(x.SUMMARY && x.SUMMARY.v)), s: a.j, e: fin, st, et, lieu: ent(texteIcal(x.LOCATION && x.LOCATION.v)), lien: x.URL ? x.URL.v.trim() : '', d: extrait(texteIcal(x.DESCRIPTION && x.DESCRIPTION.v).replace(/\n/g, '<br><br>'), ent(texteIcal(x.SUMMARY && x.SUMMARY.v))),
       ...(geo.length === 2 && geo.every(Number.isFinite) && (geo[0] || geo[1]) ? { lat: geo[0], lon: geo[1] } : {}),
       cats: x.CATEGORIES ? x.CATEGORIES.v.split(',').map(texteIcal).filter(Boolean) : [], annule: !!(x.STATUS && /CANCELLED/i.test(x.STATUS.v)), revient: !!x.RRULE,
     };
@@ -1229,7 +1237,7 @@ export async function lireCalendrier(m, from, to, lirePage = page) {
     if (vus.has(cle)) { non('doublon'); continue; }
     vus.add(cle);
     const ou = x.lieu ? lieuLibre(x.lieu.split(/\s*,\s*/).filter(Boolean)) : {};
-    const r = enSortieFiche(m, { num: numCourt(`${x.uid || x.titre}|${x.s}`), titre: x.titre, ps: [{ s: x.s, e: x.e, st: x.st, et: x.et }], lien: /^https?:\/\//.test(x.lien) ? x.lien : m.site },
+    const r = enSortieFiche(m, { num: numCourt(`${x.uid || x.titre}|${x.s}`), titre: x.titre, ps: [{ s: x.s, e: x.e, st: x.st, et: x.et }], d: x.d, lien: /^https?:\/\//.test(x.lien) ? x.lien : m.site },
       { cats: x.cats, ...ou, ...(x.lat != null ? { lat: x.lat, lon: x.lon } : {}) }, from, to, 'c');
     if (r.ev) events.push(r.ev); else non(r.motif);
   }
@@ -1339,11 +1347,13 @@ export function quandOuWp(article, repere = '', cleDebut = '') {
     adresse: rangee ? rangee.adresse || rangee.lieu : brute, cp: cp || (rangee ? rangee.cp : ''),
     commune: texte(/(?:^|_)(?:ville|city|commune)$/) || (rangee ? rangee.commune : ''), ...(lat != null && lon != null ? { lat, lon } : {}), champs };
 }
+// L'extrait d'un article de l'interface : son résumé, sinon le premier champ au nom parlant (« chapo », « description »…)
+const extraitWp = (a, titre) => extrait(a.excerpt && a.excerpt.rendered, titre) || feuillesWp(a).filter(x => typeof x.v === 'string' && x.v.length > 40 && /desc|chapo|intro|resume|presentation|texte|contenu|accroche/.test(x.cle)).map(x => extrait(x.v, titre)).find(Boolean) || '';
 // Voie « interface » : les 300 articles publiés en dernier (trois pages de cent), avec leurs catégories. Quand le fichier robots.txt
 // du site ferme les adresses à paramètres, l'interface est lue sans paramètre : elle rend alors les dix derniers articles.
 export async function lireWpInterface(m, from, to, lirePage = page, autorise = permis) {
   const events = [], ecartes = {}, non = k => { ecartes[k] = (ecartes[k] || 0) + 1; }, vus = new Set(), base = `${m.site}/wp-json/wp/v2/${m.type}`;
-  const demande = ['id', 'link', 'title', 'meta', 'acf', ...(m.plus || [])].join(',');
+  const demande = ['id', 'link', 'title', 'excerpt', 'meta', 'acf', ...(m.plus || [])].join(',');
   // « riche » : avec le nom des catégories de chaque article. Sur quelques sites cette réponse est si lourde qu'elle revient vide :
   // la page est alors redemandée sans les catégories, et la suite aussi.
   const adresse = (k, riche) => `${base}?per_page=100&page=${k}${riche ? '&_embed=wp:term' : ''}&_fields=${demande}${riche ? ',_links,_embedded' : ''}`;
@@ -1370,7 +1380,7 @@ export async function lireWpInterface(m, from, to, lirePage = page, autorise = p
       if (vus.has(cle)) { non('doublon'); continue; }
       vus.add(cle);
       const cats = ((a._embedded && a._embedded['wp:term']) || []).flat().map(t => ent(t && t.name)).filter(Boolean).slice(0, 6);
-      const r = enSortieFiche(m, { num: a.id, titre, ps: q.ps, lien }, { cats, ...q }, from, to, 'w');
+      const r = enSortieFiche(m, { num: a.id, titre, ps: q.ps, lien, d: extraitWp(a, titre) }, { cats, ...q }, from, to, 'w');
       if (r.ev) events.push(r.ev); else non(r.motif);
     }
     if (j.length < 100 || url === base) break;
@@ -1404,7 +1414,7 @@ export function lireFluxWp(xml, repere = '', etat = {}) {
     const e = d && f && f.j >= d.j ? f.j : d ? d.j : '';
     const { st, et } = heuresWp(heureWp(une(/^start_?hour$/)) || (d && d.h) || '', heureWp(une(/^end_?hour$/)) || (f && f.h) || '', !!d && e === d.j);
     const lien = champ(it, 'link'), guid = ent((it.match(/<guid\b[^>]*>([\s\S]*?)<\/guid>/) || [])[1]);
-    return { titre: champ(it, 'title'), lien, num: (guid.match(/[?&]p=(\d+)/) || [])[1] || une(/^post-id$/) || numCourt(lien), s: d ? d.j : '', e, st, et, lieu: une(/^location$/),
+    return { titre: champ(it, 'title'), d: extraitFlux(it), lien, num: (guid.match(/[?&]p=(\d+)/) || [])[1] || une(/^post-id$/) || numCourt(lien), s: d ? d.j : '', e, st, et, lieu: une(/^location$/),
       // « mec:category » range toutes les catégories dans une seule balise, séparées par des virgules
       cats: [...it.matchAll(/<((?:[a-z_]+:)?category)\b[^>]*>([\s\S]*?)<\/\1>/g)].flatMap(x => (x[1].startsWith('mec:') ? ent(x[2]).split(/\s*,\s*/) : [ent(x[2])])).filter(Boolean) };
   });
@@ -1438,7 +1448,7 @@ export async function lireWpFlux(m, from, to, lirePage = page) {
     if (cles.every(c => doubles.has(c))) { non('doublon'); continue; }
     cles.forEach(c => doubles.add(c));
     const ou = a.lieu && a.lieu !== '-' ? lieuLibre(a.lieu.split(/\s*,\s*/).filter(Boolean)) : {};
-    const r = enSortieFiche(m, { num: a.num, titre: a.titre, ps: a.ps, lien: a.lien }, { cats: a.cats, ...ou }, from, to, 'w');
+    const r = enSortieFiche(m, { num: a.num, titre: a.titre, ps: a.ps, lien: a.lien, d: a.d }, { cats: a.cats, ...ou }, from, to, 'w');
     if (r.ev) events.push(r.ev); else non(r.motif);
   }
   return { events, ecartes, suivi: { voie: 'flux', pages, articles: lus, 'avec date': dates } };
@@ -1507,10 +1517,10 @@ export async function lireWpFiches(m, from, to, lirePage = page, autorise = perm
       // Déjà lue et passée, et l'article n'a pas changé depuis : rien à relire
       if (!f && passees.has(a.id) && change <= (site.mod || '')) { connues++; non('hors période'); continue; }
       if (!f && String(a.date || '').slice(0, 10) < ancien && !passees.has(a.id)) { passees.add(a.id); non('publiée il y a plus de 13 mois'); continue; }
-      if (!f || f.mod !== change) {
+      if (!f || f.mod !== change || sansExtrait(f)) {
         if (FICHES.reste <= 0 || lues >= 25) { if (!f) { attente++; non('page pas encore lue (25 par passage)'); continue; } } else {
           await sleep(1000); FICHES.reste--; lues++;
-          try { const x = lireFicheEvent(await lirePage(lien), lien); f = { ...x, mod: change, vu: from, fin: x.p.reduce((y, q) => (q.e > y ? q.e : y), '') }; } catch (e) { if (e.robots) throw e; if (!f) { non('page illisible'); continue; } }
+          try { const h = await lirePage(lien), x = lireFicheEvent(h, lien); f = { ...x, d: extraitPage(h, titre), mod: change, vu: from, fin: x.p.reduce((y, q) => (q.e > y ? q.e : y), '') }; } catch (e) { if (e.robots) throw e; if (!f) { non('page illisible'); continue; } }
           if (!f.p.length) { passees.add(a.id); delete FICHES.lues[cle]; sans++; non('sans date'); continue; }
           FICHES.lues[cle] = f;
         }
@@ -1672,6 +1682,7 @@ export const AGENDAS_MAIRIES = [{
       try {
         const m = { ...l, ...(await commune(l.insee)), nomSource: l.source || nomMairie(l.nom) };
         const r = await (LECTEURS[l.forme] || lireMairie)(m, from, to);
+        sansRepetes(r.events); // un même extrait sur plusieurs sorties parle du site, pas de la sortie
         (l.cle ? autres : tout).push(...r.events); bilan[cle] = r.events.length;
         garderSecours(cle, from, r.events);
         if (r.suivi) suivi[cle] = r.suivi;
@@ -1687,7 +1698,7 @@ export const AGENDAS_MAIRIES = [{
       }
     });
     // Programmes recopiés à la main d'une page officielle, quand l'agenda de la mairie n'en donne qu'une ligne d'ensemble
-    // (mairies-programmes.json : faits seuls, et au plus un court texte « d » écrit par nous, jamais celui de la page ; les séances passées sortent d'elles-mêmes).
+    // (mairies-programmes.json : les faits, et au plus un court texte « d » écrit par nous, jamais celui de la page ; les séances passées sortent d'elles-mêmes).
     for (const g of PROGRAMMES) {
       // Commune dont l'agenda n'est pas dans la liste : le programme donne son nom (jamais dans un essai limité à quelques mairies)
       const l = file.find(x => x.insee === g.insee && !x.cle) || (g.nom && file.length === LISTE.length ? { nom: g.nom } : null);
