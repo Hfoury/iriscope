@@ -1687,7 +1687,7 @@ export const AGENDAS_MAIRIES = [{
       }
     });
     // Programmes recopiés à la main d'une page officielle, quand l'agenda de la mairie n'en donne qu'une ligne d'ensemble
-    // (mairies-programmes.json : faits seuls ; les séances passées sortent d'elles-mêmes).
+    // (mairies-programmes.json : faits seuls, et au plus un court texte « d » écrit par nous, jamais celui de la page ; les séances passées sortent d'elles-mêmes).
     for (const g of PROGRAMMES) {
       // Commune dont l'agenda n'est pas dans la liste : le programme donne son nom (jamais dans un essai limité à quelques mairies)
       const l = file.find(x => x.insee === g.insee && !x.cle) || (g.nom && file.length === LISTE.length ? { nom: g.nom } : null);
@@ -1697,7 +1697,7 @@ export const AGENDAS_MAIRIES = [{
       try {
         const m = await commune(g.insee);
         // lat et lon écrits dans le programme (lieu sans adresse, comme un jardin) : point sûr, marqué pt jusqu'à la concordance
-        tout.push({ id: g.id, t: g.t, ...(g.lat ? { lat: g.lat, lon: g.lon, pt: 1 } : { lat: m.lat, lon: m.lon }), c: l.nom, a: g.lieu, cp: m.cps[0], p, d: '', k: g.k, u: g.u, s: g.s || l.source || nomMairie(l.nom) });
+        tout.push({ id: g.id, t: g.t, ...(g.lat ? { lat: g.lat, lon: g.lon, pt: 1 } : { lat: m.lat, lon: m.lon }), c: l.nom, a: g.lieu, cp: m.cps[0], p, d: g.d || '', k: g.k, u: g.u, s: g.s || l.source || nomMairie(l.nom) });
       } catch { /* annuaire des communes en panne : le programme attendra */ }
     }
     // Une intercommunalité partage parfois l'agenda d'une de ses villes : la même fiche n'est gardée qu'une fois, sous le nom de la ville.
