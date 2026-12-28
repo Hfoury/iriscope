@@ -552,7 +552,7 @@ export function enSortieFiche(m, a, f, from, to, lettre = 'n') {
   // « Adresse : Thônes » : quand la mairie n'a écrit que le nom de la commune, ce n'est pas une adresse.
   // « Ékinox - Bourg-en-Bresse » : le nom du lieu ne répète pas la commune, qui est déjà écrite à côté.
   // « . » ou « - » saisi pour remplir une case obligatoire : pas un lieu
-  const vide = t => (/[\p{L}\d]/u.test(t || '') && !/^(?:aucun lieu|lieu (?:non|a) \w+|non (?:defini|precise|communique|renseigne)|a (?:definir|preciser|confirmer|venir))$/.test(norm(t)) ? t : ''); // « aucun lieu », « à définir »
+  const vide = t => (/[\p{L}\d]/u.test(t || '') && !/^(?:\d{1,2}|location|aucun lieu|lieu (?:non|a) \w+|non (?:defini|precise|communique|renseigne)|a (?:definir|preciser|confirmer|venir))$/.test(norm(t)) ? t : ''); // « aucun lieu », « à définir »
   const nc = t => norm(t).replace(/[^a-z0-9]+/g, ' ').trim(); // « Oloron Sainte-Marie » = « Oloron-Sainte-Marie »
   const lieu0 = vide((f && f.lieu) || ''), coupe = lieu0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), communes = [f && f.commune, m.nom].filter(Boolean).map(nc);
   const rue0 = vide((f && f.adresse) || ''), coupeRue = rue0.match(/^(.*\S)\s+[-–]\s+(\S.*)$/), rue1 = coupeRue && communes.includes(nc(coupeRue[2])) ? coupeRue[1] : rue0;
