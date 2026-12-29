@@ -120,6 +120,18 @@
   "mer": {
    "png": "vent-houle.png",
    "v": 1
+  },
+  "relais": {
+   "png": "relais.png",
+   "v": 1
+  },
+  "relais-poste": {
+   "png": "relais-poste.png",
+   "v": 1
+  },
+  "relais-casier": {
+   "png": "relais-casier.png",
+   "v": 1
   }
  }
 }
