@@ -17846,7 +17846,8 @@
 "site": "https://lodeve.fr",
 "forme": "fiches",
 "agenda": "https://lodeve.fr/evenements/",
-"liens": "/categorie-evenement/"
+"liens": "/evenements/",
+"relire": "2026-12-30"
 },
 {
 "insee": "78686",
@@ -20453,7 +20454,8 @@
 "site": "https://www.merville31.fr",
 "forme": "fiches",
 "agenda": "https://www.merville31.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "21054",
@@ -20607,7 +20609,8 @@
 "site": "https://www.ville-lagarde.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-lagarde.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "42147",
@@ -20746,7 +20749,8 @@
 "site": "https://www.ville-leblanc.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-leblanc.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "13104",
@@ -20802,7 +20806,8 @@
 "site": "https://www.ville-wormhout.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-wormhout.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "68256",
@@ -20859,7 +20864,8 @@
 "site": "https://www.benfeld.fr",
 "forme": "fiches",
 "agenda": "https://www.benfeld.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "21278",
@@ -20907,7 +20913,8 @@
 "site": "https://www.cruseilles.fr",
 "forme": "fiches",
 "agenda": "https://www.cruseilles.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "19272",
@@ -20923,7 +20930,8 @@
 "site": "https://www.tourves.fr",
 "forme": "fiches",
 "agenda": "https://www.tourves.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "94073",
@@ -20991,7 +20999,8 @@
 "site": "https://mouy.fr",
 "forme": "fiches",
 "agenda": "https://www.mouy.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "35055",
@@ -21336,7 +21345,8 @@
 "site": "https://www.tresses.org",
 "forme": "fiches",
 "agenda": "https://www.tresses.org/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "79179",
@@ -21352,7 +21362,8 @@
 "site": "https://www.bonnieres-sur-seine.fr",
 "forme": "fiches",
 "agenda": "https://www.bonnieres-sur-seine.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "22046",
@@ -22189,7 +22200,8 @@
 "site": "https://chatelaudren-plouagat.fr",
 "forme": "fiches",
 "agenda": "https://www.chatelaudren-plouagat.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "76647",
@@ -22221,7 +22233,8 @@
 "site": "https://www.plouha.fr",
 "forme": "fiches",
 "agenda": "https://www.plouha.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "50639",
@@ -22245,7 +22258,8 @@
 "site": "https://www.conches-en-ouche.fr",
 "forme": "fiches",
 "agenda": "https://www.conches-en-ouche.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "27112",
@@ -22341,7 +22355,8 @@
 "site": "https://www.souzay-champigny.fr",
 "forme": "fiches",
 "agenda": "https://www.souzay-champigny.fr/agenda?tab=alentours",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "14752",
@@ -22381,7 +22396,8 @@
 "site": "https://www.mairiedebourneau.fr",
 "forme": "fiches",
 "agenda": "https://www.mairiedebourneau.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "72341",
@@ -22413,7 +22429,8 @@
 "site": "https://www.somloire.fr",
 "forme": "fiches",
 "agenda": "https://www.somloire.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "72006",
@@ -22469,7 +22486,8 @@
 "site": "https://www.gesvres53.fr",
 "forme": "fiches",
 "agenda": "https://www.gesvres53.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "72020",
@@ -22517,7 +22535,8 @@
 "site": "https://www.daon53.com",
 "forme": "fiches",
 "agenda": "https://www.daon53.com/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "14692",
@@ -22581,7 +22600,8 @@
 "site": "https://www.colombiers-du-plessis.fr",
 "forme": "fiches",
 "agenda": "https://www.colombiers-du-plessis.fr/agenda?tab=alentours",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "56153",
@@ -22701,7 +22721,8 @@
 "site": "https://www.ville-de-corps-nuds.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-de-corps-nuds.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "44006",
@@ -22821,7 +22842,8 @@
 "site": "https://www.guiscriff.fr",
 "forme": "fiches",
 "agenda": "https://www.guiscriff.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "22224",
@@ -22837,7 +22859,8 @@
 "site": "https://www.laguierche.fr",
 "forme": "fiches",
 "agenda": "https://www.laguierche.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "14242",
@@ -22893,7 +22916,8 @@
 "site": "https://www.cleder.fr",
 "forme": "fiches",
 "agenda": "https://www.cleder.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "35015",
@@ -22901,7 +22925,8 @@
 "site": "https://www.balaze.com",
 "forme": "fiches",
 "agenda": "https://www.balaze.com/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "44183",
@@ -22925,7 +22950,8 @@
 "site": "https://www.biernelesvillages.fr",
 "forme": "fiches",
 "agenda": "https://www.biernelesvillages.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "56011",
@@ -22973,7 +22999,8 @@
 "site": "https://www.logonna-daoulas.bzh",
 "forme": "fiches",
 "agenda": "https://www.logonna-daoulas.bzh/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "44142",
@@ -23005,7 +23032,8 @@
 "site": "https://www.leseldebretagne.bzh",
 "forme": "fiches",
 "agenda": "https://www.leseldebretagne.bzh/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "35166",
@@ -23037,7 +23065,8 @@
 "site": "https://www.yzernay.fr",
 "forme": "fiches",
 "agenda": "https://www.yzernay.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "29003",
@@ -23101,7 +23130,8 @@
 "site": "https://www.montournais.fr",
 "forme": "fiches",
 "agenda": "https://www.montournais.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "53246",
@@ -23109,7 +23139,8 @@
 "site": "https://www.stpierredesnids53.com",
 "forme": "fiches",
 "agenda": "https://www.stpierredesnids53.com/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "35350",
@@ -23149,7 +23180,8 @@
 "site": "https://www.saintmesmin.fr",
 "forme": "fiches",
 "agenda": "https://www.saintmesmin.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "22020",
@@ -23173,7 +23205,8 @@
 "site": "https://www.muel.bzh",
 "forme": "fiches",
 "agenda": "https://www.muel.bzh/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "85242",
@@ -23205,7 +23238,8 @@
 "site": "https://www.la-marne.fr",
 "forme": "fiches",
 "agenda": "https://www.la-marne.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "56174",
@@ -23253,7 +23287,8 @@
 "site": "https://www.saintmalonsurmel.fr",
 "forme": "fiches",
 "agenda": "https://www.saintmalonsurmel.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "85273",
@@ -23317,7 +23352,8 @@
 "site": "https://www.beaulieu-sur-layon.fr",
 "forme": "fiches",
 "agenda": "https://www.beaulieu-sur-layon.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "76260",
@@ -23381,7 +23417,8 @@
 "site": "https://www.nieul-le-dolent.fr",
 "forme": "fiches",
 "agenda": "https://www.nieul-le-dolent.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "61293",
@@ -23421,7 +23458,8 @@
 "site": "https://www.foussais-payre.fr",
 "forme": "fiches",
 "agenda": "https://www.foussais-payre.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "53018",
@@ -23453,7 +23491,8 @@
 "site": "https://www.lacailleresainthilaire.fr",
 "forme": "fiches",
 "agenda": "https://www.lacailleresainthilaire.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "22343",
@@ -23485,7 +23524,8 @@
 "site": "https://www.cheixenretz.fr",
 "forme": "fiches",
 "agenda": "https://www.cheixenretz.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "44133",
@@ -23509,7 +23549,8 @@
 "site": "https://www.legirouard.fr",
 "forme": "fiches",
 "agenda": "https://www.legirouard.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "27001",
@@ -23525,7 +23566,8 @@
 "site": "https://www.lareorthe.fr",
 "forme": "fiches",
 "agenda": "https://www.lareorthe.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "85017",
@@ -23597,7 +23639,8 @@
 "site": "https://www.broglie27.fr",
 "forme": "fiches",
 "agenda": "https://www.broglie27.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "35361",
@@ -23605,7 +23648,8 @@
 "site": "https://www.le-vivier-sur-mer.fr",
 "forme": "fiches",
 "agenda": "https://www.le-vivier-sur-mer.fr/agenda?tab=alentours",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "56105",
@@ -23613,7 +23657,8 @@
 "site": "https://www.lanvenegen.bzh",
 "forme": "fiches",
 "agenda": "https://www.lanvenegen.bzh/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "22147",
@@ -23677,7 +23722,8 @@
 "site": "https://www.saint-hilaire-de-chaleons.fr",
 "forme": "fiches",
 "agenda": "https://www.saint-hilaire-de-chaleons.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "35167",
@@ -23701,7 +23747,8 @@
 "site": "https://www.loiron-ruille.fr",
 "forme": "fiches",
 "agenda": "https://www.loiron-ruille.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "76101",
@@ -23741,7 +23788,8 @@
 "site": "https://www.saint-christophe-du-bois.fr",
 "forme": "fiches",
 "agenda": "https://www.saint-christophe-du-bois.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "29084",
@@ -23749,7 +23797,8 @@
 "site": "https://www.mairie-ile-molene.bzh",
 "forme": "fiches",
 "agenda": "https://www.mairie-ile-molene.bzh/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "76347",
@@ -23765,7 +23814,8 @@
 "site": "https://www.terval85.fr",
 "forme": "fiches",
 "agenda": "https://www.terval85.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "44174",
@@ -23773,7 +23823,8 @@
 "site": "https://www.stluminedecoutais.fr",
 "forme": "fiches",
 "agenda": "https://www.stluminedecoutais.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "14260",
@@ -23789,7 +23840,8 @@
 "site": "https://www.vieux-viel.fr",
 "forme": "fiches",
 "agenda": "https://www.vieux-viel.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "49259",
@@ -23797,7 +23849,8 @@
 "site": "https://www.rochefortsurloire.fr",
 "forme": "fiches",
 "agenda": "https://www.rochefortsurloire.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "49247",
@@ -23813,7 +23866,8 @@
 "site": "https://www.mouzeil.fr",
 "forme": "fiches",
 "agenda": "https://www.mouzeil.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "14173",
@@ -23829,7 +23883,8 @@
 "site": "https://www.begrolles-en-mauges.com",
 "forme": "fiches",
 "agenda": "https://www.begrolles-en-mauges.com/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "44145",
@@ -23853,7 +23908,8 @@
 "site": "https://www.vimoutiers.fr",
 "forme": "fiches",
 "agenda": "https://www.vimoutiers.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "35193",
@@ -23869,7 +23925,8 @@
 "site": "https://www.villylezfalaise.fr",
 "forme": "fiches",
 "agenda": "https://www.villylezfalaise.fr/agenda?tab=alentours",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "61082",
@@ -24197,7 +24254,8 @@
 "site": "https://www.mairie-msr.fr",
 "forme": "fiches",
 "agenda": "https://www.mairie-msr.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "85196",
@@ -24213,7 +24271,8 @@
 "site": "https://www.ville-provin.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-provin.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "60584",
@@ -24301,7 +24360,8 @@
 "site": "https://www.ville-baccarat.fr",
 "forme": "fiches",
 "agenda": "https://www.ville-baccarat.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "86062",
@@ -24397,7 +24457,8 @@
 "site": "https://www.gondecourt.fr",
 "forme": "fiches",
 "agenda": "https://www.gondecourt.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "91534",
@@ -24517,7 +24578,8 @@
 "site": "https://neuillyenthelle.fr",
 "forme": "fiches",
 "agenda": "https://www.neuillyenthelle.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "16028",
@@ -24557,7 +24619,8 @@
 "site": "https://www.mairie-chatenois.fr",
 "forme": "fiches",
 "agenda": "https://www.mairie-chatenois.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "33203",
@@ -24589,7 +24652,8 @@
 "site": "https://www.collonges-sous-saleve.fr",
 "forme": "fiches",
 "agenda": "https://www.collonges-sous-saleve.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "91457",
@@ -24621,7 +24685,8 @@
 "site": "http://www.lescure-albigeois.fr",
 "forme": "fiches",
 "agenda": "https://www.lescure-albigeois.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "34194",
@@ -24645,7 +24710,8 @@
 "site": "https://www.graveson.fr",
 "forme": "fiches",
 "agenda": "https://www.graveson.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "11116",
@@ -24661,7 +24727,8 @@
 "site": "https://lamure.fr",
 "forme": "fiches",
 "agenda": "https://www.lamure.fr/agenda?tab=alentours",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "83150",
@@ -24677,7 +24744,8 @@
 "site": "https://www.pujaut.fr",
 "forme": "fiches",
 "agenda": "https://www.pujaut.fr/agenda",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"relire": "2026-12-30"
 },
 {
 "insee": "18213",
@@ -25328,14 +25396,6 @@
 "liens": "/agenda/"
 },
 {
-"insee": "40233",
-"nom": "Pouillon",
-"site": "https://pouillon40.fr",
-"forme": "fiches",
-"agenda": "https://www.pouillon40.fr/vivre-a-pouillon/a-noter-sur-vos-agendas",
-"liens": "/vivre-a-pouillon/a-noter-sur-vos-agendas/"
-},
-{
 "insee": "64511",
 "nom": "Sauvagnon",
 "site": "https://www.sauvagnon.fr",
@@ -25446,14 +25506,6 @@
 "forme": "fiches",
 "agenda": "https://www.letouvet.fr/2720-agenda.htm",
 "liens": "/agenda/9/"
-},
-{
-"insee": "12013",
-"nom": "Aubin",
-"site": "https://www.aubin-aveyron.fr",
-"forme": "fiches",
-"agenda": "https://www.aubin-aveyron.fr/agenda/",
-"liens": "/fiche/agenda/"
 },
 {
 "insee": "34147",
@@ -25688,14 +25740,6 @@
 "liens": "/evenements/"
 },
 {
-"insee": "09324",
-"nom": "Varilhes",
-"site": "https://ville-varilhes.fr",
-"forme": "fiches",
-"agenda": "https://ville-varilhes.fr/evenements",
-"liens": "/evenements/"
-},
-{
 "insee": "81222",
 "nom": "Réalmont",
 "site": "https://www.realmont.fr",
@@ -25882,12 +25926,15 @@
 "liens": "/evenements/"
 },
 {
-"insee": "02064",
-"nom": "Belleu",
+"insee": "02722",
+"nom": "Soissons",
 "site": "https://www.grandsoissons.com",
 "forme": "fiches",
 "agenda": "https://www.grandsoissons.com/agenda/",
-"liens": "/agenda/"
+"liens": "/agenda/",
+"cle": "epci-grandsoissons",
+"source": "GrandSoissons Agglomération",
+"territoire": true
 },
 {
 "insee": "17161",

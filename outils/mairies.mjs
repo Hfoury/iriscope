@@ -662,13 +662,13 @@ export async function lireFiches(m, from, to, lirePage = page) {
     f.fin = f.p.reduce((x, y) => (y.e > x ? y.e : x), '');
     let ici = m;
     // Intercommunalité : la sortie va dans la commune de son lieu. Un code postal sert souvent plusieurs communes : c'est le nom qui décide.
-    if (m.territoire && !(f.commune && norm(f.commune) === norm(m.nom))) {
+    if ((m.territoire || f.ou) && !(f.commune && norm(f.commune).replace(/[^a-z]+/g, ' ') === norm(m.nom).replace(/[^a-z]+/g, ' '))) {
       const ou = await communeDuLieu(f.cp, f.commune || (f.cp ? '' : f.lieu), m.dep, f.lat, f.lon);
-      if (!ou) {
+      if (!ou && m.territoire) {
         if (f.p.some(x => x.e >= from && x.s <= to)) { non('lieu sans commune reconnue'); if (perdus.length < 12) perdus.push(`${f.cp} ${f.commune} | ${f.lieu} | ${f.adresse}`.slice(0, 90)); }
         return false;
       }
-      ici = { ...m, ...ou };
+      if (ou) ici = { ...m, ...ou };
     }
     // « Danses métisses 2023 » : la fiche d'une édition passée, dont la date a été mal comprise
     const ans = m.liens ? (f.titre.match(/\b20[12]\d\b/g) || []) : [];
@@ -705,6 +705,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
         try { const h1 = await lirePage(a.lien), x = (m.liens ? lireFicheFamille : lireFicheLibre)(h1, a.lien, from, a.carte); if (x.titre) f = FICHES.lues[cle] = { ...x, d: extraitPage(h1, x.titre), vu: from, u: net(a.lien) }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
       if (!f) { non(lues >= plafond ? `fiche pas encore lue (${plafond} par passage)` : 'fiche illisible'); continue; }
+      f.ls = from; // vue ce jour dans la liste
       if (!f.p.length && a.carte) f = { ...f, p: [a.carte] }; // la fiche ne dit pas sa date, la liste oui
       toutes.push([a, f]);
       apres = (await garder(a.num, net(a.lien), f)) ? apres + 1 : 0;
@@ -724,6 +725,13 @@ export async function lireFiches(m, from, to, lirePage = page) {
   // Une liste vide alors qu'on y a lu des fiches ces trois derniers jours : le site est en panne ou se met à jour (vu à 1 h 30 du matin,
   // pendant dix minutes, sur un agenda de 221 sorties). Les fiches connues restent annoncées, plutôt que de vider tout un territoire.
   if (!vus.size) for (const [k, f] of Object.entries(FICHES.lues)) if (k.startsWith(prefixe) && f.u && (f.vu || '') >= vieux) { reprises++; await garder(k.slice(prefixe.length), f.u, f); }
+  // Une liste rangée au hasard, ou une page en panne, oublie des sorties d'un passage à l'autre (Vannes, 29 déc 2026 : 70 fiches un jour, 46 le lendemain, 12 sorties
+  // perdues). Une fiche vue dans la liste ces trois derniers jours, encore à venir, reste annoncée.
+  else for (const [k, f] of Object.entries(FICHES.lues)) {
+    if (!k.startsWith(prefixe) || !f.u || !f.p || !f.p.some(x => x.e >= from) || (f.ls || f.vu || '') < vieux || vus.has(k.slice(prefixe.length))) continue;
+    if (m.liens && !m.liens.startsWith('?')) { try { if (!ficheDeFamille(new URL(f.u), m.liens)) continue; } catch { continue; } }
+    reprises++; await garder(k.slice(prefixe.length), f.u, f);
+  }
   // Garde-fou : la même date sur la plupart des fiches d'un site n'est pas celle des sorties. Elle vient du menu, du jour affiché en tête ou
   // d'une sortie proposée sur toutes les pages (27 déc 2026 : 71 fiches sur 71 à Peypin). On préfère ne rien annoncer que de mentir.
   // « sur » (mairies-liste.json) : les dates de ce site viennent d'un lecteur écrit pour lui, un même soir peut être vrai (réveillons des Sables).
@@ -738,7 +746,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
     const vrai = [f.pres, a.carte].find(x => x && !fausses.has(`${x.s}|${x.e}`));
     if (vrai) await garder(a.num, net(a.lien), { ...f, p: [vrai] }); else non('même date sur presque toutes les fiches du site');
   }
-  return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues, ...(reprises ? { 'liste vide, fiches reprises des nuits passées': reprises } : {}), ...(perdus.length ? { 'lieux sans commune reconnue': perdus } : {}) } };
+  return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues, ...(reprises ? { 'fiches absentes de la liste, reprises des nuits passées': reprises } : {}), ...(perdus.length ? { 'lieux sans commune reconnue': perdus } : {}) } };
 }
 
 // Centre et codes postaux de chaque commune (geo.api.gouv.fr), lus une fois par passage.
@@ -780,7 +788,7 @@ async function communeDuLieu(cp, nom, dep, lat = null, lon = null) {
 // Sur les sites Eolas, seuls Quimper et son agglomération ont l'agenda décrit plus haut. Les autres villes (Meylan, Clichy, Eybens,
 // Montrouge, Saint-Quentin, Bourg-en-Bresse…) ont chacune le leur, mais avec des points communs : la liste mène à des fiches
 // /agenda/<n°>/… ou /evenement/<n°>/…, et chaque fiche écrit son titre, sa date en toutes lettres et son lieu. On lit donc les fiches.
-const JSEM = '(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)';
+const JSEM = '(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|(?:lun|mar|mer|jeu|ven|sam|dim)\\.)';
 const UNE = '(?:(\\d{1,2})(?:er)? ([a-z]{3,9})\\.?(?: (\\d{4}))?|(\\d{1,2})/(\\d{1,2})/(\\d{4}))';
 const HM = '(\\d{1,2}) ?(?:h|:) ?(\\d{2})?';
 // « janvier », « janv. », « déc. » : le mois entier ou son début (trois lettres au moins, un seul mois possible)
@@ -1132,7 +1140,33 @@ export function dateDeCarte(h, pos, autres, repere) {
   for (const b of blocs(carte, /(?:^|[\s_-])(?:dates?|jour|when)(?:$|[\s_-])|date\b/i)) { const x = periodeFr(ent(b.html), repere); if (x) return x; }
   return dateDuTexte(`<h1>-</h1>${carte}`, '-', repere);
 }
+// Modèle commun à plus de 70 communes (La Mure, Ardentes, Les Rousses…, adresses « /agenda/947824 ») : un encadré « Informations pratiques » avec, chacun sous
+// son mot, LIEU, DATE (ou DATES, TOUTES LES DATES) et HORAIRES. Ces mots décident ; une autre date du texte (« réservation avant le 20 janvier ») n'est jamais prise.
+const RUBRIQUES = /^(?:LIEU|DATES?|TOUTES LES DATES|HORAIRES|TARIFS?|ORGANISÉ PAR)$/;
+export function infosPratiques(html, repere = '') {
+  const h = String(html), i = h.search(/>Informations pratiques<\/p>/); if (i < 0 || !/MuiTypography/.test(h)) return null;
+  const mots = h.slice(i + 1, i + 30000).split(/<[^>]+>/).map(x => ent(x).trim()).filter(Boolean).slice(1), sous = re => { const k = mots.findIndex(x => re.test(x)); if (k < 0) return []; const out = []; for (const x of mots.slice(k + 1)) { if (RUBRIQUES.test(x)) break; out.push(x); } return out; };
+  const dates = []; for (const x of sous(/^(?:DATES?|TOUTES LES DATES)$/)) { const d = /^(?:le|du) /i.test(x) && x.length < 70 && periodeFr(x, repere); if (!d) break; dates.push({ s: d.s, e: d.e, st: '', et: '' }); }
+  if (!dates.length) return null;
+  // Une heure seule (« 19h30 », « De 10h00 à 16h00 », « 13h20 - 16h30 ») ; deux séances ou des jours différents ne sont pas devinés. La dernière rubrique touche le texte : seule sa première ligne compte.
+  const deuxPoints = x => x && hhmm(x[0], x[1]), H = '(\\d{1,2}) ?(?:h|:) ?(\\d{2})?', hor = sous(/^HORAIRES$/), m = norm(hor[0] || '').match(new RegExp(`^(?:de |a |des )?${H}(?: ?(?:-|a|/|jusqu.a) ?${H})?\\.?$`));
+  if (m && !/^(?:le \d|du \d|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|\d{1,2} ?h|de \d|à \d)/i.test(hor[1] || '')) { const st = deuxPoints([m[1], m[2]]), et = m[3] ? deuxPoints([m[3], m[4]]) : ''; for (const d of dates) { d.st = st; d.et = et > st ? et : ''; } }
+  return { p: dates, lieu: (sous(/^LIEU$/)[0] || '').slice(0, 160) };
+}
 export function lireFicheFamille(html, lien = '', repere = '', carte = null) {
+  // Séances écrites une à une dans la donnée de la page (« eventSchedule », Saucats) : la page n'affiche que les prochaines sorties, avec d'autres dates
+  if (/"eventSchedule":\[/.test(String(html))) {
+    const p = [...String(html).matchAll(/"@type":"Schedule"[^{}]*?"startDate":"(\d{4}-\d{2}-\d{2})","endDate":"(\d{4}-\d{2}-\d{2})","repeatCount":1,"startTime":"(\d{2}:\d{2})[^"]*","endTime":"(\d{2}:\d{2})/g)].filter(x => x[1] <= x[2] && (!repere || x[2] >= repere)).map(([, a, b, st, et]) => ({ s: a, e: b, st: st === '00:00' ? '' : st, et: st !== '00:00' && et > st && et < '23:58' ? et : '' }));
+    const f = lireFicheLibre(html, lien, repere); f.p = p.slice(0, 20); delete f.pres; return f;
+  }
+  const infos = infosPratiques(html, repere);
+  if (infos) {
+    const f = lireFicheLibre(html, lien, repere), t = norm(infos.lieu), [, cp = '', ville = ''] = infos.lieu.match(/\b(\d{5}),? +([^,\d]+)$/) || [];
+    f.p = infos.p; f.lieu = ''; f.adresse = ''; delete f.pres;
+    if (t && t !== norm(f.titre) && !RUBRIQUES.test(infos.lieu)) { if (/^\d/.test(t) || cp) f.adresse = infos.lieu; else f.lieu = infos.lieu; }
+    if (cp) { f.cp = cp; f.commune = ville.trim(); f.ou = 1; }
+    return f;
+  }
   if (/class="daysD"/.test(String(html)) && /class="showtheme"/.test(String(html))) return lireFicheScenes(String(html), repere);
   if (/class="bloc-sit\b/.test(String(html)) && /class="sit-title"/.test(String(html))) return lireFicheSit(html);
   // Drupal écrit « T12:00:00Z » quand le champ ne contient qu'un jour (théâtre de Caen) : ce midi n'est pas une heure de sortie.
