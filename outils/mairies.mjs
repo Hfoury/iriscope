@@ -43,6 +43,7 @@ export function horsSortie(titre, cats = []) {
   if (HORS.test(titre) || cats.some(c => HORS.test(c))) return 'vie municipale';
   const t = norm(titre);
   if (ANNULEE.test(t)) return 'annulée ou reportée';
+  if (/^alsh$|^zoom$|\bmairie (?:est |sera )?ferme|\bferme a \d|^seances? (?:de )?vaccination|\bbenne a|\bhoraires (?:des? |d.|modifi)|^inscriptions? (?:aux?|pour|semaine|sortie|sur) |^portage de livres|^distribution du b/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   if (PRATIQUE.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   if (/reprise des? (?:concessions?|sepultures?|tombes?)|(?:concessions?|sepultures?|tombes?) (?:a|en) l?.?etat d.abandon|concessions? (?:funeraires?|du cimetiere)/.test(t)) return 'vie pratique (collecte, fermeture, recensement…)';
   // « Bibliothèque », « Mairie » sans rien d'autre : des heures d'ouverture rangées dans l'agenda
@@ -1128,7 +1129,7 @@ export function lireFicheLibre(html, lien = '', repere = '') {
 // de gabarit connu. TITRE : celui qui reprend l'adresse de la fiche, sinon le titre donné aux réseaux (og:title). LIEU : les intitulés
 // de rubrique (« Localisation : », « Coordonnées »…) n'en sont pas. DATE : sans bloc « date », la première date écrite sous le titre,
 // sauf une date de publication.
-const INTITULE = /^(?:filtrer .*|localisation|localiser|coordonn[ée]es|[çc]a se passe ici|infos?(?:rmations?)?(?: pratiques)?|contacts?|horaires?|dates?|tarifs?|public|lieux?|adresse|o[uù] ?\??|plan|carte|itin[ée]raire|voir (?:le|la|sur).*|partager.*|quel service est concern[ée] ?\??|[âa]ge ?:.*)\s*:?$/i;
+const INTITULE = /^(?:location_on|filtrer .*|localisation|localiser|coordonn[ée]es|[çc]a se passe ici|infos?(?:rmations?)?(?: pratiques)?|contacts?|horaires?|dates?|tarifs?|public|lieux?|adresse|o[uù] ?\??|plan|carte|itin[ée]raire|voir (?:le|la|sur).*|partager.*|quel service est concern[ée] ?\??|[âa]ge ?:.*)\s*:?$/i;
 export function texteFiche(html, titre) {
   const h = String(html).replace(/<(script|style|svg|noscript|nav|header|form)\b[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, ' '), l = lignesDe(h.replace(/<\/(?:span|time|strong|section|ul)>/gi, ' $&'));
   const t = norm(titre || ''), i = t ? l.findIndex((x, n) => n > 0 && norm(x).startsWith(t.slice(0, 40))) : -1, pied = l.findIndex((x, n) => n > Math.max(i, 0) && /^(?:[àa] lire aussi|voir aussi|autres? (?:[ée]v[ée]nements?|dates?)|vous aimerez|[ée]v[ée]nements? (?:similaires|suivants?)|retour)/i.test(x));
@@ -1202,11 +1203,11 @@ function dateDuTexte(h, titre, repere) {
 // lien dans la page, « autres » = places des liens vers les autres sorties.
 // Le nom d'une sortie écrit sur sa carte : son titre, sinon le texte du lien
 export function titreDeCarte(carte) {
-  const net = x => ent(x).replace(/^[\s"«“]+(?=[^"»”]*$)/, '').trim(), l = [...carte.matchAll(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/gi), ...blocs(carte, /titre|title|(?:event|item)[_-]?name/i).map(b => ['', b.html]), ...carte.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)].map(m => net(m[1]));
+  const net = x => ent(x).replace(/, s.ouvre dans une.*$/i, '').replace(/^[>\s]+/, '').replace(/^[\s"«“]+(?=[^"»”]*$)/, '').trim(), l = [...carte.matchAll(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/gi), ...blocs(carte, /titre|title|(?:event|item)[_-]?name/i).map(b => ['', b.html]), ...carte.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)].map(m => net(m[1]));
   return l.find(x => x.length > 3 && x.length < 160 && /[a-z]{3}/i.test(norm(x)) && !TITRE_VIDE.test(norm(x)) && !periodeFr(x, '2026-01-01')) || '';
 }
 // Un titre qui ne dit rien : le nom de la page ou du site à la place de celui de la sortie (« Accueil » à Montesson, « Détail agenda » à Bois-d'Arcy)
-export const TITRE_VIDE = /^(?:accueil|(?:page )?details?(?: d.?(?:e |u |une? )?.*| agenda| evenement)?|agenda[^:]{0,45}|toute? l.agenda|contact.*|newsletter|infos? pratiques?|(?:site (?:officiel )?(?:de |du )?.*)?(?:la )?(?:ville|mairie|commune) d(?:e|u|es|.).{0,40}|actualites?|evenements?|en savoir plus.*|lire (?:la suite|plus).*|voir (?:plus|le detail|l.evenement).*|decouvrir|plus d.infos?.*|any html content|\W*)$/;
+export const TITRE_VIDE = /^(?:accueil|(?:page )?details?(?: d.?(?:e |u |une? )?.*| agenda| evenement)?|agenda[^:]{0,45}|toute? l.agenda|(?:les |nos )?(?:prochains? )?evenements?(?: a venir)?|contact.*|newsletter|infos? pratiques?|(?:site (?:officiel )?(?:de |du )?.*)?(?:la )?(?:ville|mairie|commune) d(?:e|u|es|.).{0,40}|actualites?|evenements?|en savoir plus.*|lire (?:la suite|plus).*|voir (?:plus|le detail|l.evenement).*|decouvrir|plus d.infos?.*|any html content|[^\p{L}\d]*)$/u;
 export function carteDe(h, pos, autres) {
   let carte = '';
   const deb = Math.max(0, pos - 6000);
@@ -1255,7 +1256,7 @@ export function lireBlocs(html, repere = '') {
 const titreDeBloc = c => titreDeCarte(c) || [...c.matchAll(/<(?:strong|b)\b[^>]*>([\s\S]*?)<\/(?:strong|b)>/gi)].map(m => ent(m[1]).trim()).find(x => x.length > 5 && x.length < 140 && !TITRE_VIDE.test(norm(x)) && !periodeFr(x, '2026-01-01') && !/^(?:dates?|lieux?|horaires?|contacts?|entree|tarifs?|du|au)\b/.test(norm(x))) || '';
 function lieuDeBloc(c) {
   const b = blocs(c, /(?:^|[\s_-])(?:lieux?|place|location|endroit|venue)(?:$|[\s_-])/i).map(x => ent(x.html).replace(/^lieux? ?:? ?/i, '').trim()).find(x => x.length > 2 && x.length < 90);
-  return b || ((lignesDe(c).find(x => /^lieux? ?: ?\S/i.test(x)) || '').replace(/^lieux? ?: ?/i, '').slice(0, 80));
+  return (b && !/^(?:location_on|place)$/.test(b) && b) || ((lignesDe(c).find(x => /^lieux? ?: ?\S/i.test(x)) || '').replace(/^lieux? ?: ?/i, '').slice(0, 80));
 }
 export async function lirePageUnique(m, from, to, lirePage = page) {
   const h = await (m.rendu ? pageRendue(m.agenda) : lirePage(m.agenda)), { sorties } = lireBlocs(h, from), events = [], ecartes = {}, vus = new Set();
