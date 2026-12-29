@@ -724,7 +724,9 @@ export async function lireFiches(m, from, to, lirePage = page) {
   }
   // Une liste vide alors qu'on y a lu des fiches ces trois derniers jours : le site est en panne ou se met à jour (vu à 1 h 30 du matin,
   // pendant dix minutes, sur un agenda de 221 sorties). Les fiches connues restent annoncées, plutôt que de vider tout un territoire.
-  if (!vus.size) for (const [k, f] of Object.entries(FICHES.lues)) if (k.startsWith(prefixe) && f.u && (f.vu || '') >= vieux) { reprises++; await garder(k.slice(prefixe.length), f.u, f); }
+  if (!vus.size) {
+    for (const [k, f] of Object.entries(FICHES.lues)) if (k.startsWith(prefixe) && f.u && (f.vu || '') >= vieux) { reprises++; await garder(k.slice(prefixe.length), f.u, f); }
+  }
   // Une liste rangée au hasard, ou une page en panne, oublie des sorties d'un passage à l'autre (Vannes, 29 déc 2026 : 70 fiches un jour, 46 le lendemain, 12 sorties
   // perdues). Une fiche vue dans la liste ces trois derniers jours, encore à venir, reste annoncée.
   else for (const [k, f] of Object.entries(FICHES.lues)) {
