@@ -623,7 +623,28 @@ export function ficheDeFamille(u, famille) {
   if (PAS_FICHE.test(norm(decodeURI(der.replace(/%(?![0-9a-f]{2})/gi, ''))))) return false;
   return D_AGENDA.test(famille) ? der.length >= 3 : der.length >= 8 && /[-_]|\d{3}/.test(der);
 }
+// Famille « cartes » : les fiches n'ont pas de chemin à elles (« /concert-du-nouvel-an », rangées à la racine du site). On suit seulement les liens
+// dont la carte, dans la page de liste, porte une date ; le menu et le pied de page n'en ont pas.
+const PAS_CARTE = /\.(?:jpe?g|png|gif|webp|svg|pdf|docx?|xlsx?|ics|zip|mp\d)$|\/(?:uploads?|medias?|tags?|categor[a-z_-]*|type[a-z_-]*|author|feed|lieux?|venue|organi[sz][a-z-]*|galerie[a-z_-]*|offres?-d.?emplois?|deliberations?|marches-publics|proces-verb[a-z-]*|comptes?-rendus?)(?:\/|$)/i;
+export function liensCartes(html, base, repere = '') {
+  const u0 = new URL(base), racine = x => x.hostname.replace(/^www\./, ''), vus = new Map();
+  for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)) {
+    let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base); decodeURIComponent(u.pathname); } catch { continue; }
+    if (!/^http/.test(u.protocol) || racine(u) !== racine(u0) || u.pathname.length < 5 || u.pathname.replace(/\/$/, '') === u0.pathname.replace(/\/$/, '') || PAS_CARTE.test(u.pathname)) continue;
+    const num = u.pathname.replace(/\/$/, '').split('/').pop(); if (PAS_FICHE.test(norm(decodeURIComponent(num)))) continue;
+    const c = u.origin + u.pathname + ([...u.searchParams].some(([k, v]) => /^\d+$/.test(v) && !/page|^p$/i.test(k)) ? u.search : '');
+    if (!vus.has(c)) vus.set(c, []); vus.get(c).push([m.index, m[0], u]);
+  }
+  const tous = [...vus].flatMap(([c, l]) => l.map(x => [x[0], c])), out = [];
+  for (const [c, l] of vus) for (const [i, brut, u] of l) {
+    const d = dateDeCarte(html, i, tous.filter(x => x[1] !== c).map(x => x[0]), repere);
+    if (!d) continue;
+    out.push([brut, c, norm(decodeURIComponent(u.pathname.replace(/\/$/, '').split('/').pop()) + (c.includes('?') ? c.split('?')[1] : '')).replace(/\.html?/, '').replace(/[^a-z0-9]+/g, '-').slice(0, 60), d]); break;
+  }
+  return out;
+}
 export function liensFamille(html, base, famille) {
+  if (famille === 'cartes') return liensCartes(html, base, new Date().toISOString().slice(0, 10));
   const out = [], hote = new URL(base).hostname;
   // Famille « ?s_ev_id » : le numéro de la fiche est dans l'adresse (« details.php?s_ev_id=34245 », comme à Reims), sans les filtres de la liste
   if (famille.startsWith('?')) {
@@ -641,6 +662,27 @@ export function liensFamille(html, base, famille) {
   return out;
 }
 
+// Agenda dessiné par un script : la page de liste est vide pour un robot, mais le plan du site (sitemap.xml, fait pour être lu par les robots) donne
+// l'adresse de chaque sortie et le jour de sa dernière modification. plan = son adresse dans mairies-liste.json ; liens = la famille des fiches.
+// Les plus récemment modifiées d'abord ; celles que personne n'a touchées depuis cinq mois parlent du passé. Sans aucun jour, un plan de plus de 150 fiches est trop vieux pour servir.
+export async function liensPlan(m, from, lirePage = page) {
+  const plans = [m.plan], vus = new Map(), limite = new Date(Date.parse(`${from}T12:00:00Z`) - 150 * 86400000).toISOString().slice(0, 10);
+  let dates = 0;
+  for (let i = 0; i < plans.length && i < 7; i++) {
+    if (i) await sleep(1000);
+    const x = await lirePage(plans[i]), l = [...x.matchAll(/<(?:url|sitemap)>([\s\S]*?)<\/(?:url|sitemap)>/gi)].map(e => [ent((e[1].match(/<loc>([\s\S]*?)<\/loc>/i) || [])[1] || '').trim(), (e[1].match(/<lastmod>\s*(\d{4}-\d{2}-\d{2})/i) || [])[1] || '']);
+    if (/<sitemapindex/i.test(x)) { const bons = l.filter(e => /agenda|even|event|manif|sorti|anim|rdv|rendez/i.test(e[0].split('/').slice(3).join('/')) && !/categ|tag|type/i.test(e[0])).map(e => e[0]); plans.push(...(bons.length ? bons.slice(-3) : l.slice(0, 4).map(e => e[0]))); continue; }
+    for (const [lien, j] of l) {
+      let u; try { u = new URL(lien); if (!ficheDeFamille(u, m.liens)) continue; decodeURIComponent(u.pathname); } catch { continue; }
+      const jour = j > from ? from : j; if (jour) dates++;
+      vus.set(u.origin + u.pathname, jour);
+    }
+  }
+  if (!dates && vus.size > 150) return [];
+  return [...vus].filter(([, j]) => !dates || j >= limite).sort((a, b) => b[1].localeCompare(a[1])).slice(0, 240)
+    .map(([lien]) => ['', lien, norm(decodeURIComponent(new URL(lien).pathname.replace(/\/$/, '').split('/').pop())).replace(/\.html?$/, '').replace(/[^a-z0-9]+/g, '-').slice(0, 60)]);
+}
+
 // Lit un agenda « sur mesure » : les liens des fiches, page après page, puis chaque fiche (lireFicheLibre). Dans mairies-liste.json :
 //   agenda = adresse de la liste ; filtre = paramètres de période à y ajouter, quand le site sait trier (« {d} » et « {f} » = jj/mm/aaaa) ;
 //   territoire = true pour une intercommunalité (chaque sortie est posée dans sa commune) ; source = le nom à afficher ; cle = sa clé.
@@ -655,7 +697,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
   // Une intercommunalité a plus de sorties qu'une commune : son plafond est plus haut, elle reste lue en moins de trois minutes
   const plafond = m.territoire ? 150 : 60, pagesMax = m.territoire ? 40 : 15, perdus = [], toutes = [], prefixe = `${m.cle || m.insee}-f`;
   let lues = 0, apres = 0, n = 0, reprises = 0;
-  const net = lien => (m.liens || '').startsWith('?') ? lien : lien.split('?')[0];
+  const net = lien => (m.liens || '').startsWith('?') || m.liens === 'cartes' ? lien : lien.split('?')[0];
   // Une fiche lue → sa sortie, posée dans sa commune ; rend vrai quand toutes ses dates tombent après la période
   const garder = async (num, lien, f) => {
     if (!f.p.length) { non('sans date lisible'); return false; }
@@ -681,9 +723,9 @@ export async function lireFiches(m, from, to, lirePage = page) {
   };
   let pasListe = 0;
   pages: while (url && n < pagesMax) {
-    const h = await lirePage(url), liens = [];
+    const h = m.plan ? '' : await lirePage(url), liens = [];
     n++;
-    for (const [, lien, num] of m.liens ? liensFamille(h, url, m.liens) : h.matchAll(/href="([^"]*\/(?:agenda|evenement)\/(\d+)\/[^"]*)"/g)) {
+    for (const [, lien, num] of m.plan ? await liensPlan(m, from, lirePage) : m.liens ? liensFamille(h, url, m.liens) : h.matchAll(/href="([^"]*\/(?:agenda|evenement)\/(\d+)\/[^"]*)"/g)) {
       if (vus.has(num)) continue;
       vus.add(num);
       try { liens.push({ num, lien: new URL(lien.replace(/&amp;/g, '&'), url).href }); } catch { /* lien illisible */ }
@@ -709,7 +751,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
       if (!f.p.length && a.carte) f = { ...f, p: [a.carte] }; // la fiche ne dit pas sa date, la liste oui
       toutes.push([a, f]);
       apres = (await garder(a.num, net(a.lien), f)) ? apres + 1 : 0;
-      if (apres >= 8) break pages;
+      if (apres >= 8 && !m.plan) break pages; // un plan de site n'est pas rangé par date de sortie
     }
     // La page suivante : le bouton « Plus de résultats » (indicePage=1, puis 2…), sinon le lien de la page n + 1 (ip=2, puis 3…)
     const hrefs = [...h.matchAll(/href="([^"]+)"/g)].map(x => x[1].replace(/&amp;/g, '&'));
@@ -731,7 +773,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
   // perdues). Une fiche vue dans la liste ces trois derniers jours, encore à venir, reste annoncée.
   else for (const [k, f] of Object.entries(FICHES.lues)) {
     if (!k.startsWith(prefixe) || !f.u || !f.p || !f.p.some(x => x.e >= from) || (f.ls || f.vu || '') < vieux || vus.has(k.slice(prefixe.length))) continue;
-    if (m.liens && !m.liens.startsWith('?')) { try { if (!ficheDeFamille(new URL(f.u), m.liens)) continue; } catch { continue; } }
+    if (m.liens && m.liens !== 'cartes' && !m.liens.startsWith('?')) { try { if (!ficheDeFamille(new URL(f.u), m.liens)) continue; } catch { continue; } }
     reprises++; await garder(k.slice(prefixe.length), f.u, f);
   }
   // Garde-fou : la même date sur la plupart des fiches d'un site n'est pas celle des sorties. Elle vient du menu, du jour affiché en tête ou
