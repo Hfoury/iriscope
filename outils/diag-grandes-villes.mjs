@@ -42,6 +42,10 @@ const note = (u, t) => { const c = norm(decodeURIComponent(u.pathname)).replace(
   if (/\.(pdf|jpg|png|ics)$|\/(rss|feed)/.test(c) || /conseil|municipal|delib|presse|agenda-?(21|2030)/.test(c + x)) return 0;
   const der = c.split('/').pop();
   return (/^(\d+-)?(l-)?agenda(\.html?|s)?$/.test(der) ? 10 : /agenda/.test(der) ? 7 : /agenda/.test(c) ? 3 : 0) + (/^(tout |voir )?.{0,12}agenda.{0,12}$/.test(x) ? 5 : /agenda/.test(x) ? 2 : 0) + (/evenements?$|manifestations?$|sortir$/.test(der) ? 4 : 0) - c.split('/').length * 0.3 - (u.search ? 3 : 0); };
+// Page réduite à sa structure (titres, dates, liens, classes), pour étudier les agendas sans page par sortie
+const squelette = (h, max) => { let x = h.replace(/<!--[\s\S]*?-->/g, '').replace(/<(script(?![^>]*ld\+json)|style|svg|nav|header(?=[^>]*(?:site|main|top|id=))|footer|noscript|form|select)\b[\s\S]*?<\/\1>/gi, '');
+  x = x.replace(/<(\/?)([a-z0-9]+)([^>]*)>/gi, (m, f, t, r) => f ? `</${t}>` : `<${t}${((r.match(/\s(?:class|href|datetime|itemprop|content|type)="[^"]*"/gi) || []).map(y => y.slice(0, 110))).join('')}>`).replace(/<\/?(?:span|div|br|img|i|b|strong|em|p|source|picture)>/gi, '¦').replace(/(?:¦\s*)+/g, '¦').replace(/\s+/g, ' ');
+  const m = x.search(/<h1/i); return x.slice(m > 0 ? m : 0).slice(0, max); };
 await reperer(file, 24);
 const bilan = {};
 await passe(file, { par: 24, max24: 2, max16: 4 }, async v => {
@@ -69,12 +73,13 @@ await passe(file, { par: 24, max24: 2, max16: 4 }, async v => {
       // La famille des fiches : un chemin d'agenda, ou le plus fourni qui ne se retrouve pas déjà sur la page d'accueil
       const acc = new Set([...liensDe(a.html, a.url).keys()].map(h => { const u = new URL(h); return u.origin + u.pathname; }));
       const fam = Object.entries(g).map(([k, s]) => ({ k, l: [...s], neufs: [...s].filter(x => !acc.has(x)).length })).map(x => ({ ...x, n: x.neufs - (x.k === '/' ? 12 : 0) - (x.k.endsWith('**') ? 1 : 0) + (/agenda|evenement|event|manifestation|sorti/i.test(x.k) ? 200 : 0) })).filter(x => /agenda|evenement|event|manifestation|sorti/i.test(x.k) ? x.l.length >= 2 : x.l.length >= 3 && x.neufs >= 2).sort((x, y) => y.n - x.n);
-      const r = { agenda: p.url, fam, brut: [...liensDe(p.html, p.url).keys()].filter(h => !acc.has(h.split('?')[0])).map(h => h.replace(u0.origin, '').slice(0, 90)), tiers: TIERS.filter(([, re]) => re.test(p.html)).map(x => x[0]), suite: [...liensDe(p.html, p.url).keys()].find(h => /[?&]page=\d|\/page\/\d|currentPage|[?&]p=\d/i.test(h)) || '' };
+      const r = { agenda: p.url, page: p.html, fam, brut: [...liensDe(p.html, p.url).keys()].filter(h => !acc.has(h.split('?')[0])).map(h => h.replace(u0.origin, '').slice(0, 90)), tiers: TIERS.filter(([, re]) => re.test(p.html)).map(x => x[0]), suite: [...liensDe(p.html, p.url).keys()].find(h => /[?&]page=\d|\/page\/\d|currentPage|[?&]p=\d/i.test(h)) || '' };
       if (!mieux || (fam[0] || { n: 0 }).n > (mieux.fam[0] || { n: 0 }).n) mieux = r;
       if (fam[0] && fam[0].n >= 202) break;
     }
     if (!mieux) return dit('agenda illisible');
     Object.assign(o, { agenda: mieux.agenda, tiers: mieux.tiers, suite: mieux.suite });
+    if (file.length && process.env.FORME) o.page = squelette(mieux.page, 14000);
     if (!mieux.fam.length) { o.liens = [...new Set(mieux.brut)].slice(0, 25); return dit('pas de fiches'); }
     o.famille = mieux.fam[0].k; o.fiches = mieux.fam[0].l.length; o.essais = [];
     const l = mieux.fam[0].l;
