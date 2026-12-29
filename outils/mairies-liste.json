@@ -24945,5 +24945,1084 @@
 "forme": "fiches",
 "agenda": "https://www.villerangdufliers.fr/agenda-des-manifestations-1/",
 "liens": "/9/9/9/"
+},
+{
+"insee": "69227",
+"nom": "Saint-Martin-en-Haut",
+"site": "https://saint-martin-en-haut.fr",
+"forme": "fiches",
+"agenda": "https://saint-martin-en-haut.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "39470",
+"nom": "Les Rousses",
+"site": "https://www.mairielesrousses.fr",
+"forme": "fiches",
+"agenda": "https://www.mairielesrousses.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "74019",
+"nom": "Argonay",
+"site": "https://www.argonay.fr",
+"forme": "tribe"
+},
+{
+"insee": "25463",
+"nom": "Pont-de-Roide-Vermondans",
+"site": "https://www.mairiepontderoide.fr",
+"forme": "fiches",
+"agenda": "https://www.mairiepontderoide.fr/agenda",
+"liens": "/agenda/evenement/"
+},
+{
+"insee": "42234",
+"nom": "Saint-Héand",
+"site": "https://www.saint-heand.fr",
+"forme": "fiches",
+"agenda": "https://www.saint-heand.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "33330",
+"nom": "Pompignac",
+"site": "https://www.pompignac.fr",
+"forme": "fiches",
+"agenda": "https://www.pompignac.fr/index.php/agenda",
+"liens": "/index.php/agenda/**"
+},
+{
+"insee": "67291",
+"nom": "Mertzwiller",
+"site": "https://www.mertzwiller.fr",
+"forme": "fiches",
+"agenda": "https://www.mertzwiller.fr/vivre-mertzwiller/agenda/",
+"liens": "/vivre-a-mertzwiller/agenda/"
+},
+{
+"insee": "73257",
+"nom": "Les Belleville",
+"site": "https://www.lesbelleville.fr",
+"forme": "fiches",
+"agenda": "https://www.lesbelleville.fr/mon-quotidien/se-divertir/agenda/",
+"liens": "/event/"
+},
+{
+"insee": "38439",
+"nom": "Crêts en Belledonne",
+"site": "http://www.cretsenbelledonne.fr",
+"forme": "fiches",
+"agenda": "https://www.cretsenbelledonne.fr/la-une/agenda",
+"liens": "/evenement/"
+},
+{
+"insee": "38389",
+"nom": "Saint-Georges-d'Espéranche",
+"site": "https://www.saintgeorgesdesperanche.fr",
+"forme": "fiches",
+"agenda": "https://www.saintgeorgesdesperanche.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "07346",
+"nom": "Viviers",
+"site": "https://www.mairie-viviers.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-viviers.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "42182",
+"nom": "Renaison",
+"site": "https://www.renaison.fr",
+"forme": "fiches",
+"agenda": "https://www.renaison.fr/agenda",
+"liens": "/events-9/"
+},
+{
+"insee": "73151",
+"nom": "Porte-de-Savoie",
+"site": "https://porte-de-savoie.fr",
+"forme": "fiches",
+"agenda": "https://porte-de-savoie.fr/vie-locale/tout-lagenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "73225",
+"nom": "Saint-Baldoph",
+"site": "https://www.saintbaldoph.fr",
+"forme": "fiches",
+"agenda": "https://www.saintbaldoph.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "78118",
+"nom": "Buchelay",
+"site": "https://www.buchelay.fr",
+"forme": "fiches",
+"agenda": "https://www.buchelay.fr/loisirs/agenda.html",
+"liens": "/loisirs/agenda/9/"
+},
+{
+"insee": "45272",
+"nom": "Saint-Cyr-en-Val",
+"site": "https://www.mairie-saintcyrenval.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-saintcyrenval.fr/vivre-a-st-cyr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "18087",
+"nom": "Dun-sur-Auron",
+"site": "https://www.dun-sur-auron.fr",
+"forme": "fiches",
+"agenda": "https://www.dun-sur-auron.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "36005",
+"nom": "Ardentes",
+"site": "http://www.mairie-ardentes.com",
+"forme": "fiches",
+"agenda": "https://www.mairie-ardentes.com/agenda?tab=alentours",
+"liens": "/agenda/"
+},
+{
+"insee": "40283",
+"nom": "Saint-Vincent-de-Paul",
+"site": "https://www.saintvincentdepaul.fr",
+"forme": "fiches",
+"agenda": "https://www.saintvincentdepaul.fr/ma-ville/vivre-a-saint-vincent-de-paul/a-noter-sur-vos-agendas",
+"liens": "/ma-ville/vivre-a-saint-vincent-de-paul/a-noter-sur-vos-agendas/"
+},
+{
+"insee": "69087",
+"nom": "Fontaines-Saint-Martin",
+"site": "https://fontaines-saint-martin.fr",
+"forme": "fiches",
+"agenda": "https://fontaines-saint-martin.fr/ma-commune/agenda",
+"liens": "/ma-commune/agenda/detail/"
+},
+{
+"insee": "57441",
+"nom": "Manom",
+"site": "https://mairiedemanom.fr",
+"forme": "fiches",
+"agenda": "https://mairiedemanom.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "33165",
+"nom": "Fargues-Saint-Hilaire",
+"site": "http://www.fargues-saint-hilaire.fr",
+"forme": "fiches",
+"agenda": "http://www.fargues-saint-hilaire.fr/agenda",
+"liens": "/agenda/detailevenement/9/-/"
+},
+{
+"insee": "69131",
+"nom": "Messimy",
+"site": "http://www.messimy.fr",
+"forme": "neopse",
+"agenda": "https://www.messimy.fr/fr/ev/692525/agenda-543"
+},
+{
+"insee": "33448",
+"nom": "Saint-Médard-d'Eyrans",
+"site": "https://www.saint-medard-deyrans.fr",
+"forme": "fiches",
+"agenda": "https://www.saint-medard-deyrans.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "43177",
+"nom": "Saint-Didier-en-Velay",
+"site": "https://st-didier-en-velay.fr",
+"forme": "fiches",
+"agenda": "https://st-didier-en-velay.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "67529",
+"nom": "Weyersheim",
+"site": "https://www.weyersheim.fr",
+"forme": "fiches",
+"agenda": "https://www.weyersheim.fr/Agenda",
+"liens": "/Agenda/"
+},
+{
+"insee": "79109",
+"nom": "Échiré",
+"site": "https://www.echire.fr",
+"forme": "fiches",
+"agenda": "https://www.echire.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "55505",
+"nom": "Thierville-sur-Meuse",
+"site": "https://thierville.fr",
+"forme": "fiches",
+"agenda": "https://www.thierville.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "59158",
+"nom": "Coutiches",
+"site": "https://www.coutiches.fr",
+"forme": "fiches",
+"agenda": "https://www.coutiches.fr/quoi-de-neuf/agenda",
+"liens": "/quoi-de-neuf/agenda/**"
+},
+{
+"insee": "03236",
+"nom": "Saint-Germain-des-Fossés",
+"site": "https://www.ville-saint-germain.com",
+"forme": "fiches",
+"agenda": "https://www.ville-saint-germain.com/tous-les-evenements/",
+"liens": "/agenda/"
+},
+{
+"insee": "67256",
+"nom": "Lampertheim",
+"site": "https://www.lampertheim.fr",
+"forme": "fiches",
+"agenda": "https://www.lampertheim.fr/Agenda",
+"liens": "/Agenda/"
+},
+{
+"insee": "01269",
+"nom": "Nantua",
+"site": "https://www.nantua.fr",
+"forme": "fiches",
+"agenda": "https://www.nantua.fr/agenda/",
+"liens": "/decouvrir/manifestations/"
+},
+{
+"insee": "51559",
+"nom": "Suippes",
+"site": "https://www.suippes.fr",
+"forme": "fiches",
+"agenda": "https://www.suippes.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "37203",
+"nom": "Rochecorbon",
+"site": "https://www.mairie-rochecorbon.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-rochecorbon.fr/agenda.html",
+"liens": "/evenement/"
+},
+{
+"insee": "78233",
+"nom": "Feucherolles",
+"site": "https://feucherolles.fr",
+"forme": "fiches",
+"agenda": "https://feucherolles.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "33381",
+"nom": "Saint-Caprais-de-Bordeaux",
+"site": "https://www.saintcapraisdebordeaux.fr",
+"forme": "fiches",
+"agenda": "https://www.saintcapraisdebordeaux.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "40243",
+"nom": "Rion-des-Landes",
+"site": "https://www.riondeslandes.fr",
+"forme": "fiches",
+"agenda": "https://www.riondeslandes.fr/bouger-sortir/a-noter-sur-vos-agendas",
+"liens": "/bouger-sortir/a-noter-sur-vos-agendas/"
+},
+{
+"insee": "33022",
+"nom": "Avensan",
+"site": "http://www.mairie-avensan.fr",
+"forme": "fiches",
+"agenda": "https://www.avensan.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "77322",
+"nom": "Moussy-le-Neuf",
+"site": "https://www.moussyleneuf.fr",
+"forme": "fiches",
+"agenda": "https://www.moussyleneuf.fr/tout-l-agenda",
+"liens": "/event-details/"
+},
+{
+"insee": "01333",
+"nom": "Saint-André-de-Corcy",
+"site": "https://saintandredecorcy.fr",
+"forme": "fiches",
+"agenda": "https://saintandredecorcy.fr/category/evenements/",
+"liens": "/evenements/"
+},
+{
+"insee": "01072",
+"nom": "Ceyzériat",
+"site": "https://www.ceyzeriat.fr",
+"forme": "fiches",
+"agenda": "https://www.ceyzeriat.fr/2054-agenda.htm",
+"liens": "/agenda/9/"
+},
+{
+"insee": "67045",
+"nom": "Bischoffsheim",
+"site": "https://www.mairie-bischoffsheim.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-bischoffsheim.fr/Agenda",
+"liens": "/Agenda/"
+},
+{
+"insee": "17228",
+"nom": "Médis",
+"site": "https://www.mairie-medis.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-medis.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "69268",
+"nom": "Vourles",
+"site": "https://www.vourles.fr",
+"forme": "fiches",
+"agenda": "https://www.vourles.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "38064",
+"nom": "Cessieu",
+"site": "https://www.cessieu.fr",
+"forme": "fiches",
+"agenda": "https://www.cessieu.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "12270",
+"nom": "Sévérac d'Aveyron",
+"site": "https://www.severacdaveyron.fr",
+"forme": "fiches",
+"agenda": "https://www.severacdaveyron.fr/agenda/",
+"liens": "/fiche/agenda/"
+},
+{
+"insee": "84036",
+"nom": "Châteauneuf-de-Gadagne",
+"site": "http://www.chateauneufdegadagne.fr",
+"forme": "fiches",
+"agenda": "https://www.chateauneufdegadagne.fr/agenda",
+"liens": "/evenement/"
+},
+{
+"insee": "28061",
+"nom": "Brou",
+"site": "http://www.brou28.com",
+"forme": "fiches",
+"agenda": "https://www.brou28.com/websee-groupe-onglet-20-agenda-des-manifestations",
+"liens": "/agenda/"
+},
+{
+"insee": "40233",
+"nom": "Pouillon",
+"site": "https://pouillon40.fr",
+"forme": "fiches",
+"agenda": "https://www.pouillon40.fr/vivre-a-pouillon/a-noter-sur-vos-agendas",
+"liens": "/vivre-a-pouillon/a-noter-sur-vos-agendas/"
+},
+{
+"insee": "64511",
+"nom": "Sauvagnon",
+"site": "https://www.sauvagnon.fr",
+"forme": "fiches",
+"agenda": "https://sauvagnon.fr/prochains-evenements/",
+"liens": "/evenement/"
+},
+{
+"insee": "77121",
+"nom": "Collégien",
+"site": "https://collegien.fr",
+"forme": "fiches",
+"agenda": "https://collegien.fr/vivre-ensemble/seniors/agenda-seniors",
+"liens": "/cadre-de-vie/prevention-securite-et-tranquillite-publique/"
+},
+{
+"insee": "77389",
+"nom": "La Rochette",
+"site": "https://www.ville-la-rochette.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-la-rochette.fr/la-commune/agenda.html",
+"liens": "/la-commune/agenda/"
+},
+{
+"insee": "57224",
+"nom": "Folschviller",
+"site": "http://www.folschviller.fr",
+"forme": "fiches",
+"agenda": "https://folschviller.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "59316",
+"nom": "Houplin-Ancoisne",
+"site": "https://www.houplin-ancoisne.fr",
+"forme": "fiches",
+"agenda": "https://www.houplin-ancoisne.fr/mes-actus/agenda",
+"liens": "/mes-actus/agenda/**"
+},
+{
+"insee": "67474",
+"nom": "Soultz-sous-Forêts",
+"site": "http://www.soultzsousforets.fr",
+"forme": "fiches",
+"agenda": "https://www.soultzsousforets.fr/Agenda/",
+"liens": "/Agenda/"
+},
+{
+"insee": "60589",
+"nom": "Saint-Maximin",
+"site": "https://www.saintmaximin.eu",
+"forme": "fiches",
+"agenda": "https://www.saintmaximin.eu/manifestations-st-maximin-oise-60",
+"liens": "/agenda/"
+},
+{
+"insee": "12174",
+"nom": "Olemps",
+"site": "https://www.olemps.fr",
+"forme": "fiches",
+"agenda": "https://www.olemps.fr/agenda/",
+"liens": "/fiche/agenda/"
+},
+{
+"insee": "64061",
+"nom": "Artix",
+"site": "http://www.mairie-artix.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-artix.fr/actualites-evenements-retour-photos/tout-lagenda.html?L=1%25252525252525252527A%2525252525252525253D0ysme%27enk",
+"liens": "/actualites-evenements-retour-photos/evenement/article/"
+},
+{
+"insee": "34341",
+"nom": "Villeveyrac",
+"site": "http://www.villeveyrac.fr",
+"forme": "fiches",
+"agenda": "https://www.villeveyrac.fr/fr/evenements",
+"liens": "/fr/evenements/"
+},
+{
+"insee": "51380",
+"nom": "Montmirail",
+"site": "https://montmirail.fr",
+"forme": "fiches",
+"agenda": "https://montmirail.fr/ma-ville/tout-lagenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "69117",
+"nom": "Lissieu",
+"site": "http://www.lissieu.fr",
+"forme": "fiches",
+"agenda": "https://www.lissieu.fr/mes-loisirs/agenda/",
+"liens": "/blog/agenda/"
+},
+{
+"insee": "77413",
+"nom": "Saint-Germain-sur-Morin",
+"site": "http://www.saint-germain-sur-morin.org",
+"forme": "fiches",
+"agenda": "https://www.saint-germain-sur-morin.org/index.php/decouvrir-bouger/animations-et-festivites/agenda",
+"liens": "/index.php/decouvrir-bouger/animations-et-festivites/agenda/"
+},
+{
+"insee": "38511",
+"nom": "Le Touvet",
+"site": "http://www.letouvet.com",
+"forme": "fiches",
+"agenda": "https://www.letouvet.fr/2720-agenda.htm",
+"liens": "/agenda/9/"
+},
+{
+"insee": "12013",
+"nom": "Aubin",
+"site": "https://www.aubin-aveyron.fr",
+"forme": "fiches",
+"agenda": "https://www.aubin-aveyron.fr/agenda/",
+"liens": "/fiche/agenda/"
+},
+{
+"insee": "34147",
+"nom": "Magalas",
+"site": "https://www.ville-magalas.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-magalas.fr/agenda-actualites/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "16085",
+"nom": "Chasseneuil-sur-Bonnieure",
+"site": "https://www.chasseneuilsurbonnieure.fr",
+"forme": "fiches",
+"agenda": "https://www.chasseneuilsurbonnieure.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "74067",
+"nom": "Chavanod",
+"site": "https://www.chavanod.fr",
+"forme": "tribe"
+},
+{
+"insee": "12090",
+"nom": "Druelle Balsac",
+"site": "https://www.druellebalsac.fr",
+"forme": "fiches",
+"agenda": "https://www.druellebalsac.fr/agenda/",
+"liens": "/fiche/agenda/"
+},
+{
+"insee": "16192",
+"nom": "Terres-de-Haute-Charente",
+"site": "https://www.terresdehautecharente.fr",
+"forme": "fiches",
+"agenda": "https://terresdehautecharente.fr/tous-les-evenements/",
+"liens": "/evenement/"
+},
+{
+"insee": "66176",
+"nom": "Saint-Hippolyte",
+"site": "http://www.mairie-saint-hippolyte.fr",
+"forme": "fiches",
+"agenda": "https://mairie-saint-hippolyte.fr/evenements/",
+"liens": "/evenements/"
+},
+{
+"insee": "13118",
+"nom": "Coudoux",
+"site": "https://www.coudoux.fr",
+"forme": "fiches",
+"agenda": "https://www.coudoux.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "31145",
+"nom": "Cintegabelle",
+"site": "https://www.mairie-cintegabelle.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-cintegabelle.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "41150",
+"nom": "Mont-près-Chambord",
+"site": "https://www.montpreschambord.fr",
+"forme": "fiches",
+"agenda": "https://www.montpreschambord.fr/vivre-et-decouvrir/nos-evenements/",
+"liens": "/evenement/"
+},
+{
+"insee": "84030",
+"nom": "Caromb",
+"site": "https://www.ville-caromb.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-caromb.fr/agenda.html",
+"liens": "/agenda/detail/article/"
+},
+{
+"insee": "33004",
+"nom": "Ambès",
+"site": "https://www.villeambes.fr",
+"forme": "fiches",
+"agenda": "https://www.villeambes.fr/mes-loisirs/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "84017",
+"nom": "Bédoin",
+"site": "https://www.bedoin-mont-ventoux.fr",
+"forme": "fiches",
+"agenda": "https://www.bedoin-mont-ventoux.fr/agenda.html",
+"liens": "/agenda/detail/article/"
+},
+{
+"insee": "05040",
+"nom": "Chorges",
+"site": "https://www.mairie-chorges.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-chorges.fr/evenements",
+"liens": "/evenements/"
+},
+{
+"insee": "32147",
+"nom": "Gimont",
+"site": "http://www.gimont.fr",
+"forme": "fiches",
+"agenda": "https://www.gimont.fr/agenda/liste",
+"liens": "/vie-pratique/prevention-et-securite/"
+},
+{
+"insee": "37151",
+"nom": "La Membrolle-sur-Choisille",
+"site": "https://www.la-membrolle-sur-choisille.fr",
+"forme": "fiches",
+"agenda": "https://www.la-membrolle-sur-choisille.fr/manifestations/",
+"liens": "/agenda/"
+},
+{
+"insee": "34140",
+"nom": "Lignan-sur-Orb",
+"site": "https://www.lignansurorb.fr",
+"forme": "fiches",
+"agenda": "https://www.lignansurorb.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "69049",
+"nom": "Chasselay",
+"site": "http://www.mairie-chasselay.fr",
+"forme": "tribe"
+},
+{
+"insee": "66106",
+"nom": "Maureillas-las-Illas",
+"site": "https://www.maureillaslasillas.fr",
+"forme": "fiches",
+"agenda": "https://www.maureillaslasillas.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "2A041",
+"nom": "Bonifacio",
+"site": "http://www.bonifacio-mairie.fr",
+"forme": "tribe"
+},
+{
+"insee": "04245",
+"nom": "Volx",
+"site": "https://volx.dlva.fr",
+"forme": "fiches",
+"agenda": "https://volx.dlva.fr/tout-lagenda/",
+"liens": "/evenement/"
+},
+{
+"insee": "33417",
+"nom": "Sainte-Hélène",
+"site": "https://www.saintehelene.fr",
+"forme": "fiches",
+"agenda": "https://www.saintehelene.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "79013",
+"nom": "Argentonnay",
+"site": "https://www.argentonnay.fr",
+"forme": "tribe"
+},
+{
+"insee": "16292",
+"nom": "Ruffec",
+"site": "https://www.mairie-ruffec.fr",
+"forme": "fiches",
+"agenda": "https://mairie-ruffec.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "33501",
+"nom": "Saucats",
+"site": "https://www.saucats.fr",
+"forme": "fiches",
+"agenda": "https://www.saucats.fr/evenements/",
+"liens": "/events/"
+},
+{
+"insee": "34010",
+"nom": "Aniane",
+"site": "https://www.ville-aniane.com",
+"forme": "fiches",
+"agenda": "https://www.ville-aniane.com/agenda/",
+"liens": "/vie-pratique/prevention-et-securite/"
+},
+{
+"insee": "63099",
+"nom": "Châteaugay",
+"site": "https://www.chateaugay.fr",
+"forme": "fiches",
+"agenda": "https://www.chateaugay.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "26085",
+"nom": "Châteauneuf-du-Rhône",
+"site": "https://www.chateauneufdurhone.fr",
+"forme": "fiches",
+"agenda": "https://www.chateauneufdurhone.fr/nos-evenements/",
+"liens": "/evenement/"
+},
+{
+"insee": "86133",
+"nom": "Ligugé",
+"site": "https://www.liguge.fr",
+"forme": "fiches",
+"agenda": "https://www.liguge.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "71120",
+"nom": "Chauffailles",
+"site": "https://www.chauffailles.fr",
+"forme": "fiches",
+"agenda": "https://www.chauffailles.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "39013",
+"nom": "Arbois",
+"site": "https://arbois.fr",
+"forme": "fiches",
+"agenda": "https://www.arbois.fr/agenda/",
+"liens": "/evenements/"
+},
+{
+"insee": "09324",
+"nom": "Varilhes",
+"site": "https://ville-varilhes.fr",
+"forme": "fiches",
+"agenda": "https://ville-varilhes.fr/evenements",
+"liens": "/evenements/"
+},
+{
+"insee": "81222",
+"nom": "Réalmont",
+"site": "https://www.realmont.fr",
+"forme": "fiches",
+"agenda": "https://www.realmont.fr/agenda-ville",
+"liens": "/culture/evenements/"
+},
+{
+"insee": "34111",
+"nom": "Ganges",
+"site": "http://www.ganges.fr",
+"forme": "fiches",
+"agenda": "https://www.ganges.fr/systeme/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "06140",
+"nom": "Le Tignet",
+"site": "https://www.letignet.fr",
+"forme": "tribe"
+},
+{
+"insee": "31454",
+"nom": "Rieumes",
+"site": "https://www.ville-rieumes.fr",
+"forme": "fiches",
+"agenda": "https://www.ville-rieumes.fr/agenda-de-la-commune/",
+"liens": "/event/"
+},
+{
+"insee": "63042",
+"nom": "Blanzat",
+"site": "https://www.ville-blanzat.fr",
+"forme": "tribe"
+},
+{
+"insee": "58160",
+"nom": "Marzy",
+"site": "https://www.marzy.fr",
+"forme": "fiches",
+"agenda": "https://www.marzy.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "51474",
+"nom": "Saint-Brice-Courcelles",
+"site": "https://www.st-brice-courcelles.com",
+"forme": "fiches",
+"agenda": "https://www.st-brice-courcelles.com/manifestations/",
+"liens": "/manifestations/**"
+},
+{
+"insee": "47027",
+"nom": "Bias",
+"site": "https://mairie-de-bias.fr",
+"forme": "fiches",
+"agenda": "https://mairie-de-bias.fr/agenda/",
+"liens": "/evenement/"
+},
+{
+"insee": "59550",
+"nom": "Salomé",
+"site": "https://www.mairie-salome.fr",
+"forme": "fiches",
+"agenda": "https://mairie-salome.fr/agenda/",
+"liens": "/solidarite/sante-et-prevention/"
+},
+{
+"insee": "60223",
+"nom": "Estrées-Saint-Denis",
+"site": "https://www.estreessaintdenis.fr",
+"forme": "fiches",
+"agenda": "https://www.estreessaintdenis.fr/agenda-des-evenements.html",
+"liens": "/agenda-des-evenements/"
+},
+{
+"insee": "78043",
+"nom": "Bailly",
+"site": "https://www.mairie-bailly.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-bailly.fr/votre-ville-au-quotidien/lagenda/",
+"liens": "/evenement/"
+},
+{
+"insee": "59398",
+"nom": "Mérignies",
+"site": "https://www.merignies.fr",
+"forme": "fiches",
+"agenda": "https://merignies.fr/evenements/",
+"liens": "/evenements/"
+},
+{
+"insee": "62297",
+"nom": "Éperlecques",
+"site": "http://www.eperlecques.fr",
+"forme": "fiches",
+"agenda": "https://www.eperlecques.fr/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "95369",
+"nom": "Margency",
+"site": "http://www.mairie-margency.fr",
+"forme": "fiches",
+"agenda": "https://www.mairie-margency.fr/agenda-mairie-margency-95-valdoise",
+"liens": "/agenda/"
+},
+{
+"insee": "95026",
+"nom": "Asnières-sur-Oise",
+"site": "https://ville-asnieres-sur-oise.fr",
+"forme": "fiches",
+"agenda": "https://ville-asnieres-sur-oise.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "40317",
+"nom": "Tosse",
+"site": "https://www.tosse.fr",
+"forme": "fiches",
+"agenda": "https://www.tosse.fr/Actualites/Agenda",
+"liens": "/Actualites/Agenda/"
+},
+{
+"insee": "86095",
+"nom": "Dissay",
+"site": "https://www.dissay.fr",
+"forme": "fiches",
+"agenda": "https://www.dissay.fr/agenda",
+"liens": "/evenements/"
+},
+{
+"insee": "17194",
+"nom": "La Jarrie",
+"site": "https://lajarrie.fr",
+"forme": "fiches",
+"agenda": "https://www.lajarrie.fr/la-jarrie/lagenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "81070",
+"nom": "Coufouleux",
+"site": "http://www.couffouleux.fr",
+"forme": "fiches",
+"agenda": "https://www.couffouleux.fr/agenda/",
+"liens": "/evenement/"
+},
+{
+"insee": "24354",
+"nom": "La Roche-Chalais",
+"site": "https://www.larochechalais.fr",
+"forme": "fiches",
+"agenda": "https://www.larochechalais.fr/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "33108",
+"nom": "Castillon-la-Bataille",
+"site": "https://www.castillonlabataille.fr",
+"forme": "tribe"
+},
+{
+"insee": "79355",
+"nom": "Vouillé",
+"site": "https://www.vouille.fr",
+"forme": "fiches",
+"agenda": "https://www.vouille.fr/actualites-agenda/agenda/",
+"liens": "/actualites-agenda/agenda/"
+},
+{
+"insee": "83085",
+"nom": "La Motte",
+"site": "https://ville-la-motte.com",
+"forme": "fiches",
+"agenda": "https://ville-la-motte.com/agenda",
+"liens": "/agenda/"
+},
+{
+"insee": "30295",
+"nom": "Saint-Quentin-la-Poterie",
+"site": "https://www.saintquentinlapoterie.fr",
+"forme": "fiches",
+"agenda": "https://saintquentinlapoterie.fr/",
+"liens": "/evenements/"
+},
+{
+"insee": "02064",
+"nom": "Belleu",
+"site": "https://www.grandsoissons.com",
+"forme": "fiches",
+"agenda": "https://www.grandsoissons.com/agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "17161",
+"nom": "La Flotte",
+"site": "https://www.laflotte.fr",
+"forme": "fiches",
+"agenda": "https://laflotte.fr/notre-agenda/",
+"liens": "/agenda/"
+},
+{
+"insee": "87019",
+"nom": "Boisseuil",
+"site": "http://www.boisseuil87.fr",
+"forme": "fiches",
+"agenda": "https://boisseuil87.fr/evenements/",
+"liens": "/evenements/"
+},
+{
+"insee": "30350",
+"nom": "Le Vigan",
+"site": "https://www.levigan.fr",
+"forme": "fiches",
+"agenda": "https://www.levigan.fr/agenda/",
+"liens": "/agenda/**"
+},
+{
+"insee": "65331",
+"nom": "Odos",
+"site": "https://ville-odos.fr",
+"forme": "fiches",
+"agenda": "https://ville-odos.fr/fr/vie-locale/evenements",
+"liens": "/vie-locale/evenements/"
+},
+{
+"insee": "66168",
+"nom": "Saint-André",
+"site": "https://www.saint-andre66.fr",
+"forme": "fiches",
+"agenda": "https://www.saint-andre66.fr/categories/fetes-et-manifestations/",
+"liens": "/destinations/fetes-et-manifestations/"
+},
+{
+"insee": "46251",
+"nom": "Saint-Céré",
+"site": "https://www.saint-cere.fr",
+"forme": "fiches",
+"agenda": "https://www.saint-cere.fr/agenda-actualites/agenda/",
+"liens": "/agenda-actualites/agenda/evenement/"
+},
+{
+"insee": "31364",
+"nom": "Montberon",
+"site": "http://www.montberon.fr",
+"forme": "fiches",
+"agenda": "https://www.montberon.fr/publications-communication/evenements/",
+"liens": "/agenda/"
+},
+{
+"insee": "12056",
+"nom": "Baraqueville",
+"site": "https://www.baraqueville.fr",
+"forme": "fiches",
+"agenda": "https://www.baraqueville.fr/activites/evenements/",
+"liens": "/agenda/"
+},
+{
+"insee": "04197",
+"nom": "Sainte-Tulle",
+"site": "https://www.ville-sainte-tulle.fr",
+"forme": "fiches",
+"agenda": "https://sainte-tulle.fr/agenda/",
+"liens": "/evenements/"
+},
+{
+"insee": "83127",
+"nom": "Signes",
+"site": "https://mairiesignes.fr",
+"forme": "fiches",
+"agenda": "https://mairiesignes.fr/agenda-2/",
+"liens": "/event/"
+},
+{
+"insee": "04230",
+"nom": "Valensole",
+"site": "https://www.valensole.fr",
+"forme": "fiches",
+"agenda": "https://www.valensole.fr/evenements/",
+"liens": "/demarches-et-quotidien/prevention-et-securite/"
+},
+{
+"insee": "59489",
+"nom": "Raimbeaucourt",
+"site": "https://www.raimbeaucourt.fr",
+"forme": "fiches",
+"agenda": "https://www.raimbeaucourt.fr/communication/agenda",
+"liens": "/communication/agenda/**"
+},
+{
+"insee": "68201",
+"nom": "Masevaux-Niederbruck",
+"site": "https://www.masevaux.fr",
+"forme": "fiches",
+"agenda": "https://www.masevaux.fr/agenda",
+"liens": "/actualites/consulter/"
+},
+{
+"insee": "59479",
+"nom": "Quarouble",
+"site": "https://www.quarouble.fr",
+"forme": "fiches",
+"agenda": "https://www.quarouble.fr/actualites/agenda",
+"liens": "/actualites/agenda/**"
+},
+{
+"insee": "59015",
+"nom": "Arleux",
+"site": "https://www.arleux.fr",
+"forme": "fiches",
+"agenda": "https://www.arleux.fr/actus/agenda",
+"liens": "/actus/agenda/**"
+},
+{
+"insee": "83119",
+"nom": "Saint-Tropez",
+"site": "https://www.saint-tropez.fr",
+"forme": "fiches",
+"agenda": "https://www.saint-tropez.fr/decouvrir/agenda/",
+"liens": "/fr/fiche/"
+},
+{
+"insee": "59329",
+"nom": "Lambres-lez-Douai",
+"site": "https://www.lambreslezdouai.fr",
+"forme": "fiches",
+"agenda": "https://www.lambreslezdouai.fr/actualite/lagenda",
+"liens": "/actualite/lagenda/**"
 }
 ]
