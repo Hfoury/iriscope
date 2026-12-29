@@ -10,6 +10,9 @@
 // Un lieu situé dans une AUTRE commune (code postal différent) est écarté : on ne devine pas une adresse.
 import { ecrireVilles } from './villes.mjs';
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { execFile } from 'node:child_process';
 import { extrait, extraitPage, sansRepetes } from './extraits.mjs';
 import { reperer, passe, robotsPermet, auRythme } from './politesse.mjs';
 const UA = 'iriscope-sources/1.0 (+https://github.com/Hfoury/iriscope)';
@@ -139,6 +142,21 @@ async function page(url) {
     await sleep(3000 * (k + 1));
   }
   throw new Error(`flux illisible (${cause}) ${url}`);
+}
+
+// Un agenda dessiné par un script n'est pas dans la page que reçoit un robot : Chrome (déjà présent sur la machine du robot) ouvre la page comme n'importe quel
+// lecteur, laisse le script finir et rend le résultat. Il se présente sous le même nom que le robot. rendu: true dans mairies-liste.json ; trois pages à la fois au plus.
+let RENDUS = 0;
+export async function pageRendue(url) {
+  const r = await permis(url); if (!r.ok) { const e = new Error(`fermé aux robots (${r.regle})`); e.robots = true; throw e; }
+  while (RENDUS >= 3) await sleep(500);
+  RENDUS++;
+  const dossier = fs.mkdtempSync(path.join(os.tmpdir(), 'rendu-'));
+  try {
+    await auRythme(url);
+    return await new Promise((ok, non) => execFile(process.env.CHROME || 'google-chrome', ['--headless=new', '--disable-gpu', '--no-first-run', `--user-data-dir=${dossier}`, `--user-agent=${UA}`, '--blink-settings=imagesEnabled=false', '--lang=fr-FR', '--timeout=25000', '--virtual-time-budget=12000', '--dump-dom', url],
+      { maxBuffer: 3e7, timeout: 45000 }, (e, sortie) => (sortie && sortie.length > 500 ? ok(sortie) : non(new Error(`page non rendue (${String((e && e.message) || 'vide').slice(0, 40)})`)))));
+  } finally { RENDUS--; try { fs.rmSync(dossier, { recursive: true, force: true }); } catch { /* dossier déjà parti */ } }
 }
 
 // Lit toutes les pages du flux Créasit d'une mairie (30 au plus, une seconde entre deux pages). Renvoie { events, ecartes: { motif: n } }.
@@ -723,7 +741,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
   };
   let pasListe = 0;
   pages: while (url && n < pagesMax) {
-    const h = m.plan ? '' : await lirePage(url), liens = [];
+    const h = m.plan ? '' : m.rendu ? await pageRendue(url) : await lirePage(url), liens = [];
     n++;
     for (const [, lien, num] of m.plan ? await liensPlan(m, from, lirePage) : m.liens ? liensFamille(h, url, m.liens) : h.matchAll(/href="([^"]*\/(?:agenda|evenement)\/(\d+)\/[^"]*)"/g)) {
       if (vus.has(num)) continue;
@@ -733,7 +751,7 @@ export async function lireFiches(m, from, to, lirePage = page) {
     // Où est chaque lien dans la page, pour lire la date écrite sur la carte de la sortie
     if (m.liens) {
       const places = [...h.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)].map(x => { try { return [x.index, new URL(x[1].replace(/&amp;/g, '&'), url).href]; } catch { return null; } }).filter(x => x && liens.some(a => a.lien === x[1]));
-      for (const a of liens) { const ici = places.find(x => x[1] === a.lien); if (ici) a.carte = dateDeCarte(h, ici[0], places.filter(x => x[1] !== a.lien).map(x => x[0]), from); }
+      for (const a of liens) { const ici = places.find(x => x[1] === a.lien); if (ici) { const l = places.filter(x => x[1] !== a.lien).map(x => x[0]); a.carte = dateDeCarte(h, ici[0], l, from); if (m.liens === 'cartes' || m.liens[0] === '?') a.nom = titreDeCarte(carteDe(h, ici[0], l)); } }
     }
     for (const a of liens) {
       if (!a.lien.startsWith(new URL(m.agenda).origin)) { non('lien hors du site'); continue; }
@@ -744,10 +762,11 @@ export async function lireFiches(m, from, to, lirePage = page) {
       // « relire » (mairies-liste.json) : le lecteur de ce site a été corrigé ce jour-là, les lectures plus anciennes sont à refaire
       if ((!f || (f.vu || '') < (morte ? tresVieux : vieux) || (f.vu || '') < (m.relire || '') || (!morte && sansExtrait(f))) && FICHES.reste > 0 && lues < plafond) {
         await sleep(1000); FICHES.reste--; lues++;
-        try { const h1 = await lirePage(a.lien), x = (m.liens ? lireFicheFamille : lireFicheLibre)(h1, a.lien, from, a.carte); if (x.titre) f = FICHES.lues[cle] = { ...x, d: extraitPage(h1, x.titre), vu: from, u: net(a.lien) }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
+        try { const h1 = await lirePage(a.lien), x = (m.liens ? lireFicheFamille : lireFicheLibre)(h1, a.lien, from, a.carte); if (!x.titre && a.nom) x.titre = a.nom; if (x.titre) f = FICHES.lues[cle] = { ...x, d: extraitPage(h1, x.titre), vu: from, u: net(a.lien) }; } catch { /* fiche illisible : on garde l'ancienne lecture */ }
       }
       if (!f) { non(lues >= plafond ? `fiche pas encore lue (${plafond} par passage)` : 'fiche illisible'); continue; }
       f.ls = from; // vue ce jour dans la liste
+      if (TITRE_VIDE.test(norm(f.titre))) { if (!a.nom) { non('sans titre'); continue; } f = { ...f, titre: a.nom }; }
       if (!f.p.length && a.carte) f = { ...f, p: [a.carte] }; // la fiche ne dit pas sa date, la liste oui
       toutes.push([a, f]);
       apres = (await garder(a.num, net(a.lien), f)) ? apres + 1 : 0;
@@ -1171,7 +1190,14 @@ function dateDuTexte(h, titre, repere) {
 }
 // La date écrite sur la carte d'une sortie, dans la page de liste : le plus grand bloc qui ne contient que son lien. « pos » = place du
 // lien dans la page, « autres » = places des liens vers les autres sorties.
-export function dateDeCarte(h, pos, autres, repere) {
+// Le nom d'une sortie écrit sur sa carte : son titre, sinon le texte du lien
+export function titreDeCarte(carte) {
+  const net = x => ent(x).replace(/^[\s"«“]+(?=[^"»”]*$)/, '').trim(), l = [...carte.matchAll(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/gi), ...blocs(carte, /titre|title/i).map(b => ['', b.html]), ...carte.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)].map(m => net(m[1]));
+  return l.find(x => x.length > 3 && x.length < 160 && /[a-z]{3}/i.test(norm(x)) && !TITRE_VIDE.test(norm(x)) && !periodeFr(x, '2026-01-01')) || '';
+}
+// Un titre qui ne dit rien : le nom de la page ou du site à la place de celui de la sortie (« Accueil » à Montesson, « Détail agenda » à Bois-d'Arcy)
+export const TITRE_VIDE = /^(?:accueil|(?:page )?details?(?: d.?(?:e |u |une? )?.*| agenda| evenement)?|agenda.{0,45}|toute? l.agenda|contact.*|newsletter|infos? pratiques?|(?:site (?:officiel )?(?:de |du )?.*)?(?:la )?(?:ville|mairie|commune) d(?:e|u|es|.).{0,40}|actualites?|evenements?|en savoir plus.*|lire (?:la suite|plus).*|voir (?:plus|le detail|l.evenement).*|decouvrir|plus d.infos?.*|any html content|\W*)$/;
+export function carteDe(h, pos, autres) {
   let carte = '';
   const deb = Math.max(0, pos - 6000);
   for (const m of [...h.slice(deb, pos + 1).matchAll(/<(?:div|li|article|section|tr|a|td)\b[^>]*>/gi)].reverse()) {
@@ -1180,6 +1206,10 @@ export function dateDeCarte(h, pos, autres, repere) {
     if (autres.some(x => x >= i && x < fin) || c.length > 9000) break;
     carte = c;
   }
+  return carte;
+}
+export function dateDeCarte(h, pos, autres, repere) {
+  const carte = carteDe(h, pos, autres);
   if (!carte) return null;
   for (const b of blocs(carte, /(?:^|[\s_-])(?:dates?|jour|when)(?:$|[\s_-])|date\b/i)) { const x = periodeFr(ent(b.html), repere); if (x) return x; }
   return dateDuTexte(`<h1>-</h1>${carte}`, '-', repere);
