@@ -648,8 +648,8 @@ export function liensCartes(html, base, repere = '') {
   const u0 = new URL(base), racine = x => x.hostname.replace(/^www\./, ''), vus = new Map();
   for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)) {
     let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base); decodeURIComponent(u.pathname); } catch { continue; }
-    if (!/^http/.test(u.protocol) || racine(u) !== racine(u0) || u.pathname.length < 5 || u.pathname.replace(/\/$/, '') === u0.pathname.replace(/\/$/, '') || PAS_CARTE.test(u.pathname)) continue;
-    const num = u.pathname.replace(/\/$/, '').split('/').pop(); if (PAS_FICHE.test(norm(decodeURIComponent(num)))) continue;
+    if (!/^http/.test(u.protocol) || racine(u) !== racine(u0) || u.pathname.length < 5 || (u.pathname.replace(/\/$/, '') === u0.pathname.replace(/\/$/, '') && ![...u.searchParams].some(([k, v]) => /^\d+$/.test(v) && u0.searchParams.get(k) !== v && !/page|^p$|offset|month|year|day|mois|annee|jour|date|cat/i.test(k))) || PAS_CARTE.test(u.pathname)) continue;
+    const num = u.pathname.replace(/\/$/, '').split('/').pop(); if (!u.search && PAS_FICHE.test(norm(decodeURIComponent(num)))) continue;
     const c = u.origin + u.pathname + ([...u.searchParams].some(([k, v]) => /^\d+$/.test(v) && !/page|^p$/i.test(k)) ? u.search : '');
     if (!vus.has(c)) vus.set(c, []); vus.get(c).push([m.index, m[0], u]);
   }
@@ -808,6 +808,16 @@ export async function lireFiches(m, from, to, lirePage = page) {
     if (!f.p.length || !f.p.every(x => fausses.has(`${x.s}|${x.e}`))) continue;
     const vrai = [f.pres, a.carte].find(x => x && !fausses.has(`${x.s}|${x.e}`));
     if (vrai) await garder(a.num, net(a.lien), { ...f, p: [vrai] }); else non('même date sur presque toutes les fiches du site');
+  }
+  // Sites lus par leur plan ou par leurs cartes : une fiche finie y renvoie parfois à la page d'agenda (même titre et même jour partout, Loon-Plage), ou toutes
+  // les fiches portent le même jour (Coudekerque-Branche). On préfère ne rien annoncer.
+  if (m.liens === 'cartes' && toutes.filter(([, f]) => f.p.length && f.p.every(x => x.e < from)).length > toutes.length / 2) { // page d'actualités : la date du jour est celle de l'article
+    for (let i = events.length - 1; i >= 0; i--) if (events[i].p.length === 1 && events[i].p[0].s === from && events[i].p[0].e === from && !events[i].p[0].st) events.splice(i, 1);
+  }
+  if (m.plan || m.liens === 'cartes' || (m.liens || '')[0] === '?') {
+    const jour = e => e.p.map(x => `${x.s}|${x.e}`).join(), compte = f => { const c = {}; for (const e of events) c[f(e)] = (c[f(e)] || 0) + 1; return c; };
+    const cj = compte(jour), ct = compte(e => `${norm(e.t)}|${jour(e)}`), total = events.length;
+    for (let i = total - 1; i >= 0; i--) { const e = events[i]; if (ct[`${norm(e.t)}|${jour(e)}`] >= 3 || (cj[jour(e)] >= 3 && cj[jour(e)] > total * 0.5)) { events.splice(i, 1); non('même jour partout'); } }
   }
   return { events, ecartes, suivi: { pages: n, fiches: vus.size, lues, ...(reprises ? { 'fiches absentes de la liste, reprises des nuits passées': reprises } : {}), ...(perdus.length ? { 'lieux sans commune reconnue': perdus } : {}) } };
 }
@@ -1118,7 +1128,7 @@ export function lireFicheLibre(html, lien = '', repere = '') {
 // de gabarit connu. TITRE : celui qui reprend l'adresse de la fiche, sinon le titre donné aux réseaux (og:title). LIEU : les intitulés
 // de rubrique (« Localisation : », « Coordonnées »…) n'en sont pas. DATE : sans bloc « date », la première date écrite sous le titre,
 // sauf une date de publication.
-const INTITULE = /^(?:filtrer .*|localisation|localiser|coordonn[ée]es|[çc]a se passe ici|infos?(?:rmations?)?(?: pratiques)?|contacts?|horaires?|dates?|tarifs?|public|lieux?|adresse|o[uù] ?\??|plan|carte|itin[ée]raire|voir (?:le|la|sur).*|partager.*|[âa]ge ?:.*)\s*:?$/i;
+const INTITULE = /^(?:filtrer .*|localisation|localiser|coordonn[ée]es|[çc]a se passe ici|infos?(?:rmations?)?(?: pratiques)?|contacts?|horaires?|dates?|tarifs?|public|lieux?|adresse|o[uù] ?\??|plan|carte|itin[ée]raire|voir (?:le|la|sur).*|partager.*|quel service est concern[ée] ?\??|[âa]ge ?:.*)\s*:?$/i;
 export function texteFiche(html, titre) {
   const h = String(html).replace(/<(script|style|svg|noscript|nav|header|form)\b[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, ' '), l = lignesDe(h.replace(/<\/(?:span|time|strong|section|ul)>/gi, ' $&'));
   const t = norm(titre || ''), i = t ? l.findIndex((x, n) => n > 0 && norm(x).startsWith(t.slice(0, 40))) : -1, pied = l.findIndex((x, n) => n > Math.max(i, 0) && /^(?:[àa] lire aussi|voir aussi|autres? (?:[ée]v[ée]nements?|dates?)|vous aimerez|[ée]v[ée]nements? (?:similaires|suivants?)|retour)/i.test(x));
@@ -1192,11 +1202,11 @@ function dateDuTexte(h, titre, repere) {
 // lien dans la page, « autres » = places des liens vers les autres sorties.
 // Le nom d'une sortie écrit sur sa carte : son titre, sinon le texte du lien
 export function titreDeCarte(carte) {
-  const net = x => ent(x).replace(/^[\s"«“]+(?=[^"»”]*$)/, '').trim(), l = [...carte.matchAll(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/gi), ...blocs(carte, /titre|title/i).map(b => ['', b.html]), ...carte.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)].map(m => net(m[1]));
+  const net = x => ent(x).replace(/^[\s"«“]+(?=[^"»”]*$)/, '').trim(), l = [...carte.matchAll(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/gi), ...blocs(carte, /titre|title|(?:event|item)[_-]?name/i).map(b => ['', b.html]), ...carte.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)].map(m => net(m[1]));
   return l.find(x => x.length > 3 && x.length < 160 && /[a-z]{3}/i.test(norm(x)) && !TITRE_VIDE.test(norm(x)) && !periodeFr(x, '2026-01-01')) || '';
 }
 // Un titre qui ne dit rien : le nom de la page ou du site à la place de celui de la sortie (« Accueil » à Montesson, « Détail agenda » à Bois-d'Arcy)
-export const TITRE_VIDE = /^(?:accueil|(?:page )?details?(?: d.?(?:e |u |une? )?.*| agenda| evenement)?|agenda.{0,45}|toute? l.agenda|contact.*|newsletter|infos? pratiques?|(?:site (?:officiel )?(?:de |du )?.*)?(?:la )?(?:ville|mairie|commune) d(?:e|u|es|.).{0,40}|actualites?|evenements?|en savoir plus.*|lire (?:la suite|plus).*|voir (?:plus|le detail|l.evenement).*|decouvrir|plus d.infos?.*|any html content|\W*)$/;
+export const TITRE_VIDE = /^(?:accueil|(?:page )?details?(?: d.?(?:e |u |une? )?.*| agenda| evenement)?|agenda[^:]{0,45}|toute? l.agenda|contact.*|newsletter|infos? pratiques?|(?:site (?:officiel )?(?:de |du )?.*)?(?:la )?(?:ville|mairie|commune) d(?:e|u|es|.).{0,40}|actualites?|evenements?|en savoir plus.*|lire (?:la suite|plus).*|voir (?:plus|le detail|l.evenement).*|decouvrir|plus d.infos?.*|any html content|\W*)$/;
 export function carteDe(h, pos, autres) {
   let carte = '';
   const deb = Math.max(0, pos - 6000);
@@ -1210,9 +1220,55 @@ export function carteDe(h, pos, autres) {
 }
 export function dateDeCarte(h, pos, autres, repere) {
   const carte = carteDe(h, pos, autres);
-  if (!carte) return null;
+  return carte ? dateDuBloc(carte, repere) : null;
+}
+function dateDuBloc(carte0, repere) {
+  // Année en deux chiffres (« Du 13/12/26 au 15/01/27 »)
+  const carte = carte0.replace(/(\d{2})(?:\s|<\/?(?:span|b|strong)\b[^>]*>)*\/(\d{2})\/(2\d|20\d\d)(?!\d)/g, (_, a, b, c) => `${a}/${b}/${c.length === 2 ? '20' : ''}${c}`);
   for (const b of blocs(carte, /(?:^|[\s_-])(?:dates?|jour|when)(?:$|[\s_-])|date\b/i)) { const x = periodeFr(ent(b.html), repere); if (x) return x; }
   return dateDuTexte(`<h1>-</h1>${carte}`, '-', repere);
+}
+// Agenda sans page par sortie : tout est écrit sur la page de liste, un bloc par sortie, tous bâtis pareil. On cherche le bloc qui revient au moins trois fois avec, chaque
+// fois, un titre et une date ; le plus petit qui réponde. Rend [{ titre, p, lieu }]. Ce qui n'est pas écrit dans le bloc reste vide.
+export function lireBlocs(html, repere = '') {
+  const h = String(html).replace(/<!--[\s\S]*?-->|<(script|style|svg|nav|footer|noscript|form|select|head)\b[\s\S]*?<\/\1>/gi, ' '), g = {};
+  for (const m of h.matchAll(/<(article|li|div|section|tr|a|p)\b([^>]*)>/gi)) {
+    const cl = ((m[2].match(/\bclass="([^"]*)"/) || [])[1] || '').split(/\s+/).filter(x => !/\d/.test(x)).sort().join(' '); if (!cl && !/^(?:li|article|tr)$/i.test(m[1])) continue;
+    (g[`${m[1].toLowerCase()}.${cl}`] ||= []).push(m.index);
+  }
+  let mieux = null;
+  for (const [k, l] of Object.entries(g)) {
+    if (l.length < 3 || l.length > 250) continue;
+    const lus = [];
+    for (const i of l) {
+      const c = contenu(h, i); if (c.length < 30 || c.length > 15000) continue;
+      const titre = titreDeBloc(c), d = titre && dateDuBloc(c, repere);
+      if (d) lus.push({ titre, p: [d], lieu: lieuDeBloc(c), n: c.length });
+    }
+    const noms = new Set(lus.map(x => norm(x.titre))).size;
+    if (noms < 3 || lus.length < l.length * 0.6) continue;
+    const taille = lus.reduce((a, x) => a + x.n, 0) / lus.length;
+    if (!mieux || noms > mieux.noms || (noms === mieux.noms && taille > mieux.taille)) mieux = { k, noms, taille, lus };
+  }
+  return mieux ? { bloc: mieux.k, sorties: mieux.lus.map(({ n, ...x }) => x) } : { bloc: '', sorties: [] };
+}
+const titreDeBloc = c => titreDeCarte(c) || [...c.matchAll(/<(?:strong|b)\b[^>]*>([\s\S]*?)<\/(?:strong|b)>/gi)].map(m => ent(m[1]).trim()).find(x => x.length > 5 && x.length < 140 && !TITRE_VIDE.test(norm(x)) && !periodeFr(x, '2026-01-01') && !/^(?:dates?|lieux?|horaires?|contacts?|entree|tarifs?|du|au)\b/.test(norm(x))) || '';
+function lieuDeBloc(c) {
+  const b = blocs(c, /(?:^|[\s_-])(?:lieux?|place|location|endroit|venue)(?:$|[\s_-])/i).map(x => ent(x.html).replace(/^lieux? ?:? ?/i, '').trim()).find(x => x.length > 2 && x.length < 90);
+  return b || ((lignesDe(c).find(x => /^lieux? ?: ?\S/i.test(x)) || '').replace(/^lieux? ?: ?/i, '').slice(0, 80));
+}
+export async function lirePageUnique(m, from, to, lirePage = page) {
+  const h = await (m.rendu ? pageRendue(m.agenda) : lirePage(m.agenda)), { sorties } = lireBlocs(h, from), events = [], ecartes = {}, vus = new Set();
+  const passees = sorties.filter(x => x.p[0].e < from).length > sorties.length / 2; // surtout du passé : une page d'actualités, où la date du jour est celle de l'article
+  for (const x of sorties) {
+    if (passees && x.p[0].s === from && !x.p[0].st) continue;
+    const num = `${norm(x.titre).replace(/[^a-z0-9]+/g, '-').slice(0, 50)}-${x.p[0].s.slice(5)}`; if (vus.has(num)) continue; vus.add(num);
+    const r = enSortieFiche(m, { num, titre: x.titre, lien: m.agenda, ps: x.p, cp: '' }, { p: x.p, cats: [], lieu: x.lieu, adresse: '', cp: '', commune: '', d: '' }, from, to, 'b');
+    if (r.ev) events.push(r.ev); else ecartes[r.motif] = (ecartes[r.motif] || 0) + 1;
+  }
+  const c = {}; for (const e of events) c[e.p[0].s] = (c[e.p[0].s] || 0) + 1;
+  if (events.length >= 4 && Object.values(c).some(n => n > events.length * 0.6)) return { events: [], ecartes: { 'même jour partout': events.length } };
+  return { events, ecartes };
 }
 // Modèle commun à plus de 70 communes (La Mure, Ardentes, Les Rousses…, adresses « /agenda/947824 ») : un encadré « Informations pratiques » avec, chacun sous
 // son mot, LIEU, DATE (ou DATES, TOUTES LES DATES) et HORAIRES. Ces mots décident ; une autre date du texte (« réservation avant le 20 janvier ») n'est jamais prise.
@@ -1775,7 +1831,7 @@ export async function lireDunkerque(m, from, to, lirePage = page) {
 
 // Un lecteur par MODÈLE de site (« forme » dans mairies-liste.json). Ajouter un modèle = écrire son lecteur et l'inscrire ici,
 // puis ranger sous cette forme toutes les mairies qui ont ce modèle (relevé : outils/diag-modeles-agendas.mjs).
-const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, alphamosa: lireAlphamosa, bourges: lireBourges, dunkerque: lireDunkerque, ical: lireCalendrier, wp: lireWp };
+const LECTEURS = { creasit: lireMairie, tribe: lireTribe, eolas: lireEolas, neopse: lireNeopse, fiches: lireFiches, alphamosa: lireAlphamosa, bourges: lireBourges, dunkerque: lireDunkerque, blocs: lirePageUnique, ical: lireCalendrier, wp: lireWp };
 
 // Le nom affiché sous chaque sortie : « Mairie d'Aurillac », « Mairie des Andelys », « Mairie du Portel », « Mairie de La Tronche ».
 // Devant un H, on garde « de » (Hendaye, Honfleur et bien d'autres ne s'élident pas) ; devant un Y suivi d'une voyelle aussi (Yutz).
