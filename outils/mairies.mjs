@@ -32,7 +32,7 @@ const HORS = /conseils? municipa|permanence|r[ée]unions? publiques?|r[ée]union
 // Vie pratique : utile aux habitants, mais ce n'est pas une sortie. Essai du 26 déc 2026 sur 324 agendas de mairies : collecte des
 // sapins, coupure de courant, fermeture de la mairie, recensement, architecte conseil, bus France services, assemblées générales,
 // battues. Motifs lus sur le titre sans accents ni capitales.
-const PRATIQUE = /\bcollectes?\b|\bramassage|\bencombrants?\b|depot des? sapins?|\bbroyage|coupures? (?:de |d.)(?:courant|electricite|eau|gaz)|ferm\w*tures? (?:de |du |des |d.|exceptionnel|estival|annuel|hivernal|(?:la |le |l.)?(?:mediatheque|bibliotheque|mairie|agence postale|poste|decheterie|dechetterie|piscine|secretariat|accueil|creche|ludotheque))|^\W*horaires?\b|horaires? d.ouverture|\brecensement|architecte.conseil|\bconciliateur|france services|\bpmi\b|assemblees? generales?|\bbattues?\b|elections? (?:municipales?|presidentielles?|legislatives?|europeennes?|departementales?|regionales?)|bureaux? de vote|listes? electorales?|route barree|circulation (?:alternee|interdite)|stationnement interdit|^\W*travaux\b|travaux (?:de |d.)(?:voirie|assainissement|refection|renovation|reseaux?)|\bdechett?erie|ordures menageres|\bbalayage|\bderatisation|releves? des? compteurs|rencontres? (?:avec les |des |)elus|infos?(?:rmations?)? riverains?|arretes? secheresse|alerte (?:secheresse|renforcee)|(?:mediatheque|bibliotheque|mairie|piscine)\W+horaires?\b/;
+const PRATIQUE = /\bcollectes?\b|\bramassage|\bencombrants?\b|depot des? sapins?|\bbroyage|\bbenne a (?:papier|carton)|coupures? enedis|coupures? (?:de |d.)(?:courant|electricite|eau|gaz)|ferm\w*tures? (?:de |du |des |d.|exceptionnel|estival|annuel|hivernal|(?:la |le |l.)?(?:mediatheque|bibliotheque|mairie|agence postale|poste|decheterie|dechetterie|piscine|secretariat|accueil|creche|ludotheque))|^\W*horaires?\b|horaires? d.ouverture|\brecensement|architecte.conseil|\bconciliateur|france services|\bpmi\b|assemblees? generales?|\bbattues?\b|elections? (?:municipales?|presidentielles?|legislatives?|europeennes?|departementales?|regionales?)|bureaux? de vote|listes? electorales?|route barree|circulation (?:alternee|interdite)|stationnement interdit|^\W*travaux\b|travaux (?:de |d.)(?:voirie|assainissement|refection|renovation|reseaux?)|\bdechett?erie|ordures menageres|\bbalayage|\bderatisation|releves? des? compteurs|rencontres? (?:avec les |des |)elus|infos?(?:rmations?)? riverains?|arretes? secheresse|alerte (?:secheresse|renforcee)|(?:mediatheque|bibliotheque|mairie|piscine)\W+horaires?\b/;
 // Une sortie annulée ou reportée n'est pas annoncée : on n'envoie personne devant une porte close.
 const ANNULEE = /\bannul(?:ee?s?|ation)\b|\breportee?s?\b/;
 // Une seule règle pour tous les lecteurs : le motif d'écart d'un titre (et de ses catégories), ou '' quand rien ne s'y oppose.
@@ -619,6 +619,7 @@ export function ficheDeFamille(u, famille) {
   const seg = u.pathname.replace(/\/$/, '').split('/'), der = seg.pop(), chemin = seg.join('/').replace(/\d+/g, '9') + '/', dossier = famille.endsWith('**');
   if (dossier ? !(chemin.startsWith(famille.slice(0, -2)) && chemin.length > famille.length - 2) : chemin !== famille) return false;
   if (/^20\d{2}(?:[01]\d(?:[0-3]\d)?)?$/.test(der)) return false; // jour ou mois d'un calendrier (« 20261129 », Perpignan), pas une sortie
+  if (dossier && /\/categories?\//.test(chemin.slice(famille.length - 2 - 1))) return false; // la page d'une rubrique, pas une sortie (Cabannes, Camaret-sur-Aigues)
   if (PAS_FICHE.test(norm(decodeURI(der.replace(/%(?![0-9a-f]{2})/gi, ''))))) return false;
   return D_AGENDA.test(famille) ? der.length >= 3 : der.length >= 8 && /[-_]|\d{3}/.test(der);
 }
@@ -1144,6 +1145,13 @@ export function lireFicheFamille(html, lien = '', repere = '', carte = null) {
   if (devant) {
     const [, a, b, c, d, e, g, t] = devant, j = `${c}-${b}-${a}`, x = d ? `${g}-${e}-${d}` : j;
     if (vraie(j) && vraie(x) && x >= j) { f.p = [{ s: j, e: x, st: '', et: '' }]; f.titre = ent(t) || f.titre; }
+  }
+  // JetEngine (Maraussan) : « Du jeudi 31 décembre 2026 », « Au … », « De : 20h00 » et « Lieu : … » dans des champs séparés ; la colonne des prochaines sorties a les mêmes champs, sans ces mots
+  const jet = [...h.matchAll(/jet-listing-dynamic-field__content"\s*>([^<]*)</g)].map(m => ent(m[1]).trim()), du = jet.find(x => /^du .*\b20\d{2}$/i.test(x));
+  if (du) {
+    const au = jet.find(x => /^au .*\b20\d{2}$/i.test(x)), a = periodeFr(du.slice(3), repere), b = au && periodeFr(au.slice(3), repere);
+    const hd = (jet.find(x => /^de : \d{1,2} ?h/i.test(x)) || '').match(/(\d{1,2}) ?h ?(\d{2})?/), ou = jet.find(x => /^lieu : ./i.test(x));
+    if (a) { f.p = [{ s: a.s, e: b && b.s >= a.s ? b.s : a.s, st: hd ? `${hd[1].padStart(2, '0')}:${hd[2] || '00'}` : '', et: '' }]; if (ou && !f.lieu) f.lieu = ou.slice(7).trim(); }
   }
   // Une séance numérotée (« Bébé-lecteurs #9 », Fouesnant) a sa date dans son bloc de dates ; les autres séances citées plus bas ont leur propre fiche
   if (/#\s?\d+\s*$/.test(f.titre) && f.p.length > 1) {

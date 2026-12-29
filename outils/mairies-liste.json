@@ -24296,14 +24296,6 @@
 "liens": "/evenements/"
 },
 {
-"insee": "62604",
-"nom": "Neufchâtel-Hardelot",
-"site": "https://www.ville-neufchatel-hardelot.fr",
-"forme": "fiches",
-"agenda": "https://www.ville-neufchatel-hardelot.fr/agenda/",
-"liens": "/agenda/"
-},
-{
 "insee": "54039",
 "nom": "Baccarat",
 "site": "https://www.ville-baccarat.fr",
@@ -24888,14 +24880,6 @@
 "liens": "/agenda/"
 },
 {
-"insee": "17168",
-"nom": "Fouras",
-"site": "http://www.fouras-les-bains.fr",
-"forme": "fiches",
-"agenda": "https://www.fouras-les-bains.fr/agenda/brickevent-show/",
-"liens": "/agenda/"
-},
-{
 "insee": "69127",
 "nom": "Marcy-l'Étoile",
 "site": "https://www.marcyletoile.fr",
@@ -24945,22 +24929,6 @@
 "site": "http://www.limas.fr",
 "forme": "neopse",
 "agenda": "https://www.limas.fr/fr/ev/1506013/agenda-1045"
-},
-{
-"insee": "59462",
-"nom": "Phalempin",
-"site": "https://www.phalempin.fr",
-"forme": "fiches",
-"agenda": "https://www.phalempin.fr/mes-loisirs/evenements-manifestations/",
-"liens": "/9/9/9/"
-},
-{
-"insee": "04152",
-"nom": "Pierrevert",
-"site": "https://www.mairie-pierrevert.fr",
-"forme": "fiches",
-"agenda": "https://www.mairie-pierrevert.fr/evenements-animations/",
-"liens": "/9/9/9/"
 },
 {
 "insee": "69013",
