@@ -1,0 +1,58 @@
+name: "Espace bar : lecture des affiches"
+
+# À la main seulement (Actions › « Espace bar » › Run workflow).
+# Page du site : iriscope-app.fr/bar/ ; fonction : supabase/functions/espace-bar ; tables : supabase/sql/espace-bar.sql.
+# Secret du dépôt nécessaire : SUPABASE_ACCESS_TOKEN. La clé de lecture est celle du relais des membres, déjà rangée chez Supabase.
+# Dépôt PUBLIC : ce workflow n'affiche ni clé, ni contact d'un établissement.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "installer = tables + fonction (reste verrouillé) ; allumer / couper = interrupteur ; etat = bars, lectures et coût du mois"
+        type: choice
+        options: [etat, installer, allumer, couper]
+        default: etat
+
+permissions:
+  contents: read
+
+env:
+  REF: xbkfaeagnegjmtjbxtbi
+
+jobs:
+  bar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Installer (tables, fonction)
+        if: inputs.action == 'installer'
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+        run: |
+          [ -n "$SUPABASE_ACCESS_TOKEN" ] || { echo "Secret SUPABASE_ACCESS_TOKEN manquant"; exit 1; }
+          node -e '
+            const q = require("fs").readFileSync("supabase/sql/espace-bar.sql", "utf8");
+            fetch(`https://api.supabase.com/v1/projects/${process.env.REF}/database/query`, { method: "POST",
+              headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
+              body: JSON.stringify({ query: q }) }).then(async r => { console.log("Tables :", r.status); if (!r.ok) { console.log(await r.text()); process.exit(1); } });'
+          npx --yes supabase@2 functions deploy espace-bar --project-ref "$REF" --no-verify-jwt --use-api
+          echo "Installé. L’Espace bar reste VERROUILLÉ (interrupteur coupé)."
+      - name: Interrupteur et état
+        if: inputs.action != 'installer'
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          [ -n "$SUPABASE_ACCESS_TOKEN" ] || { echo "Secret SUPABASE_ACCESS_TOKEN manquant"; exit 1; }
+          node -e '
+            const a = process.env.ACTION;
+            const sql = { allumer: "update public.iri_bar_reglages set enabled = true, updated_at = now() where id = 1;",
+              couper: "update public.iri_bar_reglages set enabled = false, updated_at = now() where id = 1;", etat: "" }[a];
+            const etat = "select r.enabled as allume, r.cap_usd_month as enveloppe_usd, (select count(*) from public.iri_bars) as bars, (select count(*) from public.iri_bars where not verifie) as bars_a_verifier, (select count(*) from public.iri_bar_concerts where debut >= to_char(now(), $$YYYY-MM-DD$$)) as concerts_a_venir, (select count(*) from public.iri_bar_usage where kind = $$lire$$ and at >= date_trunc($$month$$, now())) as lectures_du_mois, (select coalesce(round(sum(cost_usd), 2), 0) from public.iri_bar_usage where at >= date_trunc($$month$$, now())) as cout_du_mois_usd from public.iri_bar_reglages r where r.id = 1;";
+            fetch(`https://api.supabase.com/v1/projects/${process.env.REF}/database/query`, { method: "POST",
+              headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
+              body: JSON.stringify({ query: sql + etat }) }).then(async r => { const t = await r.text(); console.log(r.ok ? t : `Erreur ${r.status} ${t}`); if (!r.ok) process.exit(1); })'
