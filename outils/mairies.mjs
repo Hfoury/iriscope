@@ -1634,6 +1634,9 @@ export async function lireWpFlux(m, from, to, lirePage = page) {
     if (arts.length < 10) break;
     await sleep(1000);
   }
+  // Les mêmes heures partout (Prigonrieux : 7 h à 19 h pour des vœux comme pour un goûter) = valeur du logiciel, pas un horaire
+  const horaires = [...parNum.values()].flatMap(a => a.ps).filter(q => q.st).map(q => `${q.st}|${q.et}`);
+  if (horaires.length >= 4 && new Set(horaires).size === 1 && !horaires[0].endsWith('|')) for (const a of parNum.values()) for (const q of a.ps) q.st = q.et = '';
   for (const a of parNum.values()) {
     const cles = a.ps.map(q => `${norm(a.titre)}|${q.s}|${q.st}`); // même titre, même jour, même heure = doublon du site
     if (cles.every(c => doubles.has(c))) { non('doublon'); continue; }

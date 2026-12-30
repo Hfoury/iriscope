@@ -28542,15 +28542,6 @@
 "agenda": "https://www.belin-beliet.fr/feed/?post_type=events"
 },
 {
-"insee": "72058",
-"nom": "Changé",
-"site": "https://www.ville-change.fr",
-"forme": "wp",
-"type": "events",
-"voie": "flux",
-"agenda": "https://www.ville-change.fr/feed/?post_type=events"
-},
-{
 "insee": "77085",
 "nom": "Chanteloup-en-Brie",
 "site": "https://www.chanteloupenbrie.fr",
@@ -28576,15 +28567,6 @@
 "type": "events",
 "voie": "flux",
 "agenda": "https://www.ville-chevalblanc.fr/feed/?post_type=events"
-},
-{
-"insee": "34198",
-"nom": "Pérols",
-"site": "https://www.ville-perols.fr",
-"forme": "wp",
-"type": "agenda",
-"voie": "flux",
-"agenda": "https://www.ville-perols.fr/feed/?post_type=agenda"
 },
 {
 "insee": "95256",
@@ -28626,12 +28608,5 @@
 "site": "https://www.venerque.fr",
 "forme": "ical",
 "agenda": "https://www.venerque.fr/?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true"
-},
-{
-"insee": "97610",
-"nom": "Koungou",
-"site": "https://villedekoungou.fr",
-"forme": "ical",
-"agenda": "https://villedekoungou.fr/events/?ical=1"
 }
 ]
