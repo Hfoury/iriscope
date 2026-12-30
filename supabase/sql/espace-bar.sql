@@ -45,6 +45,12 @@ alter table public.iri_bars enable row level security;
 alter table public.iri_bar_concerts enable row level security;
 alter table public.iri_bar_usage enable row level security;
 -- Aucune règle d'accès : seule la clé de service (la fonction) lit et écrit.
+revoke all on public.iri_bar_reglages, public.iri_bars, public.iri_bar_concerts, public.iri_bar_usage from anon, authenticated;
+grant select on public.iri_bar_reglages to service_role;
+grant select, insert, update, delete on public.iri_bars, public.iri_bar_concerts to service_role;
+grant select, insert, update on public.iri_bar_usage to service_role;
+grant usage, select on sequence public.iri_bar_usage_id_seq to service_role;
+notify pgrst, 'reload schema';
 
 -- Marquer un bar comme vérifié (ses affiches suivantes passent sans attente) :
 --   update public.iri_bars set verifie = true where nom ilike '%temple rock%';
