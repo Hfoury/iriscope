@@ -133,6 +133,66 @@
    "png": "relais-casier.png",
    "v": 1
   },
+  "journee": {
+   "png": "journee.png",
+   "v": 1
+  },
+  "queljour": {
+   "png": "queljour.png",
+   "v": 1
+  },
+  "activites": {
+   "png": "activites.png",
+   "v": 1
+  },
+  "enfants": {
+   "png": "enfants.png",
+   "v": 1
+  },
+  "garer": {
+   "png": "garer.png",
+   "v": 1
+  },
+  "carnet": {
+   "png": "carnet-cueillette.png",
+   "v": 1
+  },
+  "pousse-alerte": {
+   "png": "alerte-champi.png",
+   "v": 1
+  },
+  "coffre": {
+   "png": "coffre.png",
+   "v": 1
+  },
+  "risques": {
+   "png": "risques.png",
+   "v": 1
+  },
+  "avalanche": {
+   "png": "avalanche.png",
+   "v": 1
+  },
+  "neige": {
+   "png": "neige.png",
+   "v": 1
+  },
+  "autour": {
+   "png": "boulangeries.png",
+   "v": 1
+  },
+  "sentinelle": {
+   "png": "sentinelle.png",
+   "v": 1
+  },
+  "livre": {
+   "png": "livre.png",
+   "v": 1
+  },
+  "jeux": {
+   "png": "jeux.png",
+   "v": 1
+  },
   "meteo": {
    "png": "meteo.png",
    "v": 1
@@ -359,6 +419,10 @@
   },
   "qeq-sortie": {
    "png": "qeq-sortie.png",
+   "v": 1
+  },
+  "autour-stations": {
+   "png": "stations.png",
    "v": 1
   }
  }
