@@ -132,6 +132,234 @@
   "relais-casier": {
    "png": "relais-casier.png",
    "v": 1
+  },
+  "meteo": {
+   "png": "meteo.png",
+   "v": 1
+  },
+  "courses": {
+   "png": "courses.png",
+   "v": 1
+  },
+  "sorties": {
+   "png": "sorties.png",
+   "v": 1
+  },
+  "carburant": {
+   "png": "carburant.png",
+   "v": 1
+  },
+  "bornes": {
+   "png": "bornes.png",
+   "v": 1
+  },
+  "marees": {
+   "png": "marees.png",
+   "v": 1
+  },
+  "givre": {
+   "png": "givre.png",
+   "v": 1
+  },
+  "horoscope": {
+   "png": "horoscope.png",
+   "v": 1
+  },
+  "drones": {
+   "png": "drones.png",
+   "v": 1
+  },
+  "van": {
+   "png": "van.png",
+   "v": 1
+  },
+  "kite": {
+   "png": "kite.png",
+   "v": 1
+  },
+  "jardin": {
+   "png": "potager.png",
+   "v": 1
+  },
+  "cueillette": {
+   "png": "cueillette.png",
+   "v": 1
+  },
+  "cueillette-campagne": {
+   "png": "cueillette.png",
+   "v": 1
+  },
+  "carnet-peche": {
+   "png": "peche.png",
+   "v": 1
+  },
+  "recettes": {
+   "png": "livre-recettes.png",
+   "v": 1
+  },
+  "livre-recettes": {
+   "png": "livre-recettes.png",
+   "v": 1
+  },
+  "autrefois": {
+   "png": "recettes-autrefois.png",
+   "v": 1
+  },
+  "repas-autrefois": {
+   "png": "recettes-autrefois.png",
+   "v": 1
+  },
+  "repas-frigo": {
+   "png": "frigo.png",
+   "v": 1
+  },
+  "bon": {
+   "png": "bonnes-adresses.png",
+   "v": 1
+  },
+  "go-communaute": {
+   "png": "bonnes-adresses.png",
+   "v": 1
+  },
+  "aidant": {
+   "png": "aidant-aide.png",
+   "v": 1
+  },
+  "trajets": {
+   "png": "qui-emmene-qui.png",
+   "v": 1
+  },
+  "coupdemain": {
+   "png": "coup-de-main.png",
+   "v": 1
+  },
+  "distributeurs": {
+   "png": "distributeur.png",
+   "v": 1
+  },
+  "cinemas": {
+   "png": "cine.png",
+   "v": 1
+  },
+  "peche-bord": {
+   "png": "peche-bord.png",
+   "v": 1
+  },
+  "peche-casier": {
+   "png": "peche-casier.png",
+   "v": 1
+  },
+  "peche-cotier": {
+   "png": "peche-bateau.png",
+   "v": 1
+  },
+  "peche-douce": {
+   "png": "peche-douce.png",
+   "v": 1
+  },
+  "peche-etang": {
+   "png": "peche-etang.png",
+   "v": 1
+  },
+  "peche-filet": {
+   "png": "peche-filet.png",
+   "v": 1
+  },
+  "peche-fleuve": {
+   "png": "peche-fleuve.png",
+   "v": 1
+  },
+  "peche-large": {
+   "png": "peche-large.png",
+   "v": 1
+  },
+  "peche-mer": {
+   "png": "peche-mer.png",
+   "v": 1
+  },
+  "peche-pied": {
+   "png": "peche-pied.png",
+   "v": 1
+  },
+  "peche-riviere": {
+   "png": "peche-riviere.png",
+   "v": 1
+  },
+  "peche-traine": {
+   "png": "peche-traine.png",
+   "v": 1
+  },
+  "vm-autonomie": {
+   "png": "vm-autonomie.png",
+   "v": 1
+  },
+  "vm-gabarit": {
+   "png": "vm-gabarit.png",
+   "v": 1
+  },
+  "vm-gaz": {
+   "png": "vm-gaz.png",
+   "v": 1
+  },
+  "vm-laverie": {
+   "png": "vm-laverie.png",
+   "v": 1
+  },
+  "vm-reseau": {
+   "png": "vm-reseau.png",
+   "v": 1
+  },
+  "vm-services": {
+   "png": "vm-services.png",
+   "v": 1
+  },
+  "vm-signaler": {
+   "png": "vm-signaler.png",
+   "v": 1
+  },
+  "vm-vidange": {
+   "png": "vm-vidange.png",
+   "v": 1
+  },
+  "qeq-arrives": {
+   "png": "qeq-arrives.png",
+   "v": 1
+  },
+  "qeq-cherche": {
+   "png": "qeq-cherche.png",
+   "v": 1
+  },
+  "qeq-choisi": {
+   "png": "qeq-choisi.png",
+   "v": 1
+  },
+  "qeq-club": {
+   "png": "qeq-club.png",
+   "v": 1
+  },
+  "qeq-courses": {
+   "png": "qeq-courses.png",
+   "v": 1
+  },
+  "qeq-manque": {
+   "png": "qeq-manque.png",
+   "v": 1
+  },
+  "qeq-non": {
+   "png": "qeq-non.png",
+   "v": 1
+  },
+  "qeq-peut-etre": {
+   "png": "qeq-peut-etre.png",
+   "v": 1
+  },
+  "qeq-places": {
+   "png": "qeq-places.png",
+   "v": 1
+  },
+  "qeq-sortie": {
+   "png": "qeq-sortie.png",
+   "v": 1
   }
  }
 }
