@@ -424,6 +424,214 @@
   "autour-stations": {
    "png": "stations.png",
    "v": 1
+  },
+  "act-agenda": {
+   "png": "act-agenda.png",
+   "v": 1
+  },
+  "act-aide": {
+   "png": "act-aide.png",
+   "v": 1
+  },
+  "act-ajouter": {
+   "png": "act-ajouter.png",
+   "v": 1
+  },
+  "act-alertes": {
+   "png": "act-alertes.png",
+   "v": 1
+  },
+  "act-annuler": {
+   "png": "act-annuler.png",
+   "v": 1
+  },
+  "act-avis": {
+   "png": "act-avis.png",
+   "v": 1
+  },
+  "act-boussole": {
+   "png": "act-boussole.png",
+   "v": 1
+  },
+  "act-capture": {
+   "png": "act-capture.png",
+   "v": 1
+  },
+  "act-carte": {
+   "png": "act-carte.png",
+   "v": 1
+  },
+  "act-chercher": {
+   "png": "act-chercher.png",
+   "v": 1
+  },
+  "act-dictee": {
+   "png": "act-dictee.png",
+   "v": 1
+  },
+  "act-idees": {
+   "png": "act-idees.png",
+   "v": 1
+  },
+  "act-inviter": {
+   "png": "act-inviter.png",
+   "v": 1
+  },
+  "act-jyvais": {
+   "png": "act-jyvais.png",
+   "v": 1
+  },
+  "act-masquer": {
+   "png": "act-masquer.png",
+   "v": 1
+  },
+  "act-modifier": {
+   "png": "act-modifier.png",
+   "v": 1
+  },
+  "act-organiser": {
+   "png": "act-organiser.png",
+   "v": 1
+  },
+  "act-partager": {
+   "png": "act-partager.png",
+   "v": 1
+  },
+  "act-proposer": {
+   "png": "act-proposer.png",
+   "v": 1
+  },
+  "act-question": {
+   "png": "act-question.png",
+   "v": 1
+  },
+  "act-supprimer": {
+   "png": "act-supprimer.png",
+   "v": 1
+  },
+  "act-tete": {
+   "png": "act-tete.png",
+   "v": 1
+  },
+  "reg-alertes-recues": {
+   "png": "reg-alertes-recues.png",
+   "v": 1
+  },
+  "reg-apparence": {
+   "png": "reg-apparence.png",
+   "v": 1
+  },
+  "reg-chaleur": {
+   "png": "reg-chaleur.png",
+   "v": 1
+  },
+  "reg-compte": {
+   "png": "reg-compte.png",
+   "v": 1
+  },
+  "reg-conges": {
+   "png": "reg-conges.png",
+   "v": 1
+  },
+  "reg-dechets": {
+   "png": "reg-dechets.png",
+   "v": 1
+  },
+  "reg-deplacement": {
+   "png": "reg-deplacement.png",
+   "v": 1
+  },
+  "reg-enfants": {
+   "png": "reg-enfants.png",
+   "v": 1
+  },
+  "reg-fondateur": {
+   "png": "reg-fondateur.png",
+   "v": 1
+  },
+  "reg-foyer": {
+   "png": "reg-foyer.png",
+   "v": 1
+  },
+  "reg-heures": {
+   "png": "reg-heures.png",
+   "v": 1
+  },
+  "reg-jusquou": {
+   "png": "reg-jusquou.png",
+   "v": 1
+  },
+  "reg-lieux-carte": {
+   "png": "reg-lieux-carte.png",
+   "v": 1
+  },
+  "reg-lieux": {
+   "png": "reg-lieux.png",
+   "v": 1
+  },
+  "reg-marge": {
+   "png": "reg-marge.png",
+   "v": 1
+  },
+  "reg-notifs": {
+   "png": "reg-notifs.png",
+   "v": 1
+  },
+  "reg-ouverture": {
+   "png": "reg-ouverture.png",
+   "v": 1
+  },
+  "reg-plages": {
+   "png": "reg-plages.png",
+   "v": 1
+  },
+  "reg-premium": {
+   "png": "reg-premium.png",
+   "v": 1
+  },
+  "reg-prenom": {
+   "png": "reg-prenom.png",
+   "v": 1
+  },
+  "reg-proches": {
+   "png": "reg-proches.png",
+   "v": 1
+  },
+  "reg-repas": {
+   "png": "reg-repas.png",
+   "v": 1
+  },
+  "reg-resume": {
+   "png": "reg-resume.png",
+   "v": 1
+  },
+  "reg-rythme": {
+   "png": "reg-rythme.png",
+   "v": 1
+  },
+  "reg-sauvegarde": {
+   "png": "reg-sauvegarde.png",
+   "v": 1
+  },
+  "reg-situation": {
+   "png": "reg-situation.png",
+   "v": 1
+  },
+  "reg-sources": {
+   "png": "reg-sources.png",
+   "v": 1
+  },
+  "reg-sujets": {
+   "png": "reg-sujets.png",
+   "v": 1
+  },
+  "reg-trains": {
+   "png": "reg-trains.png",
+   "v": 1
+  },
+  "reg-widget": {
+   "png": "reg-widget.png",
+   "v": 1
   }
  }
 }
