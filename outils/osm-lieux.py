@@ -149,6 +149,41 @@ def more_kinds(t):
     return out
 
 
+# 31 déc 2026 (Hervé : « j'ai choisi Mairies, je n'ai pas l'icône de la mairie » ; les serveurs Overpass répondaient « trop occupé ») :
+# la cinquantaine de sortes de lieux que chacun peut ajouter à « Mes lieux » (mairies, fleuristes, coiffeurs…) est lue ici aussi.
+# outils/extra-lieux.json reprend tels quels les filtres de l'appli (src/extraplaces.js) : { "x-mairies": [[["amenity", "=", "townhall", 0]]], … }
+# Une sorte = plusieurs filtres possibles (l'un ou l'autre) ; un filtre = plusieurs conditions (toutes) : [clé, =|!=|~|!~|?, valeur, sans casse].
+try:
+    EXTRA_LIEUX = json.loads((Path(__file__).parent / "extra-lieux.json").read_text(encoding="utf-8"))
+except Exception as e:
+    EXTRA_LIEUX = {}
+    print(f"extra-lieux.json illisible : {e}", flush=True)
+EXTRA_KEYS = {c[0] for fs in EXTRA_LIEUX.values() for f in fs for c in f if c[1] in ("=", "~", "?")}
+EXTRA_RE = {}
+
+
+def cond_ok(t, c):
+    k, op, v, nocase = c
+    x = t.get(k)
+    if op == "?":
+        return x is not None
+    if op == "=":
+        return x == v
+    if op == "!=":
+        return x != v
+    r = EXTRA_RE.get((v, nocase))
+    if r is None:
+        r = EXTRA_RE[(v, nocase)] = re.compile(v, re.I if nocase else 0)
+    hit = x is not None and r.search(x) is not None
+    return hit if op == "~" else not hit
+
+
+def extra_lieux(t):
+    if not EXTRA_KEYS.intersection(t):
+        return []
+    return [k for k, fs in EXTRA_LIEUX.items() if any(all(cond_ok(t, c) for c in f) for f in fs)]
+
+
 def covoiturage():
     """Lieux de covoiturage ouverts de la base nationale, sous la même forme que les autres lieux. Une panne ne bloque rien."""
     out = {}
@@ -209,6 +244,8 @@ class Handler(osmium.SimpleHandler):
         self.om = False  # vrai pendant la lecture d'un extrait d'outre-mer
         self.extra = {"bornes": {}, "decheteries": {}, "pharmacies": {}, "recycleries": {}, "covoiturage": {}, "marches": {}, "hebergements": {}, "boulangeries-om": {}, "stations-om": {},
                       "parkings-gabarit": {}, "parkings": {}, "cueillettes": {}, "toilettes": {}, "eau": {}, "douches": {}, "laveries": {}, "vidange": {}, "campingcars": {}, "jeux": {}, "defibrillateurs": {}, "enseignes": {}}
+        for k in EXTRA_LIEUX:
+            self.extra[k] = {}
 
     def keep(self, obj, kind, t, ek):
         if kind == "n":
@@ -231,6 +268,8 @@ class Handler(osmium.SimpleHandler):
             self.keep(obj, kind, t, ek)
         for mk in more_kinds(t):
             self.keep(obj, kind, t, mk)
+        for xk in extra_lieux(t):
+            self.keep(obj, kind, t, xk)
         if not t.get("name"):
             return
         a, s, c = t.get("amenity"), t.get("shop"), t.get("craft")
@@ -348,7 +387,7 @@ def main():
                 h.om = name in OUTRE_MER
                 h.apply_file(str(p), locations=True)
                 p.unlink()
-                print(f"cumul : {len(h.restos)} restos, {len(h.cines)} cinémas, " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items()), flush=True)
+                print(f"cumul : {len(h.restos)} restos, {len(h.cines)} cinémas, " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items() if not k.startswith("x-")) + f", {sum(len(v) for k, v in h.extra.items() if k.startswith('x-'))} lieux à ajouter", flush=True)
             # autres territoires (Andorre, îles anglo-normandes, Nouvelle-Calédonie, Polynésie, Wallis-et-Futuna)
             for name, path in TERRITOIRES.items():
                 print(f"=== {name} ===", flush=True)
@@ -362,7 +401,7 @@ def main():
                 h.om = True
                 h.apply_file(str(p), locations=True)
                 p.unlink()
-                print(f"cumul : " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items()), flush=True)
+                print(f"cumul : " + ", ".join(f"{len(v)} {k}" for k, v in h.extra.items() if not k.startswith("x-")) + f", {sum(len(v) for k, v in h.extra.items() if k.startswith('x-'))} lieux à ajouter", flush=True)
         # contrôle minimal du volume : une collecte incomplète ne remplace jamais les tuiles en ligne
         if len(h.restos) < 60000 or len(h.cines) < 1000 or len(h.extra["pharmacies"]) < 12000 or len(h.extra["bornes"]) < 8000 or len(h.extra["decheteries"]) < 1500:
             print(f"Collecte anormale ({len(h.restos)} restos, {len(h.cines)} cinémas) : rien n'est publié.", flush=True)
