@@ -626,6 +626,17 @@ const PAS_FICHE = /^(?:\d{1,2}|page.*|listes?|list|categor.*|button.*|mois|semai
 // sous un chemin (« /evenement/** » : « /evenement/concert/nouvel-an », comme à Lyon). Sous un chemin d'agenda, un nom court suffit (« bal »).
 // Les séances (début|fin) écrites sur trop de fiches d'un même site pour être vraies : plus de la moitié des fiches datées et au moins cinq ; ou,
 // pour une période de plusieurs jours, un quart et au moins huit (un même soir peut être vrai : 24 réveillons aux Sables-d'Olonne).
+// Dernier garde-fou, sur ce qui va être publié (31 déc 2026 : 14 sorties sur 22 au 9 janvier à Barentin, 5 sur 6 le soir des vœux au
+// May-sur-Èvre). Sites lus page par page seulement : quand un même jour de début revient sur cinq sorties au moins et sur six sur dix, ces
+// sorties ne sont pas annoncées. « sur » dans la liste exempte un site (réveillons des Sables-d'Olonne).
+export function memeJour(l, events, ecartes = {}) {
+  if (l.sur || !(l.forme === 'fiches' || l.voie === 'fiches') || events.length < 5) return;
+  const n = new Map(); for (const e of events) n.set(e.p[0].s, (n.get(e.p[0].s) || 0) + 1);
+  const [jour, combien] = [...n].sort((a, b) => b[1] - a[1])[0];
+  if (combien < 5 || combien < events.length * 0.6) return;
+  for (let i = events.length - 1; i >= 0; i--) if (events[i].p[0].s === jour) events.splice(i, 1);
+  ecartes['même jour sur presque toutes les sorties du site'] = (ecartes['même jour sur presque toutes les sorties du site'] || 0) + combien;
+}
 export function datesRepetees(fiches) {
   const datees = fiches.filter(p => p && p.length), n = new Map();
   for (const p of datees) for (const k of new Set(p.map(x => `${x.s}|${x.e}`))) n.set(k, (n.get(k) || 0) + 1);
@@ -1877,6 +1888,7 @@ export const AGENDAS_MAIRIES = [{
         const m = { ...l, ...(await commune(l.insee)), nomSource: l.source || nomMairie(l.nom) };
         const r = await (LECTEURS[l.forme] || lireMairie)(m, from, to);
         sansRepetes(r.events); // un même extrait sur plusieurs sorties parle du site, pas de la sortie
+        memeJour(l, r.events, ecartes); // le même jour sur presque toutes les sorties lues page par page : date du site, pas des sorties
         (l.cle ? autres : tout).push(...r.events); bilan[cle] = r.events.length;
         garderSecours(cle, from, r.events);
         if (r.suivi) suivi[cle] = r.suivi;
