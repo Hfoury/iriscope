@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "plages": [
+  {
+   "nom": "Plage de Bréhec",
+   "lat": 48.72687,
+   "lon": -2.94842,
+   "ok": "oui",
+   "regle": "Acceptés, sauf l'été de 10 h à 19 h (15 juin au 15 sept.)",
+   "source": "Affiche de la mairie de Plouézec, fin déc. 2026"
+  },
+  {
+   "nom": "Grève de Pors Pin",
+   "lat": 48.74008,
+   "lon": -2.94065,
+   "ok": "oui",
+   "regle": "Acceptés, sauf l'été de 10 h à 19 h (15 juin au 15 sept.)",
+   "source": "Affiche de la mairie de Plouézec, fin déc. 2026"
+  },
+  {
+   "nom": "Port Lazo",
+   "lat": 48.7616,
+   "lon": -2.9625,
+   "ok": "oui",
+   "regle": "Acceptés, sauf l'été de 10 h à 19 h (15 juin au 15 sept.)",
+   "source": "Affiche de la mairie de Plouézec, fin déc. 2026"
+  },
+  {
+   "nom": "Plage du Vau Chaperon",
+   "lat": 48.61718,
+   "lon": -2.81763,
+   "ok": "oui",
+   "regle": "Acceptés toute l'année",
+   "source": "Arrêté municipal du 4 mai 2026, lu le 31 déc. 2026"
+  },
+  {
+   "nom": "Plage des Godelins",
+   "lat": 48.62457,
+   "lon": -2.82335,
+   "ok": "oui",
+   "regle": "Acceptés, sauf l'été de 10 h à 19 h (15 juin au 15 sept.)",
+   "source": "Arrêté municipal du 4 mai 2026, lu le 31 déc. 2026"
+  },
+  {
+   "nom": "Plage du Corps de Garde",
+   "lat": 48.61417,
+   "lon": -2.81608,
+   "ok": "oui",
+   "regle": "Acceptés, sauf l'été de 10 h à 19 h (15 juin au 15 sept.)",
+   "source": "Arrêté municipal du 4 mai 2026, lu le 31 déc. 2026"
+  },
+  {
+   "nom": "Plage de la Banche",
+   "lat": 48.59783,
+   "lon": -2.82391,
+   "ok": "non",
+   "regle": "Interdits toute l'année",
+   "source": "Arrêté municipal du 4 mai 2026, lu le 31 déc. 2026"
+  },
+  {
+   "nom": "Plage du Moulin",
+   "lat": 48.63659,
+   "lon": -2.8269,
+   "ok": "non",
+   "regle": "Interdits toute l'année",
+   "source": "Arrêté municipal du 4 mai 2026, lu le 31 déc. 2026"
+  }
+ ],
+ "communes": {
+  "22162": {
+   "lat": 48.78,
+   "lon": -3.05,
+   "km": 8,
+   "du": 5,
+   "au": 10,
+   "dates": "du 1er mai au 31 octobre",
+   "source": "Arrêté municipal du 5 juil. 2022, lu le 31 déc. 2026"
+  },
+  "22214": {
+   "lat": 48.749,
+   "lon": -2.985,
+   "km": 6,
+   "regle": "Acceptés toute la journée, même l'été",
+   "source": "Affiche de la mairie de Plouézec, fin déc. 2026"
+  }
+ }
+}
