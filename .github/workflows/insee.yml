@@ -1,0 +1,38 @@
+name: Listes de l'Insee (secteur)
+
+# 1er janvier 2027 (Hervé : « il faudra qu'un bot alimente régulièrement les nouveautés et les suppressions »).
+# Le 9 de chaque mois : si l'Insee a publié une nouvelle édition ou corrigé l'actuelle, toutes les listes sont refaites
+# et publiées sur la branche « creches », lue par l'appli. Aucune nouvelle version de l'appli n'est nécessaire.
+on:
+  schedule:
+    - cron: '43 2 9 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: insee
+  cancel-in-progress: false
+
+jobs:
+  insee:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: creches
+          path: enligne
+      - name: Collecte
+        run: bash outils/insee.sh enligne "$RUNNER_TEMP/insee"
+      - name: Publication sur la branche creches
+        run: |
+          cd enligne
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -q -m "Listes de l'Insee, édition $(cut -d' ' -f1 edition.txt), du $(date -u +%F)"
+          git push origin HEAD:creches
