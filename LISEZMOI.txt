@@ -1,3 +1,3 @@
-Crèches, haltes-garderies, facs et écoles supérieures de France, rangées en tuiles de 0,25 degré.
-Source : Insee, Base permanente des équipements 2025 (types D502 et C501 à C509), Licence Ouverte.
-À refaire à chaque millésime.
+Crèches, facs, écoles supérieures, soins, commerces, sports et services de France, rangés en tuiles de 0,25 degré (un dossier par sorte de lieu).
+Source : Insee, Base permanente des équipements 2025, Licence Ouverte.
+À refaire à chaque millésime (outils equipements-insee.py et creches-insee.py).
