@@ -275,11 +275,11 @@
   },
   "bon": {
    "png": "bonnes-adresses.png",
-   "v": 1
+   "v": 2
   },
   "go-communaute": {
    "png": "bonnes-adresses.png",
-   "v": 1
+   "v": 2
   },
   "aidant": {
    "png": "aidant-aide.png",
@@ -295,7 +295,7 @@
   },
   "distributeurs": {
    "png": "distributeur.png",
-   "v": 1
+   "v": 2
   },
   "cinemas": {
    "png": "cine.png",
@@ -355,7 +355,7 @@
   },
   "vm-gabarit": {
    "png": "vm-gabarit.png",
-   "v": 1
+   "v": 2
   },
   "vm-gaz": {
    "png": "vm-gaz.png",
@@ -367,15 +367,15 @@
   },
   "vm-reseau": {
    "png": "vm-reseau.png",
-   "v": 1
+   "v": 2
   },
   "vm-services": {
    "png": "vm-services.png",
-   "v": 1
+   "v": 2
   },
   "vm-signaler": {
    "png": "vm-signaler.png",
-   "v": 1
+   "v": 2
   },
   "vm-vidange": {
    "png": "vm-vidange.png",
