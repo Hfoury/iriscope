@@ -634,6 +634,7 @@ export function memeJour(l, events, ecartes = {}) {
   const n = new Map(); for (const e of events) n.set(e.p[0].s, (n.get(e.p[0].s) || 0) + 1);
   const [jour, combien] = [...n].sort((a, b) => b[1] - a[1])[0];
   if (combien < 5 || combien < events.length * 0.6) return;
+  console.log('MEMEJOUR ' + l.nom + ' ' + jour + ' ' + combien + '/' + events.length + ' ' + JSON.stringify(events.map((e) => [e.p, e.t.slice(0, 30)])));
   for (let i = events.length - 1; i >= 0; i--) if (events[i].p[0].s === jour) events.splice(i, 1);
   ecartes['même jour sur presque toutes les sorties du site'] = (ecartes['même jour sur presque toutes les sorties du site'] || 0) + combien;
 }
