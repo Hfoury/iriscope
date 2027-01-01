@@ -1,0 +1,3 @@
+Crèches et haltes-garderies de France, rangées en tuiles de 0,25 degré.
+Source : Insee, Base permanente des équipements 2025 (type D502), Licence Ouverte.
+À refaire à chaque millésime.
