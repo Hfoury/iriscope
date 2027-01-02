@@ -11,7 +11,7 @@
   },
   "route": {
    "png": "route.png",
-   "v": 1
+   "v": 2
   },
   "memo": {
    "png": "memo.png",
@@ -31,11 +31,11 @@
   },
   "spots": {
    "png": "spots.png",
-   "v": 2
+   "v": 3
   },
   "itineraire": {
    "png": "itineraire.png",
-   "v": 1
+   "v": 2
   },
   "cine": {
    "png": "cine.png",
@@ -231,7 +231,7 @@
   },
   "van": {
    "png": "van.png",
-   "v": 3
+   "v": 4
   },
   "kite": {
    "png": "kite.png",
@@ -527,7 +527,7 @@
   },
   "reg-compte": {
    "png": "reg-compte.png",
-   "v": 2
+   "v": 3
   },
   "reg-conges": {
    "png": "reg-conges.png",
