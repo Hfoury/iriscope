@@ -635,6 +635,7 @@ export function memeJour(l, events, ecartes = {}) {
   const [jour, combien] = [...n].sort((a, b) => b[1] - a[1])[0];
   if (combien < 5 || combien < events.length * 0.6) return;
   for (let i = events.length - 1; i >= 0; i--) if (events[i].p[0].s === jour) events.splice(i, 1);
+  console.log(`Même jour partout : ${l.nom}, ${combien} sorties sur ${events.length + combien} retirées (${jour})`);
   ecartes['même jour sur presque toutes les sorties du site'] = (ecartes['même jour sur presque toutes les sorties du site'] || 0) + combien;
 }
 export function datesRepetees(fiches) {
@@ -797,8 +798,10 @@ export async function lireFiches(m, from, to, lirePage = page) {
   }
   // Une liste vide alors qu'on y a lu des fiches ces trois derniers jours : le site est en panne ou se met à jour (vu à 1 h 30 du matin,
   // pendant dix minutes, sur un agenda de 221 sorties). Les fiches connues restent annoncées, plutôt que de vider tout un territoire.
+  // Sept jours ici, et non trois : Les Pennes-Mirabeau ont rendu une liste vide plusieurs matins de suite (2 janv. 2027, 47 sorties perdues).
   if (!vus.size) {
-    for (const [k, f] of Object.entries(FICHES.lues)) if (k.startsWith(prefixe) && f.u && (f.vu || '') >= vieux) { reprises++; await garder(k.slice(prefixe.length), f.u, f); }
+    const semaine = new Date(Date.parse(`${from}T12:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
+    for (const [k, f] of Object.entries(FICHES.lues)) if (k.startsWith(prefixe) && f.u && (f.ls || f.vu || '') >= semaine) { reprises++; await garder(k.slice(prefixe.length), f.u, f); }
   }
   // Une liste rangée au hasard, ou une page en panne, oublie des sorties d'un passage à l'autre (Vannes, 29 déc 2026 : 70 fiches un jour, 46 le lendemain, 12 sorties
   // perdues). Une fiche vue dans la liste ces trois derniers jours, encore à venir, reste annoncée.
@@ -1882,11 +1885,14 @@ export const AGENDAS_MAIRIES = [{
     // mais jamais plus de deux à la fois sur un même groupe de 256 adresses, ni plus de quatre sur un même groupe de 65 536.
     // Les plus gros hébergeurs passent en premier, pour que le passage ne s'allonge pas en les attendant à la fin.
     await reperer(file, 16);
-    await passe(file, { par: 12, max24: 2, max16: 4 }, async l => {
+    // Une liste vide là où des sorties à venir sont connues : le site est relu une fois, seul, à la fin du passage (19 villes le 2 janv. 2027 ; 14 essayées une heure après, toutes lisibles).
+    const vides = [], connues = cle => Object.entries(FICHES.lues).some(([k, f]) => k.startsWith(`${cle}-f`) && f.p && f.p.some(x => x.e >= from));
+    const lireSite = async (l, encore) => {
       const cle = l.cle || l.insee;
       try {
         const m = { ...l, ...(await commune(l.insee)), nomSource: l.source || nomMairie(l.nom) };
         const r = await (LECTEURS[l.forme] || lireMairie)(m, from, to);
+        if (!encore && r.suivi && r.suivi.fiches === 0 && connues(cle)) { vides.push(l); return; }
         sansRepetes(r.events); // un même extrait sur plusieurs sorties parle du site, pas de la sortie
         memeJour(l, r.events, ecartes); // le même jour sur presque toutes les sorties lues page par page : date du site, pas des sorties
         (l.cle ? autres : tout).push(...r.events); bilan[cle] = r.events.length;
@@ -1902,7 +1908,13 @@ export const AGENDAS_MAIRIES = [{
           if (reprises.length) { (l.cle ? autres : tout).push(...reprises); ecartes['site en panne : sorties reprises de sa dernière lecture'] = (ecartes['site en panne : sorties reprises de sa dernière lecture'] || 0) + reprises.length; }
         }
       }
-    });
+    };
+    await passe(file, { par: 12, max24: 2, max16: 4 }, l => lireSite(l, false));
+    if (vides.length) {
+      await sleep(30000);
+      await passe(vides.slice(), { par: 4, max24: 1, max16: 2 }, l => lireSite(l, true));
+      console.log('Mairies, listes vides relues en fin de passage :', vides.map(l => `${l.nom} ${(suivi[l.cle || l.insee] || {}).fiches ?? 'erreur'}`).join(', '));
+    }
     // Programmes recopiés à la main d'une page officielle, quand l'agenda de la mairie n'en donne qu'une ligne d'ensemble
     // (mairies-programmes.json : les faits, et au plus un court texte « d » écrit par nous, jamais celui de la page ; les séances passées sortent d'elles-mêmes).
     for (const g of PROGRAMMES) {
